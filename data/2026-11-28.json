@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Los Angeles hit by 5.0 magnitude earthquake",
+          "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
+        },
+        {
           "headline": "Saudi and Houthi forces continue to trade strikes",
           "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
           "source": "CBS News",
@@ -54,22 +60,16 @@
           "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
         },
         {
+          "headline": "Potential weather trouble spots that could affect some holiday return travel Sunday",
+          "summary": "While much of the country enjoys relatively quiet weather for holiday travel Saturday, there are a few spots that could create travel issues on Sunday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/potential-weather-trouble-spots-affect-holiday-return-travel/story?id=138503641"
+        },
+        {
           "headline": "Man arrested on suspicion of murdering girl, 16",
           "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Los Angeles hit by 5.0 magnitude earthquake",
-          "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
-        },
-        {
-          "headline": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-          "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2126814772310237604",
+          "created_at": "2026-11-28T23:05:30.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The difference in take downs is too good 😂 https://t.co/xIH6Hzp3GG",
+          "url": "https://x.com/SportNState/status/2126814772310237604",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126813848846123230",
+          "created_at": "2026-11-28T23:01:50.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starlink helps connect schools https://t.co/fT380DEQcp",
+          "url": "https://x.com/elonmusk/status/2126813848846123230",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126813465587138885",
+          "created_at": "2026-11-28T23:00:19.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Working as intended\nWho’s intention?\nNever mind …",
+          "url": "https://x.com/elonmusk/status/2126813465587138885",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126813110891868189",
+          "created_at": "2026-11-28T22:58:54.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 This is how you clean up Miami!\n\nPro-Hamas protesters blocked traffic and ended up on the ground in less than a minute. Florida is not New York https://t.co/JnsCvSwvp4",
+          "url": "https://x.com/RealAmVoice/status/2126813110891868189",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126812648092418464",
+          "created_at": "2026-11-28T22:57:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Don’t you dare show this to Mike McCarthy  https://t.co/v3vJM8iiFw",
+          "url": "https://x.com/Outkick/status/2126812648092418464",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2126809937158255086",
           "created_at": "2026-11-28T22:46:17.000Z",
@@ -137,16 +187,6 @@
           "url": "https://x.com/LauraLoomer/status/2126799445559787981",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2126798273327603789",
-          "created_at": "2026-11-28T21:59:57.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WAR ROOM LIVE SATURDAY EDITION https://t.co/v2TJKFoeVY",
-          "url": "https://x.com/RealAmVoice/status/2126798273327603789",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2126798043299340739",
@@ -249,16 +289,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2126789613788316014",
-          "created_at": "2026-11-28T21:25:32.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Don’t mess with 𝕏 https://t.co/rhgrWzx2Fa",
-          "url": "https://x.com/elonmusk/status/2126789613788316014",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126789478752600503",
           "created_at": "2026-11-28T21:25:00.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -267,16 +297,6 @@
           "url": "https://x.com/RealAmVoice/status/2126789478752600503",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2126787897961648383",
-          "created_at": "2026-11-28T21:18:43.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
-          "url": "https://x.com/elonmusk/status/2126787897961648383",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2126785834561265729",
@@ -329,32 +349,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2126778156292120754",
-          "created_at": "2026-11-28T20:40:00.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Ryan Day and Ohio State CRUSHED Michigan. https://t.co/tvqBneRhIH",
-          "url": "https://x.com/Outkick/status/2126778156292120754",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126777716275900681",
           "created_at": "2026-11-28T20:38:15.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
           "text": "Houthi footage reportedly shows Houthis using short-range ballistic missile with an airburst fragmentation warhead on Pro-PLC troops in Al-Mudharabah and Ras al-Arah districts. https://t.co/ZzGlEu3Xcq",
           "url": "https://x.com/Osint613/status/2126777716275900681",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126777473539199183",
-          "created_at": "2026-11-28T20:37:17.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Jeremiah Smith Kept His Word. 🌰 https://t.co/cNFLLU3LLr",
-          "url": "https://x.com/SportNState/status/2126777473539199183",
           "verified": true,
           "verified_type": "blue"
         },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "JJ Kohl leads Florida International over Sam Houston 28-16",
-          "summary": "MIAMI (AP) — JJ Kohl threw two touchdown passes and ran for another score to lead Florida International to a 28-16 victory over Sam Houston on Saturday. Kohl's 3-yard touchdown run gave the Panthers a 14-3 lead early in the third quarter, and his 12-yard touchdown pass to Eric Nelson Jr.",
+          "headline": "Iowa St bowl eligible in Rogers’ 1st season after Aiden Flora runs for 208 in 38-20 win over K-State",
+          "summary": "Iowa State running back Aiden Flora (21) runs for a first down against Kansas State during the first quarter of the Senior Day game at Jack Trice Stadium on Nov. 28, 2026, in Ames, Iowa.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/jj-kohl-leads-florida-international-224151563.html"
+          "url": "https://sports.yahoo.com/college-football/articles/iowa-st-bowl-eligible-rogers-230155917.html"
         },
         {
-          "headline": "Adam Zouagui becomes Kentucky Football legend with game-winning field goal to beat Louisville and win Governor’s Cup",
-          "summary": "It was another memorable chapter in the rivalry between the Louisville Cardinals and the Kentucky Wildcats , as Saturday’s Governor’s Cup matchup certainly lived up to the hype. Over the past decade, three games in the series have been decided by a touchdown or less.",
+          "headline": "Agara has 14-14 double-double, No. 18 Maryland women pull away from Towson in second half, 75-50",
+          "summary": "TOWSON, Md. (AP) — NuNu Agara scored 14 points and grabbed 12 rebounds and No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/adam-zouagui-becomes-kentucky-football-224108547.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/agara-14-14-double-double-230117063.html"
         },
         {
           "headline": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama",
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "40 True-Crime Series to Binge Right Now",
+          "summary": "From 'Monster: The Lizzie Borden Story' to 'The Twisted Tale of Amanda Knox' and much more, here are some of the most popular true-crime shows of the last few years.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lists/best-true-crime-shows-stream/"
+        },
+        {
           "headline": "Ms. Rachel Is Not Sorry For Saying “F*ck”: “Stop Killing Kids”",
           "summary": "When it comes to children’s lives and the “Free Palestine” movement, Ms. Rachel has made it clear that she’s not effing around.",
           "source": "Deadline",
@@ -951,12 +957,6 @@
           "summary": "WWE star Bronson Reed died Friday at the age of 38, the WWE confirmed in a statement. The Australian-born wrestler, whose real name was Jermaine Haley, died “due to medical complications,” the league said.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/"
-        },
-        {
-          "headline": "‘Outlander: Blood of My Blood’ Bosses on the Season 2 Finale Twist That Would Rewrite the Series’ Lore, Who Won’t Appear on the Show — and Its Uncertain Future",
-          "summary": "SPOILER ALERT: This post contains spoilers from “Twelfth Night,” the Season 2 finale of “Outlander: Blood of My Blood,” now streaming on Starz. “Outlander” was never a series to hold back on a brainy twist that took a minute to digest.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/outlander-blood-of-my-blood-finale-spoiler-is-william-beauchamp-jamies-brother-1236958034/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T17:49:32-05:00"
+  "updatedAt": "2026-11-28T18:14:29-05:00"
 }
