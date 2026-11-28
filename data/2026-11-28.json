@@ -42,10 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Los Angeles hit by 5.0 magnitude earthquake",
-          "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
+          "headline": "Magnitude 5 earthquake shakes Los Angeles area",
+          "summary": "A magnitude 5.0 earthquake was reported 6 km west of Manhattan Beach, California, on Saturday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975"
+        },
+        {
+          "headline": "More than 50 Labour MPs and peers call for new assisted dying legislation",
+          "summary": "The MPs and peers are calling for new assisted dying legislation within the next decade.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkgjze48p2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "U.S. forces disable commercial ship that allegedly tried to breach Iran blockade",
@@ -54,22 +60,16 @@
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
         },
         {
-          "headline": "Magnitude 5.0 earthquake reported in Southern California",
-          "summary": "A magnitude 5.0 earthquake was reported 6 km west of Manhattan Beach, California, on Saturday.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975"
-        },
-        {
-          "headline": "Feds find no increase in lead levels in drinking water after Iowa munitions explosion",
-          "summary": "The U.S. Environmental Protection Agency released its preliminary report Saturday on the water conditions following the controlled blast at an Iowa munitions plant.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795"
-        },
-        {
-          "headline": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-          "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+          "headline": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
+          "summary": "The update to the Crown Court Compendium aims to counter sexual offence myths and stereotypes in court.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vqe7w4yeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Cyberattack hits U.K. work and pensions department, officials say",
+          "summary": "The Department for Work and Pensions, the biggest-spending government department, said in a statement it had experienced \"an attempt to gain unauthorized access to our systems.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2126763966580039816",
+          "created_at": "2026-11-28T19:43:37.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "....... 😂 https://t.co/rcKynDTDI4 https://t.co/2w3dDUCv00",
+          "url": "https://x.com/Outkick/status/2126763966580039816",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126763807779283302",
+          "created_at": "2026-11-28T19:42:59.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Darian Mensah is having himself a day. 5 Touchdown passes 🔥 https://t.co/PXvIhQzuZz",
+          "url": "https://x.com/Outkick/status/2126763807779283302",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126763114779873725",
+          "created_at": "2026-11-28T19:40:14.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Catch This Week's @TedNugent Spirit Campfire Show Today At 3PM ET.! Check Out The preview Reel! https://t.co/A3qzdE3gKW",
+          "url": "https://x.com/RealAmVoice/status/2126763114779873725",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126760975437361439",
+          "created_at": "2026-11-28T19:31:44.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "LA Mayor Karen Bass: \n\nNo significant damage to critical infrastructure so far https://t.co/fuBatcKyxm",
+          "url": "https://x.com/Osint613/status/2126760975437361439",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126760760738984057",
+          "created_at": "2026-11-28T19:30:53.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Where do you have to go to equip a facemask like this? 😂 https://t.co/Lno3IaIe2A",
+          "url": "https://x.com/SportNState/status/2126760760738984057",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126760325848744364",
+          "created_at": "2026-11-28T19:29:09.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Notre Dame and Miami blow out Syracuse and Boston College to lock in their playoff bids at 11-1. We are down to four at large bids.",
+          "url": "https://x.com/ClayTravis/status/2126760325848744364",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2126756149865189679",
           "created_at": "2026-11-28T19:12:34.000Z",
@@ -219,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126747111471423668",
-          "created_at": "2026-11-28T18:36:39.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A strong earthquake hit the Los Angeles region, leaving shattered windows at Los Angeles International Airport (LAX). https://t.co/Dmiq7wVEwn",
-          "url": "https://x.com/Osint613/status/2126747111471423668",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126746976800633306",
           "created_at": "2026-11-28T18:36:06.000Z",
           "author_name": "OutKick",
@@ -299,26 +349,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126742863195275567",
-          "created_at": "2026-11-28T18:19:46.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Rivalry Week 😳 https://t.co/IDeiYIbabT",
-          "url": "https://x.com/Outkick/status/2126742863195275567",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126742434466189624",
-          "created_at": "2026-11-28T18:18:03.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Notre Dame vs Syracuse is going to be a fun game 🔥 https://t.co/7tRdKii829",
-          "url": "https://x.com/Outkick/status/2126742434466189624",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126741663611580453",
           "created_at": "2026-11-28T18:15:00.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -349,16 +379,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126739902180237469",
-          "created_at": "2026-11-28T18:08:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Give the gift of American pride this Christmas!\n\nThe Real America's Voice BLACK FRIDAY SALE is your chance to score big savings on your favorite RAV gear!\n\n🇺🇸 Up to 30% OFF merchandise\n📦 FREE U.S. shipping on orders of $75+\n📲 Exclusive VIP offer for RAV App members\n\nFill those https://t.co/BtucvOG85w",
-          "url": "https://x.com/RealAmVoice/status/2126739902180237469",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126738196616937803",
           "created_at": "2026-11-28T18:01:13.000Z",
           "author_name": "Clay Travis",
@@ -375,26 +395,6 @@
           "author_handle": "LauraLoomer",
           "text": "‼️ ATTENTION FLORIDA ‼️ \n\nFloridians who were affected by the recent historic flooding last week can now apply for federal disaster assistance after President Donald Trump @realDonaldTrump signed a disaster relief declaration for Florida on Thanksgiving.\n\nI'm thankful to https://t.co/6MdRA7X76U",
           "url": "https://x.com/LauraLoomer/status/2126737417285873997",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126736556111380793",
-          "created_at": "2026-11-28T17:54:42.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "JEREMIAH SMITH FINDS THE END ZONE 🌰\n\nWill this be his last score as a Buckeye? https://t.co/AM49aFjMnP",
-          "url": "https://x.com/SportNState/status/2126736556111380793",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126736259557065210",
-          "created_at": "2026-11-28T17:53:31.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Who is Michigan’s next coach going to be?",
-          "url": "https://x.com/ClayTravis/status/2126736259557065210",
           "verified": true,
           "verified_type": "blue"
         },
@@ -797,16 +797,16 @@
           "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
         },
         {
+          "headline": "Iowa detonation did not increase levels of lead in water, EPA says",
+          "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
+        },
+        {
           "headline": "New wave of Democratic attorneys general may reshape the justice system",
           "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S. (Image credit: Eric Gay)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
-        },
-        {
-          "headline": "U.S. Air Force cloud platform breached by hackers, report says",
-          "summary": "The alleged incident follows a series of breaches and outages that have been reported at federal agencies this month.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/"
         },
         {
           "headline": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Seton Hall basketball rallies past Siena to keep resume intact",
-          "summary": "NEWARK – The letdown game arrived for Seton Hall basketball, but the Pirates survived it anyway. Turning up the defense just in time, the Hall rallied from a late four-point deficit to edge Siena 92-89 before a relieved crowd of about 3,500 at the Prudential Center Saturday.",
+          "headline": "“Our mentality was good today”: Youri Tielemans makes shocking post-match assessment following 4-0 Brentford drubbing",
+          "summary": "Saturday’s Premier League clash against Brentford at Old Trafford was set to be Mauricio Pochettino’s first home game in charge of Manchester United. Expectations were high despite the Liverpool humbling, as the players showed in midweek that they were taking on board the new head coach’s advice.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/seton-hall-basketball-rallies-past-190932010.html"
+          "url": "https://sports.yahoo.com/soccer/articles/mentality-good-today-youri-tielemans-192300399.html"
         },
         {
-          "headline": "Torino 1-2 Lazio: Danish Duo Conquer Turin Again",
-          "summary": "After scoring against Juventus last month, Oliver Provstgaard and Gustav Isaksen led Lazio to an invaluable victory over Torino on their second visit to the city. Lazio Starting lineup In the absence of Kenneth Taylor, Nuno Tavares and Josip Sutalo, Gennaro Gattuso kept his 4-3-3 formation.",
+          "headline": "Under-14s beat Santos in first leg of Paulista final, in Cotia",
+          "summary": "On Saturday (28), the Under-14s came from behind to beat Santos 2-1 at CFA Laudo Natel in Cotia, São Paulo, in the first leg of the Campeonato Paulista final. Piva and Thieghi scored the goals.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/torino-1-2-lazio-danish-190000768.html"
+          "url": "https://sports.yahoo.com/high-school-sports/articles/under-14s-beat-santos-first-192000372.html"
         },
         {
           "headline": "B.J. Davis takes over in OT, Creighton beats No. 22 Gonzaga 97-89",
@@ -881,10 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/spurs-ride-half-surge-earn-spot-nba-cup-138493687"
         },
         {
-          "headline": "A soggy meltdown for Bo Nix as the Broncos’ 6-game win streak ends in a 27-5 loss at Pittsburgh",
-          "summary": "ENGLEWOOD, Colo. (AP) — Forty-eight hours after Aaron Rodgers' stunning departure from the Pittsburgh Steelers, it was Bo Nix and the Denver Broncos who were thoroughly disjointed, disorganized and discombobulated in a 27-5 road loss in the rain that snapped their six-game winning streak.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/soggy-meltdown-bo-nix-broncos-185737507.html"
+          "headline": "Dante Allen scores 23 as No. 17 Miami beats No. 15 Alabama in the first of back-to-back matchups",
+          "summary": "Dante Allen scored 23 points to lead No. 17 Miami past No.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/dante-allen-scores-23-17-miami-beats-15-138492855"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T14:18:21-05:00"
+  "updatedAt": "2026-11-28T14:44:31-05:00"
 }
