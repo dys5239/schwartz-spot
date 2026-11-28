@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
           "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
           "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
           "source": "The Verge",
@@ -16,12 +22,6 @@
           "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-        },
-        {
-          "headline": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
         },
         {
           "headline": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Los Angeles hit by 5.0 magnitude earthquake",
-          "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
+          "headline": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
+          "summary": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
+          "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/"
+        },
+        {
+          "headline": "2 earthquakes, aftershocks shake Los Angeles area",
+          "summary": "Magnitude 5 and 4.6 earthquakes were reported near Manhattan Beach, California, on Saturday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975"
+        },
+        {
+          "headline": "College Board says it hit by cyberattack during college applications season",
+          "summary": "The College Board said they believe the breach involved sophisticated AI tools.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
         },
         {
           "headline": "Feds say lead levels in drinking water have not increased after Army detonation",
@@ -58,18 +70,6 @@
           "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
-          "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Gaza strike kills 2 MSF guards whom Israel claims were Hamas fighters",
-          "summary": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/"
         }
       ]
     },
@@ -79,14 +79,174 @@
       "stories": [],
       "posts": [
         {
-          "id": "2126770631538528711",
-          "created_at": "2026-11-28T20:10:06.000Z",
+          "id": "2126779716367437905",
+          "created_at": "2026-11-28T20:46:12.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "Iran's rial is closing in on 3 million to the dollar.\n\nNew record low today: 2,990,000 to 2,997,000 per USD.",
-          "url": "https://x.com/Osint613/status/2126770631538528711",
+          "text": "A combat officer was moderately wounded in Judea and Samaria this evening, hit by a comrade's gunfire during a fight with a Palestinian terrorist.\n\nThe IDF raided a building in the village of Madama, near Nablus, after stones were hurled at troops from inside. A \"physical",
+          "url": "https://x.com/Osint613/status/2126779716367437905",
           "verified": true,
           "verified_type": "blue"
+        },
+        {
+          "id": "2126779297730028005",
+          "created_at": "2026-11-28T20:44:32.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "ARKANSAS 79-YARD PUNT ties is against LSU! https://t.co/geeV0QsXrp",
+          "url": "https://x.com/Outkick/status/2126779297730028005",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126778156292120754",
+          "created_at": "2026-11-28T20:40:00.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Ryan Day and Ohio State CRUSHED Michigan. https://t.co/tvqBneRhIH",
+          "url": "https://x.com/Outkick/status/2126778156292120754",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126777780247601587",
+          "created_at": "2026-11-28T20:38:31.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "JEREMIAH SMITH with a record-setting Touchdown! \n\nGIVE HIM THE HEISMAN!  https://t.co/sUsySGlTe6",
+          "url": "https://x.com/Outkick/status/2126777780247601587",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126777716275900681",
+          "created_at": "2026-11-28T20:38:15.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Houthi footage reportedly shows Houthis using short-range ballistic missile with an airburst fragmentation warhead on Pro-PLC troops in Al-Mudharabah and Ras al-Arah districts. https://t.co/ZzGlEu3Xcq",
+          "url": "https://x.com/Osint613/status/2126777716275900681",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126777473539199183",
+          "created_at": "2026-11-28T20:37:17.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Jeremiah Smith Kept His Word. 🌰 https://t.co/cNFLLU3LLr",
+          "url": "https://x.com/SportNState/status/2126777473539199183",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126776635747938648",
+          "created_at": "2026-11-28T20:33:58.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "SERIOUSLY? This is what replaced horse carriages in Mamdani's NY?\n\nAnd guess what...NO US CITIZENSHIP OR US LICENSE REQUIRED to have the job.\n\nhttps://t.co/pCSpptigBA",
+          "url": "https://x.com/RealAmVoice/status/2126776635747938648",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126775898376675646",
+          "created_at": "2026-11-28T20:31:02.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "USAID was a regime change operation for global homogenization.\n\nWhatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department. https://t.co/tXkvewwDMZ",
+          "url": "https://x.com/elonmusk/status/2126775898376675646",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126775657342349818",
+          "created_at": "2026-11-28T20:30:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "KENTUCKY WALKS IT OFF AGAINST LOUISVILLE! \n\nThe Governor’s Cup belongs to Kentucky! 🏆 https://t.co/W6JnNJ0t6v",
+          "url": "https://x.com/Outkick/status/2126775657342349818",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126774934638600547",
+          "created_at": "2026-11-28T20:27:12.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Michigan has to fire Whittingham. You can’t lose 45-0 to Ohio State and come back next season. It’s over for him. This is embarrassing, even for Michigan, which has a long string of football embarrassments right now.",
+          "url": "https://x.com/ClayTravis/status/2126774934638600547",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126774798911234106",
+          "created_at": "2026-11-28T20:26:40.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Russian and Iranian activity has driven a fourfold increase in MI5's operations against threatening state actors over the past 10 years, according to UK ministers. The work now demands more resources than at any time during the Cold War and rivals the agency's counterterrorism",
+          "url": "https://x.com/Osint613/status/2126774798911234106",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126774738211184971",
+          "created_at": "2026-11-28T20:26:25.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "What a moment. \n\nJeremiah Smith is simply incredible.  https://t.co/SrCzmuler6",
+          "url": "https://x.com/SportNState/status/2126774738211184971",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126774032637046882",
+          "created_at": "2026-11-28T20:23:37.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "KENTUCKY KNOCKS OFF LOUISVILLE ON A 50-YARD FIELD GOAL 🔥 https://t.co/brKbe2Cp8C",
+          "url": "https://x.com/SportNState/status/2126774032637046882",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126773804558868653",
+          "created_at": "2026-11-28T20:22:43.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Expensive wine bottles break apart during a strong earthquake in the Los Angeles area.\n https://t.co/9U3SvsVbgb",
+          "url": "https://x.com/Osint613/status/2126773804558868653",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126773538929688659",
+          "created_at": "2026-11-28T20:21:39.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Louisville jumps offsides on 4th and 4 when Kentucky was trying to draw them offsides. Legit dumbest play on football planet. Kentucky then bombs through a 50 yard winning kick on final play of the game. Wildcats win governor’s cup, take SEC to 12-2 on year in power four games.",
+          "url": "https://x.com/ClayTravis/status/2126773538929688659",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126772896219492430",
+          "created_at": "2026-11-28T20:19:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Vital Houthi resources were destroyed this evening in a coalition military response operation.\n\nPer the coalition, the Houthis used those resources to threaten maritime navigation and attack civilians in Yemen and Saudi Arabia.\n\nAn immediate response is promised for every future",
+          "url": "https://x.com/Osint613/status/2126772896219492430",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126772253396242942",
+          "created_at": "2026-11-28T20:16:33.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Credit risk in the software sector is surging:\n\nUS software-leveraged loan yields are up to ~13.0%, near their highest in at least 2 years.\n\nThis figure has risen +4.0 percentage points since the start of the year.\n\nOver the same period, yields on average US leveraged loans have https://t.co/k1FFAFvsDO",
+          "url": "https://x.com/KobeissiLetter/status/2126772253396242942",
+          "verified": true,
+          "verified_type": "business"
         },
         {
           "id": "2126770632410947849",
@@ -109,72 +269,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2126766211245510667",
-          "created_at": "2026-11-28T19:52:32.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Following the 5.0 quake across LA, Chevron's El Segundo refinery started contingency flaring after the quake, sending smoke up near LAX. No public safety threat, per city alerts. https://t.co/91jpdgCX8l",
-          "url": "https://x.com/Osint613/status/2126766211245510667",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126764978086830405",
           "created_at": "2026-11-28T19:47:38.000Z",
           "author_name": "OutKick",
           "author_handle": "Outkick",
           "text": "This looks like something Cam Skattebo would do. 👀 https://t.co/0Xfsq2Ybhu",
           "url": "https://x.com/Outkick/status/2126764978086830405",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126764594551030026",
-          "created_at": "2026-11-28T19:46:07.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The Houthis have claimed several military operations deep inside Saudi Arabia, describing them as \"high-quality.\" \n\nRiyadh airport and Saudi Arabia's Jazan refinery were hit, per the Houthis.\n\nThe claims are yet to be confirmed.",
-          "url": "https://x.com/Osint613/status/2126764594551030026",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126764452641206598",
-          "created_at": "2026-11-28T19:45:33.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Norte Dame to the Crib 😎 https://t.co/riBaOvZ24e",
-          "url": "https://x.com/Outkick/status/2126764452641206598",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126764292758188079",
-          "created_at": "2026-11-28T19:44:55.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Looking like prime Lamar Jackson 🔥  https://t.co/E36OWPnvVw",
-          "url": "https://x.com/Outkick/status/2126764292758188079",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126764104106889232",
-          "created_at": "2026-11-28T19:44:10.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Big man TD 💪 https://t.co/ZU1RRvAbMz",
-          "url": "https://x.com/Outkick/status/2126764104106889232",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126763966580039816",
-          "created_at": "2026-11-28T19:43:37.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "....... 😂 https://t.co/rcKynDTDI4 https://t.co/2w3dDUCv00",
-          "url": "https://x.com/Outkick/status/2126763966580039816",
           "verified": true,
           "verified_type": "business"
         },
@@ -187,16 +287,6 @@
           "url": "https://x.com/RealAmVoice/status/2126763114779873725",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2126760975437361439",
-          "created_at": "2026-11-28T19:31:44.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "LA Mayor Karen Bass: \n\nNo significant damage to critical infrastructure so far https://t.co/fuBatcKyxm",
-          "url": "https://x.com/Osint613/status/2126760975437361439",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2126760760738984057",
@@ -259,16 +349,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2126754369563684927",
-          "created_at": "2026-11-28T19:05:29.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Brazilian President Lula:\n\nGod willing, I want to make Brazil the sixth-largest economy in the world.\n\nI am dreaming very big.",
-          "url": "https://x.com/Osint613/status/2126754369563684927",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126754019704275001",
           "created_at": "2026-11-28T19:04:06.000Z",
           "author_name": "Laura Loomer",
@@ -285,26 +365,6 @@
           "author_handle": "RealAmVoice",
           "text": "BREAKING: A large fire and thick smoke are visible at the Chevron refinery following a magnitude 4.7 earthquake Los Angeles County, California. https://t.co/MHqyjVpStV",
           "url": "https://x.com/RealAmVoice/status/2126753585819996529",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126751751563014465",
-          "created_at": "2026-11-28T18:55:05.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Virginia and Virginia Tech had to be separated after a pregame skirmish ensued at midfield. 🤯\n\nPunches were reportedly thrown, and police officers had to intervene.\n\nvia: @JacquieFran_  https://t.co/e5oudOOyhQ",
-          "url": "https://x.com/SportNState/status/2126751751563014465",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126749213283467522",
-          "created_at": "2026-11-28T18:45:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CHRIS PRATT HAS A  SPECIAL MESSAGE FOR YOUTH\n\n\"Be inspired. Making small choices every single day there is a real power in your ability to become the person you want.\"\n\n@prattprattpratt sat down @thebeaudavidson to talks about his new movie \"Way of the Warrior Kid\". https://t.co/bg04M6ReiE",
-          "url": "https://x.com/RealAmVoice/status/2126749213283467522",
           "verified": true,
           "verified_type": "business"
         },
@@ -339,52 +399,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2126744044428763201",
-          "created_at": "2026-11-28T18:24:27.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "21-0 Ohio State. Michigan has the biggest game deficit against OSU in 25 years, owes $20 million to an AD they hired then fired, $7 million to the retiring AD, $3 million to a fired OC, and gave $12 million to a quarterback who can’t throw. Other than that things are great.",
-          "url": "https://x.com/ClayTravis/status/2126744044428763201",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126742962818502967",
-          "created_at": "2026-11-28T18:20:09.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "THE BUCKEYES ARE RUNNING IT UP ON MICHIGAN 🌰 https://t.co/vRzsPwyulL",
-          "url": "https://x.com/SportNState/status/2126742962818502967",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126740781373575601",
           "created_at": "2026-11-28T18:11:29.000Z",
           "author_name": "Elon Musk",
           "author_handle": "elonmusk",
           "text": "Starlink saves lives https://t.co/0p7T0ZWY6l",
           "url": "https://x.com/elonmusk/status/2126740781373575601",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126739994672804077",
-          "created_at": "2026-11-28T18:08:22.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Ohio State fans react to Michigan's missed field goal 😂\n\nThe Buckeyes are dominating in The Shoe: https://t.co/OoQCStP9yo",
-          "url": "https://x.com/SportNState/status/2126739994672804077",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126738196616937803",
-          "created_at": "2026-11-28T18:01:13.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "At what age should men stop noticing when women are attractive? https://t.co/egH4rp9HyZ",
-          "url": "https://x.com/ClayTravis/status/2126738196616937803",
           "verified": true,
           "verified_type": "blue"
         },
@@ -489,16 +509,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126687262406512870",
-          "created_at": "2026-11-28T14:38:49.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Global AI-related debt issuance is up to a record $599 billion year-to-date.\n\nThis more than doubles the previous full-year record of $226 billion set in 2025.\n\nMost of this debt was issued by investment-grade borrowers, followed by high-yield, leveraged loan, and https://t.co/VVPBA0VYhX",
-          "url": "https://x.com/KobeissiLetter/status/2126687262406512870",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126684393812980206",
           "created_at": "2026-11-28T14:27:26.000Z",
           "author_name": "Tim Pool",
@@ -595,16 +605,6 @@
           "author_handle": "elonmusk",
           "text": "🎯 https://t.co/NQGrALtbMt",
           "url": "https://x.com/elonmusk/status/2126565603016425859",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126563155157344530",
-          "created_at": "2026-11-28T06:25:40.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "It is very useful https://t.co/kp5R9zRQdn",
-          "url": "https://x.com/elonmusk/status/2126563155157344530",
           "verified": true,
           "verified_type": "blue"
         },
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Sheffield Wednesday 1-4 Reading: Player Ratings",
-          "summary": "Joel Pereira: 5 Perhaps a little bit harsh on Pereira today. He caught, blocked or saved everything he was expected to and made one or two slightly more difficult stops during the game.",
+          "headline": "After record-setting win over Michigan, Ohio State's Ryan Day crows that his team 'beat the s*** out of the team up north'",
+          "summary": "Ohio State’s Ryan Day was a jubilant man after his team dominated Michigan. The Buckeyes got their second straight win over Michigan with a 45-0 drubbing .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/sheffield-wednesday-1-4-reading-200625923.html"
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/after-record-setting-win-over-michigan-ohio-states-ryan-day-crows-that-his-team-beat-the-s-out-of-the-team-up-north-204229159.html"
         },
         {
-          "headline": "Washington, Jedd Fisch can greatly benefit with win over Oregon",
-          "summary": "One singular game remains in Washington's regular season, and it's their most important one yet. Saturday's stakes may not have major implications for the outcome of the Huskies ' 2026 campaign, but what happens in Autzen Stadium this weekend will certainly shape the vibe heading into the offseason.",
+          "headline": "November Ends Up 7-1: NC State Dominates Elon 96-72",
+          "summary": "RALEIGH, NC - NOVEMBER 28: Guard Paul McNeil, Jr. (2) of the NC State Wolfpack attempts a three-pointer while screend by Guard Randall Pettus II (2) of the Elon Phoenix during the college basketball game between the NC State Wolfpack and the Elon Phoenix on November 28, 2026 at Lenovo Center in Raleigh, North Carolina.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/washington-jedd-fisch-greatly-benefit-200103124.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/november-ends-7-1-nc-203741202.html"
         },
         {
-          "headline": "Trail Blazers beat the Warriors 116-94 to advance to the NBA Cup quarterfinals",
-          "summary": "Deni Avdija had 26 points and eight rebounds, Toumani Camara added 20 points and eight rebounds and the Portland Trail Blazers beat the Golden State Warriors 116-94 on Friday night to advance to the NBA Cup quarterfinals",
+          "headline": "Bill Belichick gets North Carolina to bowl eligibility with dominant win over rival NC State",
+          "summary": "The Tar Heels are seeking their first bowl game win since 2019",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/bill-belichick-north-carolina-bowl-eligibility-win-nc-state/"
+        },
+        {
+          "headline": "No. 15 TCU has 2 20-point scorers again in 89-74 victory over Mississippi State women",
+          "summary": "Clara Silva scored 23 points and blocked five shots, Jessie-May Hall added a career-high 20 points to go with three blocks, and No. 15 TCU beat Mississippi State 89-74 in the Fort Myers Tip-Off",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/trail-blazers-beat-warriors-116-94-advance-nba-138493414"
+          "url": "https://abcnews.com/Sports/wireStory/15-tcu-2-20-point-scorers-89-74-138502331"
         },
         {
-          "headline": "Spurs ride second-half surge to earn spot in NBA Cup knockout round with 99-96 victory over Lakers",
-          "summary": "Stephon Castle scored 26 points as the San Antonio Spurs secured a 99-96 victory over the Los Angeles Lakers to advance to the NBA Cup knockout round",
+          "headline": "Jaloni Cambridge just misses triple double, No. 19 Ohio State women east past VCU 94-60",
+          "summary": "Jaloni Cambridge, an assist shy of a triple-double, scored 26 points and had one of three Ohio State double-doubles as the No. 19 Buckeyes raced past VCU 94-60 on Saturday at the 4 Tha Culture Holiday Classic",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/spurs-ride-half-surge-earn-spot-nba-cup-138493687"
-        },
-        {
-          "headline": "Canada qualifies for 2027 World Cup with Concacaf W Championship win over Panama",
-          "summary": "MANSFIELD, Texas — Canada have qualified for the 2027 World Cup by beating Panama 3-0 at the Concacaf W Championships. A 13th-minute goal from defender Shelina Zardosky opened the scoring for Canada, who are ranked ninth in the world by FIFA and won the gold medal at the 2021 Olympic Games in Tokyo.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/canada-qualifies-2027-world-cup-200103728.html"
+          "url": "https://abcnews.com/Sports/wireStory/jaloni-cambridge-misses-triple-double-19-ohio-state-138502814"
         }
       ]
     },
@@ -893,10 +893,10 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
-          "summary": "While geopolitical tensions have rattled the film festival circuit in the Middle East, prompting the cancellation of Saudi Arabia’s Red Sea Film Festival, Marrakech has managed to bring together a dazzling constellation of international talent, including Luca Guadagnino, John Turturro, James Gray, Jeff Goldblum, Tilda Swinton, Monica Bellucci and Arthur…",
+          "headline": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
+          "summary": "Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival, winning the Étoile d’Or in a record-breaking year for the Moroccan fest. The Cameroonian director’s first feature premiered in the Horizons section of the Venice Film…",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048/"
+          "url": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/"
         },
         {
           "headline": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”",
+          "summary": "As Captain Malcolm Reynolds prepares to get the animated treatment, Nathan Fillion is having to color outside the lines to reprise his breakout character. The Emmy nominee recently shared some “wonderful” news on the animated Firefly reboot, which he noted is moving forward “not in the way I thought it would” after Deadline exclusively announced […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/"
+        },
+        {
           "headline": "Strong Earthquake Rattles Los Angeles Area",
           "summary": "A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy’s Thanksgiving Day Parade or college football (or both). The quake hit at 9:30 a.m.",
           "source": "Variety",
@@ -939,12 +945,6 @@
           "summary": "UPDATED at 11:45am: Amid a series of aftershocks following this morning’s 5.0 magnitude earthquake, LA was hit with another earthquake of a magnitude 4.6 at 11:41am, about four miles west-southwest of Manhattan Beach. ORIGINAL: A strong earthquake has struck the Los Angeles area.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/"
-        },
-        {
-          "headline": "The Weekend Read: Is Netflix The New Cable? Do You Trust Joe Rogan? A Metaphorical Marriage ‘Bunker’, Remembering British Legend Jeremy Conway & Inside The Making Of ‘Hoppers’",
-          "summary": "It’s time for The Weekend Read — Deadline’s curated collection of the long-form stories you might have missed this week. First off, we have a deep dive into Netflix’s evolution from network television’s foe into a lifesaving friend.",
-          "source": "Deadline",
-          "url": "https://deadline.com/lists/the-weekend-read-netflix-as-cable-joe-rogan-bunker-tribute/"
         },
         {
           "headline": "WWE Star Bronson Reed Dies at 38",
@@ -1001,6 +1001,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
+          "summary": "Kelly Osbourne is opening up about her split from Sid Wilson . In an interview with The Telegraph , published Saturday (Nov.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/"
+        },
+        {
           "headline": "Ye Releases New Song ‘Out of My Mind’: Stream It Here",
           "summary": "Ye surprised fans with a new song on Black Friday. The 49-year-old rap superstar, formerly known as Kanye West , released his latest single, “Out of My Mind,” on streaming platforms Friday (Nov.",
           "source": "Billboard",
@@ -1019,12 +1025,6 @@
           "url": "https://www.rollingstone.com/music/music-news/watch-u2-bbc-tate-modern-concert-us-streaming-online-free-1235665592/"
         },
         {
-          "headline": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards",
-          "summary": "The Tyla hit “Chanel” was crowned R&B/soul song of the year and PARTYNEXTDOOR was honored as Spotify’s RNB X international artist during the 2026 Soul Train Awards. The Friday (Nov.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/"
-        },
-        {
           "headline": "Olivia Rodrigo Delivers Another Christmas Song",
           "summary": "Listen to “Miss This Christmas”",
           "source": "Pitchfork",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T15:14:14-05:00"
+  "updatedAt": "2026-11-28T15:48:52-05:00"
 }
