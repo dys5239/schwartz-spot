@@ -42,6 +42,24 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Saudi and Houthi forces continue to trade strikes",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
+          "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform. (Image credit: Heather Khalifa)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
+        },
+        {
+          "headline": "Man arrested on suspicion of murdering girl, 16",
+          "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Los Angeles hit by 5.0 magnitude earthquake",
           "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
           "source": "CBS News",
@@ -52,24 +70,6 @@
           "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "2 earthquakes, aftershocks shake Los Angeles",
-          "summary": "Magnitude 5 and 4.6 earthquakes were reported near Manhattan Beach, California, on Saturday.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975"
-        },
-        {
-          "headline": "\"48 Hours\" show schedule",
-          "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/48-hours/episode-schedule/"
-        },
-        {
-          "headline": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-          "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2126809937158255086",
+          "created_at": "2026-11-28T22:46:17.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Exactly https://t.co/gya3qQ1nbj",
+          "url": "https://x.com/elonmusk/status/2126809937158255086",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126809719889387930",
+          "created_at": "2026-11-28T22:45:26.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Wake Forest returns the onside kick for a touchdown… \n\nDuke down so bad 😭 https://t.co/HSHhCzdWu8",
+          "url": "https://x.com/Outkick/status/2126809719889387930",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126805837972750565",
+          "created_at": "2026-11-28T22:30:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A Houston Nike outlet after Black Friday looks worse than most places after an actual hurricane. https://t.co/QvsqHmBxBX",
+          "url": "https://x.com/RealAmVoice/status/2126805837972750565",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2126803467662426393",
+          "created_at": "2026-11-28T22:20:35.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "There is a purpose to hall monitors https://t.co/OM3VPj4d48",
+          "url": "https://x.com/elonmusk/status/2126803467662426393",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2126800803495125447",
           "created_at": "2026-11-28T22:10:00.000Z",
@@ -239,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126787778809848087",
-          "created_at": "2026-11-28T21:18:14.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "In Paris, the Christmas markets come with hot cocoa, festive cheer, and a heavily armed military patrol. https://t.co/Ir9KwL00bq",
-          "url": "https://x.com/RealAmVoice/status/2126787778809848087",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126785834561265729",
           "created_at": "2026-11-28T21:10:31.000Z",
           "author_name": "SightBringer",
@@ -309,16 +339,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2126777780247601587",
-          "created_at": "2026-11-28T20:38:31.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "JEREMIAH SMITH with a record-setting Touchdown! \n\nGIVE HIM THE HEISMAN!  https://t.co/sUsySGlTe6",
-          "url": "https://x.com/Outkick/status/2126777780247601587",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126777716275900681",
           "created_at": "2026-11-28T20:38:15.000Z",
           "author_name": "Open Source Intel",
@@ -335,16 +355,6 @@
           "author_handle": "SportNState",
           "text": "Jeremiah Smith Kept His Word. 🌰 https://t.co/cNFLLU3LLr",
           "url": "https://x.com/SportNState/status/2126777473539199183",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126775898376675646",
-          "created_at": "2026-11-28T20:31:02.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "USAID was a regime change operation for global homogenization.\n\nWhatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department. https://t.co/tXkvewwDMZ",
-          "url": "https://x.com/elonmusk/status/2126775898376675646",
           "verified": true,
           "verified_type": "blue"
         },
@@ -467,16 +477,6 @@
           "url": "https://x.com/KobeissiLetter/status/2126745766383284573",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2126740781373575601",
-          "created_at": "2026-11-28T18:11:29.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Starlink saves lives https://t.co/0p7T0ZWY6l",
-          "url": "https://x.com/elonmusk/status/2126740781373575601",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2126729575941931417",
@@ -785,12 +785,6 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "U.S. forces disable commercial ship that allegedly tried to breach Iran blockade",
-          "summary": "A U.S. military aircraft struck a Palau-flagged ship with precision munitions after giving multiple warnings, U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-        },
-        {
           "headline": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
           "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
           "source": "NPR",
@@ -801,6 +795,12 @@
           "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+        },
+        {
+          "headline": "Iowa detonation did not increase levels of lead in water, EPA says",
+          "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
         },
         {
           "headline": "New wave of Democratic attorneys general may reshape the justice system",
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Kyle Whittingham admits preparation failure after Michigan's 45-0 loss",
-          "summary": "COLUMBUS, Ohio -- It had appeared that Michigan football and Ohio State were two teams trending in different directions, with the Wolverines having beaten No. 4 UCLA last week, while the Buckeyes lost to unranked Nebraska .",
+          "headline": "JJ Kohl leads Florida International over Sam Houston 28-16",
+          "summary": "MIAMI (AP) — JJ Kohl threw two touchdown passes and ran for another score to lead Florida International to a 28-16 victory over Sam Houston on Saturday. Kohl's 3-yard touchdown run gave the Panthers a 14-3 lead early in the third quarter, and his 12-yard touchdown pass to Eric Nelson Jr.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/kyle-whittingham-admits-preparation-failure-220522328.html"
+          "url": "https://sports.yahoo.com/college-football/articles/jj-kohl-leads-florida-international-224151563.html"
         },
         {
-          "headline": "Staley faces former player and opponent Dupree as No. 1 South Carolina sinks Tennessee State 119-38",
-          "summary": "COLUMBIA, S.C. (AP) — Justine Loubens scored a career-high 18 points, Tessa Johnson was two rebounds shy of a triple-double and No.",
+          "headline": "Adam Zouagui becomes Kentucky Football legend with game-winning field goal to beat Louisville and win Governor’s Cup",
+          "summary": "It was another memorable chapter in the rivalry between the Louisville Cardinals and the Kentucky Wildcats , as Saturday’s Governor’s Cup matchup certainly lived up to the hype. Over the past decade, three games in the series have been decided by a touchdown or less.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/staley-faces-former-player-opponent-220348321.html"
+          "url": "https://sports.yahoo.com/college-football/articles/adam-zouagui-becomes-kentucky-football-224108547.html"
         },
         {
-          "headline": "Georgia Southern's 12 sacks, Weston Bryan's 3 total TDs lead to 41-3 rout of Louisiana Tech",
-          "summary": "The Georgia Southern defense recorded a school-record 12 sacks, Weston Bryan accounted for three touchdowns and the Eagles earned the right to host the Sun Belt Conference championship game, defeating Louisiana Tech 41-3",
+          "headline": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama",
+          "summary": "Evelyne Viens scored a pair of goals and Canada secured a spot at the 2027 Women’s World Cup with a 4-0 victory over Panama in the quarterfinals of the CONCACAF W Championship",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/georgia-southerns-12-sacks-weston-bryans-3-total-138503845"
+          "url": "https://abcnews.com/Sports/wireStory/canada-earns-spot-2027-womens-world-cup-4-138503437"
+        },
+        {
+          "headline": "Notre Dame solidifies playoff position in dominating 52-17 victory over Syracuse",
+          "summary": "Quarterback CJ Carr accounted for four touchdowns, Nolan James Jr. and Jonaz Walton each scored twice and No.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/notre-dame-solidifies-playoff-position-dominating-52-17-138503632"
         },
         {
           "headline": "Bill Belichick gets North Carolina to bowl eligibility with dominant win over rival NC State",
           "summary": "The Tar Heels are seeking their first bowl game win since 2019",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-football/news/bill-belichick-north-carolina-bowl-eligibility-win-nc-state/"
-        },
-        {
-          "headline": "Spurs ride second-half surge to earn spot in NBA Cup knockout round with 99-96 victory over Lakers",
-          "summary": "Stephon Castle scored 26 points as the San Antonio Spurs secured a 99-96 victory over the Los Angeles Lakers to advance to the NBA Cup knockout round",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/spurs-ride-half-surge-earn-spot-nba-cup-138493687"
         }
       ]
     },
@@ -893,16 +893,22 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "What are your family holiday movie favorites? Here are some of ours",
+          "summary": "NPR's Stephen Thompson and Kathryn Fink talk about the movies their families return to every holiday season and why those traditions stick.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-5608176-e1/what-are-your-family-holiday-movie-favorites-here-are-some-of-ours"
+        },
+        {
+          "headline": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
+          "summary": "Danny Trejo is claiming he tried to exit the pro-ICE film “Pawn Shop” from Ben Shapiro’s production company, The Daily Wire, but was told they’d “sue the hell out of me” if he did. “You know what?",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/"
+        },
+        {
           "headline": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
           "summary": "Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival, winning the Étoile d’Or in a record-breaking year for the Moroccan fest. The Cameroonian director’s first feature premiered in the Horizons section of the Venice Film…",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/"
-        },
-        {
-          "headline": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
-          "summary": "Rob Lowe recently revealed he and his “Hotel New Hampshire” co-stars, which included Nastassja Kinski, Jodie Foster and others, were encouraged to have sex with one another by director Tony Richardson. Lowe made the claim in his recently released Netflix documentary, “The Outsider.” Lowe was cast in the 1984 film after breaking out in Francis […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/"
         },
         {
           "headline": "Anime Legend Masaaki Yuasa Talks Time-Bending Take on Banana Yoshimoto Novel in ‘Daisy’s Life’ (Exclusive)",
@@ -915,12 +921,6 @@
           "summary": "Lionsgate's latest offering in its dystopian franchise eyes $83.5 million for the five-day Thanksgiving frame, outpacing 'Focker-in-Law' and Disney's pricey original animated feature 'Hexed.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/"
-        },
-        {
-          "headline": "In 'All of a Sudden,' Ryusuke Hamaguchi shifts focus from spoken words to pure feeling",
-          "summary": "Japanese filmmaker Ryusuke Hamaguchi is known for multilingual movies. But as NPR's Ryan Benk reports, his latest film All of a Sudden is less about what's spoken and more about how it makes you feel.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-5965544/in-all-of-a-sudden-ryusuke-hamaguchi-shifts-focus-from-spoken-words-to-pure-feeling"
         }
       ]
     },
@@ -965,12 +965,6 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "Strong Earthquake Rattles Los Angeles Area",
-          "summary": "A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy’s Thanksgiving Day Parade or college football (or both). The quake hit at 9:30 a.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/"
-        },
-        {
           "headline": "NBC Pulls Ad That Criticizes U.S.’ Israel Policy & Aired During ‘SNL’ Thanksgiving Special",
           "summary": "NBC has pulled from its air a controversial ad that is critical of the United States’ policy of sending financial aid to Israel. The ad ran Wednesday night during the network’s Saturday Night Live Thanksgiving special.",
           "source": "Deadline",
@@ -993,6 +987,12 @@
           "summary": "Romo will produce original content and deliver sports predictions for the betting app co-founded by Jake Paul, with his debut set for a Thanksgiving Day campaign.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/tony-romo-new-job-betr-app-chief-predictions-officer-1236762163/"
+        },
+        {
+          "headline": "‘Gugu’s World’ Team on the Diversity of Brazilian Cinema and Championing Films That ‘Respect the Storyteller’",
+          "summary": "In the nine months since “Gugu’s World” premiered in Berlin, director Allan Deberton has had only the most “joyful experiences.” By the time the filmmaker sits down with Variety to discuss the whirlwind, the film has just opened in its home country of Brazil, turning its young star into a phenomenon. That star is Yuri […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/gugus-world-team-brazilian-cinema-diversity-storytelling-1236955739/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T17:18:55-05:00"
+  "updatedAt": "2026-11-28T17:49:32-05:00"
 }
