@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "College Board says hackers likely used AI to access student accounts",
+          "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users. (Image credit: Justin Tallis)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+        },
+        {
+          "headline": "House Republican says Trump intervening to get Huang reinstated not appropriate",
+          "summary": "House Foreign Affairs Committee member Rep. Michael McCaul, R-Texas, joined \"This Week\" Sunday to discuss Jensen Huang's reinstatement as Nvidia's chief executive.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296"
+        },
+        {
+          "headline": "Man charged with 16-year-old girl's murder",
+          "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
           "summary": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-          "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "Open: This is \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
           "summary": "This week on \"Face the Nation with Margaret Brennan,\" Sen. Chris Van Hollen discusses his challenge to Democratic leader Sen.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/open-this-is-face-the-nation-with-margaret-brennan-nov-29-2026/"
-        },
-        {
-          "headline": "Golfers return to East Potomac after storm despite Trump comments",
-          "summary": "Golfers were back on the links this weekend at Washington, D.C.'s East Potomac Park despite President Trump's claim that the public course was \"totally wiped out\" by a powerful storm.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/"
-        },
-        {
-          "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "summary": "Saudi Arabia has been facing mounting pressure after the Iran war erupted.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127080139070816269",
+          "created_at": "2026-11-29T16:39:59.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Yes https://t.co/Ab3mE4IKg3",
+          "url": "https://x.com/elonmusk/status/2127080139070816269",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127076599015346638",
+          "created_at": "2026-11-29T16:25:55.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Saudi-led coalition spokesman Brig. Gen. Turki al-Maliki on the Yemen war:\n\nIf the Houthi decided to go for the road map with Yemen government, the war can end up tomorrow.\n\nEverybody knows this is Yemeni war. It's not our war.",
+          "url": "https://x.com/Osint613/status/2127076599015346638",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127073097614598340",
           "created_at": "2026-11-29T16:12:00.000Z",
@@ -227,16 +247,6 @@
           "url": "https://x.com/Outkick/status/2127055639860117604",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127055057887666222",
-          "created_at": "2026-11-29T15:00:19.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Saudi Arabia is not running low on interceptors and has the capability to defend itself, Maj. Gen. Turki al-Malki, spokesperson for the Saudi-led coalition in Yemen, told Reuters. He added that the war could end \"tomorrow\" if the Houthis agree to talks, but the coalition will",
-          "url": "https://x.com/Osint613/status/2127055057887666222",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127052685706743969",
@@ -435,16 +445,6 @@
           "author_handle": "elonmusk",
           "text": "Tesla Model Y is the best-selling car on Earth https://t.co/mpI2wejOIt",
           "url": "https://x.com/elonmusk/status/2126959524456079404",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126957524444389667",
-          "created_at": "2026-11-29T08:32:45.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Yes https://t.co/ueNe89gxZU",
-          "url": "https://x.com/elonmusk/status/2126957524444389667",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,10 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during hearings",
+          "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips",
           "summary": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+        },
+        {
+          "headline": "Golfers return to East Potomac after storm despite Trump comments",
+          "summary": "Golfers were back on the links this weekend at Washington, D.C.'s East Potomac Park despite President Trump's claim that the public course was \"totally wiped out\" by a powerful storm.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/"
         },
         {
           "headline": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
@@ -801,12 +807,6 @@
           "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
-        },
-        {
-          "headline": "Saudi and Houthi forces continue to trade strikes",
-          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
         },
         {
           "headline": "5 ways states could expand voting access after Democrats' election gains",
@@ -839,10 +839,10 @@
           "url": "https://abcnews.com/Business/wireStory/gunmen-kill-11-ambush-vehicles-carrying-coal-miners-138512656"
         },
         {
-          "headline": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this instead",
-          "summary": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
+          "headline": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+          "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
+          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
         },
         {
           "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
@@ -857,22 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "James Maddison scores spectacular goal directly from corner as Spurs beat Sunderland",
-          "summary": "James Maddison scored a spectacular goal directly from a corner to complete a brace as Tottenham beat 10-man Sunderland 2-0. Maddison whipped in a corner in the 70th minute of Sunday’s Premier League clash at the Stadium of Light , with the inswinger beating Sunderland keeper Robin Roefs, clipping off the inside of the far post and into the net.",
+          "headline": "Brighton suffer shock loss to Newcastle for second straight defeat",
+          "summary": "High-flying Brighton ’s title hopes were dented as they succumbed to a second straight Premier League defeat, this time beaten 1-0 at home by Newcastle . Harvey Barnes ’ early penalty proved the difference at the Amex Stadium and condemned Brighton to a first home loss of the campaign.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/james-maddison-scores-spectacular-goal-161321332.html"
+          "url": "https://sports.yahoo.com/soccer/articles/brighton-suffer-shock-loss-newcastle-162901633.html"
         },
         {
-          "headline": "PLAYER RATINGS I Auxerre 0-2 Marseille: Amine Gouiri and Igor Paixão lift OM onto Ligue 1 podium",
-          "summary": "Ligue 1 McDonald’s, Matchday 12, 29/11/2026 The Match This time, Olympique de Marseille weren’t caught off guard. A week after their 2-3 defeat to Le Mans, Bruno Genesio’s men rediscovered the taste of victory thanks to their win away at AJ Auxerre.",
+          "headline": "Scotland 26-34 Argentina: What Townsend said",
+          "summary": "Scotland head coach Gregor Townsend told BBC Five Live: \"Clearly [it wasn't good enough]. We're stuck in first, second gear in the first half - not the required amount of effort or physicality that the Scotland jersey demands of you.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/player-ratings-auxerre-0-2-160900758.html"
-        },
-        {
-          "headline": "Liverpool held 1-1 by Everton in Merseyside derby in Premier League",
-          "summary": "Liverpool’s three-match winning run has been brought to an end by Jeremie Frimpong’s own-goal in a 1-1 draw with Everton in a frenetic Merseyside derby in the Premier League",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/liverpool-held-1-1-everton-merseyside-derby-premier-138513340"
+          "url": "https://sports.yahoo.com/general/articles/scotland-26-34-argentina-townsend-162628905.html"
         },
         {
           "headline": "Real Madrid stumble in La Liga title chase with 2-1 loss to Alaves as Jude Bellingham sees red",
@@ -881,10 +875,16 @@
           "url": "https://www.cbssports.com/soccer/news/real-madrid-stumble-in-la-liga-title-chase-loss-alaves/"
         },
         {
-          "headline": "Philadelphia Union's teenagers grow up fast in must-win MLS playoff victory over New England Revolution",
-          "summary": "A gritty 1-0 victory over New England forced a decisive Game 3 behind Milan Iloski's penalty and fearless minutes from a youth-filled lineup under interim manager Ryan Richter",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/philadelphia-union-new-england-revolution-mls-playoffs-game-2/"
+          "headline": "Son Heung-min, Denis Bouanga spark LAFC to 4-1 romp over St. Louis City to even first-round series",
+          "summary": "Son Heung-min sandwiched goals around a netter by Denis Bouanga in the first 22 minutes, and Los Angeles FC steamrolled St. Louis City 4-1 to even the best-of-three first-round series",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/son-heung-min-denis-bouanga-spark-lafc-4-138508490"
+        },
+        {
+          "headline": "Chris Parson leads Austin Peay to 37-30 victory over 13th-seeded Illinois State in FCS playoffs",
+          "summary": "Chris Parson threw a go-ahead touchdown pass and ran for three scores to lead Austin Peay to a 37-30 victory over No. 13 seed Illinois State in the first round of the Championship Subdivision playoffs",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/chris-parson-leads-austin-peay-37-30-victory-138506461"
         }
       ]
     },
@@ -953,10 +953,10 @@
           "url": "https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/"
         },
         {
-          "headline": "WWE Star Bronson Reed Dies at 38",
-          "summary": "WWE star Bronson Reed died Friday at the age of 38, the WWE confirmed in a statement. The Australian-born wrestler, whose real name was Jermaine Haley, died “due to medical complications,” the league said.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/"
+          "headline": "Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”",
+          "summary": "As Captain Malcolm Reynolds prepares to get the animated treatment, Nathan Fillion is having to color outside the lines to reprise his breakout character. The Emmy nominee recently shared some “wonderful” news on the animated Firefly reboot, which he noted is moving forward “not in the way I thought it would” after Deadline exclusively announced […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/"
         }
       ]
     },
@@ -964,6 +964,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "WWE Star Bronson Reed Dies at 38",
+          "summary": "WWE star Bronson Reed died Friday at the age of 38, the WWE confirmed in a statement. The Australian-born wrestler, whose real name was Jermaine Haley, died “due to medical complications,” the league said.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/"
+        },
         {
           "headline": "Federal Incentive Will Level The Playing Field For America’s Creatives — Guest Column",
           "summary": "Editor’s note: Ruth Vitale, who previously held top posts at Paramount Classics, Fine Line Features and New Line Cinema, is CEO of CreativeFuture, a nonprofit coalition of more than 500 companies and organizations and nearly 300,000 individuals devoted to promoting the value of creativity in the digital age. For more than a decade, CreativeFuture has […]",
@@ -987,12 +993,6 @@
           "summary": "Romo will produce original content and deliver sports predictions for the betting app co-founded by Jake Paul, with his debut set for a Thanksgiving Day campaign.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/tony-romo-new-job-betr-app-chief-predictions-officer-1236762163/"
-        },
-        {
-          "headline": "‘Gugu’s World’ Team on the Diversity of Brazilian Cinema and Championing Films That ‘Respect the Storyteller’",
-          "summary": "In the nine months since “Gugu’s World” premiered in Berlin, director Allan Deberton has had only the most “joyful experiences.” By the time the filmmaker sits down with Variety to discuss the whirlwind, the film has just opened in its home country of Brazil, turning its young star into a phenomenon. That star is Yuri […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/gugus-world-team-brazilian-cinema-diversity-storytelling-1236955739/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T11:18:51-05:00"
+  "updatedAt": "2026-11-29T11:41:48-05:00"
 }
