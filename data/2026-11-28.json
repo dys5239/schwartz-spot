@@ -42,6 +42,24 @@
       "title": "News",
       "stories": [
         {
+          "headline": "I can't picture myself getting married as a disabled woman",
+          "summary": "Charlotte Rowe says a lack of representation left her feeling excluded from the wedding industry.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
+          "summary": "The Macy's Thanksgiving Day Parade took place in New York City Saturday morning after it was postponed for the first time in its 100-year history.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
+        },
+        {
+          "headline": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "summary": "An investigation into the incident was underway.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
+        },
+        {
           "headline": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
           "summary": "Southern California was rocked by several powerful earthquakes, starting with a 5.0-magnitude tremor off the coast of Manhattan Beach at around 9:30 a.m.",
           "source": "CBS News",
@@ -52,24 +70,6 @@
           "summary": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "The backlash over 'fake' assistance dogs",
-          "summary": "More people are using medical assistance dogs - but it's creating tensions",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Saudi and Houthi forces continue to trade strikes",
-          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-        },
-        {
-          "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-          "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform. (Image credit: Heather Khalifa)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2126853761008083157",
+          "created_at": "2026-11-29T01:40:26.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "EPA says laboratory testing found no detectable lead linked to Wednesday’s controlled detonation at Iowa Army Ammunition Plant in 26 additional recreational water samples collected from lakes, ponds and other non-drinking water sources.\n\nCombined with the previously reported 38",
+          "url": "https://x.com/Osint613/status/2126853761008083157",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126850477543596319",
+          "created_at": "2026-11-29T01:27:23.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "George McIntyre is starting to make some elite throws for Tennessee. With this defense and running game, look out. He doesn’t have to be great for Vols to be capable of beating anyone.",
+          "url": "https://x.com/ClayTravis/status/2126850477543596319",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126847434466930965",
+          "created_at": "2026-11-29T01:15:17.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "President Trump says Jensen Huang is \"absolutely fine\" on security, citing \"the information I have, which is a lot of information\"\n\n\"Based on information and belief, I think he's absolutely fine\"\n\nThe WSJ reports $NVDA told partners including $DELL and $SMCI to pause AI server https://t.co/0GCW8kOcOu",
+          "url": "https://x.com/_Investinq/status/2126847434466930965",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2126843591343681598",
           "created_at": "2026-11-29T01:00:01.000Z",
@@ -439,26 +469,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126773538929688659",
-          "created_at": "2026-11-28T20:21:39.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Louisville jumps offsides on 4th and 4 when Kentucky was trying to draw them offsides. Legit dumbest play on football planet. Kentucky then bombs through a 50 yard winning kick on final play of the game. Wildcats win governor’s cup, take SEC to 12-2 on year in power four games.",
-          "url": "https://x.com/ClayTravis/status/2126773538929688659",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126772896219492430",
-          "created_at": "2026-11-28T20:19:06.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Vital Houthi resources were destroyed this evening in a coalition military response operation.\n\nPer the coalition, the Houthis used those resources to threaten maritime navigation and attack civilians in Yemen and Saudi Arabia.\n\nAn immediate response is promised for every future",
-          "url": "https://x.com/Osint613/status/2126772896219492430",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126772253396242942",
           "created_at": "2026-11-28T20:16:33.000Z",
           "author_name": "The Kobeissi Letter",
@@ -629,16 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126518994043859225",
-          "created_at": "2026-11-28T03:30:11.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "AI 2027 author Daniel Kokotajlo says it's \"somewhat more likely than not\" that AI labs fully automate AI research sometime in 2027\n\n\"They might even like stop serving products to customers and just use 100% of their compute for R&amp;D instead of 70%\"\n\nEge Erdil's median for the top https://t.co/ID4r1HwyJV",
-          "url": "https://x.com/_Investinq/status/2126518994043859225",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126436956490137642",
           "created_at": "2026-11-27T22:04:12.000Z",
           "author_name": "SightBringer",
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Saudi and Houthi forces continue to trade strikes",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
           "headline": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
           "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
           "source": "NPR",
@@ -795,12 +801,6 @@
           "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
-        },
-        {
-          "headline": "Iowa detonation did not increase levels of lead in water, EPA says",
-          "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
         },
         {
           "headline": "New wave of Democratic attorneys general may reshape the justice system",
@@ -857,28 +857,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Instant Recap: Michigan State ends season with a comeback win over Rutgers",
-          "summary": "PISCATAWAY, NEW JERSEY - NOVEMBER 28: Kayd Coffman #10 of the Michigan State Spartans passes the ball during the first half against the Rutgers Scarlet Knights at SHI Stadium on November 28, 2026 in Piscataway, New Jersey. (Photo by Mark Smith/ISI Photos/ISI Photos via Getty Images) | ISI Photos via Getty Images That was one of the most exciting finishes…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/instant-recap-michigan-state-ends-010812758.html"
-        },
-        {
-          "headline": "Creel leads Jacksonville State over Delaware 28-14 in a Conference USA regular-season finale",
-          "summary": "NEWARK, Del. (AP) — Caden Creel threw for 243 yards and ran for three scores to lead Jacksonville State to a 28-14 victory over Delaware on Saturday night in a Conference USA regular-season finale.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/creel-leads-jacksonville-state-over-010447792.html"
-        },
-        {
-          "headline": "Virginia defense scores twice in 37-13 rout of Virginia Tech",
-          "summary": "Will Bettridge kicked three field goals, Solomon Beebe scored on two short runs, and Virginia's defense scored twice to lead the Cavaliers to a 37-13 rout of Virginia Tech. Virginia also won in Blacksburg for the first time in 28 years, snapping a 12-g...",
+          "headline": "Northern Arizona wins first FCS playoff game since 2003, beats Long Island 49-16",
+          "summary": "Ty Pennington threw two touchdown passes, Quran Gossett and Joey Stout each scored twice and Northern Arizona beat Long Island 49-16 in the first round of the FCS playoffs Saturday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/virginia-defense-scores-37-13-rout-virginia-tech-138505354"
+          "url": "https://abcnews.com/Sports/wireStory/northern-arizona-wins-fcs-playoff-game-2003-beats-138506269"
         },
         {
-          "headline": "Ovalle scores twice and Mexico earns Women's World Cup berth with 4-2 qualifying win over Haiti",
-          "summary": "Lizbeth Ovalle scored two goals and Mexico secured a spot at the 2027 Women’s World Cup with a 4-2 victory over Haiti in the quarterfinals of the CONCACAF W Championship",
+          "headline": "Stanford rallies past SMU 35-34 on Davis Warren’s late TD pass",
+          "summary": "Stanford rallies from a 14-point deficit to beat SMU 35-34 in their regular-season finale",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/ovalle-scores-mexico-earns-womens-world-cup-berth-138505444"
+          "url": "https://abcnews.com/Sports/wireStory/stanford-rallies-past-smu-35-34-davis-warrens-138506364"
+        },
+        {
+          "headline": "Five takeaways from USC's 45-10 domination of UCLA",
+          "summary": "On Saturday, the USC football team dominated rival UCLA 45-10 at the Rose Bowl. With the victory, the Trojans finished the regular season 9-3 and 6-3 in Big Ten play.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/five-takeaways-uscs-45-10-013711619.html"
+        },
+        {
+          "headline": "Oklahoma rallies from a 20-0 first-half deficit to beat No. 24 Missouri 34-31",
+          "summary": "Nov 28, 2026; Columbia, Missouri, USA; Oklahoma Sooners defensive back Michael Boganowski (25) returns an interception against Missouri Tigers offensive lineman Luke Work (51) during the fourth quarter at Faurot Field at Memorial Stadium. Mandatory Credit: Jay Biggerstaff-Imagn Images IMAGN IMAGES via Reuters Connect COLUMBIA, Mo.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/oklahoma-rallies-20-0-first-013503392.html"
         },
         {
           "headline": "Bill Belichick gets North Carolina to bowl eligibility with dominant win over rival NC State",
@@ -929,7 +929,7 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s 1-Year Anniversary",
+          "headline": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s First Anniversary",
           "summary": "As fans await the next chapter in Shane and Ilya’s love story, Heated Rivalry has provided a few laughs to hold them over. Marking the first anniversary of the Crave show’s premiere, the streamer graced fans with a Season 1 blooper reel on Saturday, featuring some silly outtakes from filming the Jacob Tierney gay hockey […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/"
@@ -965,16 +965,16 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "NBC Pulls Ad That Criticizes U.S.’ Israel Policy & Aired During ‘SNL’ Thanksgiving Special",
-          "summary": "NBC has pulled from its air a controversial ad that is critical of the United States’ policy of sending financial aid to Israel. The ad ran Wednesday night during the network’s Saturday Night Live Thanksgiving special.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/nbc-pulls-ad-israel-gaza-1237234472/"
-        },
-        {
           "headline": "Federal Incentive Will Level The Playing Field For America’s Creatives — Guest Column",
           "summary": "Editor’s note: Ruth Vitale, who previously held top posts at Paramount Classics, Fine Line Features and New Line Cinema, is CEO of CreativeFuture, a nonprofit coalition of more than 500 companies and organizations and nearly 300,000 individuals devoted to promoting the value of creativity in the digital age. For more than a decade, CreativeFuture has […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/federal-film-tv-incentive-guest-column-ruth-vitale-1237234279/"
+        },
+        {
+          "headline": "Trump’s “Noisy Name-Calling” Mocked By NYT After Bored POTUS Starts Thanksgiving Ranting Against Reporter’s Nvidia Dispatch",
+          "summary": "Like death and taxes, you can always rely on there being an annoying relative at the table on Thanksgiving, and you can always depend on Donald Trump losing his marbles on Turkey Day. This year was no different.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/trumps-thanksgiving-new-york-times-attack-1237234141/"
         },
         {
           "headline": "FCC Bid Challenging ABC’s TV Licenses Halted in Major Win for Network",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T20:15:18-05:00"
+  "updatedAt": "2026-11-28T20:47:07-05:00"
 }
