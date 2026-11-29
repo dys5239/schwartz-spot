@@ -42,22 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Spain election results show lead for conservatives, far-right",
+          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+        },
+        {
           "headline": "DWP deploys extra staff with services still offline after cyber attack",
           "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-          "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+          "headline": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+          "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Spain election early results show lead for conservatives, far-right",
-          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127169482871189842",
+          "created_at": "2026-11-29T22:35:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Iran? No. Iraq? No. Syria? No.\n\nThis is Bradford, England. https://t.co/KDJUwMy5S0",
+          "url": "https://x.com/RealAmVoice/status/2127169482871189842",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127168243840540929",
+          "created_at": "2026-11-29T22:30:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "This is the tape coaches love to see  https://t.co/VcRSnVfbjA",
+          "url": "https://x.com/Outkick/status/2127168243840540929",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127167094378967300",
+          "created_at": "2026-11-29T22:25:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Spanish Prime Minister Pedro Sánchez said, “It’s a sad night for the country.” https://t.co/AL23lhkiux",
+          "url": "https://x.com/Osint613/status/2127167094378967300",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127166561572294954",
+          "created_at": "2026-11-29T22:23:23.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Board of Peace movement https://t.co/mEwKhGSNSl",
+          "url": "https://x.com/Osint613/status/2127166561572294954",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127165929708552304",
+          "created_at": "2026-11-29T22:20:53.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "HOW did Arizona score on this play 😂😭 https://t.co/KekPI52gDg",
+          "url": "https://x.com/Outkick/status/2127165929708552304",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127164602433655112",
+          "created_at": "2026-11-29T22:15:36.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Chargers are Chargering https://t.co/fsPMwQ4CZ2",
+          "url": "https://x.com/Outkick/status/2127164602433655112",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127164449811480702",
           "created_at": "2026-11-29T22:15:00.000Z",
@@ -129,16 +189,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127153992299889143",
-          "created_at": "2026-11-29T21:33:27.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "President Trump: “Spain not doing very well, it's good Sanchez lost”",
-          "url": "https://x.com/Osint613/status/2127153992299889143",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127153952051351793",
           "created_at": "2026-11-29T21:33:17.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -147,16 +197,6 @@
           "url": "https://x.com/RealAmVoice/status/2127153952051351793",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127153755527446820",
-          "created_at": "2026-11-29T21:32:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Spain’s conservative PP leads by nearly 700,000 votes with more than 80% of ballots counted. https://t.co/DfIzyU8bzY",
-          "url": "https://x.com/Osint613/status/2127153755527446820",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127149383640559799",
@@ -219,16 +259,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127142342603714692",
-          "created_at": "2026-11-29T20:47:09.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "XAVIER GIPSON HOUSE CALLLLL https://t.co/1PDIExmN3O",
-          "url": "https://x.com/Outkick/status/2127142342603714692",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127141042663076324",
           "created_at": "2026-11-29T20:41:59.000Z",
           "author_name": "Elon Musk",
@@ -237,16 +267,6 @@
           "url": "https://x.com/elonmusk/status/2127141042663076324",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127139840684609748",
-          "created_at": "2026-11-29T20:37:13.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Oh no Michael Penix…  https://t.co/qQugiilyWO",
-          "url": "https://x.com/Outkick/status/2127139840684609748",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127139193725895150",
@@ -309,16 +329,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127137377227550940",
-          "created_at": "2026-11-29T20:27:25.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Anthony Richardson still has a cannon  https://t.co/NPertkdRdf",
-          "url": "https://x.com/Outkick/status/2127137377227550940",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127137074759217313",
           "created_at": "2026-11-29T20:26:13.000Z",
           "author_name": "Elon Musk",
@@ -357,16 +367,6 @@
           "url": "https://x.com/_The_Prophet__/status/2127135171304624217",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127133620339191971",
-          "created_at": "2026-11-29T20:12:29.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "EUROPE IS BEYOND SAVING, warns bestselling author @AXELKAISER \n\nThe author of Nazi Communism delivers a devastating assessment of Europe's immigration policies, economic decline and political leadership, explaining why he believes the continent has reached the point of no return. https://t.co/ZYKLVJZqzb",
-          "url": "https://x.com/RealAmVoice/status/2127133620339191971",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127122927053410454",
@@ -827,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Xavier Gipson's 67-yard punt return for TD helps Giants rally in 4th quarter to beat Colts 34-30",
-          "summary": "INDIANAPOLIS (AP) — Xavier Gipson scored two touchdowns Sunday, the second being a go-ahead 67-yard punt return midway through the fourth quarter to fuel the New York Giants' rally for a 34-30 victory over the Indianapolis Colts. It was New York's first punt return for a score since Dec.",
+          "headline": "Josiah Lake, Xavion Staton help Oregon State remain unbeaten with 85-76 victory over Milwaukee in OT",
+          "summary": "CORVALLIS, Ore. (AP) — Josiah Lake scored 22 points and Xavion Staton added five points in overtime to help Oregon State remain unbeaten with an 85-76 victory over Milwaukee on Sunday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/xavier-gipsons-67-yard-punt-220644373.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/josiah-lake-xavion-staton-help-223435443.html"
         },
         {
-          "headline": "Michigan’s Postgame Meal Burns After Historic 45-0 Loss To Ohio State",
-          "summary": "Ohio State Buckeyes running back Bo Jackson (25) runs the ball against the Michigan Wolverines in the first half of the NCAA football game at Ohio Stadium on Nov. 28, 2026 in Columbus, Ohio.",
+          "headline": "Live Coverage: Patriots take 21-7 lead vs. Chargers into halftime",
+          "summary": "Tommy DeVito will make his first with the Patriots — and his first start since 2024 — Sunday when New England takes on the Chargers in Los Angeles. On the other side of the field, DJ Uiagalelei will get his first career start after the Chargers picked him up as an undrafted free agent in 2025 during a battle of the backups.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/michigan-postgame-meal-burns-historic-220000878.html"
+          "url": "https://sports.yahoo.com/nfl/articles/live-coverage-patriots-face-chargers-202353038.html"
+        },
+        {
+          "headline": "Richard scores 20, Civil has double-double for No. 21 Mississippi women in 72-65 win over Memphis",
+          "summary": "Jada Richard scored 20 points, Jaida Civil contributed 13 points and 12 rebounds, setting the stage for No. 21 Mississippi in a 72-65 victory over Memphis",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/richard-scores-20-civil-double-double-21-mississippi-138519757"
+        },
+        {
+          "headline": "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain",
+          "summary": "Joe Burrow passed for a touchdown and rushed for another score, and the Cincinnati Bengals beat the New Orleans Saints 19-9 behind a strong performance by Boye Mafe and their defense",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/joe-burrow-boye-mafe-bengals-knock-off-saints-138518963"
         },
         {
           "headline": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
           "summary": "Embattled Man City roared back to life in a 2-2 draw with the league leaders as controversial refereeing decisions in Arsenal's favor left many bewildered",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy/"
-        },
-        {
-          "headline": "Palace 'embarrassing' in defeat but can they turn it around?",
-          "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Son Heung-min, Denis Bouanga spark LAFC to 4-1 romp over St. Louis City to even first-round series",
-          "summary": "Son Heung-min sandwiched goals around a netter by Denis Bouanga in the first 22 minutes, and Los Angeles FC steamrolled St. Louis City 4-1 to even the best-of-three first-round series",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/son-heung-min-denis-bouanga-spark-lafc-4-138508490"
         }
       ]
     },
@@ -971,6 +971,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "New album by Don Was takes the Grateful Dead's 'Blues for Allah' and runs with it",
+          "summary": "Don Was speaks with NPR's Felix Contreras about his new record interpreting the Grateful Dead's Blues for Allah', and the late guitarist Bob Weir.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6029336/new-album-by-don-was-takes-the-grateful-deads-blues-for-allah-and-runs-with-it"
+        },
+        {
           "headline": "‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
           "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart",
           "source": "Rolling Stone",
@@ -993,15 +999,9 @@
           "summary": "Mastodon ‘s Brann Dailor is recovering following a recent heart operation. On Sunday (Nov.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/"
-        },
-        {
-          "headline": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
-          "summary": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/watch-the-university-of-illinois-marching-band-cover-sufjan-stevens-chicago/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-11-29T17:16:01-05:00"
+  "updatedAt": "2026-11-29T17:48:54-05:00"
 }
