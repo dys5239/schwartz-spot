@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Jensen Huang scheduled to testify before Congress this week",
+          "summary": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
           "headline": "Whatever you do with AI, don’t use it to secretly record your dates",
           "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
-        },
-        {
-          "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "DWP deploys extra staff with services still offline after cyber attack",
+          "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
           "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
@@ -52,12 +58,6 @@
           "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
-        },
-        {
-          "headline": "Harry Styles fan injured after falling from balcony at concert",
-          "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127164449811480702",
+          "created_at": "2026-11-29T22:15:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Most people know Bishop Mar Mari Emmanuel as the man who was stabbed on a livestream by an Islamist and instantly forgave his attacker.\n\nBut his forgiveness didn't erase the consequences. The attacker still has to answer to the legal system. Instead, Bishop Emmanuel tells me the https://t.co/kScWHtgEIS",
+          "url": "https://x.com/glennbeck/status/2127164449811480702",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127155347639202256",
           "created_at": "2026-11-29T21:38:50.000Z",
@@ -737,16 +747,6 @@
           "url": "https://x.com/glennbeck/status/2125227421477802190",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2125008998915023099",
-          "created_at": "2026-11-23T23:30:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "To all the guys out there who have stayed in their car for way too long before heading inside, you're not alone.\n\nI have been afraid of failing most of my life. But I've also been afraid of succeeding.\n\nWinning raises the bar permanently and kills every comfortable excuse we've https://t.co/TpTBCY4cwQ",
-          "url": "https://x.com/glennbeck/status/2125008998915023099",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -791,10 +791,10 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
-          "summary": "President Donald Trump’s top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665"
+          "headline": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+          "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
         },
         {
           "headline": "Major OPEC+ members end meeting without disclosing 2027 production targets",
@@ -809,10 +809,10 @@
           "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
         },
         {
-          "headline": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-          "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+          "headline": "‘The Hunger Games’ dominates Thanksgiving box office, ‘Hexed’ starts slow",
+          "summary": "“The Hunger Games” leads box office for a second weekend, earning $56.8 million.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/hunger-games-dominates-thanksgiving-box-office-disneys-hexed-138516859"
         },
         {
           "headline": "Milepost: The last penny",
@@ -827,16 +827,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Giants survive Colts, 34-30: Here's how Big Blue Nation reacted",
-          "summary": "The New York Giants overcame a back-and-forth battle and a late deficit to defeat the Indianapolis Colts , 34-30, on Sunday at Lucas Oil Stadium, improving to 7-3-1 and securing their highest win total since 2022. The victory kept them alone in first place in the NFC East as they continue their push toward a playoff berth for the first time in four seasons.",
+          "headline": "Xavier Gipson's 67-yard punt return for TD helps Giants rally in 4th quarter to beat Colts 34-30",
+          "summary": "INDIANAPOLIS (AP) — Xavier Gipson scored two touchdowns Sunday, the second being a go-ahead 67-yard punt return midway through the fourth quarter to fuel the New York Giants' rally for a 34-30 victory over the Indianapolis Colts. It was New York's first punt return for a score since Dec.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/giants-survive-colts-34-30-214333361.html"
+          "url": "https://sports.yahoo.com/nfl/articles/xavier-gipsons-67-yard-punt-220644373.html"
         },
         {
-          "headline": "Serie A: Como thrash Juventus, Nico Paz works his magic again",
-          "summary": "What a team! Sunday evening saw Como and Juventus face off in the headline clash of Serie A's 13th matchday.",
+          "headline": "Michigan’s Postgame Meal Burns After Historic 45-0 Loss To Ohio State",
+          "summary": "Ohio State Buckeyes running back Bo Jackson (25) runs the ball against the Michigan Wolverines in the first half of the NCAA football game at Ohio Stadium on Nov. 28, 2026 in Columbus, Ohio.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/serie-como-thrash-juventus-nico-214200159.html"
+          "url": "https://sports.yahoo.com/college-football/articles/michigan-postgame-meal-burns-historic-220000878.html"
         },
         {
           "headline": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
@@ -863,16 +863,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Judi Dench Says She Felt a ‘Huge Responsibility’ as the First Female M in the James Bond Franchise: ‘I Put Myself Under a Lot of Pressure’",
+          "summary": "Judi Dench is getting candid about her experience being the very first female M, James Bond’s M15 boss, in the storied film franchise’s history. Dench played the commanding officer in eight Bond films, beginning with 1995’s “GoldenEye” and ending in 2012’s “Skyfall,” where her character was killed off; Dench made a small cameo (posthumous for […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/judi-dench-female-m-james-bond-franchise-1236960506/"
+        },
+        {
           "headline": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
           "summary": "Luke Wilson is opening up about what it’s been like filming “The Families Stone,” which reunited returning “Family Stone” cast members including Rachel McAdams, Sarah Jessica Parker, Claire Danes and more for the first time in the 20 years since the Christmas classic hit theaters in 2005. “I feel like I’ve just kind of been […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/"
-        },
-        {
-          "headline": "Leonardo DiCaprio Declined to Appear in ‘The Further Mis-Adventures of Cliff Booth’ Because of the ‘Padding’ He’d Need to Look ‘Chubby,’ Says David Fincher",
-          "summary": "Leonardo DiCaprio, who originated the character of Rick Dalton in Quentin Tarantino’s “Once Upon a Time in Hollywood,” declined to reprise the role in David Fincher’s sequel, “The Further Mis-Adventures of Cliff Booth,” because of the prosthetics that would be required to make him appear “chubby,” Fincher recently revealed. Speaking with GQ, the director…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/"
         },
         {
           "headline": "Rob Lowe Claims ‘Hotel New Hampshire’ Director Encouraged Cast to “Have Sex With Each Other”",
@@ -977,6 +977,12 @@
           "url": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/"
         },
         {
+          "headline": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
+          "summary": "Victim listed in stable condition following the incident Saturday at Marvel Stadium",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/"
+        },
+        {
           "headline": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
           "summary": "The Grand Theft Auto VI: The Album soundtrack speeds in at No. 1 on the Billboard 200 albums chart (dated Dec.",
           "source": "Billboard",
@@ -989,12 +995,6 @@
           "url": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/"
         },
         {
-          "headline": "Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
-          "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/"
-        },
-        {
           "headline": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
           "summary": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
           "source": "Pitchfork",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T16:48:56-05:00"
+  "updatedAt": "2026-11-29T17:16:01-05:00"
 }
