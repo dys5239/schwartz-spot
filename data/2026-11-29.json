@@ -18,6 +18,12 @@
           "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         },
         {
+          "headline": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+          "summary": "Mathematicians are trying to work out whether AI really has solved a century old problem.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
+        },
+        {
           "headline": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
           "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-        },
-        {
-          "headline": "Fake online stores may fool AI shopping bots on Black Friday",
-          "summary": "AI bots are accidentally steering shoppers toward websites and online shops created by scammers using AI.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/"
         }
       ]
     },
@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Transcript: Feeding America CEO Denis McDonough on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
-          "summary": "The following is the transcript of the interview with Feeding America CEO Denis McDonough that aired on \"Face the Nation with Margaret Brennan\" on Nov. 29, 2026.",
+          "headline": "GOP Rep. Fitzpatrick predicts \"very, very dangerous place\" without international AI guardrails",
+          "summary": "Republican Rep. Brian Fitzpatrick, who serves on the House Intelligence Committee, said on \"Face the Nation with Margaret Brennan\" that although President Trump has resisted putting guardrails on AI, a global effort is needed, or else \"we're going to be in a very, very dangerous place.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/denis-mcdonough-feeding-america-face-the-nation-transcript-11-29-2026/"
+          "url": "https://www.cbsnews.com/video/gop-rep-fitzpatrick-predicts-very-very-dangerous-place-without-international-ai-guardrails/"
         },
         {
           "headline": "Saudi and Houthi forces continue to trade strikes",
           "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
+          "headline": "College Board says hackers likely used AI to access student accounts",
+          "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users. (Image credit: Justin Tallis)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
         },
         {
           "headline": "House Republican says Trump intervening to get Huang reinstated not appropriate",
@@ -64,12 +70,6 @@
           "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-          "summary": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127103736019566868",
+          "created_at": "2026-11-29T18:13:45.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi",
+          "url": "https://x.com/SpaceX/status/2127103736019566868",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127101662896517158",
+          "created_at": "2026-11-29T18:05:30.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Alabama went 1-3 against top 25 teams. Iowa didn’t beat a single top 25 team. I do think Alabama is way more talented than Iowa, but the Tide choked in pretty much every big game they played except for LSU.",
+          "url": "https://x.com/ClayTravis/status/2127101662896517158",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127101014494814350",
+          "created_at": "2026-11-29T18:02:56.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I don’t even think Alabama fans believe they belong in the playoff. They’re angrier at the Tide performance last night against Auburn than most realize. I think they would vote for Iowa over themselves. And my hot take is that neither Alabama nor Iowa belongs in the playoff.",
+          "url": "https://x.com/ClayTravis/status/2127101014494814350",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127100782973702443",
+          "created_at": "2026-11-29T18:02:00.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire! https://t.co/3wqctcDzYc",
+          "url": "https://x.com/elonmusk/status/2127100782973702443",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127099655733563424",
+          "created_at": "2026-11-29T17:57:32.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Very measurable https://t.co/aHDbuf7mpq",
+          "url": "https://x.com/elonmusk/status/2127099655733563424",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127099521620689309",
+          "created_at": "2026-11-29T17:57:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "It's time to support entertainment that puts FAITH and FAMILY first!\n\nOur friends at @AngelStudiosInc are launching their BIGGEST Black Friday sale of the year!\n\n✨ 44% OFF a Premium Annual Angel Guild membership\n🍫 Two complimentary tickets to see Hershey in theaters\n📺 Access https://t.co/aKUKI5H7Xk",
+          "url": "https://x.com/RealAmVoice/status/2127099521620689309",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127098984544223611",
+          "created_at": "2026-11-29T17:54:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Houthi president Mahdi al-Mashat: Saudi Arabia never answered Omani proposals to end the war. The Houthis accepted them.\n\nTerms included a full ceasefire, a prisoner release, and reopening all airports and ports in both countries with a ban on striking them.\n\nHe called the",
+          "url": "https://x.com/Osint613/status/2127098984544223611",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127098674518040653",
+          "created_at": "2026-11-29T17:53:38.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "USAID funded the coronavirus research that killed millions of people and shut down the world! https://t.co/cTotR4738h",
+          "url": "https://x.com/elonmusk/status/2127098674518040653",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127098385580630403",
+          "created_at": "2026-11-29T17:52:29.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "USAID is proud of their regime change machinations that have resulted in millions of deaths! https://t.co/RjjifSAMvh",
+          "url": "https://x.com/elonmusk/status/2127098385580630403",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127096138876817691",
           "created_at": "2026-11-29T17:43:33.000Z",
@@ -99,42 +189,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127093853056598064",
-          "created_at": "2026-11-29T17:34:28.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Seriously https://t.co/fhrUB3x8Jv",
-          "url": "https://x.com/elonmusk/status/2127093853056598064",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127093237349482827",
-          "created_at": "2026-11-29T17:32:01.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Exactly https://t.co/vcpZwxCVFA",
-          "url": "https://x.com/elonmusk/status/2127093237349482827",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127093207511261302",
           "created_at": "2026-11-29T17:31:54.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
           "text": "BREAKING: Risk/compliance firm WindWard reports an OFAC sanction vessel Voyager Haven (IMO 9271896) to have run the USN blockade. So we checked and do see her having sailed out with her AIS on, and has been AIS-dark for the last couple of days. AIS reported destination says - https://t.co/VATkN3gU1l",
           "url": "https://x.com/Osint613/status/2127093207511261302",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127092753850925069",
-          "created_at": "2026-11-29T17:30:06.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Washington Post should get a fiction award https://t.co/6HebWVoSTo",
-          "url": "https://x.com/elonmusk/status/2127092753850925069",
           "verified": true,
           "verified_type": "blue"
         },
@@ -209,32 +269,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127082747734704311",
-          "created_at": "2026-11-29T16:50:21.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "What USAID was actually doing … https://t.co/jfcqkjMDgn",
-          "url": "https://x.com/elonmusk/status/2127082747734704311",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127081254629658964",
           "created_at": "2026-11-29T16:44:25.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
           "text": "Lebanon's Economy Ministry is investigating how Kinder chocolate in Hebrew packaging landed on a Beirut-area supermarket shelf. https://t.co/L9jHoTullg",
           "url": "https://x.com/Osint613/status/2127081254629658964",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127076599015346638",
-          "created_at": "2026-11-29T16:25:55.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Saudi-led coalition spokesman Brig. Gen. Turki al-Maliki on the Yemen war:\n\nIf the Houthi decided to go for the road map with Yemen government, the war can end up tomorrow.\n\nEverybody knows this is Yemeni war. It's not our war.",
-          "url": "https://x.com/Osint613/status/2127076599015346638",
           "verified": true,
           "verified_type": "blue"
         },
@@ -319,16 +359,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127060751273861291",
-          "created_at": "2026-11-29T15:22:56.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Watch Falcon 9 launch @northropgrumman’s Cygnus XL spacecraft to the @Space_Station https://t.co/xfbGBCDHRe",
-          "url": "https://x.com/SpaceX/status/2127060751273861291",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127055985529475092",
           "created_at": "2026-11-29T15:04:00.000Z",
           "author_name": "The Kobeissi Letter",
@@ -389,16 +419,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127043976096100544",
-          "created_at": "2026-11-29T14:16:17.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Hey, Geoff, make sure to listen on Wednesday. Oh, and War Eagle, bud! https://t.co/ef3E3tMsDX",
-          "url": "https://x.com/ClayTravis/status/2127043976096100544",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127042336152862856",
           "created_at": "2026-11-29T14:09:46.000Z",
           "author_name": "Laura Loomer",
@@ -427,26 +447,6 @@
           "url": "https://x.com/KobeissiLetter/status/2127041918647361866",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127041389439365482",
-          "created_at": "2026-11-29T14:06:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BLACK FRIDAY SAVINGS: Bring home the sound of an American Christmas for 15% OFF!\n\nGet \"Real America's Christmas\" on classic 12-inch black vinyl, featuring seven incredible Christmas songs from Chad Prather, Natasha Owens, Beau Davidson, and more!\n\n🎁 Regularly $100 — NOW JUST https://t.co/zvjPzEOLAE",
-          "url": "https://x.com/RealAmVoice/status/2127041389439365482",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127039027048333360",
-          "created_at": "2026-11-29T13:56:37.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Good morning. My column from late last night is below. The fight for the final at-large playoff spot is likely between Iowa and Alabama. https://t.co/ySuemg4BfG",
-          "url": "https://x.com/ClayTravis/status/2127039027048333360",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127037609558041005",
@@ -775,6 +775,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Transcript: Feeding America CEO Denis McDonough on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
+          "summary": "The following is the transcript of the interview with Feeding America CEO Denis McDonough that aired on \"Face the Nation with Margaret Brennan\" on Nov. 29, 2026.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/denis-mcdonough-feeding-america-face-the-nation-transcript-11-29-2026/"
+        },
+        {
           "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips",
           "summary": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.",
           "source": "NBC News",
@@ -793,12 +799,6 @@
           "url": "https://abcnews.com/Politics/wireStory/after-helping-democrats-win-left-wing-creators-champion-138512480"
         },
         {
-          "headline": "Spain votes in election that could bring far-right to power",
-          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
-        },
-        {
           "headline": "5 ways states could expand voting access after Democrats' election gains",
           "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country. (Image credit: Matthew Hatcher)",
           "source": "NPR",
@@ -810,6 +810,12 @@
       "id": "economy",
       "title": "Economy",
       "stories": [
+        {
+          "headline": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
+          "summary": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
+        },
         {
           "headline": "4 big things we're watching in the stock market in the week ahead",
           "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
@@ -829,12 +835,6 @@
           "url": "https://www.cbsnews.com/video/milepost-the-last-penny/"
         },
         {
-          "headline": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-          "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
-        },
-        {
           "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
           "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C.",
           "source": "NPR",
@@ -847,34 +847,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "ESPN's FPI predicts SEC championship winner",
-          "summary": "The SEC championship game is set for Saturday, Dec. 5, in Atlanta, Georgia , with the Georgia Bulldogs going against the Texas Longhorns .",
+          "headline": "Yamal scores eye-catching goal and sets up Raphinha hat trick as leader Barcelona routs Deportivo",
+          "summary": "PARIS (AP) — Lamine Yamal scored another eye-catching goal before setting up Raphinha's hat trick as Barcelona won 5-1 at Deportivo La Coruna to move five points clear at the top of the Spanish league on Sunday. In the Premier League, Liverpool drew 1-1 at Everton in the Merseyside derby ahead of leader Arsenal’s home clash with rival Manchester City.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/espns-fpi-predicts-sec-championship-172931302.html"
+          "url": "https://sports.yahoo.com/soccer/articles/yamal-scores-eye-catching-goal-181232174.html"
         },
         {
-          "headline": "Barcelona player ratings vs Deportivo de La Coruna: Raphinha hits hat-trick as Lamine Yamal shines in Riazor rout",
-          "summary": "RC Deportivo de A Coruna v FC Barcelona - LaLiga EA Sports 2026/27 - Getty Images Sport Barcelona strengthened their grip on top spot in La Liga, moving five points clear of Atletico Madrid and six ahead of Real Madrid, after a ruthless second half at the Riazor. Hansi Flick's side needed just two minutes to go ahead, Lamine Yamal finishing Pedri's pass,…",
+          "headline": "Jose Mourinho finds key problem areas for Real Madrid after defeat to Alaves",
+          "summary": "Real Madrid’s title hopes suffered a massive dent after the club slumped to a shocking 2-1 defeat at the hands of Deportivo Alaves. All the refereeing controversies aside, it was a poor performance from Los Blancos , who were unable to offer much craft going forward.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/barcelona-player-ratings-vs-deportivo-172824417.html"
+          "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-finds-key-problem-180900121.html"
         },
         {
-          "headline": "Son Heung-min, Denis Bouanga spark LAFC to 4-1 romp over St. Louis City to even first-round series",
-          "summary": "Son Heung-min sandwiched goals around a netter by Denis Bouanga in the first 22 minutes, and Los Angeles FC steamrolled St. Louis City 4-1 to even the best-of-three first-round series",
+          "headline": "Palace 'embarrassing' in defeat but can they turn it around?",
+          "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Olvera-Harle kicks a 43-yard FG with 8 seconds left, Hawaii beats Sacramento State 16-13",
+          "summary": "Sean Olvera-Harle kicked a 43-yard field goal with 8 seconds left, Bjorn Jurgensen was 34-of-50 passing for 288 yards and Hawaii beat Sacramento State 16-13 in the regular-season finale for both teams",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/son-heung-min-denis-bouanga-spark-lafc-4-138508490"
+          "url": "https://abcnews.com/Sports/wireStory/olvera-harle-kicks-43-yard-fg-8-seconds-138510542"
         },
         {
-          "headline": "Chris Parson leads Austin Peay to 37-30 victory over 13th-seeded Illinois State in FCS playoffs",
-          "summary": "Chris Parson threw a go-ahead touchdown pass and ran for three scores to lead Austin Peay to a 37-30 victory over No. 13 seed Illinois State in the first round of the Championship Subdivision playoffs",
+          "headline": "Dimas hits 50-yard field goal as time expires and No. 17 Houston stuns Baylor 30-27",
+          "summary": "Jonathan Dimas hit a 50-yard field goal as time expired and No. 17 Houston scored 10 points in the final minute to stun Baylor 30-27 on Saturday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/chris-parson-leads-austin-peay-37-30-victory-138506461"
-        },
-        {
-          "headline": "Hearts 3-1 Celtic: What O'Neill said",
-          "summary": "Celtic manager Martin O'Neill : \"It's a clear-cut penalty. I don't know why he didn't give it in the first place.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/hearts-3-1-celtic-oneill-172721127.html"
+          "url": "https://abcnews.com/Sports/wireStory/dimas-hits-50-yard-field-goal-time-expires-138510258"
         }
       ]
     },
@@ -883,16 +883,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Denis Villeneuve Says ‘Dune 3’ Is Such a ‘Free Adaptation’ of the Book It ‘Would Have Been Dishonest’ to Call It ‘Dune Messiah’: ‘When You Adapt, You Kill’",
+          "summary": "“Dune: Part Three” director Denis Villeneuve isn’t concerned about how fans will react to the “free adaptation” that his forthcoming film is. Speaking with Time Magazine, Villeneuve explained how he modified Frank Herbert’s “complex, paranoid” novel, “Dune Messiah,” for the screen and the choices he had to make in the process.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403/"
+        },
+        {
           "headline": "Abderrahmane Sissako on Immersive Film ‘Artou’ and Investing in the Next Generation of African Filmmakers",
           "summary": "As he embarked on his first immersive film, “Artou,” the prospect of working with unfamiliar technology never intimidated Mauritanian filmmaker Abderrahmane Sissako (“Timbuktu”). What mattered to the Oscar-nominated director was having something to say.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/abderrahmane-sissako-artou-african-cinema-sica-1236960391/"
-        },
-        {
-          "headline": "This Gen Z Actor From Azerbaijan Is Awards Season’s Biggest Surprise",
-          "summary": "Eldar Isgandarov is this awards season’s unlikeliest success story. The Azerbaijani actor’s first two professional acting roles ever just happened to be in a pair of A24 films that are garnering critical raves (and awards buzz): “Club Kid,” Jordan Firstman’s feature directorial debut about a gay, drugged-out New York City party promoter (Firstman) thrust…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265/"
         },
         {
           "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
@@ -907,10 +907,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/"
         },
         {
-          "headline": "India’s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker’s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home",
-          "summary": "The 57th International Film Festival of India (IFFI) closed in Goa on Nov. 28, four days after its market, WAVES Film Bazaar, wrapped its 20th edition.",
+          "headline": "This Gen Z Actor From Azerbaijan Is Awards Season’s Biggest Surprise",
+          "summary": "Eldar Isgandarov is this awards season’s unlikeliest success story. The Azerbaijani actor’s first two professional acting roles ever just happened to be in a pair of A24 films that are garnering critical raves (and awards buzz): “Club Kid,” Jordan Firstman’s feature directorial debut about a gay, drugged-out New York City party promoter (Firstman) thrust…",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/"
+          "url": "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265/"
         }
       ]
     },
@@ -991,16 +991,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
+          "summary": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/mastodon-drummer-brann-dailor-recovery-open-heart-surgery-1235665762/"
+        },
+        {
           "headline": "Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
           "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/"
-        },
-        {
-          "headline": "Katseye Postpone Mexico City Show Due to Illness",
-          "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/"
         },
         {
           "headline": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T12:46:11-05:00"
+  "updatedAt": "2026-11-29T13:17:13-05:00"
 }
