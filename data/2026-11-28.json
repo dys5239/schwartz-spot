@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Thousands still without power after Thanksgiving storms",
+          "summary": "The fallout in East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/"
+        },
+        {
+          "headline": "Saudi and Houthi forces continue to trade strikes",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
+          "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+        },
+        {
           "headline": "I can't picture myself getting married as a disabled woman",
           "summary": "Charlotte Rowe says a lack of representation left her feeling excluded from the wedding industry.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
-          "summary": "The Macy's Thanksgiving Day Parade took place in New York City Saturday morning after it was postponed for the first time in its 100-year history.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
-        },
-        {
           "headline": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
           "summary": "An investigation into the incident was underway.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
-        },
-        {
-          "headline": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
-          "summary": "Southern California was rocked by several powerful earthquakes, starting with a 5.0-magnitude tremor off the coast of Manhattan Beach at around 9:30 a.m.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
-        },
-        {
-          "headline": "November to end with heavy rain but drought continues into winter for many",
-          "summary": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2126859788831064144",
+          "created_at": "2026-11-29T02:04:23.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "AUBURN HAS ALABAMA SHAKING IN THEIR BOOTS  https://t.co/QxIQ5LFoS2",
+          "url": "https://x.com/SportNState/status/2126859788831064144",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126857387663613960",
+          "created_at": "2026-11-29T01:54:50.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Any lip readers out there? \n\nCan’t possibly imagine what he could be saying 🤨 https://t.co/bhwDJ4RydK",
+          "url": "https://x.com/Outkick/status/2126857387663613960",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2126853761008083157",
           "created_at": "2026-11-29T01:40:26.000Z",
@@ -209,16 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126827202326982710",
-          "created_at": "2026-11-28T23:54:54.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "No. 15 USC DESTROYS No. 9 UCLA\n\nDoes this eliminate the Bruins from the CFP? https://t.co/Y3xcgsDH14",
-          "url": "https://x.com/SportNState/status/2126827202326982710",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126826844955762820",
           "created_at": "2026-11-28T23:53:29.000Z",
           "author_name": "OutKick",
@@ -305,16 +315,6 @@
           "author_handle": "RealAmVoice",
           "text": "🚨 This is how you clean up Miami!\n\nPro-Hamas protesters blocked traffic and ended up on the ground in less than a minute. Florida is not New York https://t.co/JnsCvSwvp4",
           "url": "https://x.com/RealAmVoice/status/2126813110891868189",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2126812648092418464",
-          "created_at": "2026-11-28T22:57:04.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Don’t you dare show this to Mike McCarthy  https://t.co/v3vJM8iiFw",
-          "url": "https://x.com/Outkick/status/2126812648092418464",
           "verified": true,
           "verified_type": "business"
         },
@@ -785,22 +785,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Saudi and Houthi forces continue to trade strikes",
-          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "headline": "Iowa detonation did not increase levels of lead in water, EPA says",
+          "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
+        },
+        {
+          "headline": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
+          "summary": "Russian President Vladimir Putin's war against Ukraine shows no signs of slowing down, despite President Trump's statement that he requested a stop to military aggression in the hopes of reaching a deal. Aaron Navarro has the details.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/"
         },
         {
           "headline": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
           "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
-        },
-        {
-          "headline": "Spain's election could bring the far-right to power for 1st time in decades",
-          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
         },
         {
           "headline": "New wave of Democratic attorneys general may reshape the justice system",
@@ -833,12 +833,6 @@
           "url": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313"
         },
         {
-          "headline": "United Fidelity Bank seized in biggest US bank failure since 2024",
-          "summary": "The bank has branches in four states and the U.S. Virgin Islands.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489"
-        },
-        {
           "headline": "How to save money and shop local on Small Business Saturday",
           "summary": "Americans have already spent billions on Black Friday purchases. The shopping extravaganza continues over the weekend, and numbers look good for local vendors on Small Business Saturday.",
           "source": "CBS News",
@@ -849,6 +843,12 @@
           "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
+        },
+        {
+          "headline": "How moneymaxxing can help you manage your finances",
+          "summary": "A new social media trend called moneymaxxing is encouraging people to focus on their finances",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/moneymaxxing-manage-finances-138494804"
         }
       ]
     },
@@ -857,28 +857,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Northern Arizona wins first FCS playoff game since 2003, beats Long Island 49-16",
-          "summary": "Ty Pennington threw two touchdown passes, Quran Gossett and Joey Stout each scored twice and Northern Arizona beat Long Island 49-16 in the first round of the FCS playoffs Saturday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/northern-arizona-wins-fcs-playoff-game-2003-beats-138506269"
-        },
-        {
-          "headline": "Stanford rallies past SMU 35-34 on Davis Warren’s late TD pass",
-          "summary": "Stanford rallies from a 14-point deficit to beat SMU 35-34 in their regular-season finale",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/stanford-rallies-past-smu-35-34-davis-warrens-138506364"
-        },
-        {
-          "headline": "Five takeaways from USC's 45-10 domination of UCLA",
-          "summary": "On Saturday, the USC football team dominated rival UCLA 45-10 at the Rose Bowl. With the victory, the Trojans finished the regular season 9-3 and 6-3 in Big Ten play.",
+          "headline": "Favorites Nashville out of MLS Cup after Cincinnati upset",
+          "summary": "Samuel Gidi's winner helped FC Cincinnati upset Nashville SC in MLS Cup playoffs (Rich Storry) FC Cincinnati scored a stunning 1-0 upset to send MLS Cup favorites and top seeds Nashville SC crashing out of the playoffs on Saturday. Substitute Samuel Gidi scored an 88th-minute winner as Cincinnati -- leading the best-of-three series 1-0 after winning game…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/five-takeaways-uscs-45-10-013711619.html"
+          "url": "https://sports.yahoo.com/soccer/articles/favorites-nashville-mls-cup-cincinnati-020059475.html"
         },
         {
-          "headline": "Oklahoma rallies from a 20-0 first-half deficit to beat No. 24 Missouri 34-31",
-          "summary": "Nov 28, 2026; Columbia, Missouri, USA; Oklahoma Sooners defensive back Michael Boganowski (25) returns an interception against Missouri Tigers offensive lineman Luke Work (51) during the fourth quarter at Faurot Field at Memorial Stadium. Mandatory Credit: Jay Biggerstaff-Imagn Images IMAGN IMAGES via Reuters Connect COLUMBIA, Mo.",
+          "headline": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke",
+          "summary": "BOSTON (AP) — Sarah Strong had 25 points and 13 rebounds, Jovana Popovic scored 19 points and No. 7 UConn rebounded from a loss against top-ranked South Carolina with a 65-48 victory over No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/oklahoma-rallies-20-0-first-013503392.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/sarah-strongs-25-points-13-020056920.html"
+        },
+        {
+          "headline": "Chris Parson leads Austin Peay to 37-30 victory over 13th-seeded Illinois State in FCS playoffs",
+          "summary": "Chris Parson threw a go-ahead touchdown pass and ran for three scores to lead Austin Peay to a 37-30 victory over No. 13 seed Illinois State in the first round of the Championship Subdivision playoffs",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/chris-parson-leads-austin-peay-37-30-victory-138506461"
+        },
+        {
+          "headline": "Bryan Ndjonga, Jaden Daughtry both score 15 to lead Stony Brook to 74-69 victory over Delaware",
+          "summary": "Bryan Ndjonga and Jaden Daughtry scored 15 points each to help Stony Brook defeat Delaware 74-69",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/bryan-ndjonga-jaden-daughtry-score-15-lead-stony-138505257"
         },
         {
           "headline": "Bill Belichick gets North Carolina to bowl eligibility with dominant win over rival NC State",
@@ -965,6 +965,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Strong Earthquake Rattles Los Angeles Area",
+          "summary": "Two strong earthquakes woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy’s Thanksgiving Day Parade or college football (or both). The first quake hit at 9:30 a.m.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/"
+        },
+        {
           "headline": "Federal Incentive Will Level The Playing Field For America’s Creatives — Guest Column",
           "summary": "Editor’s note: Ruth Vitale, who previously held top posts at Paramount Classics, Fine Line Features and New Line Cinema, is CEO of CreativeFuture, a nonprofit coalition of more than 500 companies and organizations and nearly 300,000 individuals devoted to promoting the value of creativity in the digital age. For more than a decade, CreativeFuture has […]",
           "source": "Deadline",
@@ -987,12 +993,6 @@
           "summary": "Romo will produce original content and deliver sports predictions for the betting app co-founded by Jake Paul, with his debut set for a Thanksgiving Day campaign.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/tony-romo-new-job-betr-app-chief-predictions-officer-1236762163/"
-        },
-        {
-          "headline": "‘Gugu’s World’ Team on the Diversity of Brazilian Cinema and Championing Films That ‘Respect the Storyteller’",
-          "summary": "In the nine months since “Gugu’s World” premiered in Berlin, director Allan Deberton has had only the most “joyful experiences.” By the time the filmmaker sits down with Variety to discuss the whirlwind, the film has just opened in its home country of Brazil, turning its young star into a phenomenon. That star is Yuri […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/gugus-world-team-brazilian-cinema-diversity-storytelling-1236955739/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T20:47:07-05:00"
+  "updatedAt": "2026-11-28T21:13:37-05:00"
 }
