@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Harry Styles fan injured after falling from balcony at concert",
+          "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
           "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
           "source": "BBC News",
@@ -64,12 +70,6 @@
           "summary": "Nevis leaders mull a $1 billion deal that with a private developer.",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882"
-        },
-        {
-          "headline": "DWP deploys extra staff with services still offline after cyber attack",
-          "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127147791193342189",
+          "created_at": "2026-11-29T21:08:48.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "What is this, Self-Awareness Day? 😂 https://t.co/qOMyuuXcOP",
+          "url": "https://x.com/elonmusk/status/2127147791193342189",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127146481270276218",
+          "created_at": "2026-11-29T21:03:36.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Does Spains Sanchez go home? https://t.co/eoXrWojJdC",
+          "url": "https://x.com/Osint613/status/2127146481270276218",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127146329117950243",
+          "created_at": "2026-11-29T21:02:59.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "HOUSTON BLOCKS THE FIELD GOAL\n\nTEXANS STAY ALIVE https://t.co/HlwJXed9eu",
+          "url": "https://x.com/Outkick/status/2127146329117950243",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127145560713130090",
+          "created_at": "2026-11-29T20:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "COWBOY LOGIC BARN PARTY https://t.co/FaFf3L16z3",
+          "url": "https://x.com/RealAmVoice/status/2127145560713130090",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127143528472129738",
+          "created_at": "2026-11-29T20:51:52.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️There are paths through the darkness that reveal themselves only to those who have abandoned the promise of safe passage.",
+          "url": "https://x.com/_The_Prophet__/status/2127143528472129738",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127142342603714692",
           "created_at": "2026-11-29T20:47:09.000Z",
@@ -199,16 +249,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127136700820238827",
-          "created_at": "2026-11-29T20:24:44.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "😂 https://t.co/29mLhGfLQn https://t.co/SjWVHzxcvd",
-          "url": "https://x.com/elonmusk/status/2127136700820238827",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127136589516358074",
           "created_at": "2026-11-29T20:24:17.000Z",
           "author_name": "Laura Loomer",
@@ -287,26 +327,6 @@
           "url": "https://x.com/Osint613/status/2127131357822291989",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127130864697917904",
-          "created_at": "2026-11-29T20:01:32.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Zelensky on the Wagner Group: \n\n\"Before we killed them on our territory, the Wagner Group had around 20,000 to 30,000 fighters. This Wagner Group was very dangerous. Everyone spoke about it as an army that occupied some African countries. That is true.\"",
-          "url": "https://x.com/Osint613/status/2127130864697917904",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127129278341144920",
-          "created_at": "2026-11-29T19:55:14.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "You got JACKED UP https://t.co/H6qutVRKfY",
-          "url": "https://x.com/Outkick/status/2127129278341144920",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127122927053410454",
@@ -417,16 +437,6 @@
           "url": "https://x.com/ClayTravis/status/2127101014494814350",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127099521620689309",
-          "created_at": "2026-11-29T17:57:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "It's time to support entertainment that puts FAITH and FAMILY first!\n\nOur friends at @AngelStudiosInc are launching their BIGGEST Black Friday sale of the year!\n\n✨ 44% OFF a Premium Annual Angel Guild membership\n🍫 Two complimentary tickets to see Hershey in theaters\n📺 Access https://t.co/aKUKI5H7Xk",
-          "url": "https://x.com/RealAmVoice/status/2127099521620689309",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127088448892710961",
@@ -639,16 +649,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2126785834561265729",
-          "created_at": "2026-11-28T21:10:31.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️The most dangerous thing about a prolonged youth employment crisis is that the labor market eventually starts penalizing people for the very conditions it created.\n\nA 23-year-old spends a year looking for work. Another graduate finds employment immediately.\n\nOne accumulates https://t.co/RLa6NxWX1x",
-          "url": "https://x.com/_The_Prophet__/status/2126785834561265729",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2126695503530246154",
           "created_at": "2026-11-28T15:11:34.000Z",
           "author_name": "Matt Walsh",
@@ -792,7 +792,7 @@
       "stories": [
         {
           "headline": "Major OPEC+ members end meeting without disclosing 2027 production targets",
-          "summary": "Seven major oil-exporting countries have expressed concerns about ongoing interruptions to global energy flows but not specified their production plans for 2027",
+          "summary": "Major oil-exporting countries express concerns about energy flow interruptions.",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175"
         },
@@ -827,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 4 USC women beat Iowa State 90-59 in Bahamas behind 43 combined points from Watkins, Hall",
-          "summary": "NASSAU, Bahamas (AP) — JuJu Watkins scored 22 points and grabbed nine rebounds, freshman Saniyah Hall added 21 points on 10-of-11 shooting and No. 4 USC beat Iowa State 90-59 on Sunday in the Baha Mar Nassau Championship.",
+          "headline": "Lowery, Joseph rally Dayton in 2nd half to beat No. 24 Memphis 78-70",
+          "summary": "COLUMBUS, Ohio (AP) — Zaide Lowery scored 17 points, Landen Joseph added 15 and Dayton rallied in the second half to beat No. 24 Memphis 78-70 in a A10/American Showcase game on Sunday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-4-usc-women-beat-204243024.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/lowery-joseph-rally-dayton-2nd-210405703.html"
         },
         {
-          "headline": "Keitel delighted with victory over Hoffenheim: “We were in the right place at the right time”",
-          "summary": "The Fuggerstädter scored all four of their goals before half-time, with Keitel opening the scoring before Rieder doubled their advantage with a superb free-kick. Marius Wolf and Juma Bah then added further goals to complete a dominant first-half display, with Hoffenheim also reduced to ten men following Mats Rots’ dismissal.",
+          "headline": "No. 4 USC women beat Iowa State 90-59 in Bahamas behind 43 combined points from Watkins, Hall",
+          "summary": "JuJu Watkins scored 22 points and grabbed nine rebounds, freshman Saniyah Hall added 21 points on 10-of-11 shooting and No. 4 USC beat Iowa State 90-59 in the Baha Mar Nassau Championship",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/4-usc-women-beat-iowa-state-90-59-138518430"
+        },
+        {
+          "headline": "Moss’ 36 lead Appalachian State past Dartmouth 85-84 in OT",
+          "summary": "BOONE, N.C. (AP) — Jonathan Moss’ 36 points led Appalachian State past Dartmouth 85-84 in overtime on Sunday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/keitel-delighted-victory-over-hoffenheim-204000336.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/moss-36-lead-appalachian-state-210144126.html"
+        },
+        {
+          "headline": "Avery Howell, Tilda Trygger lead No. 16 Washington women to 82-52 win over UMass",
+          "summary": "Avery Howell scored 26 points with six 3-pointers, Tilda Trygger had 19 points and 12 rebounds, and No. 16 Washington defeated UMass 82-52 to conclude the Blue Heron Division at Coconut Hoops",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/avery-howell-tilda-trygger-lead-16-washington-women-138518182"
         },
         {
           "headline": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
           "summary": "Embattled Man City roared back to life in a 2-2 draw with the league leaders as controversial refereeing decisions in Arsenal's favor left many bewildered",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy/"
-        },
-        {
-          "headline": "Palace 'embarrassing' in defeat but can they turn it around?",
-          "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Son Heung-min, Denis Bouanga spark LAFC to 4-1 romp over St. Louis City to even first-round series",
-          "summary": "Son Heung-min sandwiched goals around a netter by Denis Bouanga in the first 22 minutes, and Los Angeles FC steamrolled St. Louis City 4-1 to even the best-of-three first-round series",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/son-heung-min-denis-bouanga-spark-lafc-4-138508490"
         }
       ]
     },
@@ -862,6 +862,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
+          "summary": "Luke Wilson is opening up about what it’s been like filming “The Families Stone,” which reunited returning “Family Stone” cast members including Rachel McAdams, Sarah Jessica Parker, Claire Danes and more for the first time in the 20 years since the Christmas classic hit theaters in 2005. “I feel like I’ve just kind of been […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/"
+        },
         {
           "headline": "Leonardo DiCaprio Declined to Reprise His Role in ‘The Further Mis-Adventures of Cliff Booth’ Because of the ‘Padding’ He’d Need to Appear ‘Chubby,’ Says David Fincher",
           "summary": "Leonardo DiCaprio, who originated the character of Rick Dalton in Quentin Tarantino’s “Once Upon a Time in Hollywood,” declined to reprise the role in David Fincher’s sequel, “The Further Mis-Adventures of Cliff Booth,” because of the prosthetics that would be required to make him appear “chubby,” Fincher recently revealed. Speaking with GQ, the director…",
@@ -875,22 +881,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/"
         },
         {
-          "headline": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
-          "summary": "Haymitch lands on top. After less than two weeks of release, “The Hunger Games: Sunrise on the Reaping” has surpassed the entire box office run of its franchise predecessor, 2023’s “The Hunger Games: The Ballad of Songbirds and Snakes.” Over the weekend, “Sunrise on the Reaping” has climbed to $419.18 million globally, including $231.6 million […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/box-office/hunger-games-box-office-sunrise-on-the-reaping-beats-ballad-of-songbirds-and-snakes-1236960397/"
-        },
-        {
-          "headline": "Danny Trejo Says He Tried to Depart Daily Wire’s Pro-ICE Movie, But “They Said No, They’d Sue the Hell Out of Me”",
-          "summary": "\"I just didn’t say what they wanted me to say. You know, I just changed the lyrics a little,\" the actor told TMZ on Saturday.",
+          "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
+          "summary": "Lionsgate's latest offering in its dystopian franchise adds $54.5 million internationally for the five-day holiday frame, outpacing 'Focker-in-Law' and Disney's pricey 'Hexed.'",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/danny-trejo-daily-wire-pro-ice-movie-sue-hell-out-of-me-1236764440/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/"
         },
         {
-          "headline": "How SICA Helped Turn Ivorian Literary Classic ‘Ebinto’ Into a Homegrown Film Success Story",
-          "summary": "Ivory Coast’s International Salon for Audiovisual Content of Abidjan (SICA), helped bring to life “Ebinto,” one of the country’s latest homegrown film success stories. The fiction feature has drawn audiences across West Africa and sold out six screenings at Paris’ Grand Rex cinema.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398/"
+          "headline": "What are your family holiday movie favorites? Here are some of ours",
+          "summary": "NPR's Stephen Thompson and Kathryn Fink talk about the movies their families return to every holiday season and why those traditions stick.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-5608176-e1/what-are-your-family-holiday-movie-favorites-here-are-some-of-ours"
         }
       ]
     },
@@ -899,16 +899,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘The Rookie’s Eric Winter Asks Fans Not To “Blur The Lines” With His & Melissa O’Neill’s Onscreen Relationship: “It’s So Disrespectful”",
+          "summary": "As The Rookie heads into its ninth season, Eric Winter is setting some boundaries for fans of his onscreen relationship with Melissa O’Neill. On Saturday, the actor who plays Officer Tim Bradford on ABC procedural asked viewers not to “blur the lines” between the character’s relationship with Officer Lucy Chen (O’Neill) and his real-life marriage […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/the-rookie-eric-winter-asks-fans-not-blur-lines-onscreen-relationship-1237234957/"
+        },
+        {
           "headline": "‘It Gets Worse’ Star Leo Reich Was Worried Andrew Scott Would File “Restraining Order” After He Pitched Raunchy Scene: “He Was So Game”",
           "summary": "After his steamy It Gets Worse scene with Andrew Scott recently went viral, Leo Reich revealed there was more raunch left on the cutting room floor. The creator and star of the A24 series, which is now available to stream on Paramount+, admitted he thought the 3x Golden Globe nominee would file a “restraining order” […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/it-gets-worse-leo-reich-worried-andrew-scott-restraining-order-1237234912/"
-        },
-        {
-          "headline": "Huw Edwards Doc: Disgraced News Anchor Says He Didn’t Report Underage Images To Police Because They “Can’t Be Trusted” & He Will Repay Salary To BBC Once Broadcaster Stops “Airbrushing” Him From History",
-          "summary": "Huw Edwards has claimed he didn’t report the underimage images he was sent to the police because the institution “can’t be trusted.” That is one of several shocking remarks to come from his tell-all Channel 4 doc, with the disgraced news anchor handed an hour-long platform to discuss the allegations that were published in The […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/huw-edwards-doc-report-underage-images-police-bbc-airbrush-1237234281/"
         },
         {
           "headline": "40 True-Crime Series to Binge Right Now",
@@ -923,10 +923,10 @@
           "url": "https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/"
         },
         {
-          "headline": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s First Anniversary",
-          "summary": "As fans await the next chapter in Shane and Ilya’s love story, Heated Rivalry has provided a few laughs to hold them over. Marking the first anniversary of the Crave show’s premiere, the streamer graced fans with a Season 1 blooper reel on Saturday, featuring some silly outtakes from filming the Jacob Tierney gay hockey […]",
+          "headline": "Huw Edwards Doc: Disgraced News Anchor Says He Didn’t Report Underage Images To Police Because They “Can’t Be Trusted” & He Will Repay Salary To BBC Once Broadcaster Stops “Airbrushing” Him From History",
+          "summary": "Huw Edwards has claimed he didn’t report the underimage images he was sent to the police because the institution “can’t be trusted.” That is one of several shocking remarks to come from his tell-all Channel 4 doc, with the disgraced news anchor handed an hour-long platform to discuss the allegations that were published in The […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/"
+          "url": "https://deadline.com/2026/11/huw-edwards-doc-report-underage-images-police-bbc-airbrush-1237234281/"
         }
       ]
     },
@@ -971,12 +971,6 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
-          "summary": "Victim listed in stable condition following the incident Saturday at Marvel Stadium",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/"
-        },
-        {
           "headline": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
           "summary": "The Grand Theft Auto VI: The Album soundtrack speeds in at No. 1 on the Billboard 200 albums chart (dated Dec.",
           "source": "Billboard",
@@ -995,6 +989,12 @@
           "url": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/"
         },
         {
+          "headline": "Katseye Postpone Mexico City Show Due to Illness",
+          "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/"
+        },
+        {
           "headline": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
           "summary": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
           "source": "Pitchfork",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T15:49:08-05:00"
+  "updatedAt": "2026-11-29T16:12:18-05:00"
 }
