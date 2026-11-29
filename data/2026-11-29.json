@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
           "headline": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy",
           "summary": "Nevis leaders mull a $1 billion deal that with a private developer.",
           "source": "ABC News",
@@ -64,12 +70,6 @@
           "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
-          "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127187112621707467",
+          "created_at": "2026-11-29T23:45:03.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Elite company here https://t.co/RkGUKEz2hr",
+          "url": "https://x.com/Outkick/status/2127187112621707467",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127185319837491638",
+          "created_at": "2026-11-29T23:37:56.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Best jersey ever?  https://t.co/BE1eNg80qy",
+          "url": "https://x.com/Outkick/status/2127185319837491638",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127185076022870357",
+          "created_at": "2026-11-29T23:36:57.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Rhamondre Stevenson fantasy owners https://t.co/WcfA9Um9bH",
+          "url": "https://x.com/Outkick/status/2127185076022870357",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127184989695451228",
+          "created_at": "2026-11-29T23:36:37.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&amp;P 500: +0.4%\n2. Nasdaq 100: +0.6%\n3. Dow Jones: +0.3%\n4. Silver: +2.0%\n5. Gold: +1.5%\n\nThe S&amp;P 500 is now set to extend its rally to +6.0% in 6 days.",
+          "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127183072453959681",
+          "created_at": "2026-11-29T23:29:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MEDIA TRIES TO ATTACK @FLOTUS ON HER NEW SERIES\n\n\"The real story was not the reviews why the media was so threatened. Tells her own story, in her own words. ON HER OWN TERMS. Without going through THEM [media].\"\n\n@adamMatthew attended the premiere of Melania Trump's new series on https://t.co/gHQyJL8gfN",
+          "url": "https://x.com/RealAmVoice/status/2127183072453959681",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127179349140914192",
           "created_at": "2026-11-29T23:14:12.000Z",
@@ -169,26 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127165929708552304",
-          "created_at": "2026-11-29T22:20:53.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "HOW did Arizona score on this play 😂😭 https://t.co/KekPI52gDg",
-          "url": "https://x.com/Outkick/status/2127165929708552304",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127164602433655112",
-          "created_at": "2026-11-29T22:15:36.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "The Chargers are Chargering https://t.co/fsPMwQ4CZ2",
-          "url": "https://x.com/Outkick/status/2127164602433655112",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127164449811480702",
           "created_at": "2026-11-29T22:15:00.000Z",
           "author_name": "Glenn Beck",
@@ -197,16 +227,6 @@
           "url": "https://x.com/glennbeck/status/2127164449811480702",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127155347639202256",
-          "created_at": "2026-11-29T21:38:50.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "JUST NOW: @POTUS and @FLOTUS arrive in Washington, DC and depart to the White House https://t.co/oQ4yIWvyr5",
-          "url": "https://x.com/RealAmVoice/status/2127155347639202256",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127155003949298115",
@@ -237,16 +257,6 @@
           "url": "https://x.com/Osint613/status/2127154451425153360",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127149383640559799",
-          "created_at": "2026-11-29T21:15:08.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "NICO COLLINS OH MY GOODNESS https://t.co/7otKR5nP4p",
-          "url": "https://x.com/Outkick/status/2127149383640559799",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127148745993367925",
@@ -509,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127073097614598340",
-          "created_at": "2026-11-29T16:12:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Retail investors have purchased a combined +$4.4 billion worth of shares in Nvidia, $NVDA, and Anthropic, $ANT, so far in November.\n\nOver the same timeperiod, they sold -$1.4 billion in all other single stocks combined.\n\nExcluding Nvidia and Anthropic, retail investors https://t.co/EwpvKfYCTZ",
-          "url": "https://x.com/KobeissiLetter/status/2127073097614598340",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127071288443244762",
           "created_at": "2026-11-29T16:04:48.000Z",
           "author_name": "SpaceX",
@@ -755,16 +755,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
+          "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/"
+        },
+        {
           "headline": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
           "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sen. Chris Van Hollen and former CDC director Mandy Cohen join Nancy Cordes.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/"
-        },
-        {
-          "headline": "Van Hollen: No \"big disagreement on the first 100 days\" with Schumer",
-          "summary": "Sen. Chris Van Hollen, who is challenging Sen.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/"
         },
         {
           "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips",
@@ -791,6 +791,12 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+          "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        },
+        {
           "headline": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
           "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
           "source": "CNBC",
@@ -801,12 +807,6 @@
           "summary": "Major oil-exporting countries express concerns about energy flow interruptions.",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175"
-        },
-        {
-          "headline": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-          "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
         },
         {
           "headline": "‘The Hunger Games’ dominates Thanksgiving box office, ‘Hexed’ starts slow",
@@ -827,28 +827,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Journalist details why Noussair Mazraoui left stadium early during Brentford defeat",
-          "summary": "Manchester United have been forced to deal with one issue after another, especially in defence. United’s defenders have looked clueless on the field all season, with Brentford’s attack being the latest to show what it takes to score for fun.",
+          "headline": "Lowery, Joseph rally Dayton in 2nd half to beat No. 24 Memphis 78-70",
+          "summary": "DAYTON, OH - NOVEMBER 17: Dayton Flyers Guard Landen Joseph (6) dribbles the ball down the court in the second half during the game between Dayton and Central Michigan on November 17th, 206 at University of Dayton Arena in Dayton, OH (Photo by Michael Brown/Icon Sportswire via Getty Images) Icon Sportswire via Getty Images COLUMBUS, Ohio (AP) — Zaide…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/journalist-details-why-noussair-mazraoui-230000030.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/lowery-joseph-rally-dayton-2nd-233703319.html"
         },
         {
-          "headline": "Social media reactions to Texans' Ka'imi Fairbairn's walk-off FG vs. Ravens in OT",
-          "summary": "The Houston Texans needed this win against the Baltimore Ravens to stay in the playoff race and it did not look good for them in the first half, especially after kicker Ka’imi Fairbairn missed a 43-yard field goal in the second quarter that would have cut into Baltimore’s lead. Things got worse for the Texans after they gave up a 75-yard touchdown at the…",
+          "headline": "Victor Wembanyama delivers another monster 40-point game to beat the Celtics",
+          "summary": "Trevor Hass: Final: Spurs 126, Celtics 105 Victor Wembanyama had 40 points, 10 rebounds and 7 blocks . It was close for a while, then it wasn't.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/social-media-reactions-texans-kaimi-225929823.html"
+          "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-delivers-another-monster-233059021.html"
         },
         {
-          "headline": "Richard scores 20, Civil has double-double for No. 21 Mississippi women in 72-65 win over Memphis",
-          "summary": "Jada Richard scored 20 points, Jaida Civil contributed 13 points and 12 rebounds, setting the stage for No. 21 Mississippi in a 72-65 victory over Memphis",
+          "headline": "Mercy Miller scores 21 points, No. 1 Houston beat Queens 95-60",
+          "summary": "Mercy Miller had 21 points and 10 rebounds, Corey Hadnot II scored 18 points and No. 1 Houston defeated Queens 95-60 on Sunday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/richard-scores-20-civil-double-double-21-mississippi-138519757"
+          "url": "https://abcnews.com/Sports/wireStory/mercy-miller-scores-21-points-1-houston-beat-138519963"
         },
         {
-          "headline": "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain",
-          "summary": "Joe Burrow passed for a touchdown and rushed for another score, and the Cincinnati Bengals beat the New Orleans Saints 19-9 behind a strong performance by Boye Mafe and their defense",
+          "headline": "Queiroz, Harpring score 17 each and No. 24 North Carolina women rout Brown 88-54",
+          "summary": "Taissa Queiroz and Kate Harpring scored 17 points each, Queiroz with 11 rebounds, and No. 24 North Carolina rolled past Brown 88-54",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/joe-burrow-boye-mafe-bengals-knock-off-saints-138518963"
+          "url": "https://abcnews.com/Sports/wireStory/queiroz-harpring-score-17-24-north-carolina-women-138519964"
         },
         {
           "headline": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T18:15:34-05:00"
+  "updatedAt": "2026-11-29T18:47:57-05:00"
 }
