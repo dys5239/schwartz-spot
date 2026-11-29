@@ -12,12 +12,6 @@
           "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         },
         {
-          "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-          "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-        },
-        {
           "headline": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
           "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
           "source": "TechCrunch",
@@ -34,6 +28,12 @@
           "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
+        {
+          "headline": "Fake online stores may fool AI shopping bots on Black Friday",
+          "summary": "AI bots are accidentally steering shoppers toward websites and online shops created by scammers using AI.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/"
         }
       ]
     },
@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
-          "headline": "How an ex-football player's autopsy led to a new CTE test for the living",
-          "summary": "Jim Musuraca, a star lineman at Notre Dame in the early 1970s, came to believe he suffered from Chronic Traumatic Encephalopathy, not confirmed until his death. Now, a landmark study has helped pave the way for a potential blood test to diagnose CTE in the living.",
+          "headline": "Extended interview: Pedro Pascal on \"Behemoth!\"",
+          "summary": "In this web exclusive, actor Pedro Pascal talks with correspondent Tracy Smith about playing a master cellist in his new film, \"Behemoth!,\" which he called his scariest role to date. He also discusses his family's escape from Chile when he was a baby; the loss of his mother when he was in his twenties; how friends like Sarah Paulson helped him during his…",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/how-an-ex-football-players-autopsy-led-to-a-new-cte-test-for-the-living/"
+          "url": "https://www.cbsnews.com/video/extended-interview-pedro-pascal-on-behemoth/"
         },
         {
-          "headline": "Why solo dining is a rising self-care trend",
-          "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+          "headline": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+          "summary": "It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-          "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Seeing Roy Lichtenstein \"Like New\"",
-          "summary": "\"Like New,\" a retrospective of Roy Lichtenstein (1923-1997) containing 130 of the artist's works, is now on display at the Whitney Museum of American Art in New York City. Correspondent Alina Cho examines the legacy of the man who helped invent pop art with a visual language tied to graphic design, redefining what was meant by \"high art.\"",
+          "headline": "Milepost: The last penny",
+          "summary": "On November 20, a little more than a year after the U.S. Mint stamped the last penny, the coin officially became a thing of the past when President Trump signed the Common Cents Act, ending the coin's 233-year run.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/seeing-roy-lichtenstein-like-new/"
+          "url": "https://www.cbsnews.com/video/milepost-the-last-penny/"
+        },
+        {
+          "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127056542021403020",
+          "created_at": "2026-11-29T15:06:13.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The Houthis used a ballistic missile launch platform in Saada Governorate to attack Jazan today. The platform has since been destroyed, according to the Coalition. https://t.co/5Ek0cjD3pP",
+          "url": "https://x.com/Osint613/status/2127056542021403020",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127055985529475092",
+          "created_at": "2026-11-29T15:04:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Democrats are moving to eliminate the Grantor Retained Annuity Trust (GRAT) tax loophole, widely used by US tech billionaires to avoid billions of dollars in estate and gift taxes, per FT.\n\nThe loophole allows wealthy Americans to transfer asset appreciation to their",
+          "url": "https://x.com/KobeissiLetter/status/2127055985529475092",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127055639860117604",
+          "created_at": "2026-11-29T15:02:37.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The CFP committee is about to workovertime for Alabama 💀\n\nhttps://t.co/HbINzCQPSi",
+          "url": "https://x.com/Outkick/status/2127055639860117604",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127055057887666222",
+          "created_at": "2026-11-29T15:00:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Saudi Arabia is not running low on interceptors and has the capability to defend itself, Maj. Gen. Turki al-Malki, spokesperson for the Saudi-led coalition in Yemen, told Reuters. He added that the war could end \"tomorrow\" if the Houthis agree to talks, but the coalition will",
+          "url": "https://x.com/Osint613/status/2127055057887666222",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127052685706743969",
+          "created_at": "2026-11-29T14:50:53.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Less than one hour until Falcon 9 launches @northropgrumman's NG-25 mission to the @Space_Station. All systems are looking good, and weather is 70% favorable for liftoff → https://t.co/7HN2qI0vrG https://t.co/EhTbuNHAMg",
+          "url": "https://x.com/SpaceX/status/2127052685706743969",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127050722944651765",
           "created_at": "2026-11-29T14:43:05.000Z",
@@ -235,26 +285,6 @@
           "author_handle": "Osint613",
           "text": "Israel and Morocco will hold the fifth session of their joint military committee in Israel in 2027. The decision came at the committee's fourth meeting, held a few days ago at the Moroccan army's general headquarters in Rabat. Both sides agreed to draft a joint work plan for 2027",
           "url": "https://x.com/Osint613/status/2127035501248979133",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127034400030195860",
-          "created_at": "2026-11-29T13:38:14.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Nasdaq will expand U.S. stock trading to 23 hours a day, 5 days a week, starting Sunday, Dec. 6 at 9 p.m. ET.\n\nTrading will open Sunday at 9 p.m. ET and close Friday at 8 p.m. ET, with a 1 hour break each evening from Monday through Thursday.\n\nThe extended hours will cover stocks",
-          "url": "https://x.com/Osint613/status/2127034400030195860",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127034078020968655",
-          "created_at": "2026-11-29T13:36:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Additional footage of drone strikes north of Sana'a, Yemen by the Saudi-led coalition. https://t.co/UgLXFCVbUq https://t.co/SG3AAK1QOT",
-          "url": "https://x.com/Osint613/status/2127034078020968655",
           "verified": true,
           "verified_type": "blue"
         },
@@ -439,16 +469,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2126888762617819366",
-          "created_at": "2026-11-29T03:59:31.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Priorities. https://t.co/KRHKespG2R",
-          "url": "https://x.com/Outkick/status/2126888762617819366",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2126884948988908007",
           "created_at": "2026-11-29T03:44:22.000Z",
           "author_name": "Sport & State",
@@ -557,16 +577,6 @@
           "url": "https://x.com/Timcast/status/2126783307903914446",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2126772253396242942",
-          "created_at": "2026-11-28T20:16:33.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Credit risk in the software sector is surging:\n\nUS software-leveraged loan yields are up to ~13.0%, near their highest in at least 2 years.\n\nThis figure has risen +4.0 percentage points since the start of the year.\n\nOver the same period, yields on average US leveraged loans have https://t.co/k1FFAFvsDO",
-          "url": "https://x.com/KobeissiLetter/status/2126772253396242942",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2126729575941931417",
@@ -749,16 +759,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2125263043244290435",
-          "created_at": "2026-11-24T16:19:29.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/TI8to82O7B",
-          "url": "https://x.com/SpaceX/status/2125263043244290435",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2125227421477802190",
           "created_at": "2026-11-24T13:57:56.000Z",
           "author_name": "Glenn Beck",
@@ -857,16 +857,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Swansea City 3-0 Cardiff City: Swans swat aside fierce rivals to win South Wales derby",
-          "summary": "By Phil Blanche Swansea City claimed the South Wales derby bragging rights with a 3-0 win over Cardiff City to return to the Championship play-off places. Joseph Opoku, Cardiff-born captain Ben Cabango and Zan Vipotnik were on target as Swansea moved up to seventh and five points off the top.",
+          "headline": "Saints must find a way to slow Joe Burrow for chance of Bengals upset",
+          "summary": "Week 12 includes the New Orleans Saints playing at the Cincinnati Bengals . It is the second consecutive of four road games in five weeks for the 3-7 Saints, currently last in the NFC South.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/swansea-city-3-0-cardiff-142253777.html"
-        },
-        {
-          "headline": "NFL Thanksgiving Week Part 1: Dallas Upset, Tyler Bass Celebration, Broncos Butt-Kick",
-          "summary": "Nov 26, 2026; Arlington, Texas, USA; Philadelphia Eagles place kicker Jake Elliott (4) lines up prior to making the game-winning field goal against the Dallas Cowboys at AT&T Stadium. Mandatory Credit: Kevin Jairaj-Imagn Images We had some phenomenal NFL Thanksgiving games thus far, with a lot of unexpected endings.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-thanksgiving-week-part-1-142234266.html"
+          "url": "https://sports.yahoo.com/nfl/articles/saints-must-way-slow-joe-145541826.html"
         },
         {
           "headline": "Real Madrid stumble in La Liga title chase with 2-1 loss to Alaves as Jude Bellingham sees red",
@@ -881,10 +875,16 @@
           "url": "https://www.cbssports.com/soccer/news/philadelphia-union-new-england-revolution-mls-playoffs-game-2/"
         },
         {
-          "headline": "Bristol Rovers sack Evans after latest home defeat",
-          "summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss"
+          "headline": "Son Heung-min, Denis Bouanga spark LAFC to 4-1 romp over St. Louis City to even first-round series",
+          "summary": "Son Heung-min sandwiched goals around a netter by Denis Bouanga in the first 22 minutes, and Los Angeles FC steamrolled St. Louis City 4-1 to even the best-of-three first-round series",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/son-heung-min-denis-bouanga-spark-lafc-4-138508490"
+        },
+        {
+          "headline": "Chris Parson leads Austin Peay to 37-30 victory over 13th-seeded Illinois State in FCS playoffs",
+          "summary": "Chris Parson threw a go-ahead touchdown pass and ran for three scores to lead Austin Peay to a 37-30 victory over No. 13 seed Illinois State in the first round of the Championship Subdivision playoffs",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/chris-parson-leads-austin-peay-37-30-victory-138506461"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T09:44:06-05:00"
+  "updatedAt": "2026-11-29T10:11:00-05:00"
 }
