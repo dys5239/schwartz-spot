@@ -30,10 +30,10 @@
           "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
         },
         {
-          "headline": "Fake online stores may fool AI shopping bots on Black Friday",
-          "summary": "AI bots are accidentally steering shoppers toward websites and online shops created by scammers using AI.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/"
+          "headline": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
         }
       ]
     },
@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Thousands still without power after Thanksgiving storms",
-          "summary": "The fallout in East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
+          "headline": "Macy's Thanksgiving Day Parade held in New York City after weather delay",
+          "summary": "Macy's Thanksgiving Day Parade hit the streets of New York City on Saturday after a two-day delay caused by severe weather, forcing many to revise their travel plans. Lindsey Reiser reports.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/"
+          "url": "https://www.cbsnews.com/video/macys-thanksgiving-day-parade-held-in-new-york-city-after-weather-delay/"
         },
         {
-          "headline": "Saudi and Houthi forces continue to trade strikes",
-          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "headline": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+          "summary": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Pregnant inmate escapes in prison SUV after stop at Whataburger",
+          "summary": "Rebecca Taylor, who was not restrained because of her pregnancy, slid into the front seat of the transport vehicle and drove away.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          "url": "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/"
         },
         {
           "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
@@ -64,12 +70,6 @@
           "summary": "Charlotte Rowe says a lack of representation left her feeling excluded from the wedding industry.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
-          "summary": "An investigation into the incident was underway.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
         }
       ]
     },
@@ -785,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Saudi and Houthi forces continue to trade strikes",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
           "headline": "Iowa detonation did not increase levels of lead in water, EPA says",
           "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
-        },
-        {
-          "headline": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
-          "summary": "Russian President Vladimir Putin's war against Ukraine shows no signs of slowing down, despite President Trump's statement that he requested a stop to military aggression in the hopes of reaching a deal. Aaron Navarro has the details.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/"
         },
         {
           "headline": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
@@ -821,6 +821,18 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Many Americans finding inventive ways to save on grocery costs",
+          "summary": "With grocery prices up about 33% between January 2019 and June 2026, many Americans are looking for new ways to save.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/"
+        },
+        {
+          "headline": "How apps are helping Americans save money on groceries by finding discounts online",
+          "summary": "Amid an affordability crisis in the U.S., a retired Pennsylvania couple is helping their social media followers save money on groceries through a unique app that finds online discounts. Ali Bauman has the story.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/how-apps-are-helping-americans-save-money-on-groceries-by-finding-discounts-online/"
+        },
+        {
           "headline": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
           "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
           "source": "CNBC",
@@ -833,22 +845,10 @@
           "url": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313"
         },
         {
-          "headline": "How to save money and shop local on Small Business Saturday",
-          "summary": "Americans have already spent billions on Black Friday purchases. The shopping extravaganza continues over the weekend, and numbers look good for local vendors on Small Business Saturday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/how-to-save-money-and-shop-local-on-small-business-saturday/"
-        },
-        {
           "headline": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
           "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
-        },
-        {
-          "headline": "How moneymaxxing can help you manage your finances",
-          "summary": "A new social media trend called moneymaxxing is encouraging people to focus on their finances",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/moneymaxxing-manage-finances-138494804"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Favorites Nashville out of MLS Cup after Cincinnati upset",
-          "summary": "Samuel Gidi's winner helped FC Cincinnati upset Nashville SC in MLS Cup playoffs (Rich Storry) FC Cincinnati scored a stunning 1-0 upset to send MLS Cup favorites and top seeds Nashville SC crashing out of the playoffs on Saturday. Substitute Samuel Gidi scored an 88th-minute winner as Cincinnati -- leading the best-of-three series 1-0 after winning game…",
+          "headline": "Boise State scores 35 unanswered to end CSU’s season | Takeaways",
+          "summary": "It all started so perfectly for Colorado State in the bid for an epic upset. The Rams scored on an ideal first drive, capped by another Hauss Hejny touchdown.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/favorites-nashville-mls-cup-cincinnati-020059475.html"
+          "url": "https://sports.yahoo.com/college-football/articles/boise-state-scores-35-unanswered-023246063.html"
         },
         {
-          "headline": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke",
-          "summary": "BOSTON (AP) — Sarah Strong had 25 points and 13 rebounds, Jovana Popovic scored 19 points and No. 7 UConn rebounded from a loss against top-ranked South Carolina with a 65-48 victory over No.",
+          "headline": "Don Bosco beats Bergen Catholic for first state title since 2015",
+          "summary": "EAST RUTHERFORD - Don Bosco secured its first state title in more than a decade with an avenging win over its arch rival. Junior running back Ca'Si Thomas ran for four touchdowns and the Ironmen defeated Bergen Catholic, 35-7, in the Non-Public A final on Nov.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/sarah-strongs-25-points-13-020056920.html"
+          "url": "https://sports.yahoo.com/high-school-sports/articles/don-bosco-beats-bergen-catholic-023117072.html"
         },
         {
           "headline": "Chris Parson leads Austin Peay to 37-30 victory over 13th-seeded Illinois State in FCS playoffs",
@@ -875,10 +875,10 @@
           "url": "https://abcnews.com/Sports/wireStory/chris-parson-leads-austin-peay-37-30-victory-138506461"
         },
         {
-          "headline": "Bryan Ndjonga, Jaden Daughtry both score 15 to lead Stony Brook to 74-69 victory over Delaware",
-          "summary": "Bryan Ndjonga and Jaden Daughtry scored 15 points each to help Stony Brook defeat Delaware 74-69",
+          "headline": "Peavy's game-opening pick-6 sends Southern Miss over Old Dominion 27-10",
+          "summary": "Kolby Peavy had a 55-yard pick-6, John White threw for 289 yards, and Southern Miss took down Old Dominion 27-10 in a regular-season finale on Saturday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/bryan-ndjonga-jaden-daughtry-score-15-lead-stony-138505257"
+          "url": "https://abcnews.com/Sports/wireStory/peavys-game-opening-pick-6-sends-southern-miss-138504377"
         },
         {
           "headline": "Bill Belichick gets North Carolina to bowl eligibility with dominant win over rival NC State",
@@ -947,10 +947,10 @@
           "url": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/"
         },
         {
-          "headline": "Macy’s Thanksgiving Day Parade 2026 Returns After Historic Weather Delay: Dolly Parton Tribute, Paddington Bear and More Highlights",
-          "summary": "The 100th annual parade took place Saturday after a two-day delay, also featuring new balloons and Broadway performances.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/"
+          "headline": "Strong Earthquake Rattles Los Angeles Area",
+          "summary": "Two strong earthquakes woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy’s Thanksgiving Day Parade or college football (or both). The first quake hit at 9:30 a.m.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/"
         },
         {
           "headline": "WWE Star Bronson Reed Dies at 38",
@@ -964,12 +964,6 @@
       "id": "media",
       "title": "Media",
       "stories": [
-        {
-          "headline": "Strong Earthquake Rattles Los Angeles Area",
-          "summary": "Two strong earthquakes woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy’s Thanksgiving Day Parade or college football (or both). The first quake hit at 9:30 a.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/"
-        },
         {
           "headline": "Federal Incentive Will Level The Playing Field For America’s Creatives — Guest Column",
           "summary": "Editor’s note: Ruth Vitale, who previously held top posts at Paramount Classics, Fine Line Features and New Line Cinema, is CEO of CreativeFuture, a nonprofit coalition of more than 500 companies and organizations and nearly 300,000 individuals devoted to promoting the value of creativity in the digital age. For more than a decade, CreativeFuture has […]",
@@ -993,6 +987,12 @@
           "summary": "Romo will produce original content and deliver sports predictions for the betting app co-founded by Jake Paul, with his debut set for a Thanksgiving Day campaign.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/tony-romo-new-job-betr-app-chief-predictions-officer-1236762163/"
+        },
+        {
+          "headline": "‘Gugu’s World’ Team on the Diversity of Brazilian Cinema and Championing Films That ‘Respect the Storyteller’",
+          "summary": "In the nine months since “Gugu’s World” premiered in Berlin, director Allan Deberton has had only the most “joyful experiences.” By the time the filmmaker sits down with Variety to discuss the whirlwind, the film has just opened in its home country of Brazil, turning its young star into a phenomenon. That star is Yuri […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/gugus-world-team-brazilian-cinema-diversity-storytelling-1236955739/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T21:13:37-05:00"
+  "updatedAt": "2026-11-28T21:46:26-05:00"
 }
