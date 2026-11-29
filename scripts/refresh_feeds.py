@@ -257,7 +257,9 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Nov 26): AP small-college "Montana State takes down Northwest Indian 110-43"
     # (20 runs on Nov 26) / "Odih scores 15 off the bench, Fordham knocks off Mercy 104-56".
     # Headline must end on the score; ranked games still pass.
-    r"^(?!.*\bNo\. \d)(?:[^,]+, )?[^,]+ (takes down|knocks off) [^,]+ \d+-\d+$|"
+    # Editor (Nov 28): plural subject too ("Hilman and San Francisco take down
+    # Bethune-Cookman 75-74", "Au-Duke and St. Bonaventure knock off Belmont 71-68").
+    r"^(?!.*\bNo\. \d)(?:[^,]+, )?[^,]+ (takes? down|knocks? off) [^,]+ \d+-\d+$|"
     r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
     re.I,
 )
@@ -285,7 +287,14 @@ LOCAL_ORIGIN_RE = re.compile(
     r"Clarion|Citizen|Chronicle|Post-Gazette|Union-Tribune|Times-Picayune|Democrat",
 )
 # Editor: Sports stays national; drop high-school / local prep roundups.
-LOCAL_SPORTS_RE = re.compile(r"\b(high school|state playoffs?|prep (football|sports|basketball))\b", re.I)
+# Editor (Nov 28): also the hyphenated URL path. Yahoo Sports' /high-school-sports/
+# items (Don Bosco-Bergen Catholic state final, Mesa-Brophy Prep 6A semifinal,
+# All-District 1-5A team, a Brazilian Under-14s final) got through on Nov 28.
+LOCAL_SPORTS_RE = re.compile(r"\b(high[- ]school|state playoffs?|prep (football|sports|basketball))\b", re.I)
+# Editor (Nov 28): Variety files breaking local news under /tv/news/ and /biz/;
+# "Strong Earthquake Rattles Los Angeles Area" held a TV slot 8 runs (plus Media 3)
+# while News already carried the quake. Disaster news is News, not TV/Media.
+ENT_NEWS_OFF_RE = re.compile(r"\b(earthquakes?|aftershocks?)\b", re.I)
 TAG_RE = re.compile(r"<[^>]+>", re.S)
 WS_RE = re.compile(r"\s+")
 SENTENCE_RE = re.compile(r"(?<=[.!?])\s+")
@@ -585,6 +594,8 @@ def off_rules(story: dict, section: str) -> bool:
     if section == "tv" and TV_OFF_RE.search(f"{story.get('url') or ''} {head}"):
         return True
     if section == "movies" and MOVIES_OFF_RE.search(story.get("url") or ""):
+        return True
+    if section in ("tv", "media") and ENT_NEWS_OFF_RE.search(head):
         return True
     return False
 
