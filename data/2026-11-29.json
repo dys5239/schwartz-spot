@@ -18,12 +18,6 @@
           "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         },
         {
-          "headline": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
-          "summary": "Mathematicians are trying to work out whether AI really has solved a century old problem.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
-        },
-        {
           "headline": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
           "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
           "source": "TechCrunch",
@@ -34,6 +28,12 @@
           "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
+        {
+          "headline": "Fake online stores may fool AI shopping bots on Black Friday",
+          "summary": "AI bots are accidentally steering shoppers toward websites and online shops created by scammers using AI.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/"
         }
       ]
     },
@@ -42,22 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
-          "summary": "Millions were under weather alerts across the United States on Sunday, as difficult weather threatened to snarl the last of Thanksgiving travel.",
+          "headline": "Transcript: Feeding America CEO Denis McDonough on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
+          "summary": "The following is the transcript of the interview with Feeding America CEO Denis McDonough that aired on \"Face the Nation with Margaret Brennan\" on Nov. 29, 2026.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/"
+          "url": "https://www.cbsnews.com/news/denis-mcdonough-feeding-america-face-the-nation-transcript-11-29-2026/"
         },
         {
-          "headline": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer",
-          "summary": "Sen. Chris Van Hollen, who is challenging Sen.",
+          "headline": "Saudi and Houthi forces continue to trade strikes",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/van-hollen-says-theres-not-big-disagreement-on-the-first-100-days-between-him-and-schumer/"
-        },
-        {
-          "headline": "College Board says hackers likely used AI to access student accounts",
-          "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users. (Image credit: Justin Tallis)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
         },
         {
           "headline": "House Republican says Trump intervening to get Huang reinstated not appropriate",
@@ -70,6 +64,12 @@
           "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+          "summary": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127096138876817691",
+          "created_at": "2026-11-29T17:43:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "El Al launches its first direct Israel to Argentina flight tonight. https://t.co/5e9hViVLe4",
+          "url": "https://x.com/Osint613/status/2127096138876817691",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127094606915379304",
+          "created_at": "2026-11-29T17:37:28.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "What is not obvious from these ludicrous projects is that they were actually very successful as money laundering operations and graft!\n\nThat’s why the fraudsters are so upset about cutting seemingly nonsensical programs. https://t.co/GNqyjavF3y",
+          "url": "https://x.com/elonmusk/status/2127094606915379304",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127093853056598064",
+          "created_at": "2026-11-29T17:34:28.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Seriously https://t.co/fhrUB3x8Jv",
+          "url": "https://x.com/elonmusk/status/2127093853056598064",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127093237349482827",
+          "created_at": "2026-11-29T17:32:01.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Exactly https://t.co/vcpZwxCVFA",
+          "url": "https://x.com/elonmusk/status/2127093237349482827",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127093207511261302",
+          "created_at": "2026-11-29T17:31:54.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: Risk/compliance firm WindWard reports an OFAC sanction vessel Voyager Haven (IMO 9271896) to have run the USN blockade. So we checked and do see her having sailed out with her AIS on, and has been AIS-dark for the last couple of days. AIS reported destination says - https://t.co/VATkN3gU1l",
+          "url": "https://x.com/Osint613/status/2127093207511261302",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127092753850925069",
+          "created_at": "2026-11-29T17:30:06.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Washington Post should get a fiction award https://t.co/6HebWVoSTo",
+          "url": "https://x.com/elonmusk/status/2127092753850925069",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127089009021051065",
+          "created_at": "2026-11-29T17:15:13.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Looking at today’s slate of games https://t.co/uCpbRM98MX",
+          "url": "https://x.com/Outkick/status/2127089009021051065",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127088448892710961",
+          "created_at": "2026-11-29T17:13:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Global equity funds recorded -$22.7 billion in outflows in the week ending November 25th, the largest weekly withdrawal in 14 months.\n\nThis marks a sharp reversal after 9 consecutive weekly inflows, including +$57.4 billion in the previous week.\n\nUS equity funds led the https://t.co/vtwQ3vgCgw",
+          "url": "https://x.com/KobeissiLetter/status/2127088448892710961",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127086522566414714",
           "created_at": "2026-11-29T17:05:20.000Z",
@@ -145,16 +225,6 @@
           "author_handle": "Osint613",
           "text": "Lebanon's Economy Ministry is investigating how Kinder chocolate in Hebrew packaging landed on a Beirut-area supermarket shelf. https://t.co/L9jHoTullg",
           "url": "https://x.com/Osint613/status/2127081254629658964",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127080139070816269",
-          "created_at": "2026-11-29T16:39:59.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Yes https://t.co/Ab3mE4IKg3",
-          "url": "https://x.com/elonmusk/status/2127080139070816269",
           "verified": true,
           "verified_type": "blue"
         },
@@ -239,32 +309,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2127066752295035169",
-          "created_at": "2026-11-29T15:46:47.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran's Araghchi on the negotiations:\n\n\"I have said many times that our demands are neither strange nor new. All of them have been mentioned in some way in the past, and Mr. Trump's signature is on many of them.\"\n\nHe added that there is currently no new development in the talks",
-          "url": "https://x.com/Osint613/status/2127066752295035169",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127065965246415142",
           "created_at": "2026-11-29T15:43:39.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "I know college football has many challenges that need to be solved, but this was one of the most entertaining regular seasons in the history of the sport. Every week CFB delivered.",
           "url": "https://x.com/ClayTravis/status/2127065965246415142",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127061227784327679",
-          "created_at": "2026-11-29T15:24:50.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Mansour Abbas labeled Hamas a terrorist organization in a Saturday night interview.\n\nSenior Hamas official on Abbas:\n\n\"He sold himself to the devil in his pursuit of the illusion of coexistence.\"\n\n\"This is, in every sense of the word, a national apostasy and a betrayal of God and https://t.co/FpS6WDzz5I",
-          "url": "https://x.com/Osint613/status/2127061227784327679",
           "verified": true,
           "verified_type": "blue"
         },
@@ -419,52 +469,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127021869346013222",
-          "created_at": "2026-11-29T12:48:26.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "“Jensen Huang’s return is a reminder that conviction matters most when it is least popular. We were firm on our view from day one of the controversy. The Godfather of the AI Revolution is back.”\n- @TKL_Adam https://t.co/qzb1qUfbVm",
-          "url": "https://x.com/KobeissiLetter/status/2127021869346013222",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127019804435550491",
           "created_at": "2026-11-29T12:40:14.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
           "text": "We cover what actually matters in the market, as it happens.\n\nJoin the free trading Discord and stay a step ahead.\n\nhttps://t.co/NiZftVhowO",
           "url": "https://x.com/_Investinq/status/2127019804435550491",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126964230603612423",
-          "created_at": "2026-11-29T08:59:24.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee https://t.co/PSj76JHctB",
-          "url": "https://x.com/elonmusk/status/2126964230603612423",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126963783973077475",
-          "created_at": "2026-11-29T08:57:37.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Cool https://t.co/mguio9U6jG",
-          "url": "https://x.com/elonmusk/status/2126963783973077475",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126960710957814163",
-          "created_at": "2026-11-29T08:45:25.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "USAID was a ball of worms https://t.co/8HdFml63lw",
-          "url": "https://x.com/elonmusk/status/2126960710957814163",
           "verified": true,
           "verified_type": "blue"
         },
@@ -527,16 +537,6 @@
           "url": "https://x.com/SportNState/status/2126895287650365790",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2126894143347753276",
-          "created_at": "2026-11-29T04:20:54.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "DOWN GOES BAMA! \n\nAuburn may have just crushed Alabama’s CFP dreams 😳 https://t.co/AEbOEbVTGl",
-          "url": "https://x.com/Outkick/status/2126894143347753276",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2126884948988908007",
@@ -625,16 +625,6 @@
           "author_handle": "Timcast",
           "text": "Candace Owens falsely claimed my brother shot me\n\nShaya adds that Candace is a genius because she's found a way to make millions by making stuff up. https://t.co/NpteABUioA",
           "url": "https://x.com/Timcast/status/2126783307903914446",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2126728659394539985",
-          "created_at": "2026-11-28T17:23:19.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "We cover what actually matters in the market, as it happens.\n\nJoin the free trading Discord and stay a step ahead.\n\nhttps://t.co/NiZftVhowO",
-          "url": "https://x.com/_Investinq/status/2126728659394539985",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,12 +775,6 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Transcript: Sen. Chris Van Hollen on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
-          "summary": "The following is the transcript of the interview with Sen. Chris Van Hollen, Democrat of Maryland, that aired on \"Face the Nation with Margaret Brennan\" on Nov.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/"
-        },
-        {
           "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips",
           "summary": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.",
           "source": "NBC News",
@@ -807,6 +791,12 @@
           "summary": "Democrats revamped their social media strategy after a major defeat in the 2024 elections",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/after-helping-democrats-win-left-wing-creators-champion-138512480"
+        },
+        {
+          "headline": "Spain votes in election that could bring far-right to power",
+          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
         },
         {
           "headline": "5 ways states could expand voting access after Democrats' election gains",
@@ -827,16 +817,16 @@
           "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
         },
         {
-          "headline": "Milepost: The last penny",
-          "summary": "On November 20, a little more than a year after the U.S. Mint stamped the last penny, the coin officially became a thing of the past when President Trump signed the Common Cents Act, ending the coin's 233-year run.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/milepost-the-last-penny/"
-        },
-        {
           "headline": "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan",
           "summary": "Pakistani authorities say gunmen have ambushed two vehicles carrying coal miners in southwestern Pakistan and killed 11 people before fleeing the scene",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/gunmen-kill-11-ambush-vehicles-carrying-coal-miners-138512656"
+        },
+        {
+          "headline": "Milepost: The last penny",
+          "summary": "On November 20, a little more than a year after the U.S. Mint stamped the last penny, the coin officially became a thing of the past when President Trump signed the Common Cents Act, ending the coin's 233-year run.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/milepost-the-last-penny/"
         },
         {
           "headline": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
@@ -857,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Bournemouth make it 11 wins in a row as super-sub Justin Kluivert scores winner at Fulham before being sent off for demanding a booking",
-          "summary": "Fulham v AFC Bournemouth - Premier League 2026/27 - Getty Images Sport Bournemouth extended their remarkable winning run to 11 games in all competitions with a 2-1 victory at Fulham. Substitute Justin Kluivert struck the winner just 107 seconds after coming off the bench, but the Dutchman was then sent off in the dying seconds for demanding that the…",
+          "headline": "ESPN's FPI predicts SEC championship winner",
+          "summary": "The SEC championship game is set for Saturday, Dec. 5, in Atlanta, Georgia , with the Georgia Bulldogs going against the Texas Longhorns .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/bournemouth-11-wins-row-super-165651409.html"
+          "url": "https://sports.yahoo.com/college-football/articles/espns-fpi-predicts-sec-championship-172931302.html"
         },
         {
-          "headline": "Everton 1-1 Liverpool: David Lynch’s Five Key Takeaways",
-          "summary": "Liverpool 1-1 Everton: David Lynch’s Five Key Merseyside Derby Takeaways Liverpool’s 1-1 draw with Everton at the Hill Dickinson Stadium offered further encouragement for Andoni Iraola, according to Liverpool journalist David Lynch. Speaking on his YouTube channel , Lynch assessed Liverpool’s performance in the Merseyside Derby, highlighting their…",
+          "headline": "Barcelona player ratings vs Deportivo de La Coruna: Raphinha hits hat-trick as Lamine Yamal shines in Riazor rout",
+          "summary": "RC Deportivo de A Coruna v FC Barcelona - LaLiga EA Sports 2026/27 - Getty Images Sport Barcelona strengthened their grip on top spot in La Liga, moving five points clear of Atletico Madrid and six ahead of Real Madrid, after a ruthless second half at the Riazor. Hansi Flick's side needed just two minutes to go ahead, Lamine Yamal finishing Pedri's pass,…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/everton-1-1-liverpool-david-165300789.html"
+          "url": "https://sports.yahoo.com/soccer/articles/barcelona-player-ratings-vs-deportivo-172824417.html"
         },
         {
           "headline": "Son Heung-min, Denis Bouanga spark LAFC to 4-1 romp over St. Louis City to even first-round series",
@@ -881,10 +871,10 @@
           "url": "https://abcnews.com/Sports/wireStory/chris-parson-leads-austin-peay-37-30-victory-138506461"
         },
         {
-          "headline": "PLAYER RATINGS | Freiburg 2-2 RB Leipzig – Heartbreak in Breisgau as Leipzig nick a late point",
-          "summary": "Julian Schuster’s SC Freiburg have drawn a tough Bundesliga match-up against fellow top-four aspirants RB Leipzig. Martin Demichelis’ German Red Bulls travelled to the Europa Park Stadion on Sunday afternoon for an eagerly anticipated matchday 11 encounter with the Schwarzwaldverein .",
+          "headline": "Hearts 3-1 Celtic: What O'Neill said",
+          "summary": "Celtic manager Martin O'Neill : \"It's a clear-cut penalty. I don't know why he didn't give it in the first place.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/player-ratings-freiburg-2-2-164600636.html"
+          "url": "https://sports.yahoo.com/soccer/articles/hearts-3-1-celtic-oneill-172721127.html"
         }
       ]
     },
@@ -893,6 +883,12 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Abderrahmane Sissako on Immersive Film ‘Artou’ and Investing in the Next Generation of African Filmmakers",
+          "summary": "As he embarked on his first immersive film, “Artou,” the prospect of working with unfamiliar technology never intimidated Mauritanian filmmaker Abderrahmane Sissako (“Timbuktu”). What mattered to the Oscar-nominated director was having something to say.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/abderrahmane-sissako-artou-african-cinema-sica-1236960391/"
+        },
+        {
           "headline": "This Gen Z Actor From Azerbaijan Is Awards Season’s Biggest Surprise",
           "summary": "Eldar Isgandarov is this awards season’s unlikeliest success story. The Azerbaijani actor’s first two professional acting roles ever just happened to be in a pair of A24 films that are garnering critical raves (and awards buzz): “Club Kid,” Jordan Firstman’s feature directorial debut about a gay, drugged-out New York City party promoter (Firstman) thrust…",
           "source": "Variety",
@@ -900,15 +896,9 @@
         },
         {
           "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
-          "summary": "Lionsgate's latest offering in its dystopian franchise adds $54.5 million internationally for the five-day holiday frame, outpacing 'Focker-in-Law' and Disney's pricey original animated feature 'Hexed.'",
+          "summary": "Lionsgate's latest offering in its dystopian franchise adds $54.5 million internationally for the five-day holiday frame, outpacing 'Focker-in-Law' and Disney's pricey 'Hexed.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/"
-        },
-        {
-          "headline": "India’s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker’s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home",
-          "summary": "The 57th International Film Festival of India (IFFI) closed in Goa on Nov. 28, four days after its market, WAVES Film Bazaar, wrapped its 20th edition.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/"
         },
         {
           "headline": "David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His Last Movie",
@@ -917,10 +907,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/"
         },
         {
-          "headline": "What are your family holiday movie favorites? Here are some of ours",
-          "summary": "NPR's Stephen Thompson and Kathryn Fink talk about the movies their families return to every holiday season and why those traditions stick.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-5608176-e1/what-are-your-family-holiday-movie-favorites-here-are-some-of-ours"
+          "headline": "India’s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker’s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home",
+          "summary": "The 57th International Film Festival of India (IFFI) closed in Goa on Nov. 28, four days after its market, WAVES Film Bazaar, wrapped its 20th edition.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/"
         }
       ]
     },
@@ -928,6 +918,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Rocky Horror’s Kevin McHale Revels In MAGA’s “Faux Outrage Spiral” Over Macy’s Thanksgiving Parade Performance: “Losers”",
+          "summary": "During their Macy’s Thanksgiving Day Parade performance, the cast of Broadway’s The Rocky Horror Show did what the musical has done best for more than 50 years… scandalize audiences. Kevin McHale, who stars as Brad in the current run of the show, poked fun at the salacious right-wing headlines and MAGA’s “faux outrage spiral” over […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/rocky-horror-kevin-mchale-maga-faux-outrage-macys-parade-1237234872/"
+        },
         {
           "headline": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s First Anniversary",
           "summary": "As fans await the next chapter in Shane and Ilya’s love story, Heated Rivalry has provided a few laughs to hold them over. Marking the first anniversary of the Crave show’s premiere, the streamer graced fans with a Season 1 blooper reel on Saturday, featuring some silly outtakes from filming the Jacob Tierney gay hockey […]",
@@ -945,12 +941,6 @@
           "summary": "When it comes to children’s lives and the “Free Palestine” movement, Ms. Rachel has made it clear that she’s not effing around.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/"
-        },
-        {
-          "headline": "Macy’s Thanksgiving Day Parade 2026 Returns After Historic Weather Delay: Dolly Parton Tribute, Paddington Bear and More Highlights",
-          "summary": "The 100th annual parade took place Saturday after a two-day delay, also featuring new balloons and Broadway performances.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/"
         },
         {
           "headline": "Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”",
@@ -1033,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T12:13:19-05:00"
+  "updatedAt": "2026-11-29T12:46:11-05:00"
 }
