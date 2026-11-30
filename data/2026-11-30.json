@@ -6,22 +6,16 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-          "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace . In a lengthy post on Monday , Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-        },
-        {
-          "headline": "Apple strikes deals with news publishers to make Siri AI more useful",
-          "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+          "headline": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+          "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
         },
         {
-          "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-          "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National…",
+          "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "summary": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from…",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
         },
         {
           "headline": "This startup uses AI to predict building and bridge collapses from space",
@@ -34,6 +28,12 @@
           "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt. (Image credit: Anna Moneymaker)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
+        },
+        {
+          "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+          "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-          "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+          "headline": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+          "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Two men plead guilty to burglary at Prince and Princess of Wales's country home",
-          "summary": "They admit taking cufflinks and a clock from Anmer Hall on the Sandringham Estate.",
+          "headline": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+          "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Nvidia announces new measures on national security, export control compliance",
+          "summary": "Nvidia CEO Jensen Huang is scheduled to appear before Congress beginning Tuesday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/nvidia-announces-new-measures-national-security-export-control/story?id=138534267"
+        },
+        {
+          "headline": "Where to get the latest CBS Mornings Deals",
+          "summary": "It's Day 4 of CBS Mornings Deals' special series, 12 Days of Gifting, where we show viewers even more products at even lower prices. Visit cbsdeals.com to take advantage of these exclusive deals today.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/cbs-mornings-deals-113026/"
         },
         {
           "headline": "Iran hints at use of Starlink in war, despite SpaceX denial",
           "summary": "Asked about a report that Iran used Elon Musk's Starlink system to target U.S. forces, the foreign ministry said Tehran would decide how to use the \"spoils of war.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/"
-        },
-        {
-          "headline": "Putin's planes transported Ukrainian children taken from their parents, investigator says",
-          "summary": "\"60 Minutes\" investigated Russia's efforts to take thousands of Ukrainian children during the war. CBS News' Aaron MacLean joins with more.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/putins-planes-transported-ukrainian-children-taken-from-their-parents-investigator-says/"
-        },
-        {
-          "headline": "Powerful 6.8 earthquake rocks southern Mexico",
-          "summary": "A powerful 6.8 magnitude earthquake has rocked southern Mexico, according to the United States Geological Survey",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360"
         }
       ]
     },
@@ -78,6 +78,136 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127429314933301455",
+          "created_at": "2026-11-30T15:47:29.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"We are one election away from America's destruction.”\n\n@mrddmia delivers a stark warning on War Room, outlining what he believes Democrats could do if they secure total control of Washington in 2028 — from eliminating the Senate filibuster and packing the Supreme Court to https://t.co/HtvwRe868j",
+          "url": "https://x.com/RealAmVoice/status/2127429314933301455",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127428344585114036",
+          "created_at": "2026-11-30T15:43:37.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starlink saves lives https://t.co/T0MzPUVTTP",
+          "url": "https://x.com/elonmusk/status/2127428344585114036",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127428108407939165",
+          "created_at": "2026-11-30T15:42:41.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%\n5. Dell, $DELL: +27%\n6. Micron, $MU: +26%\n7. Seagate, $STX: +26%\n8. Marvell Technology, $MRVL: +26%\n9. Arm, $ARM: +24%\n10. Tesla,",
+          "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127427450988892245",
+          "created_at": "2026-11-30T15:40:04.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "USAID caused great harm in Africa https://t.co/QfkfUmmtEL",
+          "url": "https://x.com/elonmusk/status/2127427450988892245",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127427373851369527",
+          "created_at": "2026-11-30T15:39:46.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Ben Gvir to the brother of Netanel Shakron's accused murderer at Ofer Military Court:\n\n\"With G-d's help, we will execute him by hanging.\" https://t.co/ArZ9ejLc9H",
+          "url": "https://x.com/Osint613/status/2127427373851369527",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127427131827261713",
+          "created_at": "2026-11-30T15:38:48.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UPDATE: The terrorist infiltration alert incident from a few minutes ago in Judea and Samaria has ended. \n\nMost probably a false alarm. Investigation ongoing.",
+          "url": "https://x.com/Osint613/status/2127427131827261713",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127425810403406080",
+          "created_at": "2026-11-30T15:33:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UPDATE: Residents of Tekoa were ordered to shelter in place after an alert was issued over a suspected terrorist infiltration. IDF troops rushed to the scene. Residents reported hearing gunfire. https://t.co/3Ssl6RWlUZ",
+          "url": "https://x.com/Osint613/status/2127425810403406080",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127424454082839011",
+          "created_at": "2026-11-30T15:28:10.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "These guys are phenomenal. Stay for the ending.  https://t.co/P9LwJ7E0nU",
+          "url": "https://x.com/ClayTravis/status/2127424454082839011",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127423860312010875",
+          "created_at": "2026-11-30T15:25:48.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "After 4 days of football, pie, potatoes, and wine, the only thing to nearly put @mattyfoles to sleep was Jason Garrett.\n\nThe Morning After (Week 12) is back with some important Thanksgiving lessons: Don’t trust Bo Nix, bench Sam Darnold, handcuff Jerry Jones, and watch out for",
+          "url": "https://x.com/SportNState/status/2127423860312010875",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127423854138011762",
+          "created_at": "2026-11-30T15:25:47.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Additional alerts coming in for Tokea community 4 and 5 https://t.co/qX5m7IznLX https://t.co/3Ssl6RWlUZ",
+          "url": "https://x.com/Osint613/status/2127423854138011762",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127423561035886596",
+          "created_at": "2026-11-30T15:24:37.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Infiltration alert in Tekoa, Judea and Samaria. \n\n(We will monitor if this is a false alarm) https://t.co/rhmueFKaxo",
+          "url": "https://x.com/Osint613/status/2127423561035886596",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127423009526821169",
+          "created_at": "2026-11-30T15:22:25.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "No love lost!\n\nFernando Mendoza and Uncle Kirk still keep in touch 🥹 https://t.co/Kf9Mw6cf4e",
+          "url": "https://x.com/Outkick/status/2127423009526821169",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127422473268531273",
+          "created_at": "2026-11-30T15:20:17.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Rep. Ro Khanna says the real Nvidia question is whether China stole \"our most advanced chips,\" then got pressed on his family trust selling $NVDA weeks before the allegations went public\n\n\"The issue is not Jensen's personal conduct. The issue is, did China steal our most advanced https://t.co/FRNskmmQJd",
+          "url": "https://x.com/_Investinq/status/2127422473268531273",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127420837917814965",
           "created_at": "2026-11-30T15:13:47.000Z",
@@ -99,16 +229,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127419167984751088",
-          "created_at": "2026-11-30T15:07:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A French court warrant led to the arrest of General Bassam al-Hassan in Lebanon, per Al Jazeera.\n\nAl-Hassan was Assad's chemical weapons chief and strategic adviser. Syria's current government accuses him of directing over 200 chemical attacks between 2012 and 2018. Over 1,000 https://t.co/Ar1qYuRAay",
-          "url": "https://x.com/Osint613/status/2127419167984751088",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127418006103797897",
           "created_at": "2026-11-30T15:02:32.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -117,16 +237,6 @@
           "url": "https://x.com/RealAmVoice/status/2127418006103797897",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127417360273326421",
-          "created_at": "2026-11-30T14:59:58.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "No major incidents have been reported in Chiapas after a magnitude 6.8 earthquake hit the southern Mexican state. Footage shows Mexican police helicopters flying over the area to survey it.\n https://t.co/OUUTBnwbeu",
-          "url": "https://x.com/Osint613/status/2127417360273326421",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127417346968916412",
@@ -149,16 +259,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127413794213154996",
-          "created_at": "2026-11-30T14:45:48.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "German Chancellor Merz: GCAP is one of the two options Germany is currently examining for its sixth-generation fighter jet program.\n\nBerlin is looking to launch new cooperation with other European partners on developing the jet as soon as possible. https://t.co/cgxLCJs0wE",
-          "url": "https://x.com/Osint613/status/2127413794213154996",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127413365647552822",
           "created_at": "2026-11-30T14:44:06.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -167,26 +267,6 @@
           "url": "https://x.com/RealAmVoice/status/2127413365647552822",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127411185507000664",
-          "created_at": "2026-11-30T14:35:26.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Democrats while running for office: We will make things more affordable\n\nDemocrats in reality: https://t.co/l0eWdrnmsc",
-          "url": "https://x.com/RealAmVoice/status/2127411185507000664",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127410837677912123",
-          "created_at": "2026-11-30T14:34:03.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A tanker leaving the Strait of Hormuz was hit by an unknown projectile 6 nautical miles north of Khasab, Oman on 27th Nov. No casualties or environmental impact.\n\nUKMTO https://t.co/wmVMHCAWyX",
-          "url": "https://x.com/Osint613/status/2127410837677912123",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127410199841702151",
@@ -207,16 +287,6 @@
           "url": "https://x.com/Outkick/status/2127409820177514927",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127407349006471666",
-          "created_at": "2026-11-30T14:20:11.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A senior Board of Peace official on the next phase in Gaza:\n\nLSA Endurance, the ISF logistics base near Kerem Shalom, is finished. A temporary base will go up in Rafah.\n\nMorocco, Kosovo and Albania have formal agreements with the ISF. Kazakhstan, Uganda and Burundi are in talks, https://t.co/Z1Nl3zR9ul",
-          "url": "https://x.com/Osint613/status/2127407349006471666",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127407093317575099",
@@ -409,16 +479,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127256396747973006",
-          "created_at": "2026-11-30T04:20:22.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Deshaun Watson was injured on this play \n\nShedeur enters for Cleveland  https://t.co/qNS1C2bfPZ",
-          "url": "https://x.com/Outkick/status/2127256396747973006",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127254746260271571",
           "created_at": "2026-11-30T04:13:48.000Z",
           "author_name": "Sport & State",
@@ -469,16 +529,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127226483097874438",
-          "created_at": "2026-11-30T02:21:30.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jensen Huang must be protected \"like the Babe Ruth of the Yankees.\"\n\nThe comments come just days after Bloomberg claimed that",
-          "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127217997056229683",
           "created_at": "2026-11-30T01:47:46.000Z",
           "author_name": "Clay Travis",
@@ -519,16 +569,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127202266616905771",
-          "created_at": "2026-11-30T00:45:16.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Yale's Jeffrey Sonnenfeld says Nvidia has \"the weakest board I've ever seen\" and that $2 trillion of shareholder wealth is still lost\n\n\"It is the weakest board I've ever seen. And yes, Martha, it is shameful\"\n\n\"Two trillion dollars of shareholder wealth has still been lost https://t.co/W4mNIZDwlS",
-          "url": "https://x.com/_Investinq/status/2127202266616905771",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127199518470914406",
           "created_at": "2026-11-30T00:34:21.000Z",
           "author_name": "Laura Loomer",
@@ -559,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127188426923331619",
-          "created_at": "2026-11-29T23:50:16.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "USAID did the dirty work https://t.co/4tSoHkDxbl",
-          "url": "https://x.com/elonmusk/status/2127188426923331619",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127175787300204595",
           "created_at": "2026-11-29T23:00:03.000Z",
           "author_name": "Tim Pool",
@@ -595,16 +625,6 @@
           "author_handle": "ClayTravis",
           "text": "The Titans keep setting new records for all time awfulness. https://t.co/aRPtIKa3ik",
           "url": "https://x.com/ClayTravis/status/2127148745993367925",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127147791193342189",
-          "created_at": "2026-11-29T21:08:48.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "What is this, Self-Awareness Day? 😂 https://t.co/qOMyuuXcOP",
-          "url": "https://x.com/elonmusk/status/2127147791193342189",
           "verified": true,
           "verified_type": "blue"
         },
@@ -655,16 +675,6 @@
           "author_handle": "Timcast",
           "text": "Candace injected herself into a story she isnt involved in then cries like a grifter when i respond shes lying.\n\nSo after a drive by at our studio Candace makes up a fake story of me \"surviving\" a shooting tricking her audience into thinking the reports of a shooting in December https://t.co/nvs242UdPp",
           "url": "https://x.com/Timcast/status/2127116947536171088",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127101662896517158",
-          "created_at": "2026-11-29T18:05:30.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Alabama went 1-3 against top 25 teams. Iowa didn’t beat a single top 25 team. I do think Alabama is way more talented than Iowa, but the Tide choked in pretty much every big game they played except for LSU.",
-          "url": "https://x.com/ClayTravis/status/2127101662896517158",
           "verified": true,
           "verified_type": "blue"
         },
@@ -779,10 +789,10 @@
           "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
         },
         {
-          "headline": "Rep. Ro Khanna says he’ll press Nvidia CEO on how China acquired AI chips during hearings",
-          "summary": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+          "headline": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
+          "summary": "Democrats revamped their social media strategy after a major defeat in the 2024 elections",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/after-helping-democrats-win-left-wing-creators-champion-138512480"
         }
       ]
     },
@@ -791,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "The workplace benefits Gen Z values more than older generations—'Pretty soon, they're going to be the managers in the room'",
-          "summary": "Gen Zers make up 24% of the workforce, and they want their employers to provide free food and flexible hours.",
+          "headline": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+          "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/11/30/gen-z-workplace-benefits-free-food-flexibility-mentorship.html"
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
         },
         {
-          "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-          "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+          "headline": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+          "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+          "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
         },
         {
           "headline": "Inside look at how AI helps get your packages from the warehouse to your doorstep",
@@ -833,28 +843,28 @@
           "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
         },
         {
+          "headline": "What we learned from Tennessee Titans' 37-20 loss to Jacksonville Jaguars",
+          "summary": "The Tennessee Titans fought hard, but again failed to play enough complementary football to overcome another first-half debacle, falling 37-20 to the Jacksonville Jaguars . Cam Ward and the offense made strides again, but the defense couldn't get the stops needed to make it competitive, and the Jaguars scored touchdowns on every first-half offensive…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/learned-tennessee-titans-37-20-153028157.html"
+        },
+        {
+          "headline": "College basketball rankings: Houston races out to 8-0 start, holds on to No. 1 spot",
+          "summary": "Kelvin Sampson's Cougars are the top team in the CBS Sports Top 25 And 1 rankings",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-houston-top-25-and-1-updated/"
+        },
+        {
           "headline": "After loss to 49ers, Seahawks might have a Sam Darnold problem; upsets alter CFP picture",
           "summary": "Plus, the MLB hot stove is scorching for Yankees and Padres",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nfl/news/after-loss-to-49ers-seahawks-might-have-a-sam-darnold-problem-upsets-alter-cfp-picture/"
         },
         {
-          "headline": "Morgan Geekie scores in OT, lifting Bruins past Canucks 4-3",
-          "summary": "Morgan Geekie scored a power-play goal 2:47 into overtime to lift the Boston Bruins to a 4-3 victory over the Vancouver Canucks on Sunday",
+          "headline": "Amare Bynum has career highs of 27 points and 11 rebounds, Ohio State beats Lipscomb 93-71",
+          "summary": "Amare Bynum had career highs of 27 points and 11 rebounds, John Mobley Jr. scored 20 and had seven assists and Ohio State beat Lipscomb 93-71",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/morgan-geekie-scores-ot-lifting-bruins-past-canucks-138522189"
-        },
-        {
-          "headline": "Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons",
-          "summary": "Franz Wagner scored 31 points and Desmond Bane added 27 as the Orlando Magic beat the Detroit Pistons 108-101 on Sunday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/franz-wagners-31-points-desmond-banes-27-lead-138522928"
-        },
-        {
-          "headline": "Palace 'embarrassing' in defeat but can they turn it around?",
-          "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss"
+          "url": "https://abcnews.com/Sports/wireStory/amare-bynum-career-highs-27-points-11-rebounds-138521544"
         }
       ]
     },
@@ -862,6 +872,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Outlander’ Star Sam Heughan Confirmed for New ‘Lord of the Rings’ Movie Cast",
+          "summary": "Heughan joins the star-studded cast of Andy Serkis' 'The Hunt for Gollum.'",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/sam-heughan-cast-lord-of-the-rings-gollum-movie-1236764816/"
+        },
         {
           "headline": "David Fincher Defends AI Use, Reveals Brad Pitt Was Digitally Added to ‘Cliff Booth’ Scene",
           "summary": "The perfectionistic filmmaker is detailing his AI use on the Netflix movie and suggests the industry's concern over the technology is perhaps invalid.",
@@ -881,12 +897,6 @@
           "url": "https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/"
         },
         {
-          "headline": "‘Champions of Nowhere,’ Doc About Soccer League in One of the World’s Largest Refugee Camps, Scores First Teaser (Exclusive)",
-          "summary": "The film, directed by Oscar nominee Moses Bwayo ('Bobi Wine: The People’s President'), is the first under a co-pro pact between 'The Brutalist' executive producer Thomas Pierce and the makers of 'Nawi.'",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/champions-of-nowhere-refugee-camp-soccer-league-doc-teaser-1236761888/"
-        },
-        {
           "headline": "Reza Rahadian Plays Blind Farmer in Gayo Drama ‘Black Coffee,’ Premiering at Jogja-Netpac Asian Film Festival",
           "summary": "Indonesian drama “Black Coffee” has world premiered in the main competition of the 21st Jogja-Netpac Asian Film Festival (JAFF), a day after the film’s team presented it at a panel at JAFF Market. Directed by Jeremias Nyangoen and produced by Herty Paulina Purba of Heart Pictures, the film stars Reza Rahadian, Sha Ine Febriyanti, Asmara […]",
           "source": "Variety",
@@ -899,10 +909,10 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Zach Braff Previews ‘Scrubs’ 200th Episode: Here’s Every Alum Who Is Returning For Touching Sam Lloyd Tribute",
-          "summary": "Scrubs is honoring its past — and one of its own — as the medical comedy hits the 200-episode milestone this week. The episode, “My Worthless Peon,” reunites about 20 OG Scrubs cast members while paying a tribute to beloved alum Sam Lloyd, who died in 2020 at the age of 56.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/scrubs-200th-episode-returning-alums-sam-lloyd-tribute-1237233039/"
+          "headline": "As ‘Scrubs’ Hits 200 Episodes, Stars Zach Braff and Sarah Chalke Tease Surprise Cameos: ‘There’s Going to Be a Big One’",
+          "summary": "Here’s how long ago “Scrubs” first premiered: Star Zach Braff remembers promoting the sitcom’s original launch in 2001 as a guest on MTV’s “TRL.” In fact, some of his co-stars on the new “Scrubs” revival weren’t even born yet. “We have cast members that are 25 years old,” he says.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/scrubs-200th-episode-cameos-zach-braff-sarah-chalke-1236960680/"
         },
         {
           "headline": "Banijay’s Little Dot Studios Has A Mission To Unearth The Next History Hit Through M&A And Creators",
@@ -917,10 +927,10 @@
           "url": "https://variety.com/2026/tv/global/russell-brand-reading-bible-birds-prison-wife-1236960797/"
         },
         {
-          "headline": "Huw Edwards Doc Faces Further Backlash as U.K. MP Warns Other Sex Offenders Could Be ‘Encouraged’ by It",
-          "summary": "The noise of controversy around Channel 4’s documentary about Huw Edwards, the disgraced BBC News anchor convicted of making indecent images of children, continues to intensify even before the film has been broadcast. “Guilty – Huw Edwards,” due to air Dec.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/huw-edwards-doc-backlash-mp-warns-sex-offenders-encouraged-1236960762/"
+          "headline": "Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States”",
+          "summary": "UPDATED: President Trump took to Truth Social late last night to sound off on a range of topics. In between criticizing Spain’s outgoing Prime Minister, POTUS shared an update on new “legislation” aimed at “bringing back” film and TV production to the U.S.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/"
         },
         {
           "headline": "‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life",
@@ -947,12 +957,6 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/uta-appoints-robin-clarke-emea-brand-advisory-business-lead-1236764771/"
         },
         {
-          "headline": "Spanish Election: Socialist Party Defeat Raises Prospect Of First Far-Right Members Of Government Since Franco",
-          "summary": "The prospect of the first far-right members of Spain’s government since General Franco is now likely following a defeat for the ruling Socialist Workers’ party (PSOE). Pedro Sánchez, who called an early snap election following nationwide protests, is set to lose to a coalition between the center-right Alberto Núñez Feijóo’s People’s Party and the…",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/spain-election-pedro-sanchez-socialist-loses-pp-vox-1237235150/"
-        },
-        {
           "headline": "Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group",
           "summary": "\"YouTube will give us a way to explore new content formats, work with creators and discover emerging talent.\"",
           "source": "The Hollywood Reporter",
@@ -963,6 +967,12 @@
           "summary": "Guess who remains on top! Ampere Research also calls the 2026 Cup next year’s Women’s World Cup \"a chance to convert viewers who tune in for major tournaments\" in the U.S.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/"
+        },
+        {
+          "headline": "WWE Star Bronson Reed Dies at 38",
+          "summary": "WWE star Bronson Reed died Friday at the age of 38, the WWE confirmed in a statement. The Australian-born wrestler, whose real name was Jermaine Haley, died “due to medical complications,” the league said.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/"
         }
       ]
     },
@@ -971,28 +981,28 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Journey Wraps Up Farewell Tour Amid Arnel Pineda Cryptic Messages",
+          "summary": "Did the singer hint at departure from band with phrases like “I’ll never ever forget about you guys” and “’til we all meet again”?",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/journey-farewell-tour-arnel-pineda-1235665970/"
+        },
+        {
+          "headline": "The Beach Boys’ 40 Biggest Billboard Hot 100 Hits",
+          "summary": "Thanks to their iconic catalog of sun-soaked anthems that could seemingly melt the coldest of climates, and more introspective singles as their sound evolved, the Beach Boys boast one of the most accomplished histories ever on the Billboard Hot 100 . Related Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85 The Beach Boys debuted on…",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/beach-boys-top-songs-billboard-hot-100/"
+        },
+        {
+          "headline": "Who Ruled R&B and Hip-Hop in 2026? Drake, Michael Jackson & More Take Year-End Chart Honors",
+          "summary": "6 God, 7 God, 8 God, 9. For a record-extending ninth time, Drake tops Billboard ’s annual Top R&B/Hip-Hop Artists recap, following his triumphs in 2012, 2015–18, 2021–22 and 2024.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/drake-michael-jackson-rb-hip-hop-year-end-2026/"
+        },
+        {
           "headline": "Rihanna Opens Up About the ‘Traumatic’ Shooting at Her Home for the First Time",
           "summary": "Singer said she, her family, and staff were \"lucky to still be here\" during a discussion about gun violence in her home country of Barbados",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/rihanna-discusses-shooting-home-first-time-traumatic-1235665961/"
-        },
-        {
-          "headline": "Woman Saved From Jumping off Nashville Bridge Reveals What Jon Bon Jovi Said to Her: ‘Trying to Help in Any Way Possible’",
-          "summary": "More than two years after Bon Jovi singer Jon Bon Jovi took an unexpected hero turn and helped talk a distressed woman off the edge of a Nashville bridge, that woman is opening up for the first time about the intervention from the rock legend she calls her “guardian angel.” In an interview with WZTV in Nashville, Goldie Paige revealed what Bon Jovi said…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rock/jon-bon-jovi-guardian-angel-woman-saved-jumping-bridge-1236390774/"
-        },
-        {
-          "headline": "Ann Wilson Scraps Remaining Australia Dates After Fracturing Femur",
-          "summary": "Heart singer Ann Wilson was forced to pull the plug on an Australian tour by her side band Ann Wilson & Tripsitter after suffering a serious leg injury. A statement posted on Wilson’s Instagram on Sunday night (Nov.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rock/ann-wilson-tripsitter-scrap-australia-dates-fracturing-femur-1236390767/"
-        },
-        {
-          "headline": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
-          "summary": "The Heart singer was scheduled to perform two concerts in Australia over the next week",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/"
         },
         {
           "headline": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
@@ -1003,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T10:16:31-05:00"
+  "updatedAt": "2026-11-30T10:49:31-05:00"
 }
