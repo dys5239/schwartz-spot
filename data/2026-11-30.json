@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+          "headline": "A mystery cybersecurity paper is sowing panic in the AI world",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field,…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
         },
         {
           "headline": "The College Board says SAT test taker data was breached with help from AI",
           "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply…",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+        },
+        {
+          "headline": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
         },
         {
           "headline": "Amazon is adding AI-agent docs, sheets and slides tools",
@@ -28,12 +34,6 @@
           "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
-        },
-        {
-          "headline": "Who will clean up when AI data centers become obsolete?",
-          "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt. (Image credit: Anna Moneymaker)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "US judge pauses Fort Hood attacker's planned execution",
+          "summary": "A judge has delayed Nidal Hasan's scheduled 3 December execution by firing squad.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Maps and charts show record number of measles cases in U.S. this year",
+          "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/"
+        },
+        {
+          "headline": "Why Do American Schools Keep Ignoring The Best Way To Teach?",
+          "summary": "A few years ago, reporter Emily Hanford's podcast \"Sold a Story\" exposed how badly American schools were teaching kids to read. It led to sweeping reform, including state laws requiring schools to use the best-tested method of reading instruction.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/why-do-american-schools-keep-ignoring-the-best-way-to-teach/"
+        },
+        {
           "headline": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
           "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Judge temporarily halts Fort Hood gunman's firing squad execution",
-          "summary": "The man who killed 13 people and wounded 31 others in a shooting at the Army post in Fort Hood, Texas, in 2009 was set to die by firing squad Thursday, Dec. 3.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/"
-        },
-        {
-          "headline": "Democratic governor on why he signed his children up for Trump Accounts",
-          "summary": "Roughly 70 million children are eligible for Trump Accounts and, according to the White House, the Trump administration auto-enrolled roughly 60 million children into the tax-advantaged savings program in October. Jared Polis, the Democratic governor of Colorado, said he signed his children up and joins CBS News to discuss why.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/democratic-governor-why-he-signed-children-up-trump-accounts/"
-        },
-        {
-          "headline": "Russell Brand accuser speaks out to criticise use of rape myths in court",
-          "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Controversial former LA coroner Thomas Noguchi dies at 99",
-          "summary": "Noguchi was known for high-profile autopsies of Marilyn Monroe and other stars.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Entertainment/wireStory/thomas-noguchi-coroner-probed-deaths-marilyn-monroe-rfk-138543763"
+          "headline": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+          "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127538912289845634",
+          "created_at": "2026-11-30T23:02:59.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Bryce Young looking like he’s about to star in a back-to-school commercial  https://t.co/ya8tkFJqje",
+          "url": "https://x.com/Outkick/status/2127538912289845634",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127538225774518487",
+          "created_at": "2026-11-30T23:00:15.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Fundstrat's Tom Lee says Nvidia is tracking Cisco \"almost month to month,\" and if it keeps following Cisco from here there's still a 10x rise left in $NVDA\n\n\"Nvidia from 2021 is tracking Cisco almost month to month\"\n\n\"If it's Cisco from this point, there would still be a 10 times https://t.co/CndNnaVAzc",
+          "url": "https://x.com/_Investinq/status/2127538225774518487",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127537150203732118",
+          "created_at": "2026-11-30T22:55:58.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "We were all looking forward to the live execution of Nidal Hasan on December 3.\n\nToday, a Federal court just halted the execution of Fort Hood shooter Nidal Hasan.\n\nShameful!",
+          "url": "https://x.com/LauraLoomer/status/2127537150203732118",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127536903520186707",
+          "created_at": "2026-11-30T22:55:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Michigan is a proud program that is being run by morons making awful decisions. I don’t see any way Kyle Whittingham is back as the head coach of Michigan. Is it possible Alabama lets Kalen DeBoer walk without paying his buyout and he takes the Michigan job? https://t.co/vhriz6k6Px",
+          "url": "https://x.com/ClayTravis/status/2127536903520186707",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127536707876901016",
+          "created_at": "2026-11-30T22:54:13.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MIKE BENZ: USAID WAS A VEHICLE FOR GLOBAL POLITICAL MANIPULATION\n\nFormer USAID official @MikeBenzCyber details his work inside the agency, alleging that taxpayer-funded foreign aid was used to advance political and private interests around the world.\n\n“What happened after Trump https://t.co/xMAxGnfDMP",
+          "url": "https://x.com/RealAmVoice/status/2127536707876901016",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127535528010781031",
+          "created_at": "2026-11-30T22:49:32.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Mexico just quietly passed something called the “Digital Economy Law,” and it’s a textbook Trojan horse for rolling out Digital ID.\n\nIt does something much smarter than just banning cash and forcing everyone into a digital-only system. And on the surface, it makes sense as an https://t.co/JaxTKcsUhO",
+          "url": "https://x.com/glennbeck/status/2127535528010781031",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127534455879606720",
           "created_at": "2026-11-30T22:45:16.000Z",
@@ -279,16 +339,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127516963610247187",
-          "created_at": "2026-11-30T21:35:46.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: BOAT EXPLOSION IN COLOMBIA LEAVES SIX MISSING, 15 INJURED\n\nSix people are reportedly missing and 15 others injured following a boat explosion in Colombia, according to the governor. https://t.co/iBozFDr7EL",
-          "url": "https://x.com/RealAmVoice/status/2127516963610247187",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127516324293394874",
           "created_at": "2026-11-30T21:33:13.000Z",
           "author_name": "Laura Loomer",
@@ -379,16 +429,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127495057888497682",
-          "created_at": "2026-11-30T20:08:43.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Auburn Crushes Alabama's Soul, CFP Picture, Aaron Rodgers Mess, &amp; LSU v. SEC https://t.co/5GIZmAwZhx",
-          "url": "https://x.com/ClayTravis/status/2127495057888497682",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127492728032288899",
           "created_at": "2026-11-30T19:59:27.000Z",
           "author_name": "The Kobeissi Letter",
@@ -449,16 +489,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127471363757846970",
-          "created_at": "2026-11-30T18:34:34.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Danny Dimes is heading to Atlanta 👀\n\nWhat a QB room they've had this season 😅 https://t.co/vLxmZlr8gZ",
-          "url": "https://x.com/Outkick/status/2127471363757846970",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127470930465300804",
           "created_at": "2026-11-30T18:32:50.000Z",
           "author_name": "StockMarket.News",
@@ -499,16 +529,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127465352187584970",
-          "created_at": "2026-11-30T18:10:41.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "We could be witnessing the formation of one of the most powerful companies in human history.\n\nImagine having Tesla, SpaceX, Starlink, xAI, and X all under one roof.\n\nAI, robotics, autonomous vehicles, global connectivity, space exploration, and potentially orbital data centers. https://t.co/I2MMvqXUYt https://t.co/5gTprg59NU",
-          "url": "https://x.com/_Investinq/status/2127465352187584970",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127455325762826735",
           "created_at": "2026-11-30T17:30:50.000Z",
           "author_name": "SightBringer",
@@ -535,16 +555,6 @@
           "author_handle": "elonmusk",
           "text": "USAID sent $2.5B of your money to the Taliban https://t.co/cpjm2xXOg1",
           "url": "https://x.com/elonmusk/status/2127445477880979782",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127444878992793955",
-          "created_at": "2026-11-30T16:49:19.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Tucker Qatarlson is simply a Democrat elitist. Don’t forget, he once bragged about being an elitist. \n\nHe pretends to care about everyday Americans to sow division and break up the MAGA movement, but no real “conservative” is hanging out with Hillary Clinton in Qatar. No real https://t.co/00vbfyMZFF https://t.co/gLx5jmC4iw",
-          "url": "https://x.com/LauraLoomer/status/2127444878992793955",
           "verified": true,
           "verified_type": "blue"
         },
@@ -745,16 +755,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "The future of abortion policy in Texas",
+          "summary": "Democrats in Texas won races for governor, attorney general and a U.S. Senator.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas"
+        },
+        {
           "headline": "Congress’ year-end to-do list: From the Politics Desk",
           "summary": "The lame duck session of Congress kicks into high gear this week as the House and Senate return from Thanksgiving recess for one last push before the end of the year.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/politics-news/congress-year-end-list-politics-desk-rcna612064"
-        },
-        {
-          "headline": "A little-known Patriot Act provision lets the government probe Americans' finances",
-          "summary": "Twenty-five years after the 9/11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-5983564/a-little-known-patriot-act-provision-lets-the-government-probe-americans-finances"
         },
         {
           "headline": "Nvidia's Jensen Huang to appear before House committees",
@@ -817,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Where is Oklahoma in 1-138 re-rank from USA TODAY Sports?",
+          "summary": "After defeating the Missouri Tigers 34-31 in the regular-season finale, the Oklahoma Sooners will close the 2026 season with an overall record of 8-4, and they're awaiting their bowl destination and opponent on Sunday afternoon. OU started the season 4-4, but won four straight games after making a change at offensive coordinator, and though the Sooners…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/where-oklahoma-1-138-rank-230052401.html"
+        },
+        {
+          "headline": "Adrian Morejon’s wife stuns at Blue Jays press conference",
+          "summary": "Adrián Morejón's wife, Melany, nearly stole the spotlight as the Toronto Blue Jays introduced the top reliever on Monday. Adrian Morejon and his wife, Melany, shared a kiss on the stage as the Blue Jays introduced the 27-year-old Cuban reliever in Toronto on Monday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/adrian-morejon-wife-stuns-blue-225200517.html"
+        },
+        {
+          "headline": "Morgan Geekie scores in OT, lifting Bruins past Canucks 4-3",
+          "summary": "Morgan Geekie scored a power-play goal 2:47 into overtime to lift the Boston Bruins to a 4-3 victory over the Vancouver Canucks on Sunday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/morgan-geekie-scores-ot-lifting-bruins-past-canucks-138522189"
+        },
+        {
+          "headline": "Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons",
+          "summary": "Franz Wagner scored 31 points and Desmond Bane added 27 as the Orlando Magic beat the Detroit Pistons 108-101 on Sunday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/franz-wagners-31-points-desmond-banes-27-lead-138522928"
+        },
+        {
           "headline": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
           "summary": "CLEVELAND, Ohio — As Deshaun Watson was carted off rain-soaked Huntington Bank Field with 1:15 left in Sunday’s 16-13 loss to the Raiders, Browns fans chanted “Let’s go, Watson! Let’s go, Watson.” It was dramatically different from two years ago, when some fans cheered while Watson was down on the field in tears with his ruptured Achilles.",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
-        },
-        {
-          "headline": "UH women’s basketball team falls to Stanford",
-          "summary": "Khalilah Mitchell is still adjusting to her new role of head coach. “One thing I’ve got from this position is that everyone wants to tell me what to do,” said Mitchell, after her University of Hawaii women’s basketball team’s 67-56 loss to Stanford on Sunday.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/uh-women-basketball-team-falls-223500878.html"
-        },
-        {
-          "headline": "Matinpalo scores to lift Senators past Predators 3-2",
-          "summary": "Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/matinpalo-scores-lift-senators-past-predators-3-2-138543807"
-        },
-        {
-          "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
-          "summary": "Mac Jones threw two touchdown passes in the second half in his first start of the season and the San Francisco 49ers rallied from 14 points down at halftime to beat the Seattle Seahawks 20-17",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mac-jones-rallies-49ers-14-points-beat-seahawks-138521915"
-        },
-        {
-          "headline": "7 biggest takeaways from Eric DeCosta's Ravens bye-week news conference",
-          "summary": "The Baltimore Ravens are entering their bye week with a 4-8 record, a seven-game losing streak, and considerable uncertainty about the franchise's direction after a disappointing start to Jesse Minter's tenure as head coach. General manager Eric DeCosta met with reporters Monday, addressing several of the organization's biggest issues, including Lamar…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/7-biggest-takeaways-eric-decostas-223329616.html"
         }
       ]
     },
@@ -853,16 +863,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Gotham Awards 2026 Winners List (Updating Live)",
+          "summary": "The 36th Gotham Awards kick off the 2026-27 awards season Monday night at Cipriani Wall Street in New York City. The ceremony also starts a seven-day sprint of major honors for the year’s best films, followed by New York Film Critics, National Board of Review and others.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/awards/gotham-awards-winners-1236961168/"
+        },
+        {
           "headline": "Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore",
           "summary": "Quentin Tarantino has infamously said his tenth film will be his last — but now, the famed director is walking back the claim, saying that the older he gets, the less frightening the idea of making “old man movies” sounds. Tarantino discussed his decision in a recently released Netflix roundtable with David Fincher and Brad […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/"
-        },
-        {
-          "headline": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
-          "summary": "Sometimes it takes an outsider to shine a harsh spotlight on the truth. In fact-based “The Editor” (“El director”), veteran war correspondent David Jiménez is plucked from his post in Asia to take over a flagging El Mundo, Spain’s second-largest newspaper.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/the-editor-newsroon-drama-dani-de-la-orden-carmen-machi-1236961289/"
         },
         {
           "headline": "Brad Bird on Finally Realizing His Dream of ‘Ray Gunn,’ Passing on ‘Star Wars’ and His Future at Pixar",
@@ -877,10 +887,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/charles-tremblay-exits-tiff-the-market-1236765227/"
         },
         {
-          "headline": "Thomas Noguchi, ‘Coroner to the Stars’ Including Marilyn Monroe and Sharon Tate, Dies at 99",
-          "summary": "Thomas Noguchi, the longtime chief medical examiner who determined the causes of death for stars including Marilyn Monroe, Natalie Wood and Sharon Tate, died on Sunday. He was 99.",
+          "headline": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
+          "summary": "Sometimes it takes an outsider to shine a harsh spotlight on the truth. In fact-based “The Editor” (“El director”), veteran war correspondent David Jiménez is plucked from his post in Asia to take over a flagging El Mundo, Spain’s second-largest newspaper.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/people-news/thomas-noguchi-dead-coroner-to-stars-1236961286/"
+          "url": "https://variety.com/2026/film/global/the-editor-newsroon-drama-dani-de-la-orden-carmen-machi-1236961289/"
         }
       ]
     },
@@ -888,6 +898,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘The Boy Who Stole Billions?’ Director Explains the Title’s Question Mark",
+          "summary": "In her new Amazon docuseries, Nanette Burstein doesn't question Sam Bankman-Fried's massive fraud but does wonder if it was \"just a massive f***up,\" she tells The Hollywood Reporter.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/the-boy-who-stole-billions-director-explains-question-mark-1236765087/"
+        },
         {
           "headline": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
           "summary": "Netflix is giving anime its own front-of-house destination. Starting Dec.",
@@ -911,12 +927,6 @@
           "summary": "The National Weather Service today increased the projected intensity and rainfall totals from the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all sorts of trouble to Southern California.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/"
-        },
-        {
-          "headline": "Maura Higgins Offered ‘Love Island’ U.K. Hosting Role, Had to Turn Down Due to Another Dating Show",
-          "summary": "The former 'Love Island' star was the \"first choice\" to host the series amid Maya Jama's exit, sources tell The Hollywood Reporter, but she had to turn it down because she's already signed on to host the Disney+ reboot of 'Blind Date.'",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/maura-higgins-love-island-uk-host-turned-down-blind-date-1236765195/"
         }
       ]
     },
@@ -925,16 +935,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Apple’s Top Podcasts Of 2026: ‘Crime Junkie’ Topples Joe Rogan While Paige DeSorbo & Hannah Berner’s ‘Giggly Squad’ Takes Video Show Crown",
+          "summary": "Apple has released its list of top podcasts of the year, and Joe Rogan has lost his crown to the true-crime podcast Crime Junkie. Rogan, who hosts The Joe Rogan Experience, topped the list in 2025 but fell to third place this year as the Ashley Flowers-hosted show took the top spot and The Daily by The New […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/apple-top-podcasts-2026-crime-junkie-joe-rogan-giggly-squad-1237235829/"
+        },
+        {
           "headline": "Knicks To Snub Trump With No White House Visit; Team Owners Call Foul, Kinda",
           "summary": "The New York Knicks are going to be in Washington DC in a couple of weeks, but looks like a visit to the White House isn’t on the current NBA Champions’ itinerary. Despite owner and Donald Trump pal Jimmy Dolan’s insistence back in the summer that the Knicks would totally be dropping in the to […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/knicks-white-house-snub-1237235679/"
-        },
-        {
-          "headline": "Skydance Buyouts Impact CBS Stations; Local Philadelphia Anchor Among Those Departing",
-          "summary": "UPDATED, with additional announcements: The buyouts across Skydance have impacted CBS’ station group, with a number of staffers taking the package, including anchors at the network’s Chicago and Philadelphia outlets. Ukee Washington, anchor at CBS Philadelphia since 1995, will retire in February, the station anounced on Monday.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/cbs-buyouts-local-stations-skydance-1237231967/"
         },
         {
           "headline": "“It’s Become Such a Phenomenon”: Verve on the Short Story IP Boom and How It’s Changing Hollywood",
@@ -961,16 +971,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Britney Spears Says She ‘Will Never Be With Another Man Again’: ‘Men Have Always Been My Weakness’",
+          "summary": "Britney Spears is planning to be single “till the world ends.” The pop star revealed that she’s done with dating in a reflective Instagram post on Sunday, in which the 44-year-old admitted that “men have always been my weakness.” “Officially a nun. I will never be with another man ever again,” she declared.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/britney-spears-single-men-relationship-1236391237/"
+        },
+        {
           "headline": "Ella Langley Makes Hot Country Songs History as ‘Choosin’ Texas’ Breaks All-Time No. 1 Weeks Record",
           "summary": "Ella Langley ‘s “Choosin’ Texas” logs a 51st week atop Billboard ’s Hot Country Songs chart (dated Dec. 5), breaking the all-time record set for the most time at No.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/chart-beat/ella-langley-breaks-all-time-hot-country-songs-record-1236391365/"
-        },
-        {
-          "headline": "Ariana Grande Ties Her Grammy Personal Best as 2027 Nominees for Best Compilation Soundtrack for Visual Media Are Named",
-          "summary": "When the 2027 Grammy nominations were announced on Nov. 16, the nominations list had scant information in the category of best compilation soundtrack for visual media.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/grammy-nominees-2027-compilation-soundtrack-visual-media/"
         },
         {
           "headline": "Al Jardine Pens Moving Tribute to Mike Love: ‘So Long, Dear Brother’",
@@ -993,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T17:49:00-05:00"
+  "updatedAt": "2026-11-30T18:13:15-05:00"
 }
