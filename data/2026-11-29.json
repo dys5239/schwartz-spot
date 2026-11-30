@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Conservatives, far-right victorious in Spain's election",
+          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+        },
+        {
           "headline": "Extended Interview: How Aaron Baker biked thousands of miles while living with a spinal cord injury",
           "summary": "Aaron Baker was diagnosed a complete quadriplegic after a spinal cord injury. A tiny quiver of a toe set him on a lengthy recovery quest.",
           "source": "CBS News",
@@ -54,22 +60,16 @@
           "url": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837"
         },
         {
-          "headline": "Watch: Questions remain as People's Party claims victory in Spain's election",
-          "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
-          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-        },
-        {
           "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
           "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Police launch use-of-force investigation after video shows woman dragged from home",
+          "summary": "Home security video shows a North Carolina woman being dragged out of her home by a police officer and arrested following a traffic incident.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/police-launch-force-investigation-after-video-shows-woman/story?id=138518423"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127245448679166178",
+          "created_at": "2026-11-30T03:36:51.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Kirk Cousins watching the Raiders like a proud dad 😂  https://t.co/SU3O9hkvV6",
+          "url": "https://x.com/Outkick/status/2127245448679166178",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127241745305882858",
+          "created_at": "2026-11-30T03:22:08.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: Tsunami warning issued as 7.5 magnitude earthquake hits Aleutian Islands, Alaska. - USGS\n\nContributed by @AZ_Intel_. https://t.co/068mxndLTm",
+          "url": "https://x.com/Osint613/status/2127241745305882858",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127236157742444560",
           "created_at": "2026-11-30T02:59:56.000Z",
@@ -329,16 +349,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127187112621707467",
-          "created_at": "2026-11-29T23:45:03.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Elite company here https://t.co/RkGUKEz2hr",
-          "url": "https://x.com/Outkick/status/2127187112621707467",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127184989695451228",
           "created_at": "2026-11-29T23:36:37.000Z",
           "author_name": "The Kobeissi Letter",
@@ -375,16 +385,6 @@
           "author_handle": "Timcast",
           "text": "Exposing The Climate Hoax, It Was ONE BIG SCAM w/ @ChrisMartzWX https://t.co/g2JUE2vcwb",
           "url": "https://x.com/Timcast/status/2127175787300204595",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127167094378967300",
-          "created_at": "2026-11-29T22:25:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Spanish Prime Minister Pedro Sánchez said, “It’s a sad night for the country.” https://t.co/AL23lhkiux",
-          "url": "https://x.com/Osint613/status/2127167094378967300",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,16 +765,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
+          "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
           "headline": "Bipartisan concern over national security ahead of Jensen Huang's testimony",
           "summary": "Nvidia CEO Jensen Huang is scheduled to testify on Capitol Hill this week amid concerns over national security following reports that he had an affair with an alleged Chinese spy. Aaron Navarro reports.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/"
-        },
-        {
-          "headline": "Conservatives, far-right victorious in Spain's election",
-          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
         },
         {
           "headline": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
@@ -789,10 +789,10 @@
           "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats"
         },
         {
-          "headline": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
-          "summary": "President Donald Trump said Saturday that the coastal storm that flooded parts of the Washington, D.C., area this week was “an Act of God” and urged a federal judge to allow his renovation plans for a golf course to proceed.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736"
+          "headline": "Spaniards vote in contentious election that could see far-right gains",
+          "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival. (Image credit: Francisco Seco)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
         }
       ]
     },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-          "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
-        },
-        {
           "headline": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
           "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+        },
+        {
+          "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+          "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
         },
         {
           "headline": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy",
@@ -837,28 +837,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Sunday Night Football: Jerry Jeudy TD gives Browns 10-3 halftime lead",
-          "summary": "As has been the case all season, the Browns came alive in a two-minute drill. After a first half full of punts, Cleveland has taken a 10-3 lead over Las Vegas at halftime with a 4-yard touchdown reception from Jerry Jeudy.",
+          "headline": "Steelers celebrated ‘scorigami’ with 27-5 win over Broncos",
+          "summary": "The Denver Broncos ' 27-5 loss to the Pittsburgh Steelers was a bad one for the visitors, as the Broncos fell on their face on offense, defense and special teams. With just a safety and a field goal, Denver could never get fully going on offense; on the other side, Pittsburgh was aided by two defensive scores and a D.K.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/sunday-night-football-jerry-jeudy-025607430.html"
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-celebrated-scorigami-27-5-031905335.html"
         },
         {
-          "headline": "Lincoln Riley discusses USC's 45-10 victory over UCLA",
-          "summary": "On Saturday, the USC football team dominated rival UCLA 45-10 at the Rose Bowl. With the victory, the Trojans finished the regular season 9-3 and 6-3 in Big Ten play.",
+          "headline": "Washington stays unbeaten at home in shaky 69-58 win over Norfolk St.",
+          "summary": "Despite going 1-2 at the Maui Invitational, it felt like things might be turning a corner in Danny Sprinkle's third year at Washington. However, during Sunday evening's 69-58 win over the Norfolk State Spartans, the short-handed Huskies looked all out of sorts, even as they improved to 6-2.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/lincoln-riley-discusses-uscs-45-025337827.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/washington-stays-unbeaten-home-shaky-031154583.html"
         },
         {
-          "headline": "Taylor, Doumbia lead Arkansas State to 118-115 3-overtime win over Rice",
-          "summary": "Layne Taylor had 31 points and seven assists, Amadou Doumbia scored six of his 16 in the third overtime and Arkansas State beat Rice 118-115 for its sixth consecutive win",
+          "headline": "Julius Price, Elias Obenyah power Stanford to 81-60 victory over Portland",
+          "summary": "Julius Price scored 22 points and freshman Elias Obenyah added a season-high 19 off the bench to lead Stanford to an 81-60 victory over Portland",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/taylor-doumbia-lead-arkansas-state-118-115-3-138519965"
+          "url": "https://abcnews.com/Sports/wireStory/julius-price-elias-obenyah-power-stanford-81-60-138519966"
         },
         {
-          "headline": "Lowery, Joseph rally Dayton in 2nd half to beat No. 24 Memphis 78-70",
-          "summary": "Zaide Lowery scored 17 points, Landen Joseph added 15 and Dayton rallied in the second half to beat No. 24 Memphis 78-70 in a A10/American Showcase game",
+          "headline": "Antetokounmpo scores 36 in rare reserve appearance, leads Heat to 124-119 win over Cavaliers",
+          "summary": "Giannis Antetokounmpo scored 36 points after coming off the bench for the first time in 11 years and Bam Adebayo added 19, leading the Miami Heat to a 124-119 win over the Cleveland Cavaliers on Sunday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/lowery-joseph-rally-dayton-2nd-half-beat-24-138518777"
+          "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-36-rare-reserve-appearance-leads-heat-138520060"
         },
         {
           "headline": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
@@ -873,16 +873,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Top Spot Ahead of Disney’s ‘Hexed’ and ‘Tristes Tropiques’",
+          "summary": "Showbox’s snowbound mystery thriller “White Blast” retained the top spot at the South Korean box office over the weekend of Nov. 27–29, easily holding off a pair of major new releases in its sophomore frame.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/box-office/korea-box-office-white-blast-hexed-tristes-tropiques-1236960637/"
+        },
+        {
           "headline": "Judi Dench Says She Felt a ‘Huge Responsibility’ as the First Female M in the James Bond Franchise: ‘I Put Myself Under a Lot of Pressure’",
           "summary": "Judi Dench is getting candid about her experience being the very first female M, James Bond’s M15 boss, in the storied film franchise’s history. Dench played the commanding officer in eight Bond films, beginning with 1995’s “GoldenEye” and ending in 2012’s “Skyfall,” where her character was killed off; Dench made a small cameo (posthumous for […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/judi-dench-female-m-james-bond-franchise-1236960506/"
-        },
-        {
-          "headline": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
-          "summary": "Luke Wilson is opening up about what it’s been like filming “The Families Stone,” which reunited returning “Family Stone” cast members including Rachel McAdams, Sarah Jessica Parker, Claire Danes and more for the first time in the 20 years since the Christmas classic hit theaters in 2005. “I feel like I’ve just kind of been […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/"
         },
         {
           "headline": "Rob Lowe Claims ‘Hotel New Hampshire’ Director Encouraged Cast to “Have Sex With Each Other”",
@@ -891,10 +891,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/"
         },
         {
-          "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
-          "summary": "Lionsgate's latest offering in its dystopian franchise adds $54.5 million internationally for the five-day holiday frame, outpacing 'Focker-in-Law' and Disney's pricey 'Hexed.'",
+          "headline": "David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His Last Movie",
+          "summary": "\"I don’t have as much patience as I once had, and my priorities have expanded, if not changed,\" the Oscar nominee said.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/"
         },
         {
           "headline": "What are your family holiday movie favorites? Here are some of ours",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T22:13:22-05:00"
+  "updatedAt": "2026-11-29T22:41:05-05:00"
 }
