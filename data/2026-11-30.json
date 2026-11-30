@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+        },
+        {
+          "headline": "Amazon is adding AI-agent docs, sheets and slides tools",
+          "summary": "The tools, dubbed Quick Docs, Quick Sheets, and Quick Slides, are part of AWS Quick, Amazon's AI workspace.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/aws-quick-docs-sheets-slides-tools/"
+        },
+        {
           "headline": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
           "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
           "source": "Wired",
@@ -22,18 +34,6 @@
           "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-        },
-        {
-          "headline": "Who will clean up when AI data centers become obsolete?",
-          "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt. (Image credit: Anna Moneymaker)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
-        },
-        {
-          "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-          "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-          "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+          "headline": "Listen: The Monday Night Club",
+          "summary": "Mark Chapman and guests debate the weekend's football.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Drug rape husband tells jury he thought co-accused would 'all go guilty'",
-          "summary": "Nine men are on trial over their alleged roles in the abuse of a woman at her home in Stockport.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq772zzgyr46o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "'Subjects' identified in fatal shooting of teenage camper: Sheriff's office",
+          "headline": "'Subjects' identified after teen shot and killed while camping: Sheriff's office",
           "summary": "Carey Washington \"Wash\" Vinson was fatally shot on Nov. 22 while camping near the Blackwater River in Santa Rosa County, Florida.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/subjects-identified-fatal-shooting-teenage-camper-sheriffs-office/story?id=138538319"
         },
         {
-          "headline": "Nvidia expands chip export controls to curb smuggling",
-          "summary": "Chipmaker Nvidia is expanding restrictions on chip sales to foreign nations to protect American technology.",
+          "headline": "Man was dragged \"like a dog\" during ICE arrest, witness says",
+          "summary": "A chaotic scene erupted as a federal immigration agent was captured on video dragging a man outside a grocery store near Bakersfield, California.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
+          "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/"
         },
         {
-          "headline": "Fort Hood shooter Nidal Hasan appears in court in bid to delay execution",
-          "summary": "Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3.",
+          "headline": "Death of former manager Paul McGuinness at 75 an 'incalculable loss' - U2",
+          "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "How Melania Trump decorated the White House for Christmas",
+          "summary": "This year's decorations include a hologram tree and a tribute to Gold Star families.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
+          "url": "https://abcnews.com/GMA/Living/first-lady-melania-trump-unveils-2026-white-house-christmas-theme/story?id=138534265"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127481171097579646",
+          "created_at": "2026-11-30T19:13:32.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "CHAPELLE CONFRONTED ON KIRK COMMENTS\n\nDave Chappelle was asked if he regrets saying he \"feels better\" after Charlie Kirk was m*rdered. He is now blaming the video as \"stolen\".\n\nHe replied, \"the real problem is people who record a show, put it online, and criticize something they",
+          "url": "https://x.com/RealAmVoice/status/2127481171097579646",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127480633559543849",
+          "created_at": "2026-11-30T19:11:24.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Anthropic is set to announce that it has discovered a way to \"break\" advanced encryption designed to withstand attacks from quantum computers, per The Guardian.\n\nThe breakthrough threatens encryption standards widely used by banks, governments, cloud providers, and",
+          "url": "https://x.com/KobeissiLetter/status/2127480633559543849",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127479383635931450",
+          "created_at": "2026-11-30T19:06:26.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "OpenAI: \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.\"\n\nThe company wants caps on AI intelligence relative to humans, plus mandatory safety demonstrations before each new capability threshold. https://t.co/0kFNpb9fiy",
+          "url": "https://x.com/Osint613/status/2127479383635931450",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127478441058480175",
+          "created_at": "2026-11-30T19:02:41.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Rejecting Palantir could leave Europeans exposed to terrorist attacks, CEO Alex Karp warned. Calling Germany the front line of an \"utter disaster\" on technology, Karp labeled Europe's innovation chiefs \"half-wits or cowards\" and said the company \"can't invest if the other party",
+          "url": "https://x.com/Osint613/status/2127478441058480175",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127477743659200516",
+          "created_at": "2026-11-30T18:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "HUMAN EVENTS DAILY WITH JACK POSOBIEC https://t.co/fAYcafhGwk",
+          "url": "https://x.com/RealAmVoice/status/2127477743659200516",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127474833915302287",
+          "created_at": "2026-11-30T18:48:21.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Spain just rejected socialism at the polls, joining a growing wave of countries that spent years under left-wing rule and are now racing toward the exit.\n\nBut while the rest of the world is running away from socialism, young Americans are lining up for it.\n\nThey have the right to https://t.co/uI0hAHrX5I",
+          "url": "https://x.com/glennbeck/status/2127474833915302287",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127474077246095571",
+          "created_at": "2026-11-30T18:45:21.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "My top ten. https://t.co/qN7PGZ3Oq2",
+          "url": "https://x.com/ClayTravis/status/2127474077246095571",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127474057537052747",
+          "created_at": "2026-11-30T18:45:16.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JUST IN: @POTUS MEETING WITH BOARD OF PEACE TODAY\n\nPer a WH official, Townhall and Reuters are reporting that President Trump is meeting with Jared Kushner, Steve Witkoff, and Tony Blair to discuss the status of the Gaza peace plan.\n\nhttps://t.co/rt98v3Fu3Z",
+          "url": "https://x.com/RealAmVoice/status/2127474057537052747",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127473985793167674",
+          "created_at": "2026-11-30T18:44:59.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "All clear in Dhahran Al Janoub, per Saudi Civil Defence. https://t.co/PP9ELVXVQq",
+          "url": "https://x.com/Osint613/status/2127473985793167674",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127472085437993182",
           "created_at": "2026-11-30T18:37:26.000Z",
@@ -209,26 +299,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127465210180968715",
-          "created_at": "2026-11-30T18:10:07.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NVIDIA is overhauling its export control and national security compliance one day before Jensen Huang testifies before Congress.\n\nOverseas \"neocloud\" providers must adopt Fleet Intelligence, NVIDIA's tracking system that already monitors over 100,000 data center GPUs. A Chief",
-          "url": "https://x.com/Osint613/status/2127465210180968715",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127464771897208841",
-          "created_at": "2026-11-30T18:08:22.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "JUST IN: Local sources have reported a very loud explosion in Chabahar, southern Iran, with a plume of smoke rising afterwards.\n\nThis follows today’s very intense missile barrages from southern Iran towards the Strait of Hormuz.\n\nContributed by: @BeamTracker_ https://t.co/ORJUpismuV",
-          "url": "https://x.com/Osint613/status/2127464771897208841",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127463353991958846",
           "created_at": "2026-11-30T18:02:44.000Z",
           "author_name": "OutKick",
@@ -249,16 +319,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127459186934215103",
-          "created_at": "2026-11-30T17:46:11.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WHAT IS KAREN DOING NOW?!\n\nHarassing linemen apparently. This is just absurd! These linemen came from another COUNTY to help out during a power issue. Can you imagine CRASHING out like this over workers trying to do their JOB?!\n\nShe was handcuffed by police.",
-          "url": "https://x.com/RealAmVoice/status/2127459186934215103",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127458287780016464",
           "created_at": "2026-11-30T17:42:36.000Z",
           "author_name": "Sport & State",
@@ -269,42 +329,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127457713466577385",
-          "created_at": "2026-11-30T17:40:19.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Christmas cheer meets presidential business at the White House!\n\nPresident Trump is back in Washington with a full slate of policy meetings and an afternoon signing on the schedule, while First Lady Melania Trump unveils stunning Christmas decorations celebrating America’s 250th https://t.co/acGvmQgutd",
-          "url": "https://x.com/RealAmVoice/status/2127457713466577385",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127455325762826735",
           "created_at": "2026-11-30T17:30:50.000Z",
           "author_name": "SightBringer",
           "author_handle": "_The_Prophet__",
           "text": "⚡️US banks are sitting on $486 billion in unrealized losses on investment securities, according to FDIC figures.\n\nThe real danger is what banks stop financing in order to survive those losses.\n\nA bank can wait years for its bonds to mature. It cannot force its depositors to wait https://t.co/Xju3NyXbnS",
           "url": "https://x.com/_The_Prophet__/status/2127455325762826735",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127454645878730822",
-          "created_at": "2026-11-30T17:28:08.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "DOWNLOAD NOW at https://t.co/yZ7OmKKGz5",
-          "url": "https://x.com/RealAmVoice/status/2127454645878730822",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127454369993932895",
-          "created_at": "2026-11-30T17:27:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Gadi Eisenkot:\n\n\"The next government will be committed to the diplomatic agreements that Netanyahu signed.\n\nHowever, it will ensure that the objectives of the war are fulfilled, particularly the destruction of Hamas's military and governing capabilities in Gaza.\"",
-          "url": "https://x.com/Osint613/status/2127454369993932895",
           "verified": true,
           "verified_type": "blue"
         },
@@ -469,16 +499,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127424454082839011",
-          "created_at": "2026-11-30T15:28:10.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "These guys are phenomenal. Stay for the ending.  https://t.co/P9LwJ7E0nU",
-          "url": "https://x.com/ClayTravis/status/2127424454082839011",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127423860312010875",
           "created_at": "2026-11-30T15:25:48.000Z",
           "author_name": "Sport & State",
@@ -495,16 +515,6 @@
           "author_handle": "Outkick",
           "text": "No love lost!\n\nFernando Mendoza and Uncle Kirk still keep in touch 🥹 https://t.co/Kf9Mw6cf4e",
           "url": "https://x.com/Outkick/status/2127423009526821169",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127407093317575099",
-          "created_at": "2026-11-30T14:19:11.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "The \"stealth\" bear market is playing out as expected:\n\n~65% of the MSCI USA Index stocks have outperformed the index over the last 6 months, the largest proportion in at least 22 years.\n\nThe index comprises 514 large- and mid-cap stocks, covering ~85% of US market capitalization. https://t.co/EA2mcM7PDR",
-          "url": "https://x.com/KobeissiLetter/status/2127407093317575099",
           "verified": true,
           "verified_type": "business"
         },
@@ -699,6 +709,26 @@
           "verified_type": "blue"
         },
         {
+          "id": "2127083370454663390",
+          "created_at": "2026-11-29T16:52:49.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "the early 90s were great because everything was slow\n\neverything is speeding up and there is no downtime, no chill",
+          "url": "https://x.com/Timcast/status/2127083370454663390",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2126906120887287881",
+          "created_at": "2026-11-29T05:08:29.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "I already showed the video of the shooting to @nero (who was with us at Ctown when it happened)\n\nI'll post footage Monday on my show\n\nCandace is such a liar, but I enjoy the year long lies so now I can prove it, at least as far as this is concerned.\n\nShe just makes shit up\n\nWe've https://t.co/LKIb41Gc3n https://t.co/bWOKbk8D2G",
+          "url": "https://x.com/Timcast/status/2126906120887287881",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2126695503530246154",
           "created_at": "2026-11-28T15:11:34.000Z",
           "author_name": "Matt Walsh",
@@ -727,36 +757,6 @@
           "url": "https://x.com/MattWalshBlog/status/2126681196436292080",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2125987669205254402",
-          "created_at": "2026-11-26T16:18:53.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Turkey is in the oven, for Thanksgiving in Florida. Four people short this year, but always grateful for the love we all share.  FYI: We are grateful to be current stewards of the place settings.  Once owned and used by John F and Jackie Kennedy in their Nantucket home. https://t.co/aXqHZ8qDsb",
-          "url": "https://x.com/glennbeck/status/2125987669205254402",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2125690742635221165",
-          "created_at": "2026-11-25T20:39:01.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Thanksgiving feels a little different this year. It’s kind of hard to focus on prepping a turkey when doomsday could strike at any moment. \n\nBut your oven’s still working. You have water for the incoming piles of dishes. And you’ve probably already done the shopping, right? https://t.co/C8pIR80mw0",
-          "url": "https://x.com/glennbeck/status/2125690742635221165",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2125287542283206698",
-          "created_at": "2026-11-24T17:56:50.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Gratitude isn’t a feeling that shows up when life goes well. Think of two farmers standing in the same rain. One looks at his cut hay getting soaked because he didn't get it baled and dry in time. The other looks at that exact same soaked hay, but knows the rain will bring next https://t.co/nm7BBABEN9",
-          "url": "https://x.com/glennbeck/status/2125287542283206698",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -777,10 +777,10 @@
           "url": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/"
         },
         {
-          "headline": "Man was dragged \"like a dog\" during ICE arrest, witness says",
-          "summary": "A chaotic scene erupted as a federal immigration agent was captured on video dragging a man outside a grocery store near Bakersfield, California.",
+          "headline": "Congress returns with short timeline to avoid government shutdown",
+          "summary": "Lawmakers are returning to Washington facing a short timeline to avoid a possible shutdown, with government funding set to expire after Dec. 11.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/"
+          "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
         },
         {
           "headline": "The Supreme Court case that could change America's gun laws",
@@ -801,22 +801,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "House intelligence panel leadership dropped from Huang interview",
+          "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+        },
+        {
           "headline": "Netflix taps seasoned WBD execs for new film label",
           "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html"
-        },
-        {
-          "headline": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-          "summary": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html"
-        },
-        {
-          "headline": "Nvidia and others unveil plans for AI factory build-out in Israel",
-          "summary": "Nvidia on Monday announced a “massive” build-out of its artificial intelligence infrastructure in Israel, deepening the chipmaker’s already-expansive reach in the country",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958"
         },
         {
           "headline": "WLFI drops over 50% as World Liberty Financial sells holdings",
@@ -829,6 +823,12 @@
           "summary": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
+        },
+        {
+          "headline": "French ex-President Sarkozy faces return to prison over alleged deal with Gadhafi",
+          "summary": "The Paris Court of Appeals has upheld former French President Nicolas Sarkozy’s criminal conspiracy conviction over efforts to secure Libyan funding for his 2007 presidential campaign",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/french-president-sarkozy-faces-return-prison-alleged-deal-138524918"
         }
       ]
     },
@@ -837,22 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
-          "summary": "CLEVELAND, Ohio — As Deshaun Watson was carted off rain-soaked Huntington Bank Field with 1:15 left in Sunday’s 16-13 loss to the Raiders, Browns fans chanted “Let’s go, Watson! Let’s go, Watson.” It was dramatically different from two years ago, when some fans cheered while Watson was down on the field in tears with his ruptured Achilles.",
+          "headline": "Celebrate No. 4’s record-breaking game with new ‘Jeremiah Smith 45-0’ t-shirt",
+          "summary": "The 2026 edition of The Game will be remembered for countless reasons throughout history. On Saturday, not only did Ohio State beat That Team Up North by the largest margin it ever has in the history of the rivalry, but the greatest wide receiver in college football history claimed even more records, including the Big Ten single-season touchdown mark,…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
+          "url": "https://sports.yahoo.com/college-football/articles/celebrate-no-4-record-breaking-190100704.html"
         },
         {
           "headline": "Women's college basketball rankings: UConn gets back on track with win over Duke, Texas enters top five",
           "summary": "This week's SEC/ACC Challenge has the potential to really shake up the rankings",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/"
-        },
-        {
-          "headline": "College basketball rankings: Houston races out to 8-0 start, holds on to No. 1 spot",
-          "summary": "Kelvin Sampson's Cougars are the top team in the CBS Sports Top 25 And 1 rankings",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-houston-top-25-and-1-updated/"
         },
         {
           "headline": "Amare Bynum has career highs of 27 points and 11 rebounds, Ohio State beats Lipscomb 93-71",
@@ -865,6 +859,12 @@
           "summary": "Jacory Croskey-Merritt ran for two touchdowns and Washington took advantage of six Arizona turnovers to win 27-17 over the Cardinals",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/commanders-shake-off-slow-start-force-6-turnovers-138521823"
+        },
+        {
+          "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
+          "summary": "Mac Jones threw two touchdown passes in the second half in his first start of the season and the San Francisco 49ers rallied from 14 points down at halftime to beat the Seattle Seahawks 20-17",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/mac-jones-rallies-49ers-14-points-beat-seahawks-138521915"
         }
       ]
     },
@@ -873,16 +873,22 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Dave Bautista’s Secret ‘Star Wars: Starfighter’ Role Revealed in Trailer",
+          "summary": "The 'Guardians of the Galaxy' star confirmed on Instagram that he's indeed voicing a character seen in the Star Wars trailer.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dave-bautista-star-wars-starfighter-role-trailer-1236764995/"
+        },
+        {
+          "headline": "Ray Nicholson on ‘The Mosquito Bowl,’ How an MRSA Infection Led Him to Acting and Why He’s Embracing Jack Nicholson’s Legacy: ‘I Want to Be Able to Make Him Proud’",
+          "summary": "Ray Nicholson has a standard reply for every stranger who stops him to say, “I love your dad.” “Dude, me too,” he responds to anyone who shares their thoughts, including me. “Let’s fucking go!",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/awards/ray-nicholson-mosquito-bowl-jack-nicholson-mrsa-1236959746/"
+        },
+        {
           "headline": "Naomi Watts, Sam Worthington and George Miller Join Rose Byrne on Australia’s Tropfest 2027 Jury (EXCLUSIVE)",
           "summary": "Oscar nominee Naomi Watts, “Avatar” star Sam Worthington and “Mad Max” filmmaker George Miller have joined the jury of Sydney-based short film festival Tropfest 2027. Rose Byrne, announced earlier, will serve as jury president.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/festivals/naomi-watts-sam-worthington-george-miller-tropfest-2027-jury-1236960663/"
-        },
-        {
-          "headline": "Late Critic Tony Rayns Honored, Nicholas Saputra and Sharifah Amani Named Inspiring Figures at Jogja-Netpac Asian Film Festival Awards",
-          "summary": "The late British critic and programmer Tony Rayns was honored for his impact on Indonesian and Asian cinema at the 21st Jogja-Netpac Asian Film Festival (JAFF) Awards, held Nov. 30 in pouring rain at Gelanggang Inovasi dan Kreativitas, Universitas Gadjah Mada, in Yogyakarta, Indonesia.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/critic-tony-rayns-nicholas-saputra-honored-jogja-netpac-awards-1236961061/"
         },
         {
           "headline": "Mike De Luca and Pam Abdy Moving to Netflix",
@@ -891,16 +897,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/mike-de-luca-pam-abdy-netflix-movies-1236736254/"
         },
         {
-          "headline": "‘Star Wars: Starfighter’ Trailer Shows Ryan Gosling in a Galaxy Far, Far Away",
-          "summary": "Can Gosling rescue Star Wars? Here's the first footage from the new film which Disney promises \"features all-new characters and locations.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/"
-        },
-        {
-          "headline": "Ventana Sur: 10 Takes, From Cinema Under More Threat to Teen Andean Futurism, a New-Look Vampire Pic and the Advance of AI",
-          "summary": "MONTEVIDEO, Uruguay –Cannes Marché du Film’s biggest overseas initiative, Ventana Sur, also Latin America’s largest film-TV market, bowed Nov. 30 in Uruguay’s Montevideo blessed by full summer sun and, in market terms, some tailwinds bit also challenges.",
+          "headline": "Late Critic Tony Rayns Honored, Nicholas Saputra and Sharifah Amani Named Inspiring Figures at Jogja-Netpac Asian Film Festival Awards",
+          "summary": "The late British critic and programmer Tony Rayns was honored for his impact on Indonesian and Asian cinema at the 21st Jogja-Netpac Asian Film Festival (JAFF) Awards, held Nov. 30 in pouring rain at Gelanggang Inovasi dan Kreativitas, Universitas Gadjah Mada, in Yogyakarta, Indonesia.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/ventana-sur-10-takes-right-wing-surge-next-gen-fantasy-1236960744/"
+          "url": "https://variety.com/2026/film/festivals/critic-tony-rayns-nicholas-saputra-honored-jogja-netpac-awards-1236961061/"
         }
       ]
     },
@@ -945,6 +945,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "“It’s Become Such a Phenomenon”: Verve on the Short Story IP Boom and How It’s Changing Hollywood",
+          "summary": "A modern spin on an age-old storytelling format is helping Hollywood reverse-engineer its book-to-screen boom with original stories while putting the power back in the hands of writers.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/hollywood-reddit-short-story-ip-verve-agency-1236764941/"
+        },
+        {
           "headline": "Cinema United Hires New State Government Affairs Director",
           "summary": "The movie theater lobbying group has tapped Meg Michiels, formerly of Citigroup, to head up its statehouse efforts.",
           "source": "The Hollywood Reporter",
@@ -957,22 +963,16 @@
           "url": "https://variety.com/2026/biz/news/jupiter-festival-media-leaders-convened-in-miami-1236960944/"
         },
         {
-          "headline": "Ashley Flowers’ ‘Crime Junkie’ Tops Apple’s 2026 Podcast Charts, Unseating Joe Rogan",
-          "summary": "Rogan's podcast has dropped back to the third most popular podcast on the Apple's 2026 U.S. Charts",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/digital/ashley-flowers-crime-junkie-tops-apples-2026-podcast-charts-unseating-joe-rogan-1236764848/"
+          "headline": "Apple Announces Agreements With CNN, BBC, AP And Other News Publishers For Use Of Content In Siri AI",
+          "summary": "Apple announced agreements on Monday with CNN, the BBC, the Associated Press and other news outlets for the use of their content in Siri AI. Other news publishers in the announcement included The Atlantic, Australian Broadcasting Corporation, Axios, The Chosun Daily, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/apple-cnn-ai-partnership-1237235295/"
         },
         {
           "headline": "Spanish Election: Socialist Party Defeat Raises Prospect Of First Far-Right Members Of Government Since Franco",
           "summary": "The prospect of the first far-right members of Spain’s government since General Franco is now likely following a defeat for the ruling Socialist Workers’ party (PSOE). Pedro Sánchez, who called an early snap election following nationwide protests, is set to lose to a coalition between the center-right Alberto Núñez Feijóo’s People’s Party and the…",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/spain-election-pedro-sanchez-socialist-loses-pp-vox-1237235150/"
-        },
-        {
-          "headline": "Condé Nast Owner Buys a Cruise Ship Operator",
-          "summary": "The acquisition of Lindblad Expeditions Holdings by the parent company of the Vogue magazine giant gives it a major way to expand its experiences division.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/conde-nast-owner-cruise-ship-operator-1236764789/"
         }
       ]
     },
@@ -981,16 +981,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "How Caribbean Up-And-Comer Sabrina Francis Made Grenadian Soca History With ‘Honor You’ While Developing Her ’Afro-Caribbean Pop’ Sound",
-          "summary": "Grenada has a new groovy soca queen — and her next mission is bringing her Afro-Caribbean pop to “all corners of the Earth.” Related What Can Spicemas 2024 Tell Us About the Future of Musical & Cultural Globalization? How Caribbean Up-And-Comer Coutain Is Breathing New Life into Trinidadian Classics With Smart Songwriting & Smooth Vocals Lady Lava Reigns…",
+          "headline": "Ella Langley’s ‘Choosin’ Texas’ Holds Off Holiday Hits for 30th Week Atop Hot 100",
+          "summary": "Ella Langley ’s “Choosin’ Texas” continues atop the Billboard Hot 100 for a record-extending 30th week at No. 1.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/features/sabrina-francis-caribbean-up-and-comer-november-2026-1236390903/"
+          "url": "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-number-one-30-weeks/"
         },
         {
-          "headline": "Beach Boys Singer Mike Love’s Cause of Death Revealed",
-          "summary": "Two days after his passing, a representative for late Beach Boys vocalist Mike Love has confirmed the singer’s cause of death. The unnamed spokesperson told TODAY.com that Love, 85, died of cardiac arrest at his home in Malibu, Calif.",
+          "headline": "Fuerza Regida Sues Sony Music to Escape Distro Deal After Big Legal Win Against Rancho Humilde",
+          "summary": "Following Fuerza Regida ’s big legal win against its label Rancho Humilde, the booming regional Mexican group is now suing Sony Music to prove that it is no longer bound to a distribution deal with the music giant. The new case comes days after a federal judge ruled that Fuerza was free of its record contract with Rancho under California’s so-called…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/beach-boys-singer-mike-love-cause-of-death-cardiac-arrest-1236390893/"
+          "url": "https://www.billboard.com/pro/fuerza-regida-sues-sony-music-to-escape-distribution-deal/"
         },
         {
           "headline": "What’s Going on With Katseye?",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T13:43:12-05:00"
+  "updatedAt": "2026-11-30T14:16:21-05:00"
 }
