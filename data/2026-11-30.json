@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
+          "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Judge temporarily halts Fort Hood gunman's firing squad execution",
+          "summary": "The man who killed 13 people and wounded 31 others in a shooting at the Army post in Fort Hood, Texas, in 2009 was set to die by firing squad Thursday, Dec. 3.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/"
+        },
+        {
+          "headline": "Democratic governor on why he signed his children up for Trump Accounts",
+          "summary": "Roughly 70 million children are eligible for Trump Accounts and, according to the White House, the Trump administration auto-enrolled roughly 60 million children into the tax-advantaged savings program in October. Jared Polis, the Democratic governor of Colorado, said he signed his children up and joins CBS News to discuss why.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/democratic-governor-why-he-signed-children-up-trump-accounts/"
+        },
+        {
           "headline": "Russell Brand accuser speaks out to criticise use of rape myths in court",
           "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Fort Hood shooter Nidal Hasan appears in court in bid to delay execution",
-          "summary": "Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
-        },
-        {
-          "headline": "'Slopaganda' named Oxford word of the year 2026",
-          "summary": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Nvidia's Jensen Huang to appear before House committees",
-          "summary": "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
         },
         {
           "headline": "Controversial former LA coroner Thomas Noguchi dies at 99",
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127534455879606720",
+          "created_at": "2026-11-30T22:45:16.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Reuters earlier reported - Iraq was considering suspending OPEC membership amid capacity clash with Saudi Arabia. However, a subsequent update emerged through Iraq's Oil Ministry denying any plan to exit OPEC or suspend its membership. Some commentators have suggested, Iraq may https://t.co/EBuDHYnKsz",
+          "url": "https://x.com/Osint613/status/2127534455879606720",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127532517079343609",
+          "created_at": "2026-11-30T22:37:34.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "“Have you ever led anything in your life?”\n\nMike Macdonald isn’t interested in pointing fingers with a lot of season still to play.\n\nHow can you not love this response? https://t.co/brjwqMQc5d",
+          "url": "https://x.com/Outkick/status/2127532517079343609",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127531296175861848",
+          "created_at": "2026-11-30T22:32:43.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: FEDERAL COURT HALTS EXECUTION OF CONVICTED FORT HOOD SHOOTER\n\nA federal court has temporarily halted the execution of Nidal Malik Hasan, who was scheduled to be put to death on December 3.\n\nHasan now has until June 1, 2027, to file a petition challenging his sentence.",
+          "url": "https://x.com/RealAmVoice/status/2127531296175861848",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127528598948942257",
+          "created_at": "2026-11-30T22:22:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Alabama could move on from Kalen DeBoer if the Tide miss the College Football Playoff. And I don’t think Alabama fans would vote themselves into the playoff. They’re more disgusted than non-Alabama fans are with their overall performance. https://t.co/rh2sKRvqsd",
+          "url": "https://x.com/ClayTravis/status/2127528598948942257",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127528171868500273",
+          "created_at": "2026-11-30T22:20:18.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Former Secretary of State Antony Blinken says shutting Starlink off in Iran would also shut it off for the dissidents, and SpaceX is virtually the sole provider\n\n\"When it comes to Starlink, for example, they have hundreds of vendors\"\n\n\"If you say, oh, well, it should be shut down https://t.co/2YBK0ssSBW",
+          "url": "https://x.com/_Investinq/status/2127528171868500273",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127526838062686495",
           "created_at": "2026-11-30T22:15:00.000Z",
@@ -189,16 +239,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127520421998477661",
-          "created_at": "2026-11-30T21:49:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions. \n\nHe warned of “many more closures and seizures” over the next 2 weeks. https://t.co/flrZCeOjba",
-          "url": "https://x.com/Osint613/status/2127520421998477661",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127520388066558442",
           "created_at": "2026-11-30T21:49:22.000Z",
           "author_name": "Clay Travis",
@@ -277,16 +317,6 @@
           "url": "https://x.com/ClayTravis/status/2127513564525306309",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127512658589180109",
-          "created_at": "2026-11-30T21:18:39.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Police have reportedly arrested a 22-year-old Jordanian exchange student in connection with an alleged su*cide attack at a Christmas market in Trier, Germany.\n\n“Christmas market is closed until further notice.” https://t.co/wrBnwas2hD",
-          "url": "https://x.com/RealAmVoice/status/2127512658589180109",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127508405736644733",
@@ -409,16 +439,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127474077246095571",
-          "created_at": "2026-11-30T18:45:21.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "My top ten. https://t.co/qN7PGZ3Oq2",
-          "url": "https://x.com/ClayTravis/status/2127474077246095571",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127472074658840748",
           "created_at": "2026-11-30T18:37:23.000Z",
           "author_name": "Sport & State",
@@ -469,16 +489,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127467171605262635",
-          "created_at": "2026-11-30T18:17:54.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Oh boy… https://t.co/3HowQ1EdL7",
-          "url": "https://x.com/Outkick/status/2127467171605262635",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127465612691566949",
           "created_at": "2026-11-30T18:11:43.000Z",
           "author_name": "The Kobeissi Letter",
@@ -505,16 +515,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️US banks are sitting on $486 billion in unrealized losses on investment securities, according to FDIC figures.\n\nThe real danger is what banks stop financing in order to survive those losses.\n\nA bank can wait years for its bonds to mature. It cannot force its depositors to wait https://t.co/Xju3NyXbnS",
           "url": "https://x.com/_The_Prophet__/status/2127455325762826735",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127452671225565521",
-          "created_at": "2026-11-30T17:20:17.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Fundstrat's Tom Lee says 2027 could be one of the best years for a 20% gain in the S&amp;P 500, with the best odds of a double digit year since 2023\n\n\"I know this is going to sound very, very strange, but I think next year is probably the best odds of a double digit gain that we've https://t.co/iM4et5peUD",
-          "url": "https://x.com/_Investinq/status/2127452671225565521",
           "verified": true,
           "verified_type": "blue"
         },
@@ -745,6 +745,24 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Congress’ year-end to-do list: From the Politics Desk",
+          "summary": "The lame duck session of Congress kicks into high gear this week as the House and Senate return from Thanksgiving recess for one last push before the end of the year.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/politics-news/congress-year-end-list-politics-desk-rcna612064"
+        },
+        {
+          "headline": "A little-known Patriot Act provision lets the government probe Americans' finances",
+          "summary": "Twenty-five years after the 9/11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-5983564/a-little-known-patriot-act-provision-lets-the-government-probe-americans-finances"
+        },
+        {
+          "headline": "Nvidia's Jensen Huang to appear before House committees",
+          "summary": "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+        },
+        {
           "headline": "Aaron Glenn says he'll return from the bye with answers on how to improve the suddenly surging Jets",
           "summary": "The New York Jets have won two consecutive road games, beating the Los Angeles Chargers and Miami Dolphins",
           "source": "ABC News",
@@ -755,24 +773,6 @@
           "summary": "Kevin Hern, who's represented Oklahoma in the House since 2018, was sworn in early to the Senate, after being elected to a six-year term in the new year.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/kevin-hern-sworn-in-early-as-oklahomas-newest-senator/"
-        },
-        {
-          "headline": "Mississippi governor calls for lawmakers to redraw the state’s Supreme Court districts",
-          "summary": "Mississippi Gov. Tate Reeves on Monday called lawmakers into a special session this week to redraw the state’s Supreme Court districts.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-redraw-state-supreme-court-districts-rcna612050"
-        },
-        {
-          "headline": "These identical twins are making history, with one replacing the other in Congress",
-          "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
-        },
-        {
-          "headline": "Anthropic has found a theoretical way to crack advanced encryption",
-          "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable. (Image credit: KIRILL KUDRYAVTSEV/AFP)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
         }
       ]
     },
@@ -781,10 +781,10 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-          "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+          "headline": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
         },
         {
           "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
@@ -817,16 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Oklahoma's Noah Best receives SEC weekly award after win over Missouri",
-          "summary": "The Oklahoma Sooners pulled out a thrilling, come-from-behind win on Saturday against the Missouri Tigers . The Sooners trailed 20-0 early in the game, before rallying for a 34-31 win.",
+          "headline": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
+          "summary": "CLEVELAND, Ohio — As Deshaun Watson was carted off rain-soaked Huntington Bank Field with 1:15 left in Sunday’s 16-13 loss to the Raiders, Browns fans chanted “Let’s go, Watson! Let’s go, Watson.” It was dramatically different from two years ago, when some fans cheered while Watson was down on the field in tears with his ruptured Achilles.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/oklahomas-noah-best-receives-sec-220054623.html"
+          "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
         },
         {
-          "headline": "Clemson’s Rivalry Win Over South Carolina Felt Different, Then The Same",
-          "summary": "CLEMSON, SC - NOVEMBER 28: Clemson Tigers wide receiver Bryant Wesco Jr. (12) reacts after scoring the winning touchdown during a college football game between the South Carolina Gamecocks and the Clemson Tigers on November 28, 2026 at Memorial Stadium in Clemson, S.C.",
+          "headline": "UH women’s basketball team falls to Stanford",
+          "summary": "Khalilah Mitchell is still adjusting to her new role of head coach. “One thing I’ve got from this position is that everyone wants to tell me what to do,” said Mitchell, after her University of Hawaii women’s basketball team’s 67-56 loss to Stanford on Sunday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/clemson-rivalry-win-over-south-220000186.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/uh-women-basketball-team-falls-223500878.html"
         },
         {
           "headline": "Matinpalo scores to lift Senators past Predators 3-2",
@@ -841,10 +841,10 @@
           "url": "https://abcnews.com/Sports/wireStory/mac-jones-rallies-49ers-14-points-beat-seahawks-138521915"
         },
         {
-          "headline": "Morgan Geekie scores in OT, lifting Bruins past Canucks 4-3",
-          "summary": "Morgan Geekie scored a power-play goal 2:47 into overtime to lift the Boston Bruins to a 4-3 victory over the Vancouver Canucks on Sunday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/morgan-geekie-scores-ot-lifting-bruins-past-canucks-138522189"
+          "headline": "7 biggest takeaways from Eric DeCosta's Ravens bye-week news conference",
+          "summary": "The Baltimore Ravens are entering their bye week with a 4-8 record, a seven-game losing streak, and considerable uncertainty about the franchise's direction after a disappointing start to Jesse Minter's tenure as head coach. General manager Eric DeCosta met with reporters Monday, addressing several of the organization's biggest issues, including Lamar…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/7-biggest-takeaways-eric-decostas-223329616.html"
         }
       ]
     },
@@ -853,10 +853,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Clint Eastwood’s Kids Are Telling Him to ‘Chill Out’ and Not Direct Another Movie at 96 Years Old, Says Daughter Alison: ‘You’ve Worked Your Whole Life’",
-          "summary": "Alison Eastwood, the daughter of four-time Oscar winner Clint Eastwood, recently told Fox News Digital that her father is finally enjoying his “downtime” after a famed career both in front of and behind the camera. Although he hasn’t announced his retirement, Alison Eastwood added that she and her siblings are always encouraging their father to […]",
+          "headline": "Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore",
+          "summary": "Quentin Tarantino has infamously said his tenth film will be his last — but now, the famed director is walking back the claim, saying that the older he gets, the less frightening the idea of making “old man movies” sounds. Tarantino discussed his decision in a recently released Netflix roundtable with David Fincher and Brad […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-kids-telling-him-stop-directing-movies-1236961274/"
+          "url": "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/"
+        },
+        {
+          "headline": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
+          "summary": "Sometimes it takes an outsider to shine a harsh spotlight on the truth. In fact-based “The Editor” (“El director”), veteran war correspondent David Jiménez is plucked from his post in Asia to take over a flagging El Mundo, Spain’s second-largest newspaper.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/the-editor-newsroon-drama-dani-de-la-orden-carmen-machi-1236961289/"
         },
         {
           "headline": "Brad Bird on Finally Realizing His Dream of ‘Ray Gunn,’ Passing on ‘Star Wars’ and His Future at Pixar",
@@ -871,16 +877,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/charles-tremblay-exits-tiff-the-market-1236765227/"
         },
         {
-          "headline": "Pedro Pascal Changed His Name to ‘Alex’ as a Young Actor Because Roles Were ‘Limited’ for Latinos: Some Parts Were ‘Kept From Me’ as a ‘White-Looking Pedro’",
-          "summary": "Pedro Pascal recently told The New York Times that, as a young actor, he went by “Alex” to land acting work since roles for Latinos at that time were so “limited.” Pascal, who at first went by his legal name Pedro Balmaceda, started changing his name to help get work after his mom died while […]",
+          "headline": "Thomas Noguchi, ‘Coroner to the Stars’ Including Marilyn Monroe and Sharon Tate, Dies at 99",
+          "summary": "Thomas Noguchi, the longtime chief medical examiner who determined the causes of death for stars including Marilyn Monroe, Natalie Wood and Sharon Tate, died on Sunday. He was 99.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/pedro-pascal-changed-name-alex-roles-limited-latino-1236961155/"
-        },
-        {
-          "headline": "‘Dune 3’ Premiere Delayed Amid L.A. Flood Warnings",
-          "summary": "The project will now unfurl a day later on Wednesday.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-premiere-delayed-amid-l-a-flood-1236765082/"
+          "url": "https://variety.com/2026/film/people-news/thomas-noguchi-dead-coroner-to-stars-1236961286/"
         }
       ]
     },
@@ -889,34 +889,34 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
+          "summary": "Netflix is giving anime its own front-of-house destination. Starting Dec.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/demon-slayer-edgerunners-2-top-netflix-new-monthly-anime-chart-1236961370/"
+        },
+        {
+          "headline": "Where to Watch Disney’s ‘Holiday Spectacular’ With ‘DWTS’ Cast, Aespa, Kelly Clarkson and More",
+          "summary": "Hosted by Derek Hough and narrated by Quinta Brunson, the two-hour special also features performances by Alanis Morissette, Madison Beer, The War and Treaty, Anthony Ramos and Warren Zeiders.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-disney-holiday-spectacular-2026-special-free-stream-1236765249/"
+        },
+        {
           "headline": "‘Bad Monkey’ Lands Early Season 3 Renewal At Apple",
           "summary": "Apple TV has renewed Bad Monkey for a third season, just days ahead of its upcoming second season premiere on December 2. The comedy’s Season 2 will air one episode at premiere with new episodes dropping Wednesdays until February 3.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/bad-monkey-season-3-renewal-apple-tv-1237235655/"
         },
         {
-          "headline": "Dangerous & Rare Storm Will Pound Vulnerable Areas Of L.A. Hard; Evacuation Warnings Issued For Palisades & Other Burn Scars",
+          "headline": "Dangerous & Rare Storm Will Pound Vulnerable Areas Of L.A. Hard; Locally Catastrophic Flooding Likely",
           "summary": "The National Weather Service today increased the projected intensity and rainfall totals from the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all sorts of trouble to Southern California.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/"
-        },
-        {
-          "headline": "Netflix Doubles Down on Anime With a Dedicated Hub on Home Screens Worldwide",
-          "summary": "Anime viewing on Netflix has tripled since 2019, and the streamer says nearly half its subscribers worldwide watched anime in the past year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-anime-hub-worldwide-home-screens-1236764697/"
         },
         {
           "headline": "Maura Higgins Offered ‘Love Island’ U.K. Hosting Role, Had to Turn Down Due to Another Dating Show",
           "summary": "The former 'Love Island' star was the \"first choice\" to host the series amid Maya Jama's exit, sources tell The Hollywood Reporter, but she had to turn it down because she's already signed on to host the Disney+ reboot of 'Blind Date.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/maura-higgins-love-island-uk-host-turned-down-blind-date-1236765195/"
-        },
-        {
-          "headline": "Macy’s Thanksgiving Parade Hits 21.5 Million Viewers After NYC Weather Delay",
-          "summary": "Macy’s 100th Thanksgiving Day Parade — which took place not on Thanksgiving Day but on the Saturday after the holiday due to extreme weather in New York City — reached 21.5 million viewers across NBC, Peacock and Telemundo. Because of the postponement, which was announced the afternoon before, NBC re-aired the 2025 parade on Thanksgiving […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/macys-thanksgiving-parade-ratings-1236961138/"
         }
       ]
     },
@@ -931,10 +931,10 @@
           "url": "https://deadline.com/2026/11/knicks-white-house-snub-1237235679/"
         },
         {
-          "headline": "Thomas Noguchi Dies: L.A.’s “Coroner To The Stars” Who Investigated Deaths Of Monroe, RFK, Belushi & More Was 99",
-          "summary": "Dr. Thomas Noguchi, the longtime Los Angeles County medical examiner known as “Coroner to the Stars” who did death investigations on Marilyn Monroe, Janis Joplin, Natalie Wood, John Belushi and many other celebrities, died Sunday.",
+          "headline": "Skydance Buyouts Impact CBS Stations; Local Philadelphia Anchor Among Those Departing",
+          "summary": "UPDATED, with additional announcements: The buyouts across Skydance have impacted CBS’ station group, with a number of staffers taking the package, including anchors at the network’s Chicago and Philadelphia outlets. Ukee Washington, anchor at CBS Philadelphia since 1995, will retire in February, the station anounced on Monday.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/11/thomas-noguchi-dead-coroner-to-the-stars-1237235711/"
+          "url": "https://deadline.com/2026/11/cbs-buyouts-local-stations-skydance-1237231967/"
         },
         {
           "headline": "“It’s Become Such a Phenomenon”: Verve on the Short Story IP Boom and How It’s Changing Hollywood",
@@ -961,16 +961,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Koe Wetzel & Ella Langley’s ‘Jaded’ Hits No. 1 on Country Airplay",
-          "summary": "Koe Wetzel and Ella Langley earn their second and seventh No. 1, respectively, on Billboard ’s Country Airplay chart with “Jaded.” The collaboration rises a spot on the survey (dated Dec.",
+          "headline": "Ella Langley Makes Hot Country Songs History as ‘Choosin’ Texas’ Breaks All-Time No. 1 Weeks Record",
+          "summary": "Ella Langley ‘s “Choosin’ Texas” logs a 51st week atop Billboard ’s Hot Country Songs chart (dated Dec. 5), breaking the all-time record set for the most time at No.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/koe-wetzel-ella-langley-jaded-no-1-country-airplay-1236391292/"
+          "url": "https://www.billboard.com/music/chart-beat/ella-langley-breaks-all-time-hot-country-songs-record-1236391365/"
         },
         {
-          "headline": "Vocaloid Culture Crosses the Sea: Breaking Down the Global Music Trends on BEYOND BORDERs ‘EMERGE M ♡ DE MIKU’ EP Feat. Grimes & More",
-          "summary": "Vocaloid culture, nurtured primarily in Japan, has now firmly established itself as a music scene in its own right. BEYOND BORDERs, an international Vocaloid song co-production project by DWANGO, is an effort to bring that culture to the world alongside overseas artists and music creators.",
+          "headline": "Ariana Grande Ties Her Grammy Personal Best as 2027 Nominees for Best Compilation Soundtrack for Visual Media Are Named",
+          "summary": "When the 2027 Grammy nominations were announced on Nov. 16, the nominations list had scant information in the category of best compilation soundtrack for visual media.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/vocaloid-culture-beyond-borders-emerge-m-de-miku-ep-grimes-1236391323/"
+          "url": "https://www.billboard.com/lists/grammy-nominees-2027-compilation-soundtrack-visual-media/"
         },
         {
           "headline": "Al Jardine Pens Moving Tribute to Mike Love: ‘So Long, Dear Brother’",
@@ -993,5 +993,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T17:16:07-05:00"
+  "updatedAt": "2026-11-30T17:49:00-05:00"
 }
