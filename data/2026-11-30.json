@@ -6,10 +6,16 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
-          "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          "headline": "Anthropic has found a theoretical way to crack advanced encryption",
+          "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable. (Image credit: KIRILL KUDRYAVTSEV/AFP)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        },
+        {
+          "headline": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
         },
         {
           "headline": "Amazon is adding AI-agent docs, sheets and slides tools",
@@ -18,22 +24,16 @@
           "url": "https://www.cbsnews.com/news/aws-quick-docs-sheets-slides-tools/"
         },
         {
-          "headline": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-          "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
-        },
-        {
           "headline": "UK says cyberattack on pensions department was ‘AI-enabled’",
           "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
         },
         {
-          "headline": "New AI-driven chemistry discovery points the way to ‘alien science’",
-          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+          "headline": "Who will clean up when AI data centers become obsolete?",
+          "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt. (Image credit: Anna Moneymaker)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
         }
       ]
     },
@@ -48,28 +48,28 @@
           "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Death of former manager Paul McGuinness at 75 an 'incalculable loss' - U2",
-          "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss"
+          "headline": "Musk denies Iran used Starlink during war, Trump says \"it's possible\"",
+          "summary": "An Iranian official suggested Monday that Tehran's military had used SpaceX's Starlink satellite network as the \"lawful spoils of war.\" A story first published Saturday by the Washington Post said the Islamic Republic had used the system to help it target U.S. forces.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/musk-denies-iran-used-starlink-during-war-trump-says-its-possible/"
         },
         {
-          "headline": "House panel issues JFK files report, recommends Congress rebuke CIA",
-          "summary": "The House task force pushing for the release of long-secret records related to the killing of President John F. Kennedy called on Congress to rebuke the CIA over the assassination.",
+          "headline": "White House debuts hologram Christmas tree",
+          "summary": "Melania Trump unveiled the 2026 White House Christmas decorations, with the theme of America in Bloom.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/"
+          "url": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/"
+        },
+        {
+          "headline": "Canada 'disappointed' after losing global sport events over Russian athlete restrictions",
+          "summary": "Canada still bars Russian and Belarusian athletes from competing under their national flags and anthems due to the Ukraine war.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "How Melania Trump decorated the White House for Christmas",
           "summary": "This year's decorations include a hologram tree and a tribute to Gold Star families.",
           "source": "ABC News",
           "url": "https://abcnews.com/GMA/Living/first-lady-melania-trump-unveils-2026-white-house-christmas-theme/story?id=138534265"
-        },
-        {
-          "headline": "'Subjects' identified after teen shot and killed while camping: Sheriff's office",
-          "summary": "Carey Washington \"Wash\" Vinson was fatally shot on Nov. 22 while camping near the Blackwater River in Santa Rosa County, Florida.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/subjects-identified-fatal-shooting-teenage-camper-sheriffs-office/story?id=138538319"
         }
       ]
     },
@@ -79,12 +79,82 @@
       "stories": [],
       "posts": [
         {
-          "id": "2127488844878495962",
-          "created_at": "2026-11-30T19:44:02.000Z",
+          "id": "2127495995462467964",
+          "created_at": "2026-11-30T20:12:26.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "The Guardian: Why Anthropic is Delaying its New Model:\n\nAnthropic has found a quantum algorithm that breaks ML-KEM.\n\nML-KEM, once called CRYSTALS-Kyber, is the main post-quantum encryption standard approved by the U.S. National Institute of Standards and Technology.\n\nThe https://t.co/0kFNpb9fiy",
-          "url": "https://x.com/Osint613/status/2127488844878495962",
+          "text": "Israel’s security cabinet approved a pilot deployment of foreign troops from Uganda and Morocco to Gaza under the US-backed International Stabilization Force (ISF).",
+          "url": "https://x.com/Osint613/status/2127495995462467964",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127495057888497682",
+          "created_at": "2026-11-30T20:08:43.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Auburn Crushes Alabama's Soul, CFP Picture, Aaron Rodgers Mess, &amp; LSU v. SEC https://t.co/5GIZmAwZhx",
+          "url": "https://x.com/ClayTravis/status/2127495057888497682",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127494743676596448",
+          "created_at": "2026-11-30T20:07:28.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Monday's New York Times front page claims Republican food stamp cuts are \"denying millions of children help.\" The face of the story is a New Orleans preschool teacher who says she skips meals so her son can eat. https://t.co/M3213BAW5f",
+          "url": "https://x.com/RealAmVoice/status/2127494743676596448",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127493697432391864",
+          "created_at": "2026-11-30T20:03:19.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"THE GOP NEEDS TO LOOK AT THE SPANISH ELECTIONS\"\n\n\"Reverse engineer this! We've got an election coming up in 2028...we need to understand and learn what we can, on this situation to bring this type of messaging to the American people!\" @JackPosobiec https://t.co/jLttUYYrwd",
+          "url": "https://x.com/RealAmVoice/status/2127493697432391864",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127492844005003660",
+          "created_at": "2026-11-30T19:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FORT HOOD SHOOTER BEGS FOR STAY, USAID FILES EXPOSE CENSORSHIP | AMERICAS VOICE LIVE https://t.co/z2jqZbjn2V",
+          "url": "https://x.com/RealAmVoice/status/2127492844005003660",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127492728032288899",
+          "created_at": "2026-11-30T19:59:27.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009.\n\nSince 2022, this figure has risen +2.0 percentage points.\n\nOver this period, interest payments on federal debt have more than doubled, to an annualized record of $1.32 trillion.\n\nAs a https://t.co/5sc4LeLhYr",
+          "url": "https://x.com/KobeissiLetter/status/2127492728032288899",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127492144344731875",
+          "created_at": "2026-11-30T19:57:08.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "OFFICIAL TRUMP ACCOUNT CALLS OUT TMZ OVER ICE VIDEO \"SKEW REALITY FOR CLICKS\"\n\nHave you seen this video circulating? TMZ called it: \"Federal immigration agents drag man out of California grocery store.\"\n\nBut @TrumpWarRoom stated: \"What TMZ won't tell you is this was a targeted",
+          "url": "https://x.com/RealAmVoice/status/2127492144344731875",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127491213980848570",
+          "created_at": "2026-11-30T19:53:26.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The Guardian: Anthropic delays new AI model after discovery of potential threat to global encryption.\n\nAnthropic has reportedly discovered a quantum algorithm capable of breaking ML-KEM, a widely used encryption standard designed to protect data against future quantum-computer https://t.co/0kFNpb9fiy",
+          "url": "https://x.com/Osint613/status/2127491213980848570",
           "verified": true,
           "verified_type": "blue"
         },
@@ -149,52 +219,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127483803979465031",
-          "created_at": "2026-11-30T19:24:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: 73 PAGE REPORT SAYS CIA MISLED INVESTIGATORS ON JFK ASSASSINATION\n\nRep. Anna Paulina Luna’s task force based the report on nearly 100,000 pages Trump ordered released, stating, \"President Trump fulfilled his promise to declassify these files.\"\n\n\"It finds senior CIA",
-          "url": "https://x.com/RealAmVoice/status/2127483803979465031",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127481171097579646",
-          "created_at": "2026-11-30T19:13:32.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CHAPELLE CONFRONTED ON KIRK COMMENTS\n\nDave Chappelle was asked if he regrets saying he \"feels better\" after Charlie Kirk was m*rdered. He is now blaming the video as \"stolen\".\n\nHe replied, \"the real problem is people who record a show, put it online, and criticize something they",
-          "url": "https://x.com/RealAmVoice/status/2127481171097579646",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127480633559543849",
           "created_at": "2026-11-30T19:11:24.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Anthropic is set to announce that it has discovered a way to \"break\" advanced encryption designed to withstand attacks from quantum computers, per The Guardian.\n\nThe breakthrough threatens encryption standards widely used by banks, governments, cloud providers, and",
           "url": "https://x.com/KobeissiLetter/status/2127480633559543849",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127479383635931450",
-          "created_at": "2026-11-30T19:06:26.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "OpenAI: \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.\"\n\nThe company wants caps on AI intelligence relative to humans, plus mandatory safety demonstrations before each new capability threshold. https://t.co/0kFNpb9fiy",
-          "url": "https://x.com/Osint613/status/2127479383635931450",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127477743659200516",
-          "created_at": "2026-11-30T18:59:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HUMAN EVENTS DAILY WITH JACK POSOBIEC https://t.co/fAYcafhGwk",
-          "url": "https://x.com/RealAmVoice/status/2127477743659200516",
           "verified": true,
           "verified_type": "business"
         },
@@ -217,16 +247,6 @@
           "url": "https://x.com/ClayTravis/status/2127474077246095571",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127474057537052747",
-          "created_at": "2026-11-30T18:45:16.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "JUST IN: @POTUS MEETING WITH BOARD OF PEACE TODAY\n\nPer a WH official, Townhall and Reuters are reporting that President Trump is meeting with Jared Kushner, Steve Witkoff, and Tony Blair to discuss the status of the Gaza peace plan.\n\nhttps://t.co/rt98v3Fu3Z",
-          "url": "https://x.com/RealAmVoice/status/2127474057537052747",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127472074658840748",
@@ -469,16 +489,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127432005629489548",
-          "created_at": "2026-11-30T15:58:10.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Front page of @nytimes today: morbidly obese woman says she is having to skip meals due to food stamp cuts. I can’t believe this is real. https://t.co/FevcCnRvdw",
-          "url": "https://x.com/ClayTravis/status/2127432005629489548",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127429877296955407",
           "created_at": "2026-11-30T15:49:43.000Z",
           "author_name": "Tim Pool",
@@ -497,16 +507,6 @@
           "url": "https://x.com/elonmusk/status/2127428344585114036",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127428108407939165",
-          "created_at": "2026-11-30T15:42:41.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%\n5. Dell, $DELL: +27%\n6. Micron, $MU: +26%\n7. Seagate, $STX: +26%\n8. Marvell Technology, $MRVL: +26%\n9. Arm, $ARM: +24%\n10. Tesla,",
-          "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127427450988892245",
@@ -765,22 +765,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Man was dragged \"like a dog\" during ICE arrest, witness says",
-          "summary": "A chaotic scene erupted as a federal immigration agent was captured on video dragging a man outside a grocery store near Bakersfield, California.",
+          "headline": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+          "summary": "Senate Democrats are set to elect their new leadership on Tuesday, determining who will helm their sizable majority in the new Congress following massive midterm gains.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/"
+          "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
+        },
+        {
+          "headline": "House panel issues JFK files report, recommends Congress rebuke CIA",
+          "summary": "The House task force pushing for the release of long-secret records related to the killing of President John F. Kennedy called on Congress to rebuke the CIA over the assassination.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/"
         },
         {
           "headline": "What does a Senate majority leader actually do anyway?",
           "summary": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails. (Image credit: Alex Wong)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen"
-        },
-        {
-          "headline": "White House debuts hologram Christmas tree",
-          "summary": "Melania Trump unveiled the 2026 White House Christmas decorations, with the theme of America in Bloom.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/"
         },
         {
           "headline": "The Supreme Court case that could change America's gun laws",
@@ -801,28 +801,28 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-          "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
+          "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
+          "summary": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
         },
         {
-          "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-          "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+          "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+          "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
-        },
-        {
-          "headline": "Nvidia expands chip export controls to curb smuggling",
-          "summary": "Chipmaker Nvidia is expanding restrictions on chip sales to foreign nations to protect American technology.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
+          "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
         },
         {
           "headline": "WLFI drops over 50% as World Liberty Financial sells holdings",
           "summary": "The company said it sold some crypto holdings to pay down debt after the WLFI coin lost half its value over the weekend.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/"
+        },
+        {
+          "headline": "Nvidia expands chip export controls to curb smuggling",
+          "summary": "Chipmaker Nvidia is expanding restrictions on chip sales to foreign nations to protect American technology.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
         },
         {
           "headline": "French ex-President Sarkozy faces return to prison over alleged deal with Gadhafi",
@@ -837,10 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Three takeaways following Washington's thrilling victory over Oregon",
-          "summary": "Purple reigned in Autzen Stadium on Saturday night, as Washington knocked off its archrival and the No. 12-ranked Oregon Ducks , keeping them out of the Big Ten Championship and College Football Playoff.",
+          "headline": "Recap: Texans respond late vs. Ravens, Ka'imi Fairbairn drills OT-winning field goal",
+          "summary": "C.J. Stroud is the main act, but Ka'imi Fairbairn is the knockout punch.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/three-takeaways-following-washingtons-thrilling-193018217.html"
+          "url": "https://sports.yahoo.com/nfl/articles/recap-texans-respond-vs-ravens-200902632.html"
+        },
+        {
+          "headline": "Manchester City want an explanation rather than an apology from Pro Ref over decisions in their 2-2 draw with Arsenal, as per a new report.",
+          "summary": "The referees' body is not expected to apologise to Manchester City over Viktor Gyokeres' added-time handball, with the incident viewed as a subjective call rather than a clear factual error by the officials. Enzo Maresca had said after Sunday's game at the Emirates Stadium that City would wait for an apology , referring to the one Pro Ref issued to…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/manchester-city-want-explanation-rather-200700027.html"
         },
         {
           "headline": "Women's college basketball rankings: UConn gets back on track with win over Duke, Texas enters top five",
@@ -849,22 +855,16 @@
           "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/"
         },
         {
-          "headline": "Morgan Geekie scores in OT, lifting Bruins past Canucks 4-3",
-          "summary": "Morgan Geekie scored a power-play goal 2:47 into overtime to lift the Boston Bruins to a 4-3 victory over the Vancouver Canucks on Sunday",
+          "headline": "Amare Bynum has career highs of 27 points and 11 rebounds, Ohio State beats Lipscomb 93-71",
+          "summary": "Amare Bynum had career highs of 27 points and 11 rebounds, John Mobley Jr. scored 20 and had seven assists and Ohio State beat Lipscomb 93-71",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/morgan-geekie-scores-ot-lifting-bruins-past-canucks-138522189"
+          "url": "https://abcnews.com/Sports/wireStory/amare-bynum-career-highs-27-points-11-rebounds-138521544"
         },
         {
-          "headline": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
-          "summary": "Scottie Barnes matched his career high with 41 points and added 10 rebounds, Collin Murray-Boyles scored 18 points and the Toronto Raptors beat Denver 118-105 , snapping a seven-game losing streak against the Nuggets",
+          "headline": "Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals",
+          "summary": "Jacory Croskey-Merritt ran for two touchdowns and Washington took advantage of six Arizona turnovers to win 27-17 over the Cardinals",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/barnes-matches-career-high-41-points-raptors-beat-138522836"
-        },
-        {
-          "headline": "Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons",
-          "summary": "Franz Wagner scored 31 points and Desmond Bane added 27 as the Orlando Magic beat the Detroit Pistons 108-101 on Sunday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/franz-wagners-31-points-desmond-banes-27-lead-138522928"
+          "url": "https://abcnews.com/Sports/wireStory/commanders-shake-off-slow-start-force-6-turnovers-138521823"
         }
       ]
     },
@@ -873,34 +873,34 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "‘Concrete Land’ Director to Buy Land for Family in Doc With Doha Prize Money, but Adds, ‘They Changed My Life More Than I Changed Theirs’",
-          "summary": "A pet sheep named Badrya brought Palestinian-Jordanian filmmaker Asmahan Bkerat and her childhood friend and creative partner Ban Maraqa into the lives of the Najars, an Afro-Palestinian Bedouin family living on the outskirts of Amman. Intrigued when they spotted the family’s grandmother, Hakima, walking her sheep on a leash, the pair struck up a…",
+          "headline": "Pedro Pascal Changed His Name to ‘Alex’ as a Young Actor Because Roles Were ‘Limited’ for Latinos: Some Parts Were ‘Kept From Me’ as a ‘White-Looking Pedro’",
+          "summary": "Pedro Pascal recently told The New York Times that, as a young actor, he went by “Alex” to land acting work since roles for Latinos at that time were so “limited.” Pascal, who at first went by his legal name Pedro Balmaceda, started changing his name to help get work after his mom died while […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/concrete-land-asmahan-bkerat-doha-1236960851/"
+          "url": "https://variety.com/2026/film/news/pedro-pascal-changed-name-alex-roles-limited-latino-1236961155/"
         },
         {
-          "headline": "Dave Bautista’s Secret ‘Star Wars: Starfighter’ Role Revealed in Trailer",
-          "summary": "The 'Guardians of the Galaxy' star confirmed on Instagram that he's indeed voicing a character seen in the Star Wars trailer.",
+          "headline": "‘Dune: Part 3’ Premiere Moved to Wednesday Due to Severe Weather Forecast",
+          "summary": "The world premiere of “Dune: Part 3” in Los Angeles set for Tuesday, Dec. 1 has been moved to Wednesday.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/"
+        },
+        {
+          "headline": "Kate Middleton Shares Journey After Cancer in New Documentary: Here’s Where to Watch ‘Heal’ Online Free",
+          "summary": "The new documentary offers a rare behind-the-scenes look at the Princess of Wales’ journey following her cancer diagnosis.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dave-bautista-star-wars-starfighter-role-trailer-1236764995/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/where-to-watch-kate-middleton-documentary-heal-free-online-1236764073/"
         },
         {
-          "headline": "Ray Nicholson on ‘The Mosquito Bowl,’ How an MRSA Infection Led Him to Acting and Why He’s Embracing Jack Nicholson’s Legacy: ‘I Want to Be Able to Make Him Proud’",
-          "summary": "Ray Nicholson has a standard reply for every stranger who stops him to say, “I love your dad.” “Dude, me too,” he responds to anyone who shares their thoughts, including me. “Let’s fucking go!",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/awards/ray-nicholson-mosquito-bowl-jack-nicholson-mrsa-1236959746/"
-        },
-        {
-          "headline": "Mike De Luca and Pam Abdy Moving to Netflix",
-          "summary": "The recently ousted Warner Bros. film chiefs will start a new label that will produce around five films a year.",
+          "headline": "Director of ‘My Undesirable Friends’ Docs About Putin-Targeted Journalists: “I Was Afraid Every Day I Was in Russia”",
+          "summary": "'My Undesirable Friends: Part II – Exile,' Julia Loktev's six-hour follow-up to her five-and-a-half-hour 2024 doc follows Russian independent journalists \"suspended in exile indefinitely, being targeted even abroad, but continuing to work.\"",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/mike-de-luca-pam-abdy-netflix-movies-1236736254/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/director-my-undesirable-friends-putin-exiled-journalists-1236761558/"
         },
         {
-          "headline": "Naomi Watts, Sam Worthington and George Miller Join Rose Byrne on Australia’s Tropfest 2027 Jury (EXCLUSIVE)",
-          "summary": "Oscar nominee Naomi Watts, “Avatar” star Sam Worthington and “Mad Max” filmmaker George Miller have joined the jury of Sydney-based short film festival Tropfest 2027. Rose Byrne, announced earlier, will serve as jury president.",
+          "headline": "How ‘Hunger Games’ Executive Music Producer Assembled a ‘Fantasy Football League’ Artist Lineup for the ‘Sunrise on the Reaping’ Soundtrack",
+          "summary": "Dave Cobb knows his way around Panem and its Americana-inspired sound. The executive music producer first joined the “Hunger Games” franchise with 2023’s “Ballad of Songbirds and Snakes,” and now, he returns to head up the 29-song soundtrack album for “Sunrise on the Reaping,” Haymitch Abernathy’s prequel story.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/naomi-watts-sam-worthington-george-miller-tropfest-2027-jury-1236960663/"
+          "url": "https://variety.com/2026/film/news/sunrise-on-the-reaping-executive-music-producer-soundtrack-1236958783/"
         }
       ]
     },
@@ -908,6 +908,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Percy Jackson And The Olympians’ Returns For Season 3 With 13M Hours Streamed In 10 Days",
+          "summary": "Percy Jackson and the Olympians recently returned for its third season, with the first four episodes mustering 13 million hours viewed in its first 10 days of streaming globally across Disney+ and Hulu. Disney says the series has drawn more than 300 million hours streamed to-date.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/percy-jackson-season-3-premiere-viewership-disney-1237235525/"
+        },
         {
           "headline": "‘Outlander: Blood of My Blood’ Bosses on Potentially Killing Off Key Couple: “All Bets Are Off” for Future",
           "summary": "Showrunner Matthew B. Roberts, joined by fellow executive producer Maril Davis, answers all of THR’s burning questions after another eventful season in the ‘Outlander’ universe, while also addressing the likelihood of original cast cameos and sharing an update on plans for a season three (which has not yet been officially greenlit by Starz).",
@@ -931,12 +937,6 @@
           "summary": "Bavaria Media Intl., the Bavaria Film Group’s content distribution division, has taken over distribution of Finnish crime thriller “Dead Women Talking” as TV conference Content London kicks off in the British capital. The show centers on two young and ambitious reporters, Olivia and Noora, who host a podcast focused on crimes against women.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/global/dead-women-bavaria-media-international-content-london-1236961050/"
-        },
-        {
-          "headline": "Netflix & Shondaland Developing ‘Just For You’ Series Based On Dani Bernfeld Short Story",
-          "summary": "EXCLUSIVE: In a six-way bidding war, Netflix and Shonda Rhimes’ production company Shondaland have landed Just For You, a short story by executive-turned-author Dani Bernfeld, to develop as TV series. K.C.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/netflix-shondaland-just-for-you-dani-bernfeld-short-story-1237234992/"
         }
       ]
     },
@@ -981,37 +981,37 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
-          "summary": "Beginning with Debby Boone’s “You Light Up My Life” in 1977, a relatively select few smashes have led the Billboard Hot 100 for at least 10 weeks. How few?",
+          "headline": "Sexyy Red’s Management Settles Security Guard Pay Lawsuit for $86,000",
+          "summary": "Sexyy Red ’s management team has agreed to an $86,000 settlement to resolve wage underpayment claims from the rapper’s former security guard. Court papers obtained by Billboard show that Lavi Touring, the parent company of Sexyy Red’s label/management firm Rebel Music, reached the pay settlement with security guard Carl Thompson at the beginning of November.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/"
+          "url": "https://www.billboard.com/pro/sexyy-red-management-settles-security-pay-lawsuit/"
         },
         {
-          "headline": "KATSEYE Drops Out of Jingle Ball 2026 on Orders From Megan’s Doctors",
-          "summary": "KATSEYE has canceled its performance at the upcoming 106.1 KISS FM Jingle Ball, citing orders from Megan’s doctors. Related KATSEYE’s Megan Performs While Sitting Due to Concussion, Sparking Fan Concern: ‘Are They Serious?’ KATSEYE’s Megan Is Back Performing on Her Feet a Day After Doing Show Sitting Due to Concussion Morgan Wallen's 'I'm the Problem' Is…",
+          "headline": "Paul McGuinness, Former U2 Manager, Dies at 75",
+          "summary": "U2 announced on Instagram that the band’s longtime manager, Paul McGuinness , died on Monday (Nov. 30) at age 75.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/katseye-jingle-ball-2026-dropout-1236390997/"
+          "url": "https://www.billboard.com/pro/paul-mcguinness-u2-dead-at-75/"
+        },
+        {
+          "headline": "Molly Santana, Chuquimamani-Condori, and More: This Week’s Pitchfork Selects Playlist",
+          "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/molly-santana-chuquimamani-condori-and-more-this-weeks-pitchfork-selects-playlist/"
+        },
+        {
+          "headline": "What’s Going on With Katseye?",
+          "summary": "Katseye started the year off strong, but the past few months have been marred with hiccups",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/katseye-whats-going-on-1235656274/"
         },
         {
           "headline": "Bill Kreutzmann Plays ‘To Lay Me Down’ at First Concert in Two Years",
           "summary": "The Grateful Dead drummer collaborated with Gillian Welch and David Rawlings at his ‘A Very Grateful Thanksgiving’ event in Hawaii",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/bill-kreutzmann-gillian-welch-david-rawlings-perform-watch-1235666081/"
-        },
-        {
-          "headline": "Chuquimamani-Condori Shares New Song “Sartayaña Salay”",
-          "summary": "A fresh offering from the Los Thuthanaka and DJ E mastermind",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/chuquimamani-condori-shares-new-song-sartayana-salay/"
-        },
-        {
-          "headline": "Ariana Grande Announces Eternal Sunshine Live Album",
-          "summary": "Plus, an accompanying concert film",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/ariana-grande-announces-eternal-sunshine-tour-album/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-11-30T14:46:50-05:00"
+  "updatedAt": "2026-11-30T15:20:12-05:00"
 }
