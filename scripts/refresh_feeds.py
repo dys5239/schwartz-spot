@@ -780,9 +780,30 @@ def headline_words(story: dict) -> frozenset:
 RETURN_RE = re.compile(r"\b(returns?|returned|returning|is back|comes back|reinstat\w*|rehired|comeback)\b", re.I)
 
 
+# Editor (Nov 29): demonyms map to the country so "Spaniards vote ..." and
+# "... Spain's election" count as one subject (Spain's election ran 3 times in
+# one edition, twice in Politics, on Nov 29; Indonesia/Indonesian paired in
+# Movies on Nov 28). Countries already in TOPIC_STOP are left out on purpose.
+DEMONYMS = {
+    "spaniard": "spain", "spaniards": "spain", "spanish": "spain",
+    "indonesian": "indonesia", "indonesians": "indonesia",
+    "french": "france", "german": "germany", "germans": "germany",
+    "italian": "italy", "italians": "italy", "brazilian": "brazil", "brazilians": "brazil",
+    "venezuelan": "venezuela", "venezuelans": "venezuela", "syrian": "syria", "syrians": "syria",
+    "turkish": "turkey", "polish": "poland", "dutch": "netherlands", "irish": "ireland",
+    "australian": "australia", "australians": "australia", "argentine": "argentina",
+    "argentinian": "argentina", "colombian": "colombia", "cuban": "cuba", "cubans": "cuba",
+    "haitian": "haiti", "haitians": "haiti", "filipino": "philippines", "pakistani": "pakistan",
+    "afghan": "afghanistan", "lebanese": "lebanon", "egyptian": "egypt", "taiwanese": "taiwan",
+    "portuguese": "portugal", "greek": "greece", "swedish": "sweden", "danish": "denmark",
+    "norwegian": "norway", "finnish": "finland", "nigerian": "nigeria",
+}
+
+
 def _norm_entity(tok: str) -> str:
     tok = re.sub(r"(['\u2019]s)$", "", tok)
-    return tok.strip(".-&").replace(".", "").lower()
+    tok = tok.strip(".-&").replace(".", "").lower()
+    return DEMONYMS.get(tok, tok)
 
 
 def _caps(text: str, vocab: set[str] | None = None) -> set[str]:
