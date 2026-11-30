@@ -6,22 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
           "headline": "The College Board says SAT test taker data was breached with help from AI",
           "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply…",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
-        },
-        {
-          "headline": "Anthropic has found a theoretical way to crack advanced encryption",
-          "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable. (Image credit: KIRILL KUDRYAVTSEV/AFP)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
-        },
-        {
-          "headline": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
         },
         {
           "headline": "Amazon is adding AI-agent docs, sheets and slides tools",
@@ -34,6 +28,12 @@
           "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+        },
+        {
+          "headline": "Who will clean up when AI data centers become obsolete?",
+          "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt. (Image credit: Anna Moneymaker)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
         }
       ]
     },
@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Kevin Hern sworn in early as Oklahoma's newest senator",
-          "summary": "Kevin Hern, who's represented Oklahoma in the House since 2018, was sworn in early to the Senate, after being elected to a six-year term in the new year.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/kevin-hern-sworn-in-early-as-oklahomas-newest-senator/"
+          "headline": "Controversial former LA coroner Thomas Noguchi dies at 99",
+          "summary": "Noguchi was known for high-profile autopsies of Marilyn Monroe and other stars.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Entertainment/wireStory/thomas-noguchi-coroner-probed-deaths-marilyn-monroe-rfk-138543763"
         },
         {
-          "headline": "Nvidia's Jensen Huang to appear before House committees",
-          "summary": "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee.",
+          "headline": "WLFI drops over 50% as World Liberty Financial sells holdings",
+          "summary": "The company said it sold some crypto holdings to pay down debt after the WLFI coin lost half its value over the weekend.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+          "url": "https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/"
+        },
+        {
+          "headline": "Alabama settles federal case alleging prison abuses",
+          "summary": "Alabama settled a federal lawsuit that had accused its prison system of constitutional violations, dodging what would have been a historic trial.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/alabama-settles-federal-case-prison-system-abuses/"
         },
         {
           "headline": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
@@ -64,12 +70,6 @@
           "summary": "Danish comedian Rasmus Wallbridge was told he was making a movie, but unknowingly became the star of a hidden-camera reality show.",
           "source": "ABC News",
           "url": "https://abcnews.com/video/138542180/"
-        },
-        {
-          "headline": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-          "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon. (Image credit: Provided photo)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127518354282029148",
+          "created_at": "2026-11-30T21:41:17.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UKMTO report #226 has been identified as BAHRI VLCC DORRA. https://t.co/UkJ5i1fnXS https://t.co/G8Kv0g1wzk",
+          "url": "https://x.com/Osint613/status/2127518354282029148",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127517504729653518",
+          "created_at": "2026-11-30T21:37:55.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Kyle Kuzma said he’d be “like a Randy Moss” if he played in the NFL 🤨\n\nHe also said the NFL is easier than the NBA… https://t.co/NKcWsmdDNV",
+          "url": "https://x.com/Outkick/status/2127517504729653518",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127516963610247187",
+          "created_at": "2026-11-30T21:35:46.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: BOAT EXPLOSION IN COLOMBIA LEAVES SIX MISSING, 15 INJURED\n\nSix people are reportedly missing and 15 others injured following a boat explosion in Colombia, according to the governor. https://t.co/iBozFDr7EL",
+          "url": "https://x.com/RealAmVoice/status/2127516963610247187",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127516324293394874",
+          "created_at": "2026-11-30T21:33:13.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "It’s so funny how Tucker Qatarlson  @TuckerCarlson claims he's fighting against the World Economic Forum, despite the fact that he's speaking at the upcoming Doha Forum @DohaForum, which was literally advertised at the World Economic Forum.@wef \n\nThe upcoming Doha Forum from https://t.co/mvflHqSjHm https://t.co/37r7ItTOxp",
+          "url": "https://x.com/LauraLoomer/status/2127516324293394874",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127515733446041636",
+          "created_at": "2026-11-30T21:30:52.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "US crude oil just posted its biggest monthly loss since March 2020\n\nWTI fell nearly 21% in November to settle at $82.40, and Brent lost more than 18% after rallying to $117 at the end of October\n\nWall Street closed the month with a second straight up day\n\nS&amp;P 500 +0.65% to https://t.co/DhLmOpctlW",
+          "url": "https://x.com/_Investinq/status/2127515733446041636",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127513564525306309",
+          "created_at": "2026-11-30T21:22:15.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kalen DeBoer is not the guy. He’s now lost five games against unranked opponents at Alabama. Nick Saban lost four in 17 years. Alabama had two weeks to prepare for Auburn and got whipped at home. It has not worked. https://t.co/5XjmCxyf2o",
+          "url": "https://x.com/ClayTravis/status/2127513564525306309",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127512658589180109",
+          "created_at": "2026-11-30T21:18:39.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Police have reportedly arrested a 22-year-old Jordanian exchange student in connection with an alleged su*cide attack at a Christmas market in Trier, Germany.\n\n“Christmas market is closed until further notice.” https://t.co/wrBnwas2hD",
+          "url": "https://x.com/RealAmVoice/status/2127512658589180109",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127511539464978912",
+          "created_at": "2026-11-30T21:14:12.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Should Nidal Hasan Allowed To Appear In Front Of A Civilian Judge To Appeal His Execution, Or Should His Fate Be Solely Left Up To The Military? 🤔",
+          "url": "https://x.com/RealAmVoice/status/2127511539464978912",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127508405736644733",
           "created_at": "2026-11-30T21:01:45.000Z",
@@ -189,42 +269,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127494743676596448",
-          "created_at": "2026-11-30T20:07:28.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Monday's New York Times front page claims Republican food stamp cuts are \"denying millions of children help.\" The face of the story is a New Orleans preschool teacher who says she skips meals so her son can eat. https://t.co/M3213BAW5f",
-          "url": "https://x.com/RealAmVoice/status/2127494743676596448",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127493697432391864",
-          "created_at": "2026-11-30T20:03:19.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"THE GOP NEEDS TO LOOK AT THE SPANISH ELECTIONS\"\n\n\"Reverse engineer this! We've got an election coming up in 2028...we need to understand and learn what we can, on this situation to bring this type of messaging to the American people!\" @JackPosobiec https://t.co/jLttUYYrwd",
-          "url": "https://x.com/RealAmVoice/status/2127493697432391864",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127492728032288899",
           "created_at": "2026-11-30T19:59:27.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009.\n\nSince 2022, this figure has risen +2.0 percentage points.\n\nOver this period, interest payments on federal debt have more than doubled, to an annualized record of $1.32 trillion.\n\nAs a https://t.co/5sc4LeLhYr",
           "url": "https://x.com/KobeissiLetter/status/2127492728032288899",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127492144344731875",
-          "created_at": "2026-11-30T19:57:08.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "OFFICIAL TRUMP ACCOUNT CALLS OUT TMZ OVER ICE VIDEO \"SKEW REALITY FOR CLICKS\"\n\nHave you seen this video circulating? TMZ called it: \"Federal immigration agents drag man out of California grocery store.\"\n\nBut @TrumpWarRoom stated: \"What TMZ won't tell you is this was a targeted",
-          "url": "https://x.com/RealAmVoice/status/2127492144344731875",
           "verified": true,
           "verified_type": "business"
         },
@@ -255,16 +305,6 @@
           "author_handle": "SportNState",
           "text": "Iowa State DT Zaimir Hawk proposed to his longtime girlfriend, Paige Nakashima, after beating Kansas State on Saturday ❤️🥹\n\nHis teammates' reaction is awesome: https://t.co/ZenZYC4d0c",
           "url": "https://x.com/SportNState/status/2127486516385734698",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127485685359595597",
-          "created_at": "2026-11-30T19:31:28.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Following earlier reports of an explosion in Chabahar, Iran, the city’s police commander said Jaish al-Adl had planted a bomb there.\n\nThere was no U.S. attack. https://t.co/seLkvY75VZ",
-          "url": "https://x.com/Osint613/status/2127485685359595597",
           "verified": true,
           "verified_type": "blue"
         },
@@ -409,16 +449,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127463353991958846",
-          "created_at": "2026-11-30T18:02:44.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "https://t.co/VNV0MxdmGx https://t.co/4wNgNYC6Je",
-          "url": "https://x.com/Outkick/status/2127463353991958846",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127458287780016464",
           "created_at": "2026-11-30T17:42:36.000Z",
           "author_name": "Sport & State",
@@ -489,26 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127441393404747999",
-          "created_at": "2026-11-30T16:35:28.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "$NVDA is weighing replacing members of its board, one week after directors reinstated Jensen Huang just 11 days after accepting his resignation, per Semafor 🚨\n\nThe options on the table are expanding the board or swapping out current directors, a response to criticism over how https://t.co/V6l1fogLe7",
-          "url": "https://x.com/_Investinq/status/2127441393404747999",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127433804599918966",
-          "created_at": "2026-11-30T16:05:19.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "I mean, come on. I think she could skip a few more meals. https://t.co/hiK6RdlbKh",
-          "url": "https://x.com/ClayTravis/status/2127433804599918966",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127432274966712438",
           "created_at": "2026-11-30T15:59:14.000Z",
           "author_name": "Laura Loomer",
@@ -575,16 +585,6 @@
           "author_handle": "MattWalshBlog",
           "text": "Black influencers on TikTok have created a mythology where black people invented everything. This is a fantasy on par with believing that Superman is real. It is every bit as deranged and baseless as being a flat earther. In reality, almost every invention that makes your modern https://t.co/QIgwTZQRDx",
           "url": "https://x.com/MattWalshBlog/status/2127389099870794026",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127382589497319428",
-          "created_at": "2026-11-30T12:41:48.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "In 2014, Fox News host Laura Ingraham @IngrahamAngle tweeted about how Qatar is “funding the rise of Islamist extremists”.\n\nNow, she’s listed on the Doha Forum’s website and is set to be speaking in Qatar from December 5-6. \n\nThis is the same Doha Forum where Tucker Qatarlson https://t.co/Km441fLCMW",
-          "url": "https://x.com/LauraLoomer/status/2127382589497319428",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,6 +775,24 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Aaron Glenn says he'll return from the bye with answers on how to improve the suddenly surging Jets",
+          "summary": "The New York Jets have won two consecutive road games, beating the Los Angeles Chargers and Miami Dolphins",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/aaron-glenn-hell-return-bye-answers-improve-suddenly-138544768"
+        },
+        {
+          "headline": "Kevin Hern sworn in early as Oklahoma's newest senator",
+          "summary": "Kevin Hern, who's represented Oklahoma in the House since 2018, was sworn in early to the Senate, after being elected to a six-year term in the new year.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kevin-hern-sworn-in-early-as-oklahomas-newest-senator/"
+        },
+        {
+          "headline": "Nvidia's Jensen Huang to appear before House committees",
+          "summary": "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+        },
+        {
           "headline": "Mississippi governor calls for lawmakers to redraw the state’s Supreme Court districts",
           "summary": "Mississippi Gov. Tate Reeves on Monday called lawmakers into a special session this week to redraw the state’s Supreme Court districts.",
           "source": "NBC News",
@@ -785,24 +803,6 @@
           "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
-        },
-        {
-          "headline": "White House debuts hologram Christmas tree",
-          "summary": "Melania Trump unveiled the 2026 White House Christmas decorations, with the theme of America in Bloom.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/"
-        },
-        {
-          "headline": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
-          "summary": "Senate Democrats are set to elect their new leadership on Tuesday, determining who will helm their sizable majority in the new Congress following massive midterm gains.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
-        },
-        {
-          "headline": "What does a Senate majority leader actually do anyway?",
-          "summary": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails. (Image credit: Alex Wong)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen"
         }
       ]
     },
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+          "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        },
+        {
           "headline": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
           "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
-        },
-        {
-          "headline": "Netflix taps seasoned WBD execs for new film label",
-          "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html"
         },
         {
           "headline": "Trump administration issues new warning to US companies about risks in China",
@@ -835,10 +835,10 @@
           "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
         },
         {
-          "headline": "WLFI drops over 50% as World Liberty Financial sells holdings",
-          "summary": "The company said it sold some crypto holdings to pay down debt after the WLFI coin lost half its value over the weekend.",
+          "headline": "Youth sports costs are soaring. California is probing why.",
+          "summary": "The former head of the Consumer Financial Protection Bureau wants to determine whether private equity firms are fueling the soaring cost of youth sports.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/"
+          "url": "https://www.cbsnews.com/news/youth-sports-costs-private-equity-california-investigation/"
         }
       ]
     },
@@ -847,10 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "NCAA volleyball tournament: Breaking down every region, upset picks and top matches",
-          "summary": "The NCAA volleyball tournament gets underway with first-round matches on Thursday, Dec. 3, and the bracket is packed with juicy storylines.",
+          "headline": "Serie A | Cagliari 0-1 Milan: Caprile gift hands Rabiot the points",
+          "summary": "Adrien Rabiot pounced on an early Elia Caprile blunder to give Milan a 1-0 win at Cagliari. Mike Maignan and the Rossoneri defence held firm to take Ruben Amorim’s side up to fourth.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/ncaa-volleyball-tournament-breaking-down-210107792.html"
+          "url": "https://sports.yahoo.com/soccer/articles/serie-cagliari-0-1-milan-213700262.html"
         },
         {
           "headline": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
@@ -859,10 +859,10 @@
           "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
         },
         {
-          "headline": "Women's college basketball rankings: UConn gets back on track with win over Duke, Texas enters top five",
-          "summary": "This week's SEC/ACC Challenge has the potential to really shake up the rankings",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/"
+          "headline": "Matinpalo scores to lift Senators past Predators 3-2",
+          "summary": "Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/matinpalo-scores-lift-senators-past-predators-3-2-138543807"
         },
         {
           "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
@@ -883,10 +883,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "‘Dune 3’ Premiere Delayed Amid L.A. Flood Warnings",
-          "summary": "The project will now unfurl a day later on Wednesday.",
+          "headline": "Brad Bird on Finally Realizing His Dream of ‘Ray Gunn,’ Passing on ‘Star Wars’ and His Future at Pixar",
+          "summary": "In front of an audience at Chapman University, the giant of animation discussed his firing from Disney, the family tragedy that shaped 'The Iron Giant,' how he came to voice Edna Mode in 'The Incredibles' and more.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-premiere-delayed-amid-l-a-flood-1236765082/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/brad-bird-interview-ray-gunn-star-wars-pixar-1236764492/"
+        },
+        {
+          "headline": "Charles Tremblay Exits TIFF: The Market After Inaugural Edition",
+          "summary": "The distribution veteran launched the Toronto Film Festival’s big-bet official market in September with funding from the federal government.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/charles-tremblay-exits-tiff-the-market-1236765227/"
         },
         {
           "headline": "Pedro Pascal Changed His Name to ‘Alex’ as a Young Actor Because Roles Were ‘Limited’ for Latinos: Some Parts Were ‘Kept From Me’ as a ‘White-Looking Pedro’",
@@ -895,22 +901,16 @@
           "url": "https://variety.com/2026/film/news/pedro-pascal-changed-name-alex-roles-limited-latino-1236961155/"
         },
         {
+          "headline": "‘Dune: Part 3’ Premiere Moved to Wednesday Due to Severe Weather Forecast",
+          "summary": "The world premiere of “Dune: Part 3” in Los Angeles set for Tuesday, Dec. 1 has been moved to Wednesday.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/"
+        },
+        {
           "headline": "Kate Middleton Shares Journey After Cancer in New Documentary: Here’s Where to Watch ‘Heal’ Online Free",
           "summary": "The new documentary offers a rare behind-the-scenes look at the Princess of Wales’ journey following her cancer diagnosis.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/where-to-watch-kate-middleton-documentary-heal-free-online-1236764073/"
-        },
-        {
-          "headline": "How ‘Hunger Games’ Executive Music Producer Assembled a ‘Fantasy Football League’ Artist Lineup for the ‘Sunrise on the Reaping’ Soundtrack",
-          "summary": "Dave Cobb knows his way around Panem and its Americana-inspired sound. The executive music producer first joined the “Hunger Games” franchise with 2023’s “Ballad of Songbirds and Snakes,” and now, he returns to head up the 29-song soundtrack album for “Sunrise on the Reaping,” Haymitch Abernathy’s prequel story.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/sunrise-on-the-reaping-executive-music-producer-soundtrack-1236958783/"
-        },
-        {
-          "headline": "Director of ‘My Undesirable Friends’ Docs About Putin-Targeted Journalists: “I Was Afraid Every Day I Was in Russia”",
-          "summary": "'My Undesirable Friends: Part II – Exile,' Julia Loktev's six-hour follow-up to her five-and-a-half-hour 2024 doc follows Russian independent journalists \"suspended in exile indefinitely, being targeted even abroad, but continuing to work.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/director-my-undesirable-friends-putin-exiled-journalists-1236761558/"
         }
       ]
     },
@@ -919,22 +919,22 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Maura Higgins Offered ‘Love Island’ U.K. Hosting Role, Had to Turn Down Due to Another Dating Show",
+          "summary": "The former 'Love Island' star was the \"first choice\" to host the series amid Maya Jama's exit, sources tell The Hollywood Reporter, but she had to turn it down because she's already signed on to host the Disney+ reboot of 'Blind Date.'",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/maura-higgins-love-island-uk-host-turned-down-blind-date-1236765195/"
+        },
+        {
+          "headline": "‘Percy Jackson and the Olympians’ Season 3 Opens Well for Disney+ and Hulu",
+          "summary": "The show is running ahead of season two after 10 days, albeit with one more episode streaming.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/percy-jackson-and-the-olympians-season-3-ratings-1236765160/"
+        },
+        {
           "headline": "Macy’s Thanksgiving Parade Hits 21.5 Million Viewers After NYC Weather Delay",
           "summary": "Macy’s 100th Thanksgiving Day Parade — which took place not on Thanksgiving Day but on the Saturday after the holiday due to extreme weather in New York City — reached 21.5 million viewers across NBC, Peacock and Telemundo. Because of the postponement, which was announced the afternoon before, NBC re-aired the 2025 parade on Thanksgiving […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/macys-thanksgiving-parade-ratings-1236961138/"
-        },
-        {
-          "headline": "‘Percy Jackson And The Olympians’ Returns For Season 3 With 13M Hours Streamed In 10 Days",
-          "summary": "Percy Jackson and the Olympians recently returned for its third season, with the first four episodes mustering 13 million hours viewed in its first 10 days of streaming globally across Disney+ and Hulu. Disney says the series has drawn more than 300 million hours streamed to-date.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/percy-jackson-season-3-premiere-viewership-disney-1237235525/"
-        },
-        {
-          "headline": "‘Outlander: Blood of My Blood’ Bosses on Potentially Killing Off Key Couple: “All Bets Are Off” for Future",
-          "summary": "Showrunner Matthew B. Roberts, joined by fellow executive producer Maril Davis, answers all of THR’s burning questions after another eventful season in the ‘Outlander’ universe, while also addressing the likelihood of original cast cameos and sharing an update on plans for a season three (which has not yet been officially greenlit by Starz).",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/outlander-blood-of-my-blood-season-2-finale-interview-1236764878/"
         },
         {
           "headline": "‘Dunbar’ Medical Thriller Series in the Works at ABC (EXCLUSIVE)",
@@ -943,10 +943,10 @@
           "url": "https://variety.com/2026/tv/news/dunbar-medical-thriller-series-abc-1236960401/"
         },
         {
-          "headline": "Julia Garner Says a Director Called Her and Another Actress “Warm Props”",
-          "summary": "The 'Ozark' and 'Weapons' star detailed being crudely objectified by a director on a project: \"It was kind of crazy.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/julia-garner-director-warm-props-1236764923/"
+          "headline": "Netflix & Shondaland Developing ‘Just For You’ Series Based On Dani Bernfeld Short Story",
+          "summary": "EXCLUSIVE: In a six-way bidding war, Netflix and Shonda Rhimes’ production company Shondaland have landed Just For You, a short story by executive-turned-author Dani Bernfeld, to develop as TV series. K.C.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/netflix-shondaland-just-for-you-dani-bernfeld-short-story-1237234992/"
         }
       ]
     },
@@ -991,28 +991,28 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "How the Owners of Austin Club Mohawk Turned ‘A S—thole Into a Landmark’",
-          "summary": "As James Moody puts it, Mohawk — his 900-capacity venue at the edge of Austin’s Red River Cultural District — came out of a quarter-life crisis. While working in the healthcare business on the East Coast, Moody traveled to Austin in 2006 for a conference and, as he puts it, “totally freaked out.” Related How San Francisco’s Bill Graham Civic Auditorium…",
+          "headline": "Vocaloid Culture Crosses the Sea: Breaking Down the Global Music Trends on BEYOND BORDERs ‘EMERGE M ♡ DE MIKU’ EP Feat. Grimes & More",
+          "summary": "Vocaloid culture, nurtured primarily in Japan, has now firmly established itself as a music scene in its own right. BEYOND BORDERs, an international Vocaloid song co-production project by DWANGO, is an effort to bring that culture to the world alongside overseas artists and music creators.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/indie-venue-of-month-november-2026-mohawk-austin/"
+          "url": "https://www.billboard.com/music/music-news/vocaloid-culture-beyond-borders-emerge-m-de-miku-ep-grimes-1236391323/"
         },
         {
-          "headline": "Hearts2Hearts Explain Why It’s Important For Them to Communicate With Their Fans In Japan & The U.S. | MAMA Awards 2026",
-          "summary": "Hearts2Hearts caught up with Billboard’s Tetris Kelly on the red carpet at the MAMA Awards 2026.",
+          "headline": "Dance Up & Comer of the Month Zorza Quit Her Finance Job While Secretly Touring Europe",
+          "summary": "By 2023, Zorza was touring heavily through clubs in Europe. She was also simultaneously working a full time job at a Toronto investment firm.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/video/hearts2hearts-on-why-its-important-for-them-to-communicate/"
+          "url": "https://www.billboard.com/music/music-news/zorza-dance-producer-internet-niche-fame-album-interview-1236390874/"
+        },
+        {
+          "headline": "Al Jardine Pens Moving Tribute to Mike Love: ‘So Long, Dear Brother’",
+          "summary": "\"Our love of the music was always more important than anything else,\" Jardine wrote, subtly acknowledging their acrimonious history",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/al-jardine-tribute-mike-love-beach-boys-1235666419/"
         },
         {
           "headline": "Mike Love Died From Cardiac Arrest, Rep Confirms",
           "summary": "The Beach Boys' longtime lead singer, who played his last concert in October, was 85",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/"
-        },
-        {
-          "headline": "Paul McGuinness, U2’s Longtime Manager, Dead at 75",
-          "summary": "McGuinness guided U2 for more than 30 years, starting in 1978 and overseeing their journey to becoming one of the biggest bands in the world",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/paul-mcguinness-u2-manager-dead-obituary-1235666216/"
         },
         {
           "headline": "Molly Santana, Chuquimamani-Condori, and More: This Week’s Pitchfork Selects Playlist",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T16:12:16-05:00"
+  "updatedAt": "2026-11-30T16:46:02-05:00"
 }
