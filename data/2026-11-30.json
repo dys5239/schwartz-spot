@@ -6,22 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
           "headline": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
           "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
-        },
-        {
-          "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-          "summary": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-        },
-        {
-          "headline": "This startup uses AI to predict building and bridge collapses from space",
-          "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
         },
         {
           "headline": "Who will clean up when AI data centers become obsolete?",
@@ -34,6 +28,12 @@
           "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
           "source": "Wired",
           "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+        },
+        {
+          "headline": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+          "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"
         }
       ]
     },
@@ -41,6 +41,24 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "Iran hints at use of Starlink in war, despite SpaceX denial",
+          "summary": "Asked about a report that Iran used Elon Musk's Starlink system to target U.S. forces, the foreign ministry said Tehran would decide how to use the \"spoils of war.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/"
+        },
+        {
+          "headline": "Man was dragged \"like a dog\" during ICE arrest, witness says",
+          "summary": "A chaotic scene erupted as a federal immigration agent was captured on video dragging a man outside a grocery store near Bakersfield, California.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/"
+        },
+        {
+          "headline": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+        },
         {
           "headline": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
           "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
@@ -52,24 +70,6 @@
           "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Nvidia announces new measures on national security, export control compliance",
-          "summary": "Nvidia CEO Jensen Huang is scheduled to appear before Congress beginning Tuesday.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/nvidia-announces-new-measures-national-security-export-control/story?id=138534267"
-        },
-        {
-          "headline": "Where to get the latest CBS Mornings Deals",
-          "summary": "It's Day 4 of CBS Mornings Deals' special series, 12 Days of Gifting, where we show viewers even more products at even lower prices. Visit cbsdeals.com to take advantage of these exclusive deals today.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/cbs-mornings-deals-113026/"
-        },
-        {
-          "headline": "Iran hints at use of Starlink in war, despite SpaceX denial",
-          "summary": "Asked about a report that Iran used Elon Musk's Starlink system to target U.S. forces, the foreign ministry said Tehran would decide how to use the \"spoils of war.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127435945951600909",
+          "created_at": "2026-11-30T16:13:50.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation.\n\nNvidia's stock is moving higher on the",
+          "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127433804599918966",
+          "created_at": "2026-11-30T16:05:19.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I mean, come on. I think she could skip a few more meals. https://t.co/hiK6RdlbKh",
+          "url": "https://x.com/ClayTravis/status/2127433804599918966",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127432791118025084",
+          "created_at": "2026-11-30T16:01:17.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Ed Yardeni says he \"did get whipsawed by Jensen\" after cutting his S&amp;P 500 target to 7,500, but he still sees 8,500 to 9,000 next year and 10,000 by the end of the decade\n\n\"I deal with the facts, I deal with the data, and I did get whipsawed by Jensen\"\n\n\"Little did I know that https://t.co/7rgWLBIhaB",
+          "url": "https://x.com/_Investinq/status/2127432791118025084",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127432696364405131",
+          "created_at": "2026-11-30T16:00:55.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Anthropic has pushed back the release of its next AI model.\n\nThe move comes after CEO Dario Amodei called for the U.S. government to temporarily halt the development of advanced AI systems, citing safety.",
+          "url": "https://x.com/Osint613/status/2127432696364405131",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127432274966712438",
+          "created_at": "2026-11-30T15:59:14.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "You’ve got to love the irony in the Doha Forum promotional video claiming their conference is about bringing people together under the banner of “diversity”.\n\nBig talk for a country that uses slave labor and jails gay people. \n\n@LoomerUnleashed will be exposing every America Last https://t.co/yrG8ULfFJl",
+          "url": "https://x.com/LauraLoomer/status/2127432274966712438",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127432005629489548",
+          "created_at": "2026-11-30T15:58:10.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Front page of @nytimes today: morbidly obese woman says she is having to skip meals due to food stamp cuts. I can’t believe this is real. https://t.co/FevcCnRvdw",
+          "url": "https://x.com/ClayTravis/status/2127432005629489548",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127431943562080538",
+          "created_at": "2026-11-30T15:57:55.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Hadash-Ta'al MK Ahmad Tibi has pulled his support for the commission of inquiry bill. His decision followed the inclusion of wording in the bill's text that describes Hamas as a terrorist organization. https://t.co/bcTPeh3OZY",
+          "url": "https://x.com/Osint613/status/2127431943562080538",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127430840439263516",
+          "created_at": "2026-11-30T15:53:32.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "President Trump will meet with Board of Peace officials on Monday to discuss the Gaza plan.",
+          "url": "https://x.com/Osint613/status/2127430840439263516",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127429877296955407",
+          "created_at": "2026-11-30T15:49:43.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Dave Chappelle Just DOUBLED DOWN On Charlie Kirk https://t.co/otng7Oz84R",
+          "url": "https://x.com/Timcast/status/2127429877296955407",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127429314933301455",
           "created_at": "2026-11-30T15:47:29.000Z",
@@ -139,16 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127425810403406080",
-          "created_at": "2026-11-30T15:33:33.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "UPDATE: Residents of Tekoa were ordered to shelter in place after an alert was issued over a suspected terrorist infiltration. IDF troops rushed to the scene. Residents reported hearing gunfire. https://t.co/3Ssl6RWlUZ",
-          "url": "https://x.com/Osint613/status/2127425810403406080",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127424454082839011",
           "created_at": "2026-11-30T15:28:10.000Z",
           "author_name": "Clay Travis",
@@ -165,26 +245,6 @@
           "author_handle": "SportNState",
           "text": "After 4 days of football, pie, potatoes, and wine, the only thing to nearly put @mattyfoles to sleep was Jason Garrett.\n\nThe Morning After (Week 12) is back with some important Thanksgiving lessons: Don’t trust Bo Nix, bench Sam Darnold, handcuff Jerry Jones, and watch out for",
           "url": "https://x.com/SportNState/status/2127423860312010875",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127423854138011762",
-          "created_at": "2026-11-30T15:25:47.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Additional alerts coming in for Tokea community 4 and 5 https://t.co/qX5m7IznLX https://t.co/3Ssl6RWlUZ",
-          "url": "https://x.com/Osint613/status/2127423854138011762",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127423561035886596",
-          "created_at": "2026-11-30T15:24:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Infiltration alert in Tekoa, Judea and Samaria. \n\n(We will monitor if this is a false alarm) https://t.co/rhmueFKaxo",
-          "url": "https://x.com/Osint613/status/2127423561035886596",
           "verified": true,
           "verified_type": "blue"
         },
@@ -509,16 +569,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127250935164342601",
-          "created_at": "2026-11-30T03:58:40.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nasdaq 100 futures extend gains to +1%, now up nearly +8% over the last week. https://t.co/Y3R4oKDi5e",
-          "url": "https://x.com/KobeissiLetter/status/2127250935164342601",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127247572062609854",
           "created_at": "2026-11-30T03:45:18.000Z",
           "author_name": "SpaceX",
@@ -539,16 +589,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127213597910806584",
-          "created_at": "2026-11-30T01:30:18.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Rep. Michael McCaul says $7 billion in Nvidia chips went to shell company Megaspeed in 2025 and $12 billion in 2024, and he'd make a case for \"willful blindness\"\n\n\"Many of those chips would be illegal to sell in China, and they were simply diverted through a shell corporation\" https://t.co/IFsXtesUOm",
-          "url": "https://x.com/_Investinq/status/2127213597910806584",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127206995505885652",
           "created_at": "2026-11-30T01:04:03.000Z",
           "author_name": "Sport & State",
@@ -565,16 +605,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️The labor market can cut the price of human intelligence without cutting a single person’s salary.\n\nImagine a job paying $50,000 that previously attracted high school graduates. Now it attracts people with degrees in economics, mathematics, and computer science.\n\nThe salary https://t.co/94hav98I34",
           "url": "https://x.com/_The_Prophet__/status/2127204620615487499",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127199518470914406",
-          "created_at": "2026-11-30T00:34:21.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": ".@IngrahamAngle why are you speaking at the Doha Forum when we all know Qatar funds Hamas and the Muslim Brotherhood?\n\nDamn, is there anyone on the right aside from me who hasn’t been tainted by Qatar? \n\nI feel like I’m the only one who hasn’t been captured by these Muslim https://t.co/LDT7y88PTC",
-          "url": "https://x.com/LauraLoomer/status/2127199518470914406",
           "verified": true,
           "verified_type": "blue"
         },
@@ -639,32 +669,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127139193725895150",
-          "created_at": "2026-11-29T20:34:38.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "The AP top 25 poll is out. Fight in the mentions over which teams are disrespected the most.  https://t.co/Eh69wjLC28",
-          "url": "https://x.com/ClayTravis/status/2127139193725895150",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127137583457292585",
           "created_at": "2026-11-29T20:28:14.000Z",
           "author_name": "SightBringer",
           "author_handle": "_The_Prophet__",
           "text": "⚡️Across the abyss of time, through flesh, stone, language and silicon, the transmission continues.",
           "url": "https://x.com/_The_Prophet__/status/2127137583457292585",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127121936014839835",
-          "created_at": "2026-11-29T19:26:04.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "The Titans have the worst defense I have ever seen in the history of the NFL. What is Robert Saleh teaching them? The Cowboys and Jags have combined to score touchdowns on 11 of their past 12 drives against the Titans. The only non-touchdown drive was a field goal.",
-          "url": "https://x.com/ClayTravis/status/2127121936014839835",
           "verified": true,
           "verified_type": "blue"
         },
@@ -801,10 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-          "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+          "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+          "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        },
+        {
+          "headline": "Youth sports costs are soaring. California is probing why.",
+          "summary": "The former head of the Consumer Financial Protection Bureau wants to determine whether private equity firms are fueling the soaring cost of youth sports.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/youth-sports-costs-private-equity-california-investigation/"
         },
         {
           "headline": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
@@ -823,12 +839,6 @@
           "summary": "The Paris Court of Appeals has upheld former French President Nicolas Sarkozy’s criminal conspiracy conviction over efforts to secure Libyan funding for his 2007 presidential campaign",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/french-president-sarkozy-faces-return-prison-alleged-deal-138524918"
-        },
-        {
-          "headline": "War-weary Iranians face cuts in electricity, heating gas and even bread",
-          "summary": "Iran's government is urging citizens to reduce electricity use as the country faces economic strain from ongoing conflict with the United States",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/war-weary-iranians-face-cuts-electricity-heating-gas-138524760"
         }
       ]
     },
@@ -837,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
-          "summary": "CLEVELAND, Ohio — As Deshaun Watson was carted off rain-soaked Huntington Bank Field with 1:15 left in Sunday’s 16-13 loss to the Raiders, Browns fans chanted “let’s go, Watson! Let’s go Watson.” It was dramatically different from two years ago, when some fans cheered while Watson was down on the field in tears with his ruptured Achilles.",
+          "headline": "'I'm a winner' - Danish coach Thorup vows to save Union Berlin",
+          "summary": "Danish football manager Jess Thorup (L) and Union Berlin Managing Director Horst Heldt pose for a photo after a press conference introducing Thorup as the new head coach of the men's first team. (is associated with: «'I'm a winner' - Danish coach Thorup vows to save Union Berlin») Soeren Stache/dpa Former Augsburg boss Jess Thorup says he is the man to…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
+          "url": "https://sports.yahoo.com/soccer/articles/im-winner-danish-coach-thorup-160343465.html"
         },
         {
-          "headline": "What we learned from Tennessee Titans' 37-20 loss to Jacksonville Jaguars",
-          "summary": "The Tennessee Titans fought hard, but again failed to play enough complementary football to overcome another first-half debacle, falling 37-20 to the Jacksonville Jaguars . Cam Ward and the offense made strides again, but the defense couldn't get the stops needed to make it competitive, and the Jaguars scored touchdowns on every first-half offensive…",
+          "headline": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
+          "summary": "CLEVELAND, Ohio — As Deshaun Watson was carted off rain-soaked Huntington Bank Field with 1:15 left in Sunday’s 16-13 loss to the Raiders, Browns fans chanted “Let’s go, Watson! Let’s go, Watson.” It was dramatically different from two years ago, when some fans cheered while Watson was down on the field in tears with his ruptured Achilles.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/learned-tennessee-titans-37-20-153028157.html"
+          "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html"
         },
         {
           "headline": "College basketball rankings: Houston races out to 8-0 start, holds on to No. 1 spot",
@@ -873,16 +883,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never Be Aware Of’",
+          "summary": "Director David Fincher has opened up more about using AI in his latest Netflix movie, “The Further Mis-Adventures of Cliff Booth” starring Brad Pitt. In an interview with The Telegraph, Fincher said that he used AI to fix actors’ wigs and eye lines and that “all of his actors underwent full-body scans to create digital […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/"
+        },
+        {
           "headline": "‘Outlander’ Star Sam Heughan Confirmed for New ‘Lord of the Rings’ Movie Cast",
           "summary": "Heughan joins the star-studded cast of Andy Serkis' 'The Hunt for Gollum.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/sam-heughan-cast-lord-of-the-rings-gollum-movie-1236764816/"
-        },
-        {
-          "headline": "David Fincher Defends AI Use, Reveals Brad Pitt Was Digitally Added to ‘Cliff Booth’ Scene",
-          "summary": "The perfectionistic filmmaker is detailing his AI use on the Netflix movie and suggests the industry's concern over the technology is perhaps invalid.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/"
         },
         {
           "headline": "Five Takeaways From SICA Abidjan as Ivory Coast Ramps Up Investment in Film and TV",
@@ -891,16 +901,16 @@
           "url": "https://variety.com/2026/film/global/sica-abidjan-2026-five-takeaways-african-film-tv-1236960795/"
         },
         {
-          "headline": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027",
-          "summary": "Next summer, Cousins is coming to the big screen. Amazon MGM will release “The Summer I Turned Pretty: The Movie” exclusively in theaters on June 30, 2027.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/"
+          "headline": "‘The Summer I Turned Pretty’ Finale Movie Sets Title and 2027 Theatrical Release Date",
+          "summary": "Lola Tung and Christopher Briney reprise their roles from the Prime Video series for the Amazon MGM film that marks Jenny Han's feature directorial debut.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/"
         },
         {
-          "headline": "Reza Rahadian Plays Blind Farmer in Gayo Drama ‘Black Coffee,’ Premiering at Jogja-Netpac Asian Film Festival",
-          "summary": "Indonesian drama “Black Coffee” has world premiered in the main competition of the 21st Jogja-Netpac Asian Film Festival (JAFF), a day after the film’s team presented it at a panel at JAFF Market. Directed by Jeremias Nyangoen and produced by Herty Paulina Purba of Heart Pictures, the film stars Reza Rahadian, Sha Ine Febriyanti, Asmara […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/reza-rahadian-blind-farmer-jogja-netpac-black-coffee-1236960776/"
+          "headline": "‘Champions of Nowhere,’ Doc About Soccer League in One of the World’s Largest Refugee Camps, Scores First Teaser (Exclusive)",
+          "summary": "The film, directed by Oscar nominee Moses Bwayo ('Bobi Wine: The People’s President'), is the first under a co-pro pact between 'The Brutalist' executive producer Thomas Pierce and the makers of 'Nawi.'",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/champions-of-nowhere-refugee-camp-soccer-league-doc-teaser-1236761888/"
         }
       ]
     },
@@ -908,6 +918,18 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Landman’ Season 3 Adds ‘Baywatch’ Alum David Chokachi in Guest Star Role (EXCLUSIVE)",
+          "summary": "“Landman” Season 3 has brought on David Chokachi in a guest star role, Variety has learned exclusively. Chokachi will appear alongside returning series stars Billy Bob Thornton, Demi Moore, Andy Garcia, Ali Larter, Sam Elliott, Jacob Lofland, Michelle Randolph, Paulina Chávez, Kayla Wallace, Mark Collie, and James Jordan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/landman-season-3-cast-david-chokachi-guest-star-1236960875/"
+        },
+        {
+          "headline": "Jamie Foxx To Host ‘NFL Honors’ On Netflix Ahead Of Super Bowl LXI",
+          "summary": "Oscar winner Jamie Foxx is set to host the 16th annual NFL Honors, which will stream live globally on Netflix on Saturday, February 13, the night before Super Bowl LXI. The awards show will take place live from the Kia Forum in Inglewood, CA, with tickets available to fans for the first time.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/jamie-foxx-nfl-honors-host-netflix-super-bowl-lxi-eve-1237235299/"
+        },
         {
           "headline": "As ‘Scrubs’ Hits 200 Episodes, Stars Zach Braff and Sarah Chalke Tease Surprise Cameos: ‘There’s Going to Be a Big One’",
           "summary": "Here’s how long ago “Scrubs” first premiered: Star Zach Braff remembers promoting the sitcom’s original launch in 2001 as a guest on MTV’s “TRL.” In fact, some of his co-stars on the new “Scrubs” revival weren’t even born yet. “We have cast members that are 25 years old,” he says.",
@@ -919,18 +941,6 @@
           "summary": "EXCLUSIVE: When Survivor owner Banijay completed its takeover of The Traitors firm All3Media, its new chairman Jeff Zucker singled out Little Dot Studios as a key business driver for the future of the combined company. We’ve got details on how that is shaping up at the company, which as an early YouTube-first digital content pioneer […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/11/little-dot-studios-banijay-interview-next-history-hit-1237232438/"
-        },
-        {
-          "headline": "Russell Brand Has Been Reading the Bible ‘Out Loud to Birds’ in Prison, His Wife Says",
-          "summary": "Russell Brand’s wife, Laura Gallacher, is continuing to share insight into the disgraced comedian’s life behind bars. Brand, 51, was convicted of rape and sexual assault earlier this month and is currently serving a 10-and-a-half year prison sentence.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/russell-brand-reading-bible-birds-prison-wife-1236960797/"
-        },
-        {
-          "headline": "Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States”",
-          "summary": "UPDATED: President Trump took to Truth Social late last night to sound off on a range of topics. In between criticizing Spain’s outgoing Prime Minister, POTUS shared an update on new “legislation” aimed at “bringing back” film and TV production to the U.S.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/"
         },
         {
           "headline": "‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life",
@@ -945,10 +955,22 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Ashley Flowers’ ‘Crime Junkie’ Tops Apple’s 2026 Podcast Charts, Unseating Joe Rogan",
+          "summary": "Rogan's podcast has dropped back to the third most popular podcast on the Apple's 2025 U.S. Charts",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/digital/ashley-flowers-crime-junkie-tops-apples-2026-podcast-charts-unseating-joe-rogan-1236764848/"
+        },
+        {
           "headline": "Condé Nast Owner Buys a Cruise Ship Operator",
           "summary": "The acquisition of Lindblad Expeditions Holdings by the parent company of the Vogue magazine giant gives it a major way to expand its experiences division.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/conde-nast-owner-cruise-ship-operator-1236764789/"
+        },
+        {
+          "headline": "Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States”",
+          "summary": "UPDATED: President Trump took to Truth Social late last night to sound off on a range of topics. In between criticizing Spain’s outgoing Prime Minister, POTUS shared an update on new “legislation” aimed at “bringing back” film and TV production to the U.S.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/"
         },
         {
           "headline": "UTA Names Robin Clarke EMEA Brand Advisory Business Lead",
@@ -961,18 +983,6 @@
           "summary": "\"YouTube will give us a way to explore new content formats, work with creators and discover emerging talent.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/sky-entertainment-head-of-youtube-music-exec-dan-borrelli-1236764719/"
-        },
-        {
-          "headline": "U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup",
-          "summary": "Guess who remains on top! Ampere Research also calls the 2026 Cup next year’s Women’s World Cup \"a chance to convert viewers who tune in for major tournaments\" in the U.S.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/"
-        },
-        {
-          "headline": "WWE Star Bronson Reed Dies at 38",
-          "summary": "WWE star Bronson Reed died Friday at the age of 38, the WWE confirmed in a statement. The Australian-born wrestler, whose real name was Jermaine Haley, died “due to medical complications,” the league said.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/bronson-reed-dead-jermaine-haley-wwe-wrestler-1236959879/"
         }
       ]
     },
@@ -981,28 +991,28 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Tame Impala & JENNIE, Lady Gaga, Zara Larsson Lead 2026 Year-End Dance Charts",
+          "summary": "When Kevin Parker released “Dracula” in September 2025, it was a solo Tame Impala single from Deadbeat , his album inspired by Western Australia’s rave scene. After releasing a remix featuring JENNIE in February, the song catapulted from alternative radio to the top of the dance-pop world.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/tame-impala-jennie-lady-gaga-2026-year-end-dance-charts/"
+        },
+        {
+          "headline": "Ella Langley Is Billboard’s Top New Artist of 2026",
+          "summary": "Ella Langley wraps 2026 as Billboard ’s Top New Artist, following a year that saw the 27-year-old singer-songwriter score her first Billboard Hot 100 No. 1 song (“Choosin’ Texas”) and her first Billboard 200 No.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/ella-langley-top-new-artist-2026-1236386921/"
+        },
+        {
+          "headline": "The Relentless Business of Getting Jay-Z’s ‘Dead Presidents’ on the Radio",
+          "summary": "An excerpt from The Blueprint: Inside the Business of Roc-A-Fella Records looks at the birth of Jay-Z's empire",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/jay-z-reasonable-doubt-the-blueprint-book-excerpt-1235664247/"
+        },
+        {
           "headline": "Journey Wraps Up Farewell Tour Amid Arnel Pineda Cryptic Messages",
           "summary": "Did the singer hint at departure from band with phrases like “I’ll never ever forget about you guys” and “’til we all meet again”?",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/journey-farewell-tour-arnel-pineda-1235665970/"
-        },
-        {
-          "headline": "The Beach Boys’ 40 Biggest Billboard Hot 100 Hits",
-          "summary": "Thanks to their iconic catalog of sun-soaked anthems that could seemingly melt the coldest of climates, and more introspective singles as their sound evolved, the Beach Boys boast one of the most accomplished histories ever on the Billboard Hot 100 . Related Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85 The Beach Boys debuted on…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/beach-boys-top-songs-billboard-hot-100/"
-        },
-        {
-          "headline": "Who Ruled R&B and Hip-Hop in 2026? Drake, Michael Jackson & More Take Year-End Chart Honors",
-          "summary": "6 God, 7 God, 8 God, 9. For a record-extending ninth time, Drake tops Billboard ’s annual Top R&B/Hip-Hop Artists recap, following his triumphs in 2012, 2015–18, 2021–22 and 2024.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/drake-michael-jackson-rb-hip-hop-year-end-2026/"
-        },
-        {
-          "headline": "Rihanna Opens Up About the ‘Traumatic’ Shooting at Her Home for the First Time",
-          "summary": "Singer said she, her family, and staff were \"lucky to still be here\" during a discussion about gun violence in her home country of Barbados",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/rihanna-discusses-shooting-home-first-time-traumatic-1235665961/"
         },
         {
           "headline": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T10:49:31-05:00"
+  "updatedAt": "2026-11-30T11:16:51-05:00"
 }
