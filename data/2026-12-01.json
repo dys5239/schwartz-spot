@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "AI data startup Eon raises $250M at $7B valuation",
+          "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+        },
+        {
           "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
           "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
         },
         {
-          "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          "headline": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
         },
         {
           "headline": "Muse Charm launches this week, and it’s going on sale today",
@@ -28,12 +34,6 @@
           "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
           "source": "Wired",
           "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
-        },
-        {
-          "headline": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
-          "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a driver wearing Meta smart glasses and Mercedes-Benz vehicles featuring a front passenger display…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "United Nations accuses Israel of committing war crimes in Lebanon",
-          "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
-        },
-        {
-          "headline": "Questions swirl after 2 U.S. women killed execution-style in Panama",
-          "summary": "The murders of two American nationals at a chocolate farm in Panama could be part of a murder-for-hire plot, according to local media reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/panama-murders-american-entrepreneur-friend-execution-style/"
-        },
-        {
-          "headline": "Suspicious package reported at RAF Molesworth",
-          "summary": "The Ministry of Defence says emergency services are responding to the incident.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+          "headline": "Michael Caine, celebrated Oscar-winning actor, dies at 93",
+          "summary": "Michael Caine won acclaim for films like \"Hannah and Her Sisters\" and \"The Cider House Rules,\" and starred in a string of blockbusters.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/GMA/Culture/michael-caine-celebrated-oscar-winning-actor-dies-93/story?id=37983666"
         },
         {
           "headline": "'Subjects' identified after teen shot and killed while camping: Sheriff's office",
           "summary": "Carey Washington \"Wash\" Vinson was fatally shot on Nov. 22 while camping near the Blackwater River in Santa Rosa County, Florida.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/subjects-identified-fatal-shooting-teenage-camper-sheriffs-office/story?id=138538319"
+        },
+        {
+          "headline": "Kyle Kennedy died from complications of blunt force injuries",
+          "summary": "Kyle Kennedy is the granddaughter of Robert F. Kennedy and niece of Robert F.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kyle-kennedy-death-blunt-force-inuries-rfk-granddaughter/"
+        },
+        {
+          "headline": "Remains of WWII POW who died on ship sunk by U.S. forces ID'd",
+          "summary": "U.S. Army Air Forces 2nd Lt.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-world-war-two-prisoner-of-war-identified-japan-dpaa-dwight-holmes/"
+        },
+        {
+          "headline": "Suspicious package reported at RAF Molesworth",
+          "summary": "The Ministry of Defence says emergency services are responding to the incident.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127850789435818204",
+          "created_at": "2026-12-01T19:42:16.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Who do you trust the MOST? Drop any other teams in the replies.",
+          "url": "https://x.com/SportNState/status/2127850789435818204",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127850785224511555",
+          "created_at": "2026-12-01T19:42:15.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The NFL playoffs are coming soon. Which AFC contender do you trust the most? 🤔\n\nVote in the poll below ⬇️ https://t.co/m8ylUMzNy3",
+          "url": "https://x.com/SportNState/status/2127850785224511555",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127850047433826691",
+          "created_at": "2026-12-01T19:39:19.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Who runs the State Department social media accounts? \n\nIt’s not called the West Bank. \n\nIt’s Judea and Samaria.\n\n@SecRubio who runs this account? They should know this. https://t.co/8yJ8qFVlnA",
+          "url": "https://x.com/LauraLoomer/status/2127850047433826691",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127849302685024371",
+          "created_at": "2026-12-01T19:36:21.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Several Israeli military units remain on high alert as the threat from Iran grows. \n\nPresident Trump has held talks with senior Israeli officials in recent days, and Israel’s defense establishment is keeping the units ready to respond if the need arises. - C14",
+          "url": "https://x.com/Osint613/status/2127849302685024371",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127849242350014541",
+          "created_at": "2026-12-01T19:36:07.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Muhammad Satri has been ELIMINATED. \n\n• Deputy head of Hamas's aerial array\n• Commander of the Gaza Brigade's aerial array\n\nIDF and Shin Bet https://t.co/vdiF4x884s https://t.co/zkgvZDKnLr",
+          "url": "https://x.com/Osint613/status/2127849242350014541",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127848764870365222",
+          "created_at": "2026-12-01T19:34:13.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "IDF: This is how the terrorist organization Hamas entrenched itself in the Khan Younis area: some 60 kilometers of underground tunnels that were destroyed and more than 550 that were used to launch rockets https://t.co/VzQequlN4v",
+          "url": "https://x.com/Osint613/status/2127848764870365222",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127848340473716743",
+          "created_at": "2026-12-01T19:32:32.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Muhammad Satri, commander of the air wing in Hamas's Gaza Division and deputy head of the group's air wing, was eliminated by the IDF and Shin Bet. Before the October 7 massacre, Satri was already a key figure in Hamas's senior leadership and held several positions in the https://t.co/puMx9252Gm",
+          "url": "https://x.com/Osint613/status/2127848340473716743",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127847710963225041",
+          "created_at": "2026-12-01T19:30:02.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The Nasdaq 100 index is up +135% since the launch of ChatGPT on November 30th, 2022, exactly 4 years ago.\n\nThis represents a +23.8% annualized return over this period.\n\nAt the same time, the S&amp;P 500 and the S&amp;P 500 Equal-Weight Index are up +86% and +50%, respectively. https://t.co/kZp4K3N7WP",
+          "url": "https://x.com/KobeissiLetter/status/2127847710963225041",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127847541488410771",
+          "created_at": "2026-12-01T19:29:22.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Jason’s absolutely right on this. Any vet who served in Afghanistan knows the reality. Yet WaPo treats it like a fashion story and won’t say what’s actually happening. It’s pathetic. https://t.co/XiYVt3gxlJ",
+          "url": "https://x.com/glennbeck/status/2127847541488410771",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127845926886621318",
+          "created_at": "2026-12-01T19:22:57.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "This is disgusting.\n\nWho is paying American social media influencers to promote Qatar in full hijab?\n\nNobody looks good in a hijab. \n\nIn Qatar, women live under a male guardianship system. They are oppressed. There is nothing glamorous about Islam for women. https://t.co/INSrvmbQMp",
+          "url": "https://x.com/LauraLoomer/status/2127845926886621318",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127844251396424030",
           "created_at": "2026-12-01T19:16:17.000Z",
@@ -97,16 +197,6 @@
           "url": "https://x.com/RealAmVoice/status/2127843431938678933",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127842570747469932",
-          "created_at": "2026-12-01T19:09:36.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "President Donald Trump on a deal with Iran:\n\n\"We don't think we need that anymore. We're no longer looking for an agreement with Iran.\"\n\nTrump added that Washington is not seeking an agreement with Tehran \"in any way, shape or form.\"",
-          "url": "https://x.com/Osint613/status/2127842570747469932",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127840653400789058",
@@ -149,42 +239,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2127835129296949430",
-          "created_at": "2026-12-01T18:40:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Lebanese army soldier killed at a Hezbollah supporters' roadblock in Beirut.\n\nUnclear if it was a traffic accident or he was run over on purpose.\n\nLebanese media",
-          "url": "https://x.com/Osint613/status/2127835129296949430",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127834449178169370",
-          "created_at": "2026-12-01T18:37:20.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Opposition to the UAE’s Lana Nusseibeh eased in the race for UN chief. Just 1 of the Security Council’s 5 permanent members marked her “discourage” in the latest straw poll, down from 3. \n\nCosta Rica’s Rebeca Grynspan led with 11 votes in favor to Nusseibeh’s 8. https://t.co/RSEJP5bnVU",
-          "url": "https://x.com/Osint613/status/2127834449178169370",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127834439652679944",
           "created_at": "2026-12-01T18:37:18.000Z",
           "author_name": "Sport & State",
           "author_handle": "SportNState",
           "text": "MLB’s lockout is set to begin at 11:59 p.m. ET tonight. It will likely last months, and there are no guarantees about the outcome. \n\n@ByJasonFoster offers his predictions for how the labor dispute will play out, and when baseball will be played again.\nhttps://t.co/RBoPVOvTls",
           "url": "https://x.com/SportNState/status/2127834439652679944",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127832832177262861",
-          "created_at": "2026-12-01T18:30:55.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Emergency services are responding to reports of a suspicious package at RAF Molesworth in Cambridgeshire, England, a base used by U.S. and NATO forces for intelligence operations.\n\n\"We are aware of reports of a suspicious package at RAF Molesworth. The protection of our personnel",
-          "url": "https://x.com/Osint613/status/2127832832177262861",
           "verified": true,
           "verified_type": "blue"
         },
@@ -389,26 +449,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127809770816217516",
-          "created_at": "2026-12-01T16:59:16.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "The NFL Playoffs are shaping up. Which NFC contender do you trust the LEAST? 👀 \n\n Vote in the poll below 👇 https://t.co/nhQMGLFMUj",
-          "url": "https://x.com/SportNState/status/2127809770816217516",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127801586046873916",
-          "created_at": "2026-12-01T16:26:45.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "A weak November has historically set the stage for a \"Santa rally.\"\n\nThe S&amp;P 500 fell -3.1% in November, marking its worst November performance since the 2008 Financial Crisis.\n\nThis also marks its 3rd consecutive monthly decline, matching the streak recorded from February to https://t.co/5sl8tROOm1",
-          "url": "https://x.com/KobeissiLetter/status/2127801586046873916",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127798989143871814",
           "created_at": "2026-12-01T16:16:26.000Z",
           "author_name": "OutKick",
@@ -445,36 +485,6 @@
           "author_handle": "Timcast",
           "text": "THIS IS THE END https://t.co/FJ6hPhWZu2",
           "url": "https://x.com/Timcast/status/2127784081354354692",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127784027809882248",
-          "created_at": "2026-12-01T15:16:59.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Who do you trust the MOST? 🤔\n\nReply with any other teams in the comments.",
-          "url": "https://x.com/SportNState/status/2127784027809882248",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127782476336533704",
-          "created_at": "2026-12-01T15:10:49.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Imagine calling Tucker Qatarlson your “friend” when he and his business partner are traveling to the Doha Forum @DohaForum so Tucker Carlson’s Network can appear on a panel in Qatar with Hasan Piker.\n\nBetween this, and JD Vance’s meeting with Abdul El-Sayed, I am so disgusted. https://t.co/GJyekHT4Nk",
-          "url": "https://x.com/LauraLoomer/status/2127782476336533704",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127779777499054349",
-          "created_at": "2026-12-01T15:00:05.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "BREAKING:\n\n🚨 Tucker Carlson’s business partner and co-founder of Tucker Carlson Network @TCNetwork Neil Patel to appear on panel about “media influence” with Hasan Piker at the Doha Forum in Qatar this weekend. 🚨 \n\nAs of this morning, the Doha Forum has quietly updated their https://t.co/WCHBCm1Jfy https://t.co/gLx5jmC4iw",
-          "url": "https://x.com/LauraLoomer/status/2127779777499054349",
           "verified": true,
           "verified_type": "blue"
         },
@@ -669,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127535528010781031",
-          "created_at": "2026-11-30T22:49:32.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Mexico just quietly passed something called the “Digital Economy Law,” and it’s a textbook Trojan horse for rolling out Digital ID.\n\nIt does something much smarter than just banning cash and forcing everyone into a digital-only system. And on the surface, it makes sense as an https://t.co/JaxTKcsUhO",
-          "url": "https://x.com/glennbeck/status/2127535528010781031",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127470435717783633",
           "created_at": "2026-11-30T18:30:53.000Z",
           "author_name": "SightBringer",
@@ -785,10 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Read Jensen Huang's full opening statement from today's hearing",
-          "summary": "Huang denied sharing confidential information with Megaspeed executive Alice Huang.",
+          "headline": "Supreme Court to weigh whether states can ban AR-15s",
+          "summary": "This week, the Supreme Court is poised to consider whether AR-15-style rifles are protected by the Second Amendment.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/"
+          "url": "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/"
+        },
+        {
+          "headline": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
+          "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
         },
         {
           "headline": "House to vote on second Epstein files bill",
@@ -803,16 +809,10 @@
           "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
         },
         {
-          "headline": "Chuck Schumer elected Senate majority leader",
-          "summary": "New York's Chuck Schumer was elected Senate majority leader by his fellow Democrats on Tuesday, beating back a challenge from Chris Van Hollen of Maryland.",
+          "headline": "Deputy chief of staff to Harry Reid discusses the vote on Democratic Senate leadership",
+          "summary": "NPR's Leila Fadel speaks with Adam Jentleson, who served as deputy chief of staff to the late Senate Majority Leader Harry Reid, about today's vote on Democratic Senate leadership.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader"
-        },
-        {
-          "headline": "Legal group rates Trump judicial nominee as \"not qualified\"",
-          "summary": "The American Bar Association said it had \"specific and credible information\" that a judicial nominee engaged in a \"disturbing physical altercation with a staff member in а professional setting.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/american-bar-association-james-sullivan-not-qualified-trump-nominee/"
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060138/deputy-chief-of-staff-to-harry-reid-discusses-the-vote-on-democratic-senate-leadership"
         }
       ]
     },
@@ -821,34 +821,34 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "UPS worker accused of stealing $46,000 in Pokémon cards",
-          "summary": "Matthew Mazur, a 40-year-old Florida resident, allegedly swiped the cards at the UPS facility where he worked and then sold them to a card dealer, authorities said.",
+          "headline": "Here's how to claim a Trump Account for your child",
+          "summary": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pokemon-cards-florida-ups-worker-theft/"
+          "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
         },
         {
-          "headline": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-          "summary": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
-        },
-        {
-          "headline": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-          "summary": "Trump Accounts hit $9 billion in assets one year after the Dells' $6.25 billion pledge, but millions of families still haven’t claimed their accounts.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html"
-        },
-        {
-          "headline": "Netflix fined by Italian court over a movie joke about Michelangelo's David",
-          "summary": "An Italian appeals court has ordered Netflix to pay 420,000 euros ($445,000) over a scene in the 2019 action film “6 Underground,” starring Ryan Reynolds, that used an unauthorized image of Michelangelo’s David and included jokes about the statue’s gen...",
+          "headline": "US job openings rose to 7.7M in October, most since 2024, but hiring remains subdued",
+          "summary": "U.S. employers posted the most job openings in more than two years in October as the American labor market remained solid",
           "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/netflix-fined-italian-court-movie-joke-michelangelos-david-138571567"
+          "url": "https://abcnews.com/Business/wireStory/us-job-openings-rose-77-million-october-evidence-138566286"
         },
         {
-          "headline": "France seeks answers over 15 French nationals detained in Congo",
-          "summary": "France is seeking clarification over the arrests of 15 French nationals detained in Congo for more than three weeks",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/france-seeks-answers-15-french-nationals-detained-congo-138572394"
+          "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+          "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+        },
+        {
+          "headline": "Disney shares are nearing a once-improbable milestone",
+          "summary": "Disney shares are breaking out to four-year highs.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html"
+        },
+        {
+          "headline": "Read Jensen Huang's full opening statement from today's hearing",
+          "summary": "Huang denied sharing confidential information with Megaspeed executive Alice Huang.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jason Witten’s Impact Gives Oklahoma Reason for Optimism After 8-4 Finish",
-          "summary": "Nov 28, 2026; Columbia, Missouri, USA; Oklahoma Sooners linebacker Owen Heinecke (38) celebrates with defensive lineman Danny Okoye (16) and defensive lineman Taylor Wein (44) after making an interception during the third quarter against the Missouri Tigers at Faurot Field at Memorial Stadium. Mandatory Credit: Jay Biggerstaff-Imagn Images Oklahoma’s…",
+          "headline": "Demond Williams Jr. receives national honors after Oregon upset",
+          "summary": "While it wasn't the biggest statistical game of his career, Demond Williams Jr. was at his best for the Washington Huskies in their 33-27 upset win of the No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/jason-witten-impact-gives-oklahoma-190606308.html"
+          "url": "https://sports.yahoo.com/college-football/articles/demond-williams-jr-receives-national-193218034.html"
         },
         {
-          "headline": "De Regt the hat-trick hero as Kiel stun Köln to reach quarter-finals",
-          "summary": "Despite struggling for consistency in the league this season, Kiel continue to impress in Pokal action, claiming another Bundesliga scalp to advance to the last eight. De Regt was undoubtedly the star of the show, opening his account for the club with a magnificent hat-trick.",
+          "headline": "Joe Freeman’s 3 takeaways from Trail Blazers’ ‘ugly’ win over Pelicans",
+          "summary": "The Portland Trail Blazers defeated the New Orleans Pelicans 112-109 Sunday night at Moda Center, earning their fourth consecutive win. Jrue Holiday scored 20 points and made crucial shots down the stretch, and Ja Morant recorded a double-double in his first game since October as the Blazers (14-6) overcame an injury to Deni Avdija and sloppy play to…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/regt-hat-trick-hero-kiel-190200300.html"
+          "url": "https://sports.yahoo.com/nba/articles/joe-freeman-3-takeaways-trail-023831263.html"
         },
         {
           "headline": "NFL makes three massive changes to 'NFL Honors' awards show, tabs Academy Award winner to host",
@@ -893,6 +893,18 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "New York Film Critics Circle Picks ‘You Can See Everything’ as Best Film of 2026",
+          "summary": "The group voted Tuesday on its annual awards.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/new-york-film-critics-circle-2026-winners-list-1236765748/"
+        },
+        {
+          "headline": "Michael Caine has died at the age of 93. The British star beguiled audiences for decades",
+          "summary": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+        },
+        {
           "headline": "AGBO Names Angela Russo-Otstot as President, Expanding Her Role From Chief Creative Officer",
           "summary": "Angela Russo-Otstot has been named president of AGBO, expanding her current role as Chief Creative Officer. AGBO partners Anthony and Joe Russo, Donald Mustard and Chris Brearton announced the news on Tuesday.",
           "source": "Variety",
@@ -905,22 +917,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/"
         },
         {
-          "headline": "Sandra Bullock, Mike Myers, the Muppets and More Pay Tribute to Michael Caine: ‘One of the Finest Actors of Any Generation’",
-          "summary": "After news broke that the legendary British actor Michael Caine died on Tuesday at age 93, tributes poured in from across Hollywood. Sandra Bullock, who starred with the Oscar-winning actor in 2000’s “Miss Congeniality,” shared a heartfelt remembrance on Instagram.",
+          "headline": "Tyler Perry’s Sexual Assault Accuser Drops $77 Million Lawsuit Against Him",
+          "summary": "Mario Rodriguez, an actor who accused Tyler Perry of sexual assault last year, has dropped his $77 million lawsuit against the director. According to People, court documents show that Rodriguez’s attorney requested for the case to be dismissed with prejudice on Nov.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/"
-        },
-        {
-          "headline": "'Minotaur' is a bitter thriller — and a searing portrait of life under Putin",
-          "summary": "Minotaur .'/> Set in 2022 Russia, Minotaur follows a businessman who discovers that his wife is having an affair. Meanwhile at work, he's ordered to select 14 of his employees to fight the war in Ukraine.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059394/minotaur-andrey-zvyagintsev-review"
-        },
-        {
-          "headline": "Palm Springs Film Festival Unveils 2027 Lineup",
-          "summary": "The 38th annual edition — set to take place in the desert hotspot from Jan. 7-18 — will open with Kornél Mundruczó's 'Place to Be' and close with 'Frank and Percy' from director Sean Mathias.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/palm-springs-film-festival-2027-lineup-schedule-1236765230/"
+          "url": "https://variety.com/2026/film/news/tyler-perry-sexual-assault-accuser-drops-lawsuit-1236962176/"
         }
       ]
     },
@@ -929,16 +929,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Channel 4 Drops Controversial Huw Edwards Doc Hours Before Premiere",
+          "summary": "The embattled UK network’s head chose to “pause tonight’s broadcast” after being heavily criticized for airing a film about the disgraced former BBC anchor.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/channel-4-drops-huw-edwards-doc-1236765899/"
+        },
+        {
           "headline": "Jane Austen December: ‘Sense and Sensibility’ Makes Streaming Debut Day After ‘Pride and Prejudice’",
           "summary": "Grab a mug of stiff British tea and enjoy some of the latest Hollywood takes the 18th-century scribe’s work early this month.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/sense-and-sensibility-pride-and-prejudice-stream-1236766004/"
-        },
-        {
-          "headline": "Channel 4 Pulls Huw Edwards Documentary After Fierce Backlash",
-          "summary": "In a shock move, Channel 4 has pulled its Huw Edwards documentary just two hours before it was due to air. This came after a fierce backlash from the UK government, survivors groups and many others.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/channel-4-drops-huw-edwards-documentary-backlash-bbc-1237237438/"
         },
         {
           "headline": "Everything We Know About ‘The Pitt’ Season 3 So Far",
@@ -953,10 +953,10 @@
           "url": "https://variety.com/2026/tv/news/jimmy-fallon-fast-samsung-tv-plus-tonight-show-next-day-1236962192/"
         },
         {
-          "headline": "‘Phony’ Creator Explains What Is Actually Going on in His Tantalizing Hulu Show After That Finale",
-          "summary": "\"It’s not a ghost story,” says Nick Paley, as Connie Britton and Sam Nivola also provide some answers (maybe).",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/phony-finale-ending-explained-interviews-1236765555/"
+          "headline": "Adele Lim, ‘Crazy Rich Asians’ TV Series Showrunner & EP, Signs Overall Deal With HBO Max & Warner Bros. Television",
+          "summary": "EXCLUSIVE: Adele Lim has signed an overall deal with HBO Max and Warner Bros. Television.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/adele-lim-deal-hbo-max-warner-bros-television-1237236688/"
         }
       ]
     },
@@ -1001,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "The 30 Best Christmas Songs of the 21st Century (So Far): Staff Picks",
+          "summary": "We might be a little biased, but Billboard firmly believes music is the best part of the holiday season each year. That includes songs from all time periods, and certainly some of the Christmas canon’s oldest classics — Bing Crosby’s “White Christmas,” Brenda Lee’s “Rockin’ Around The Christmas Tree” and Andy Williams’ “It’s The Most Wonderful Time of…",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/best-new-christmas-songs/"
+        },
+        {
           "headline": "Lil Durk Approved for Jail Release — But Only if Bond Package Risks All Future Music Earnings",
           "summary": "A judge has conditionally ruled that Lil Durk can be released from jail — but only if his lawyers can come up with a bond package that would leave the rapper “destitute” if he were to flee the country. In a Tuesday (Dec.",
           "source": "Billboard",
           "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release/"
-        },
-        {
-          "headline": "Watch BTS Adorably Celebrate Jung Kook & RM’s Birthdays Backstage in New Tour Video Diary",
-          "summary": "BTS is making memories and celebrating milestones on tour, as captured in the band’s hilarious new video diary posted Tuesday (Dec. 1).",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/bts-jung-kook-rm-birthdays-backstage-1236391870/"
         },
         {
           "headline": "Watch Kim Gordon Use NPR’s ‘Tiny Desk’ as a Guitar Slide",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T14:18:10-05:00"
+  "updatedAt": "2026-12-01T14:45:13-05:00"
 }
