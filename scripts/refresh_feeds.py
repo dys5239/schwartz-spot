@@ -295,6 +295,8 @@ LOCAL_SPORTS_RE = re.compile(r"\b(high[- ]school|state playoffs?|prep (football|
 # "Strong Earthquake Rattles Los Angeles Area" held a TV slot 8 runs (plus Media 3)
 # while News already carried the quake. Disaster news is News, not TV/Media.
 ENT_NEWS_OFF_RE = re.compile(r"\b(earthquakes?|aftershocks?)\b", re.I)
+# Editor (Nov 30): sponsored / partner bylines in <dc:creator> (Variety "Partner Content").
+SPONSORED_BYLINE_RE = re.compile(r"^(partner content|sponsored( content| post)?|paid (content|post)|brand ?studio|presented by\b.*)$", re.I)
 TAG_RE = re.compile(r"<[^>]+>", re.S)
 WS_RE = re.compile(r"\s+")
 SENTENCE_RE = re.compile(r"(?<=[.!?])\s+")
@@ -451,6 +453,10 @@ def parse_feed(payload: bytes) -> list[dict]:
         body = encoded or desc
         if not title or not link.startswith("http"):
             continue
+        # Editor (Nov 30): sponsored posts carry a partner byline (Variety biz
+        # "Partner Content" Jupiter Festival recap held a Media slot 19 runs).
+        if SPONSORED_BYLINE_RE.search(strip_html(child_text(el, "creator"))):
+            continue
         # Editor (Nov 23, night): syndicating feeds (Yahoo Sports) name the
         # original outlet in <source> / dc:publisher.
         origin = child_text(el, "source") or child_text(el, "publisher")
@@ -493,10 +499,10 @@ SPORTS_TERMS_RE = re.compile(
     r"goalkeeper|goalie|striker|midfielder|hat[- ]trick|Premier League|La Liga|Serie A|Bundesliga|"
     r"Champions League|Europa League|World Cup qualif\w*|Grand Slam|PGA Tour|NASCAR|UFC|"
     r"(first|second) (NFL|NBA|career) start|QB|LB|WR|RB|CB|AFC|NFC|"
-    r"kickers?|punters?|rushing yards|won \d+ straight|division lead|bye week|wild[- ]card (race|spot|berth|round)|\d+-game (skid|winning streak|losing streak))\b|"
+    r"kickers?|punters?|rushing yards|won \d+ straight|division lead|bye week|(from|after|out of|coming off) the bye|road (games?|wins?|loss(es)?)|wild[- ]card (race|spot|berth|round)|\d+-game (skid|winning streak|losing streak))\b|"
     r"\b[Oo]ffense\b.*\b[Dd]efense\b|\b[Dd]efense\b.*\b[Oo]ffense\b|"
     r"\b(Super Bowl|FIFA|LIV|PGA|snapped an? [\w-]+ (losing|winning) streak|"
-    r"\d{1,3}-\d{1,3} (win|victory|loss|defeat))\b|\bon offense\b"
+    r"\d{1,3}-\d{1,3} (?:(?:\d?OT|overtime|shootout) )?(win|victory|loss|defeat))\b|\bon offense\b"
 )
 
 
