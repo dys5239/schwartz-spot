@@ -6,10 +6,22 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-          "summary": "Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features.",
+          "headline": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+        },
+        {
+          "headline": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+        },
+        {
+          "headline": "Spotify Wrapped 2026 ships you with your favorite artists",
+          "summary": "Spotify has gone all in on AI with Wrapped , turned it into a competition , and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps.",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+          "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
         },
         {
           "headline": "Will Congress hunt Jensen Huang for sport?",
@@ -22,18 +34,6 @@
           "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
           "source": "Wired",
           "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
-        },
-        {
-          "headline": "You can now use Claude by talking to your Apple Watch",
-          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-        },
-        {
-          "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         }
       ]
     },
@@ -42,10 +42,10 @@
       "title": "News",
       "stories": [
         {
-          "headline": "New Jersey officer killed in late-night shooting, authorities say",
-          "summary": "The officer's vehicle crashed into a utility pole, knocking out power for almost 10,000 customers in the area, officials said",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/new-jersey-officer-killed-late-night-shooting-authorities/story?id=138593882"
+          "headline": "Where will Warren Buffett's billions go?",
+          "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Universal Credit back online six days after cyber attack hit DWP",
@@ -54,22 +54,22 @@
           "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "California officials vote to strip John Wayne's name from airport",
-          "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
+          "headline": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "summary": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation. (Image credit: Sanjeev Rastogi)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        },
+        {
+          "headline": "China tested an orbiting weapon amid the race to militarize space",
+          "summary": "A U.S. military official confirmed that China tested a weapon in space, as the U.S., China and Russia all race to militarize the final frontier.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/"
         },
         {
           "headline": "Trump says U.S. doesn't need a deal with Iran to end the war",
           "summary": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-        },
-        {
-          "headline": "WATCH: Best friends set world record driving toy cars",
-          "summary": "ABC News' Danny New talks to two Florida women who drove actual toy cars for more than 500 miles and set a new world record.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/video/138593070/"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128113662544040297",
+          "created_at": "2026-12-02T13:06:50.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "John Wayne was a much greater and more significant man than you’ll ever be, you halfwit dork https://t.co/9zuYaqVmAw",
+          "url": "https://x.com/MattWalshBlog/status/2128113662544040297",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128113552938488057",
+          "created_at": "2026-12-02T13:06:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Ford is recalling 700,000 SUVs over carbon monoxide. The automaker has received reports of two deaths that may be tied to the issue. The connection is not yet confirmed.\n\nPer NHTSA",
+          "url": "https://x.com/Osint613/status/2128113552938488057",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128112967497711953",
+          "created_at": "2026-12-02T13:04:04.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Hutton &amp; Withrow are LIVE!!\n\nIs this the WORST Titans team ever?\n\n💰 Will Stein &amp; Bob Chesney cash in\n🏈 Trouble at Michigan\n⚾ MLB officially enters a lockout\n🏀 Mark Pope on the hot seat https://t.co/ibFiNCtOYf",
+          "url": "https://x.com/SportNState/status/2128112967497711953",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128112583018156064",
+          "created_at": "2026-12-02T13:02:32.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "John Wayne is an American legend. He deserves to be remembered and honored. Meanwhile California still memorializes the worthless pedophile freak Harvey Milk. https://t.co/DRsOLrnhkb",
+          "url": "https://x.com/MattWalshBlog/status/2128112583018156064",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128111953734213945",
+          "created_at": "2026-12-02T13:00:02.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "LeFinancial Advisor 😭\n\nLeBron James reflects on Warren Buffett's legacy and the bond they built over the years. https://t.co/tD3Rx1siRy",
+          "url": "https://x.com/Outkick/status/2128111953734213945",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128111944288653593",
+          "created_at": "2026-12-02T13:00:00.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Iowa is dancing, Alabama is on the outside looking in and the Big Ten Championship suddenly carries massive playoff stakes. \n\nWith one ranking left, the CFP picture is finally coming into focus – but conference championship weekend can still blow it all up.\n\n@ByGusWilson gives",
+          "url": "https://x.com/SportNState/status/2128111944288653593",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128111929273323939",
+          "created_at": "2026-12-02T12:59:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THE AMERICAN SUNRISE SHOW https://t.co/dVGS9UlkIK",
+          "url": "https://x.com/RealAmVoice/status/2128111929273323939",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128111373032833517",
+          "created_at": "2026-12-02T12:57:44.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "People who believe facts are dangerously stupid? https://t.co/EsRHF6vnnR",
+          "url": "https://x.com/MattWalshBlog/status/2128111373032833517",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128105926960030168",
           "created_at": "2026-12-02T12:36:05.000Z",
@@ -145,16 +225,6 @@
           "author_handle": "Osint613",
           "text": "A Ukrainian proposal for a ceasefire in the Black Sea will not go forward following Kyiv's attack on the Crimean Bridge, according to Russia's Foreign Ministry.",
           "url": "https://x.com/Osint613/status/2128095665192350022",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128094658232504480",
-          "created_at": "2026-12-02T11:51:19.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Senate vote on blocking the Saudi civilian nuclear cooperation agreement expected within days.\n\nThe resolution's sponsors call the pact \"a starting gun for a nuclear arms race\" in the Middle East.\n\nReuters",
-          "url": "https://x.com/Osint613/status/2128094658232504480",
           "verified": true,
           "verified_type": "blue"
         },
@@ -359,16 +429,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127934524298564027",
-          "created_at": "2026-12-02T01:15:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HOUSE OVERWHELMINGLY PASSES EPSTEIN FILES TRANSPARENCY ACT II\n\nThe U.S. House has passed Rep. Thomas Massie’s Epstein Files Transparency Act II in a sweeping 419-4 vote.\n\nThe legislation requires greater disclosure from the DOJ and provides members of Congress with a legal avenue",
-          "url": "https://x.com/RealAmVoice/status/2127934524298564027",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127933359523573823",
           "created_at": "2026-12-02T01:10:22.000Z",
           "author_name": "Laura Loomer",
@@ -439,42 +499,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127922891501019606",
-          "created_at": "2026-12-02T00:28:46.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "It’s funny to go through the QTs on this clip. It’s just a bunch of whiners declaring that my verifiably 100% factual statements are stupid and ignorant, without offering any form of a rebuttal or refutation. https://t.co/S9qX53SFRC",
-          "url": "https://x.com/MattWalshBlog/status/2127922891501019606",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127922159976841587",
-          "created_at": "2026-12-02T00:25:52.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Only a racist person would think something that is verifiably and indisputably true? https://t.co/lLX4YZpuaa",
-          "url": "https://x.com/MattWalshBlog/status/2127922159976841587",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127921108779507793",
           "created_at": "2026-12-02T00:21:41.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "The door is also potentially a smidge open for both USC and Iowa to get in if Utah blew out Texas Tech.",
           "url": "https://x.com/ClayTravis/status/2127921108779507793",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127921057050865667",
-          "created_at": "2026-12-02T00:21:29.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "And yet you cannot point to a single factual inaccuracy in the clip https://t.co/HpSGHCz1DW",
-          "url": "https://x.com/MattWalshBlog/status/2127921057050865667",
           "verified": true,
           "verified_type": "blue"
         },
@@ -609,16 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127904973363327025",
-          "created_at": "2026-12-01T23:17:34.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "This just about sums up everyone’s mindset going into tonight’s CFP rankings https://t.co/5nRL46YsOQ",
-          "url": "https://x.com/Outkick/status/2127904973363327025",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2127901740410478810",
           "created_at": "2026-12-01T23:04:44.000Z",
           "author_name": "The Kobeissi Letter",
@@ -659,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127871563282477380",
-          "created_at": "2026-12-01T21:04:49.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Conference Championship Weekend Preview, CFP Rankings Predictions, and NFL Early Line 👀\n\nJoin @JoeRaineri @kellyinvegas &amp; @ArielEpstein for On Tilt:\nhttps://t.co/WSFVAya8Br",
-          "url": "https://x.com/SportNState/status/2127871563282477380",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127867234987221206",
           "created_at": "2026-12-01T20:47:37.000Z",
           "author_name": "Elon Musk",
@@ -685,16 +695,6 @@
           "author_handle": "glennbeck",
           "text": "If you get a call or an email this week saying you need to move your money because AI cracked your banking and credit card data, that’s a scam. The technology doesn’t exist yet. But Anthropic’s AI did reveal something major that should be a warning for all of us to prepare. https://t.co/CIONHI2sF9",
           "url": "https://x.com/glennbeck/status/2127860078971928644",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127858900149878964",
-          "created_at": "2026-12-01T20:14:30.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Geaux-ing Solo.\n\nThere's plenty of interest in live sports. \n\nBut LSU football may have to temper its expectations if the Tigers ultimately go independent, writes @markjburns88.\nhttps://t.co/UP8e1bTTxf",
-          "url": "https://x.com/SportNState/status/2127858900149878964",
           "verified": true,
           "verified_type": "blue"
         },
@@ -803,7 +803,7 @@
           "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility"
         },
         {
-          "headline": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+          "headline": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
           "summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights. (Image credit: Elizabeth Gillis)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
@@ -821,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Macy's posts sixth straight quarter of comparable sales growth",
+          "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
+        },
+        {
           "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
           "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
-        },
-        {
-          "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
         },
         {
           "headline": "Job hunting? Employers prefer critical-thinking skills to AI chops",
@@ -845,10 +845,10 @@
           "url": "https://abcnews.com/Business/wireStory/billionaire-warren-buffetts-best-worst-investments-years-138591398"
         },
         {
-          "headline": "Truck stop company Pilot drove up California gas prices, state says",
-          "summary": "The state of California is suing Pilot Travel Centers, alleging the truck stop operator manipulated gasoline prices in the state in 2023",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213"
+          "headline": "Nvidia's Jensen Huang says he made \"serious mistakes\" in personal life",
+          "summary": "The reinstalled CEO appeared before the House Foreign Affairs Committee and the House China Committee.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
         }
       ]
     },
@@ -863,28 +863,28 @@
           "url": "https://www.cbssports.com/nfl/news/nfl-week-13-upset-alert-home-underdogs-steelers-and-giants/"
         },
         {
-          "headline": "“What an Epic Choke Job by Florida”: Fans React as Cayden Boozer Delivers Generational Performance in Duke’s Win Over Gators",
-          "summary": "Todd Golden © Imagn. No.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/epic-choke-job-florida-fans-123315292.html"
-        },
-        {
-          "headline": "Miami Hurricanes 2027 Recruiting Notebook: EDGE Jaiden Bryant",
-          "summary": "In this installment of The Recruiting Notebook, we meet one of the most productive pass rushers in the country: Columbia (SC) Irmo 5-star EDGE Jaiden Bryant . BREAKING: Five-Star EDGE Jaiden Bryant has Flipped his Commitment from LSU to Miami, he tells me for @Rivals The 6’3 260 EDGE had been Committed to the Tigers since January He’s officially shutting…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-2027-recruiting-notebook-123024559.html"
-        },
-        {
-          "headline": "No. 23 Mississippi rallies to beat Virginia Tech 72-66 in SEC/ACC Challenge",
-          "summary": "Budd Clark scored 22 points, while Corey Stephenson added 17, and No. 23 Mississippi came from behind to beat Virginia Tech 72-66 in the SEC/ACC Challenge",
+          "headline": "Larane, Williams and Boston score 13 apiece as Seattle U beats Norfolk State 89-38",
+          "summary": "Amare Larane, Mason Williams and Tyler Boston each scored 13 points for Seattle U in an 89-38 win over Norfolk State",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/23-mississippi-rallies-beat-virginia-tech-72-66-138590182"
+          "url": "https://abcnews.com/Sports/wireStory/larane-williams-boston-score-13-apiece-seattle-beats-138590647"
         },
         {
           "headline": "Adrian Kempe's shootout winner sends the Kings past the Golden Knights 4-3",
           "summary": "Adrian Kempe scored the winner and Darcy Kuemper stopped all three Vegas attempts in the shootout to give the Los Angeles Kings a 4-3 victory over the Golden Knights",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/adrian-kempes-shootout-winner-sends-kings-past-golden-138591104"
+        },
+        {
+          "headline": "Lack of cutting edge proves costly for 'surprised' Scotland",
+          "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
+          "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -893,28 +893,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Jason Flemyng Boards ‘G.S.W.,’ Short Starring Genevieve O’Reilly, as Exec Producer (Exclusive)",
+          "summary": "Kya Brame also stars as a paramedic, with Gemma Whelan as the voice of a dispatcher, in the high-intensity film from writer-director Jonny Durgan.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jason-flemyng-g-s-w-short-film-with-genevieve-oreilly-ep-1236767275/"
+        },
+        {
+          "headline": "Laika to Open Stop-Motion Animation Studio at U.K.’s National Film and TV School (EXCLUSIVE)",
+          "summary": "Laika, the U.S. animation studio behind the recently released “Wildwood” alongside beloved films such as “Coraline” and “Kubo and the Two Strings,” has teamed with the U.K.’s National Film and Television School on a new partnership that will see the opening of a dedicated stop-motion studio within the college.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/laika-to-open-stop-motion-animation-studio-at-nfts-1236963018/"
+        },
+        {
           "headline": "Peru’s Tondero Preps ‘Tigresa’ Biopic in Wake of ‘La Gran Sangre’ Box Office Success",
           "summary": "To paraphrase Austin Powers, Peru’s Tondero is “Back, Baby!” After a dry spell, the production-distribution company behind six of the ten highest-grossing Peruvian films of all time, led by its “Asu Mare!” franchise, has broken local box office records again with high-octane movie spin-off “La Gran Sangre” this year. “For 18 years, Tondero has been […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/peru-tondero-tigresa-biopic-la-gran-sangre-box-office-hit-1236960111/"
         },
         {
-          "headline": "Brazil’s Spcine Boosts Gaming Support With New Platform (EXCLUSIVE)",
-          "summary": "São Paulo film-TV body, Spcine, a driving force behind Brazil’s audiovisual industry, has expanded its support for the gaming sector with a new public games platform aimed at showcasing demos of games developed in the metropolis. This new public initiative will be presented during CCXP (Comic Con Experience) in São Paulo on Dec.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/brazil-spcine-gaming-support-new-platform-1236962729/"
-        },
-        {
           "headline": "The Guardian Sets Global Release Date for ‘NAZA’",
           "summary": "The Guardian will release the exposé from Israeli directors Yuval Abraham and Rachel Szor on the IDF's war in Gaza for free on its website in more than 20 languages.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/guardian-global-release-date-for-idf-expose-naza-1236767320/"
-        },
-        {
-          "headline": "‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival",
-          "summary": "Barbara Sukowa co-stars in the courtroom drama from director Alireza Golafshan, which will open the 77th Berlinale on Feb.10.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/"
         },
         {
           "headline": "Pedro Pascal recalls traumatic, nomadic childhood",
@@ -929,6 +929,24 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Skydance Names Asia-Pacific and MENA Leadership Team as Three Senior Executives Exit",
+          "summary": "Skydance has set out its leadership for Asia-Pacific and the Middle East and North Africa in the wake of Paramount’s acquisition of Warner Bros. Discovery.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/asia/skydance-apac-mena-leadership-team-three-senior-execs-exit-1236963067/"
+        },
+        {
+          "headline": "Federation & Studio TF1 Chiefs Urge Streamers To Share More Data With Distributors",
+          "summary": "Streamers should share more data with distributors or risk becoming “outdated,” according to chiefs at Federation Studios and Studio TF1. Lionel Uzan, the recently-promoted President of A Tale of Two Cities outfit Federation, said it would “make sense” for the big SVoDs to share numbers in this world of “alliances, pre-sales and pre-buys.” When they […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/federation-tf1-streamers-share-data-distributors-1237238214/"
+        },
+        {
+          "headline": "Spotify Unveils Top-Performing Audiobooks Adapted For The Screen",
+          "summary": "EXCLUSIVE: Book adaptations continue to drive increased audiobook listening on Spotify, whether said adaptations have already premiered or are still in progress. As part of its annual end-of-year “Wrapped” statistics report for listeners, the music, podcast and audiobook streaming platform has released two sets of data through which audiobook listening…",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/spotify-top-performing-audiobooks-adaptations-film-tv-2026-1237237871/"
+        },
+        {
           "headline": "Huw Edwards Doc Debated by Unscripted Execs: Going to ‘Difficult, Dark Places’ Is ‘Our Job as Producers’",
           "summary": "Channel 4’s controversial Huw Edwards doc was discussed by unscripted execs at Content London on Wednesday, particularly the broadcaster’s decision to pull the program hours before it was meant to air on Tuesday night. The subject was brought up via an audience question at the end of a panel titled “The Future of Factual: What […]",
           "source": "Variety",
@@ -939,24 +957,6 @@
           "summary": "Fremantle has pre-sold most of the world on the return of the 1990s franchise, which premieres on Fox in the U.S. in January.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/baywatch-sells-to-155-territories-worldwide-1236767327/"
-        },
-        {
-          "headline": "Jeff Goldblum & Stephen Fry To Front YouTube Series ‘Extraordinary Ordinary’ From Nutopia",
-          "summary": "Nutopia, the producer behind Limitless with Chris Hemsworth, is getting into the YouTube game with a new series hosted by Jeff Goldblum and Stephen Fry. The British company, founded by Jane Root, will produce Extraordinary Ordinary, which explores the hidden history, science and true stories behind the world’s most ordinary objects.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/jeff-goldblum-stephen-fry-youtube-extraordinary-ordinary-1237238208/"
-        },
-        {
-          "headline": "Go-N Productions Is The Latest Producer To Exit Federation Studios",
-          "summary": "Animation specialist Go-N Productions has become the latest to extract itself from Federation Studios. With Federation rejigging to focus on live-action scripted content, Paris-based Go-N has bought out of the group, with co-founders Anne de Galard and Eric Garnet regaining control.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/go-n-productions-exits-federation-studios-1237238183/"
-        },
-        {
-          "headline": "Russell Brand Fighting Another Allegation as BBC Podcast Publishes New Sexual Assault Claim",
-          "summary": "A new accuser has alleged to the BBC that Russell Brand sexually assaulted her in the mid-2000s. The woman, given the pseudonymous name “Alexis,” told BBC podcast Fame Under Fire that Brand assaulted her in 2006 “the morning after his TV chat show had aired.” She said she met him at a comedy club in […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/russell-brand-bbc-allegation-sexual-assault-1236963008/"
         }
       ]
     },
@@ -965,28 +965,28 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Pact, Equity Ink Three-Year Deal for U.K. TV and Indie Film Setting Out Rules on Self-Tape Auditions and AI",
+          "summary": "U.K. producers body Pact have updated their deal with performers union Equity for TV and indie film productions.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/global/pact-equity-three-year-deal-ai-self-tape-1236963066/"
+        },
+        {
+          "headline": "Go-N Productions Is The Latest Producer To Exit Federation Studios",
+          "summary": "Animation specialist Go-N Productions has become the latest to extract itself from Federation Studios. With Federation rejigging to focus on live-action scripted content, Paris-based Go-N has bought out of the group, with co-founders Anne de Galard and Eric Garnet regaining control.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/go-n-productions-exits-federation-studios-1237238183/"
+        },
+        {
           "headline": "Nick Reiner Plans To Sue Psychiatrist For Medical Malpractice As Battle For Trust Fund Intensifies",
           "summary": "As the one year anniversary of the brutal killing of Rob and Michele Reiner approaches, a new battlefield has emerged in Nick Reiner’s defense strategy. Planning to pay top tier lawyers for his criminal case out of the $1.6 million trust that the Few Good Men director and his spouse set up over 30 years […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/nick-reiner-trust-fund-medical-malpractice-lawsuit-1237238109/"
         },
         {
-          "headline": "MLB Lockout: Collective Bargaining Agreement Expires Amid Salary Cap Dispute",
-          "summary": "Major League Baseball (MLB) and the Major League Baseball Players Association (MLBPA) have failed to reach an agreement over the salary cap. Robert D.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/mlb-lockout-agreement-expires-salary-cap-dispute-1237237971/"
-        },
-        {
           "headline": "Baseball Labor Strike Could Threaten 2027 Season as MLB Locks Out Players",
           "summary": "Absent a last-minute deal with the MLBPA, MLB will lock out the players at 12:01 a.m. Wednesday, putting the 2027 MLB season in jeopardy.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/baseball-labor-strike-2027-season-mlb-1236962833/"
-        },
-        {
-          "headline": "Warren Buffett, Former Berkshire Hathaway CEO, Dies at 96",
-          "summary": "His son, Howard Buffett, announced that he died Tuesday in a statement.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/warren-buffett-dead-former-berkshire-hathaway-ceo-1236766688/"
         },
         {
           "headline": "Puck Buys Tina Brown’s “Fresh Hell” Newsletter",
@@ -1001,10 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Ann Wilson Shares Update After Leg Surgery",
-          "summary": "Ann Wilson is on the mend after undergoing surgery for a serious leg injury while on tour in Australia. The Heart singer canceled the rest of her schedule after breaking her femur on Sunday, Nov.",
+          "headline": "Ne-Yo, Akon & Ashanti to Headline New AllOut R&B Festival in Milton Keynes",
+          "summary": "Ne-Yo , Akon and Ashanti have been announced as the first three headliners for AllOut Festival, a new 50,000-capacity U.K. event dedicated to R&B which will make its debut at Milton Keynes National Bowl next summer.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/rock/ann-wilson-update-leg-surgery-1236392794/"
+          "url": "https://www.billboard.com/music/music-news/allout-festival-milton-keynes-lineup-neyo-akon-ashanti-1236392832/"
+        },
+        {
+          "headline": "All-Star Tribute to Late Screaming Trees Singer Mark Lanegan to Feature Dave Gahan, Greg Dulli, Josh Homme, J Mascis & More",
+          "summary": "The life and music of late Screaming Trees frontman Mark Lanegan will be celebrated by his friends and musical collaborators on Jan. 29 at the Paramount Theatre in Seattle at the “Mark Lanegan — A Celebration in Seattle” event.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/mark-lanegan-tribute-lineup-gahan-dulli-homme-mascis-tickets-1236392848/"
         },
         {
           "headline": "Watch 2 Chainz Team Up With Mary J. Blige for ‘Special’ on ‘Fallon’",
@@ -1013,16 +1019,10 @@
           "url": "https://www.rollingstone.com/music/music-news/2-chainz-mary-j-blige-special-performance-fallon-1235667879/"
         },
         {
-          "headline": "‘A Real Inspiration’: Rick Astley, Bros, Nik Kershaw & More Remember Go West’s Richard Drummie",
-          "summary": "Tributes are flooding in from the music community for Richard Drummie, the co-founder and guitarist with British pop group Go West , who died Sunday, Nov. 29 .",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/rick-astley-bros-nik-kershaw-react-go-west-richard-drummie-1236392518/"
-        },
-        {
-          "headline": "All the Albums Coming Out in December",
-          "summary": "Check out our roundup for this month’s biggest new releases to watch for, including Slayyyter, Panda Bear, and Don Toliver",
+          "headline": "Ann Wilson Shares Surgery Update After Breaking Her Leg",
+          "summary": "The singer canceled her upcoming Sydney concerts after breaking her femur",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/best-new-album-releases-december-2026-calendar-1235654738/"
+          "url": "https://www.rollingstone.com/music/music-news/ann-wilson-surgery-update-broken-leg-1235667758/"
         },
         {
           "headline": "Power Trip Launch 2027 North American Tour",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T07:49:43-05:00"
+  "updatedAt": "2026-12-02T08:15:55-05:00"
 }
