@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
-          "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term.",
+          "headline": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
+          "summary": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+          "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/"
+        },
+        {
+          "headline": "California officials vote to strip John Wayne's name from airport",
+          "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "'Gnarly' storm causes flash flooding and rescues across southern California",
+          "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+          "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
         },
         {
           "headline": "China tested space weapon in October: Sources",
           "summary": "China carried out a space weapons test in late October in low-Earth orbit, according to two sources familiar with the test.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735"
-        },
-        {
-          "headline": "Billionaire investor Warren Buffett dies at 96",
-          "summary": "American business icon Warren Buffett has died at 96. He transformed Berkshire Hathaway from a textile manufacturer into a trillion-dollar holding company.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/billionaire-investor-warren-buffett-dies-96/"
-        },
-        {
-          "headline": "Thousands of one-year-olds invited for flu vaccine across England",
-          "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Judges to be legally required to dispel rape myths under government plans",
-          "summary": "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127956976311415259",
+          "created_at": "2026-12-02T02:44:13.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "U.S. Rep. Ayanna Pressley (D-MA) was taken to a hospital after experiencing “debilitating head pain” while voting at the U.S. Capitol this evening, Punchbowl News reports. https://t.co/fp39RHGIe1",
+          "url": "https://x.com/Osint613/status/2127956976311415259",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127954672778670372",
+          "created_at": "2026-12-02T02:35:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "NYU's Aswath Damodaran says Nvidia's model is to have TSMC make the chips, \"then you mark them up 900%\" and that model is now \"under stress on both sides\"\n\n\"TSMC says, why are we getting so little? And Alphabet and Amazon are asking, why are we paying so much?\"\n\n\"You're talking https://t.co/WSBNT2CZGX",
+          "url": "https://x.com/_Investinq/status/2127954672778670372",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127951277493760460",
+          "created_at": "2026-12-02T02:21:34.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "https://t.co/cROhzDmvPU",
+          "url": "https://x.com/elonmusk/status/2127951277493760460",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127947125044724113",
           "created_at": "2026-12-02T02:05:04.000Z",
@@ -529,16 +559,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127904323829125366",
-          "created_at": "2026-12-01T23:15:00.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "BREAKING: Warren Buffett has died at age 96. https://t.co/VAEOpaPVRr",
-          "url": "https://x.com/Osint613/status/2127904323829125366",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127901740410478810",
           "created_at": "2026-12-01T23:04:44.000Z",
           "author_name": "The Kobeissi Letter",
@@ -575,16 +595,6 @@
           "author_handle": "_Investinq",
           "text": "BlackRock's Wei Li says hyperscaler capex plans went from $2 trillion to $6 trillion in less than two years, and there is downside risk to that\n\n\"Token consumption is not the same as economic value\"\n\n\"We still don't know which AI application is going to create most economic value https://t.co/ZbRu7Dc64r",
           "url": "https://x.com/_Investinq/status/2127896794944454692",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2127889248493904188",
-          "created_at": "2026-12-01T22:15:05.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "President Trump says tariffs are bringing $22 trillion of investment into the US, and calls the 3.4% GDP number announced before the election a phony number\n\n\"The tariffs are bringing tremendous money, $22 trillion, more than that\"\n\n\"We have more factories and plants being built https://t.co/l0iD8ixD0Q",
-          "url": "https://x.com/_Investinq/status/2127889248493904188",
           "verified": true,
           "verified_type": "blue"
         },
@@ -719,16 +729,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127769606098219479",
-          "created_at": "2026-12-01T14:19:40.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Earth is very tiny compared to space https://t.co/0IhY37GWCH",
-          "url": "https://x.com/elonmusk/status/2127769606098219479",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127331223408132364",
           "created_at": "2026-11-30T09:17:42.000Z",
           "author_name": "SpaceX",
@@ -785,10 +785,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
-          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
+          "headline": "Ohio county finds ballots that flip state House seat",
+          "summary": "A recount found hundreds of more votes for Democrat David Fournier in a state House race against Republican Edward Schimmel.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274"
         },
         {
           "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
@@ -827,16 +827,16 @@
           "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
         },
         {
+          "headline": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        },
+        {
           "headline": "Truck stop company Pilot drove up California gas prices, state says",
           "summary": "The state of California is suing Pilot Travel Centers, alleging the truck stop operator manipulated gasoline prices in the state in 2023",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213"
-        },
-        {
-          "headline": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-          "summary": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
         },
         {
           "headline": "Here's how to claim a Trump Account for your child",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Michigan Basketball underwhelms in 90-67 win over MVSU",
-          "summary": "Dec 1, 2026; Ann Arbor, Michigan, USA; Michigan Wolverines forward J.P. Estrella (13) is defended by Mississippi Valley State Delta Devils guard Tory James Jr.",
+          "headline": "Tyrese Maxey, LeBron James help the 76ers rally for a 103-97 win over the Grizzlies",
+          "summary": "PHILADELPHIA (AP) — Tyrese Maxey scored 29 points, LeBron James added 20 and Joel Embiid had 14 points and 11 rebounds to help the Philadelphia 76ers rally for a 103-97 win over the Memphis Grizzlies on Tuesday night. Maxey sealed the win with two free throws in the waning seconds as “MVP!” chants echoed throughout the arena.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-underwhelms-90-67-015714295.html"
+          "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-lebron-james-help-023835962.html"
         },
         {
-          "headline": "Hall and Liotopoulos score 15 apiece as No. 15 St. John's routs Columbia 92-57",
-          "summary": "NEW YORK (AP) — Keyshawn Hall and reserve guard Lefteris Liotopoulos scored 15 points apiece as No. 15 St.",
+          "headline": "West Virginia wins 87-46 against Mercyhurst",
+          "summary": "MORGANTOWN, W.Va. (AP) — Finley Bizjack's 14 points helped West Virginia defeat Mercyhurst 87-46 on Tuesday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/hall-liotopoulos-score-15-apiece-015319973.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/west-virginia-wins-87-46-023721113.html"
         },
         {
           "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
@@ -881,10 +881,10 @@
           "url": "https://www.bbc.co.uk/sport/american-football/articles/c6808xepznl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
-          "summary": "Alperen Sengun had 27 points, Amen Thompson added 22 and the Houston Rockets earned a 110-105 victory over the Los Angeles Lakers to extend their winning streak to four games",
+          "headline": "Gia Cooke, Divine Tumba help No. 23 West Virginia women cruise past Coppin State 82-30",
+          "summary": "Gia Cooke scored 14 points, freshman reserve Divine Tumba posted her second double-double and No. 23 West Virginia beat Coppin State 82-30",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sengun-powers-rockets-past-lakers-110-105-4th-138553497"
+          "url": "https://abcnews.com/Sports/wireStory/gia-cooke-divine-tumba-23-west-virginia-women-138551226"
         }
       ]
     },
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Pirates of the Caribbean’ Writer Stuart Beattie and the Filmmakers Behind Skydance-Selected Singapore Projects on Taking Local Stories Global",
+          "summary": "Hollywood screenwriter Stuart Beattie and the filmmakers behind the first two Singapore projects chosen for a Skydance unscripted pitch initiative are weighing in on how local stories can reach international buyers at the Singapore Media Festival. The IMDA–Skydance Unscripted initiative, a partnership between Skydance and Singapore’s Infocomm Media…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/markets-festivals/pirates-of-the-caribbean-writer-skydance-singapore-stories-1236962685/"
+        },
+        {
           "headline": "‘The Gilded Age’ Taps New Season 5 Co-Showrunner",
           "summary": "Davita Scarlett will step in to lead the show with creator Julian Fellowes in its upcoming season, while former co-showrunner Sonja Warfield will stay on as an executive producer.",
           "source": "The Hollywood Reporter",
@@ -947,12 +953,6 @@
           "url": "https://variety.com/2026/tv/news/phone-finale-parallel-universe-sonny-dead-body-1236961065/"
         },
         {
-          "headline": "CJ ENM Sets Sights on Mainstream North America as It Expands FAST Channels and Tving Hubs Abroad (EXCLUSIVE)",
-          "summary": "CJ ENM plans to deepen its footprint in North America in 2027, pushing Korean content toward wider audiences through platform partnerships, ad-supported channels and localization, while keeping its focus on India, the Middle East and North Africa, and Southeast Asia. SVP Jangho Seo and EVP Sebastian Kim outlined the company’s international strategy to…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/markets-festivals/cj-enm-mainstream-north-america-fast-growth-tving-hubs-1236961719/"
-        },
-        {
           "headline": "Starz’s ‘Power: Legacy’ Adds Series Regulars, Including Carmela Zumbado and Chloe Bailey",
           "summary": "Alice Hewkin, Alexander Hodge and Anthony Lee Medina also get lead roles as Joseph Sikora and Michael Rainey Jr. return to the streets of New York.",
           "source": "The Hollywood Reporter",
@@ -965,16 +965,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Skydance DTC Communications Chief Jeff Cusson Unveils Leadership Team, Six Executives To Depart",
+          "summary": "EXCLUSIVE: Jeff Cusson, EVP and Head of Communications, Skydance Direct to Consumer, has set his senior executive team, the latest Skydance corporate leader to do so following Paramount’s $110 billion acquisition of Warner Bros. Discovery.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/skydance-jeff-cusson-communications-dtc-leadership-layoffs-1237235503/"
+        },
+        {
           "headline": "Baseball Labor Strike Could Threaten 2027 Season as MLB Locks Out Players",
           "summary": "Absent a last-minute deal with the MLBPA, MLB will lock out the players at 12:01 a.m. Wednesday, putting the 2027 MLB season in jeopardy.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/baseball-labor-strike-2027-season-mlb-1236962833/"
-        },
-        {
-          "headline": "Warren Buffett, Former Berkshire Hathaway CEO, Dies at 96",
-          "summary": "His son, Howard Buffett, announced that he died Tuesday in a statement.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/warren-buffett-dead-former-berkshire-hathaway-ceo-1236766688/"
         },
         {
           "headline": "Puck Buys Tina Brown’s “Fresh Hell” Newsletter",
@@ -989,10 +989,10 @@
           "url": "https://deadline.com/2026/12/espn-joe-buck-troy-aikman-disney-super-bowl-1237236936/"
         },
         {
-          "headline": "Double Dismissal: Tyler Perry Free Of Two Multimillion-Dollar Sexual Assault Suits On The Same Day",
-          "summary": "Tyler Perry had a very good Thanksgiving this year. On November 25, the Madea superstar saw not one, but two multimillion-dollar sexual assault lawsuits against him from two separate actors on two sides of the country drop their cases.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/tyler-perry-sexual-assault-suits-dismissed-1237237499/"
+          "headline": "Meg Ryan Sued by Ex-Personal Assistant For Discrimination, Retaliation",
+          "summary": "Kyle Stoudnour claims he was fired after disclosing his treatment for anxiety and depression following the deaths of three family members.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/meg-ryan-sued-by-ex-personal-assistant-1236766125/"
         }
       ]
     },
@@ -1019,10 +1019,10 @@
           "url": "https://www.rollingstone.com/music/music-news/best-new-album-releases-december-2026-calendar-1235654738/"
         },
         {
-          "headline": "Lainey Wilson, Raye, Shaboozey Join ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup",
-          "summary": "Becky G, Charlie Puth, Jade, Hilary Duff, Boyz II Men, and more will also perform during the multi-city celebration",
+          "headline": "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
+          "summary": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\"",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/dick-clarks-new-years-rockin-eve-2027-lineup-1235667323/"
+          "url": "https://www.rollingstone.com/music/music-news/richard-drummie-go-west-dead-obituary-1235667425/"
         },
         {
           "headline": "Power Trip Launch 2027 North American Tour",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T21:11:20-05:00"
+  "updatedAt": "2026-12-01T21:45:34-05:00"
 }
