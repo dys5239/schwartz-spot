@@ -260,6 +260,10 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Nov 28): plural subject too ("Hilman and San Francisco take down
     # Bethune-Cookman 75-74", "Au-Duke and St. Bonaventure knock off Belmont 71-68").
     r"^(?!.*\bNo\. \d)(?:[^,]+, )?[^,]+ (takes? down|knocks? off) [^,]+ \d+-\d+$|"
+    # Editor (Dec 1): "West Virginia wins 87-46 against Mercyhurst" (AP template) and
+    # games against non-Division I opponents ("... victory over NAIA's Peru State",
+    # "Ball State thumps D-III's Spalding 94-36"). Ranked games still pass the first.
+    r"^(?!.*\bNo\. \d)[^,]+ wins \d+-\d+ (against|over) [^,]+$|\b(NAIA|D-II|D-III|Division II|Division III)['’]s\b|"
     r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
     re.I,
 )
@@ -284,7 +288,12 @@ LOCAL_ORIGIN_RE = re.compile(
     r",\s*[A-Z][a-z]+\.?$|^(The )?[KW][A-Z]{2,3}\b|Insider$|Spokesman|Times-Union|Enquirer|Gazette|Courier|"
     r"Tribune|Star-Telegram|Register|Dispatch|Herald|Journal|Free Press|Plain Dealer|Oklahoman|Tennessean|"
     r"Commercial Appeal|Deseret|Patriot-News|PennLive|Morning Call|Sentinel|Daily News|Statesman|Advocate|"
-    r"Clarion|Citizen|Chronicle|Post-Gazette|Union-Tribune|Times-Picayune|Democrat",
+    r"Clarion|Citizen|Chronicle|Post-Gazette|Union-Tribune|Times-Picayune|Democrat|"
+    # Editor (Dec 1): more Yahoo local origins that slipped through — OregonLive
+    # ("Joe Freeman's 3 takeaways from Trail Blazers' win", 19 runs), Cleveland.com,
+    # Detroit News, The Bergen Record, Times Record, Baltimore Sun, "Hockey Now" blogs.
+    r"OregonLive|Oregonian|Cleveland\.com|MLive|MassLive|\bNJ\.com|\bAL\.com|Syracuse\.com|PennLive|SILive|"
+    r"Detroit News|Record$|(?<!The) Sun$|Sun-Times|Hockey Now$",
 )
 # Editor: Sports stays national; drop high-school / local prep roundups.
 # Editor (Nov 28): also the hyphenated URL path. Yahoo Sports' /high-school-sports/
@@ -942,7 +951,20 @@ def headline_anchors(story: dict, vocab: set[str] | None = None) -> frozenset:
         # the same Ninajirachi album together in Music for 7 runs on Nov 24.
         if len(words[0]) >= 6 and name_like(words[0]):
             out.add(words[0])
+    # Editor (Dec 1): president-named programs ("Trump Account" / "Trump Accounts")
+    # give no anchor because "trump" is a stop word and "accounts" is an ordinary
+    # word; two CBS Trump Account stories sat together in Economy on Dec 1. Use
+    # "<surname> <next capitalized word>" (plural folded) as an anchor.
+    for m in PROGRAM_RE.finditer(story.get("headline") or ""):
+        nxt = m.group(2).lower()
+        if nxt.endswith("s") and len(nxt) > 4:
+            nxt = nxt[:-1]
+        if nxt not in TOPIC_STOP:
+            out.add(m.group(1).lower() + " " + nxt)
     return frozenset(out)
+
+
+PROGRAM_RE = re.compile(r"\b(Trump|Biden|Obama)(?![\'\u2019.]) ([A-Z][a-z]+)\b")
 
 
 class TopicBudget:
