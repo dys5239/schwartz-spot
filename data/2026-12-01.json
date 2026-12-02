@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
+          "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+        },
+        {
           "headline": "China tested space weapon in October: Sources",
           "summary": "China carried out a space weapons test in late October in low-Earth orbit, according to two sources familiar with the test.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735"
         },
         {
-          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
-          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
+          "headline": "Billionaire investor Warren Buffett dies at 96",
+          "summary": "American business icon Warren Buffett has died at 96. He transformed Berkshire Hathaway from a textile manufacturer into a trillion-dollar holding company.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
+          "url": "https://www.cbsnews.com/video/billionaire-investor-warren-buffett-dies-96/"
         },
         {
           "headline": "Thousands of one-year-olds invited for flu vaccine across England",
           "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Supreme Court weighs Alaska plane seizure over pilot's beer purchase",
-          "summary": "The Supreme Court is weighing whether Alaska had the right to seize a bush pilot's plane after a passenger brought beer onboard the aircraft, which was bound for a \"dry village.\" CBS News legal analyst Jessica Levinson has more.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/supreme-court-weighs-alaska-plane-seizure-pilots-beer-purchase/"
         },
         {
           "headline": "Judges to be legally required to dispel rape myths under government plans",
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127947125044724113",
+          "created_at": "2026-12-02T02:05:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "CNBC's Mike Santoli says nobody will ever match Warren Buffett, who built a $1.2 trillion company \"from zero just by allocating capital\"\n\n\"Literally nobody will achieve what he did ever again\"\n\n\"Berkshire Hathaway shares could go down 99%, and he still will have outperformed the https://t.co/d9E5uniLH3",
+          "url": "https://x.com/_Investinq/status/2127947125044724113",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127944590346842526",
+          "created_at": "2026-12-02T01:55:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "CAROLINA PANTHERS TURN TOUCHDOWN CELEBRATION INTO GROUP PRAYER\n\n@slickricksports reports on a powerful display of faith during Monday Night Football as Carolina Panthers players turned Chuba Hubbard’s touchdown celebration into a group prayer in the end zone.\n\nThe moment has https://t.co/tozBYrIo7A",
+          "url": "https://x.com/RealAmVoice/status/2127944590346842526",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127942878064218207",
           "created_at": "2026-12-02T01:48:12.000Z",
@@ -267,16 +287,6 @@
           "url": "https://x.com/LauraLoomer/status/2127923397397287254",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127923212629799096",
-          "created_at": "2026-12-02T00:30:03.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: DODGER STADIUM REPORTEDLY UNDERWATER\n\nSevere flooding is reportedly impacting Dodger Stadium in Los Angeles, with some areas receiving more than eight inches of rain. https://t.co/vAJuDHoepK",
-          "url": "https://x.com/RealAmVoice/status/2127923212629799096",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127923201250615386",
@@ -599,16 +609,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2127879603738058890",
-          "created_at": "2026-12-01T21:36:46.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Stocks just rallied for a third straight day even as the 10-year Treasury yield closed back above 5%\n\nS&amp;P 500 +0.81% to 7,404.20\n\nNasdaq +1.31% to 24,800.00\n\nDow +0.22%, or 112 points, to 50,935.33\n\nChips led again, the Nasdaq 100 jumped 1.69% and $NVDA gained 2.8% while Jensen https://t.co/HtKXU3pf0k",
-          "url": "https://x.com/_Investinq/status/2127879603738058890",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127875804847816753",
           "created_at": "2026-12-01T21:21:40.000Z",
           "author_name": "The Kobeissi Letter",
@@ -785,10 +785,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Read Jensen Huang's full opening statement from Tuesday's hearing",
-          "summary": "Huang denied sharing confidential information with Megaspeed executive Alice Huang.",
+          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
+          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/"
+          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
         },
         {
           "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
@@ -827,12 +827,6 @@
           "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
         },
         {
-          "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-          "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
-        },
-        {
           "headline": "Truck stop company Pilot drove up California gas prices, state says",
           "summary": "The state of California is suing Pilot Travel Centers, alleging the truck stop operator manipulated gasoline prices in the state in 2023",
           "source": "ABC News",
@@ -849,6 +843,12 @@
           "summary": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
+        },
+        {
+          "headline": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets",
+          "summary": "President Donald Trump says Turkey has agreed to remove Russian-made missile defense systems so it can buy American F-35 fighter jets",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/trump-turkey-agreed-remove-russian-defense-systems-buy-138580157"
         }
       ]
     },
@@ -856,6 +856,18 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
+        {
+          "headline": "Michigan Basketball underwhelms in 90-67 win over MVSU",
+          "summary": "Dec 1, 2026; Ann Arbor, Michigan, USA; Michigan Wolverines forward J.P. Estrella (13) is defended by Mississippi Valley State Delta Devils guard Tory James Jr.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-underwhelms-90-67-015714295.html"
+        },
+        {
+          "headline": "Hall and Liotopoulos score 15 apiece as No. 15 St. John's routs Columbia 92-57",
+          "summary": "NEW YORK (AP) — Keyshawn Hall and reserve guard Lefteris Liotopoulos scored 15 points apiece as No. 15 St.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/hall-liotopoulos-score-15-apiece-015319973.html"
+        },
         {
           "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
           "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
@@ -869,22 +881,10 @@
           "url": "https://www.bbc.co.uk/sport/american-football/articles/c6808xepznl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Gia Cooke, Divine Tumba help No. 23 West Virginia women cruise past Coppin State 82-30",
-          "summary": "Gia Cooke scored 14 points, freshman reserve Divine Tumba posted her second double-double and No. 23 West Virginia beat Coppin State 82-30",
+          "headline": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
+          "summary": "Alperen Sengun had 27 points, Amen Thompson added 22 and the Houston Rockets earned a 110-105 victory over the Los Angeles Lakers to extend their winning streak to four games",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/gia-cooke-divine-tumba-23-west-virginia-women-138551226"
-        },
-        {
-          "headline": "Sebastien Emenalo's double-double helps Loyola Maryland turn back D-III's Hartwick 62-54",
-          "summary": "Sebastien Emenalo had 14 points and 14 rebounds in Loyola Maryland’s 62-54 victory over Division III’s Hartwick",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sebastien-emenalos-double-double-helps-loyola-maryland-turn-138551821"
-        },
-        {
-          "headline": "Carolina Is In Pole Position: 3 Takeaways From The Panthers' Win",
-          "summary": "Monday night was a game with massive playoff implications, with the Panthers and Bucs battling to take control of the NFL’s worst division. Tampa Bay won the first meeting 43-13, but you’d never know it by watching Monday, as Carolina dominated in the national spotlight.",
-          "source": "FOX News Sports",
-          "url": "https://www.foxnews.com/sports/carolina-panthers-vs-buccaneers-nfl-takeaways-november-30-2026"
+          "url": "https://abcnews.com/Sports/wireStory/sengun-powers-rockets-past-lakers-110-105-4th-138553497"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Matt Johnson Thinks Christopher Nolan Movies, Including ‘The Odyssey,’ Are “Cold and Dead”",
+          "summary": "\"It’s like riding a ride. I find that they all have no soul,\" he said of the Oscar-winning director's films.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-johnson-christopher-nolan-movies-cold-dead-1236766782/"
+        },
         {
           "headline": "Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
           "summary": "Werner Herzog will travel across India in January with a touring retrospective of 23 of his films, a program that will give new 4K restorations of “Nosferatu the Vampyre” and “Aguirre, the Wrath of God” their world premieres. Titled “Werner Herzog – The Great India Encounter,” the tour will run from Jan.",
@@ -909,12 +915,6 @@
           "summary": "Shawn Levy is directing the movie that stars Ryan Gosling as the galaxy's most wanted space pilot.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/"
-        },
-        {
-          "headline": "Ben Stiller Boards Short ‘The Music Store’ as Executive Producer (Exclusive)",
-          "summary": "Joe Gillette wrote, directed and acts in the short that counts 'Desperate Housewives' creator Marc Cherry as one of its exec producers.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-stiller-boards-short-the-music-store-1236766169/"
         },
         {
           "headline": "Michael Caine has died at 93. The British star beguiled audiences for decades",
@@ -1019,10 +1019,10 @@
           "url": "https://www.rollingstone.com/music/music-news/best-new-album-releases-december-2026-calendar-1235654738/"
         },
         {
-          "headline": "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
-          "summary": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\"",
+          "headline": "Lainey Wilson, Raye, Shaboozey Join ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup",
+          "summary": "Becky G, Charlie Puth, Jade, Hilary Duff, Boyz II Men, and more will also perform during the multi-city celebration",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/richard-drummie-go-west-dead-obituary-1235667425/"
+          "url": "https://www.rollingstone.com/music/music-news/dick-clarks-new-years-rockin-eve-2027-lineup-1235667323/"
         },
         {
           "headline": "Power Trip Launch 2027 North American Tour",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T20:49:50-05:00"
+  "updatedAt": "2026-12-01T21:11:20-05:00"
 }
