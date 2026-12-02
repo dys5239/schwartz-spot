@@ -42,10 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Live Updates: Jensen Huang testifies; Schumer wins leadership vote",
-          "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term.",
+          "headline": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
+          "summary": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+          "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/"
+        },
+        {
+          "headline": "Katie Razzall: U-turn by Channel 4 leaves fate of Huw Edwards documentary in doubt",
+          "summary": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
@@ -64,12 +70,6 @@
           "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "'Gnarly' storm causes flash flooding and rescues across southern California",
-          "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127971033139560721",
+          "created_at": "2026-12-02T03:40:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Mohamed El-Erian says Warren Buffett \"was always there for the little investor\" and never let \"fame, money, power go to his head\"\n\n\"The investment world has lost a great investor and the world has lost one of the very, very best\"\n\n\"He was someone who always reminded us about the https://t.co/pMsPzijVkj",
+          "url": "https://x.com/_Investinq/status/2127971033139560721",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127970388357361931",
+          "created_at": "2026-12-02T03:37:31.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "The reality is, people gave the Vice President a chance when he was chosen by President Trump because he claimed to have evolved and said he no longer thought President Trump was Hitler and that he truly came to see that Trump’s policies were better than Barack Hussein Obama’s.",
+          "url": "https://x.com/LauraLoomer/status/2127970388357361931",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127962223507284234",
           "created_at": "2026-12-02T03:05:04.000Z",
@@ -389,16 +409,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127920778670723491",
-          "created_at": "2026-12-02T00:20:23.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "No thanks.\n\nWe spent years opposing Obama for this and socialized medicine has failed everywhere it’s been implemented. \n\nRepublicans shy away from this issue because it’s not conservative… \n\nIt’s communist. \n\nWe don’t want government run healthcare.  https://t.co/9fy3F1tTCq",
-          "url": "https://x.com/LauraLoomer/status/2127920778670723491",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127920378303426995",
           "created_at": "2026-12-02T00:18:47.000Z",
           "author_name": "Clay Travis",
@@ -567,16 +577,6 @@
           "url": "https://x.com/Outkick/status/2127904973363327025",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2127904349376667756",
-          "created_at": "2026-12-01T23:15:06.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Schwab's Liz Ann Sonders says nearly 80% of 2027 S&amp;P 500 earnings expectations come from tech, and two stocks, Nvidia and Micron, account for 60% of that\n\n\"Nvidia is not one of the top contributors anymore to S&amp;P performance. It's actually close to the bottom of the barrel\" https://t.co/fNDlj5oLLk",
-          "url": "https://x.com/_Investinq/status/2127904349376667756",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2127901740410478810",
@@ -785,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Rep. Ayanna Pressley hospitalized after ‘debilitating head pain’ during House votes",
+          "summary": "A spokesperson for the Massachusetts Democrat said she was taken to a hospital “for further care out of an abundance of caution.”",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/ayanna-pressley-hospitalized-debilitating-head-pain-house-votes-rcna612278"
+        },
+        {
           "headline": "Ohio county finds hundreds of missing ballots that appear to change an election result",
           "summary": "A recount found hundreds of more votes for Democrat David Fournier in a state House race against Republican Edward Schimmel.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274"
-        },
-        {
-          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
-          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
         },
         {
           "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
@@ -809,10 +809,10 @@
           "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
         },
         {
-          "headline": "House passes major bill to make it easier to build energy projects, sending it to Trump",
-          "summary": "The House voted to pass a sweeping overhaul of permitting rules aimed at simplifying the process of building energy and infrastructure projects.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
+          "headline": "We Ask the Inventor of Trump Accounts: Why Aren't People Claiming Free Cash?",
+          "summary": "Free money is on the table, so why aren't Americans claiming it? Every child under 18 is eligible for a Trump account, and a few billionaires are donating to them.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/we-ask-inventor-trump-accounts-why-arent-people-claiming-free-cash/"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Anthony Ruffolo’s 32 points lead Charleston Southern past Citadel 83-75",
-          "summary": "NORTH CHARLESTON, S.C. (AP) — Anthony Ruffolo’s 32 points, 10 rebounds and six assists led Charleston Southern past Citadel 83-75 on Tuesday.",
+          "headline": "US women stunned by Jamaica in CONCACAF championship",
+          "summary": "Jamaica's players celebrate after Drew Spence scores to set up a shock 1-0 victory over the United States in the CONCACAF W Championship (Stacy Revere) Jamaica sent defending champions the United States crashing out of the CONCACAF W Championship on Tuesday with a shock 1-0 semi-final victory in Texas. A second-half strike from midfielder Drew Spence…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/anthony-ruffolo-32-points-lead-030345924.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/us-women-stunned-jamaica-concacaf-033718407.html"
         },
         {
-          "headline": "Kory Mincy leads South Carolina back after Gamecocks blow big lead, defeat N.C. State 72-68",
-          "summary": "RALEIGH, N.C. (AP) — Kory Mincy scored 14 of his 22 points in the second half and South Carolina recovered after blowing a big lead to edge N.C.",
+          "headline": "K.J. Lamonte scores 22, hits winning free throws in Mercer's 87-86 victory over Georgia State",
+          "summary": "ATLANTA (AP) — K.J. LaMonte scored 22 points and made two free throws with 6 seconds left to rally Mercer to an 87-86 victory over Georgia State on Tuesday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kory-mincy-leads-south-carolina-030206116.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/k-j-lamonte-scores-22-033131613.html"
         },
         {
           "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
@@ -881,10 +881,10 @@
           "url": "https://www.bbc.co.uk/sport/american-football/articles/c6808xepznl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
-          "summary": "Alperen Sengun had 27 points, Amen Thompson added 22 and the Houston Rockets earned a 110-105 victory over the Los Angeles Lakers to extend their winning streak to four games",
+          "headline": "Gia Cooke, Divine Tumba help No. 23 West Virginia women cruise past Coppin State 82-30",
+          "summary": "Gia Cooke scored 14 points, freshman reserve Divine Tumba posted her second double-double and No. 23 West Virginia beat Coppin State 82-30",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sengun-powers-rockets-past-lakers-110-105-4th-138553497"
+          "url": "https://abcnews.com/Sports/wireStory/gia-cooke-divine-tumba-23-west-virginia-women-138551226"
         }
       ]
     },
@@ -929,16 +929,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Brittany Snow Once Filmed a Sex Scene With an Actor Who ‘Didn’t Believe in Deodorant’ and Says It Was So ‘Challenging’ the ‘Wardrobe Department Had to Get Involved’",
+          "summary": "“Hunting Wives” star Brittany Snow recently appeared on “Watch What Happens Live With Andy Cohen” and revealed she was once tasked with filming a sex scene with a male actor who “did not believe in deodorant.” Snow appeared alongside her co-star on the Netflix mystery-thriller, Malin Akerman, and the two took part in a segment […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/brittany-snow-sex-scene-actor-deodorant-1236962899/"
+        },
+        {
           "headline": "‘The Gilded Age’ Names Davita Scarlett as Season 5 Co-Showrunner",
           "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/"
-        },
-        {
-          "headline": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
-          "summary": "Tan Kiat How, Singapore’s Senior Minister of State for Digital Development and Information and for Health, used his keynote at the opening of the Asia TV Forum & Market (ATF) to argue that a flood of AI-assisted content makes the human touch more valuable. He also launched a scheme to draw international creative and technical […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/markets-festivals/singapore-minister-human-touch-attention-economy-atf-1236962890/"
         },
         {
           "headline": "Versant Chairman David Novak Resigns For Health Reasons",
@@ -965,6 +965,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "MLB Lockout: Collective Bargaining Agreement Expires Amid Salary Cap Dispute",
+          "summary": "Major League Baseball (MLB) and the Major League Baseball Players Association (MLBPA) have failed to reach an agreement over the salary cap. Robert D.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/mlb-lockout-agreement-expires-salary-cap-dispute-1237237971/"
+        },
+        {
           "headline": "Skydance DTC Communications Chief Jeff Cusson Unveils Leadership Team, Six Executives To Depart",
           "summary": "EXCLUSIVE: Jeff Cusson, EVP and Head of Communications, Skydance Direct to Consumer, has set his senior executive team, the latest Skydance corporate leader to do so following Paramount’s $110 billion acquisition of Warner Bros. Discovery.",
           "source": "Deadline",
@@ -983,12 +989,6 @@
           "url": "https://www.hollywoodreporter.com/business/digital/tina-brown-sells-substack-newsletter-puck-1236766530/"
         },
         {
-          "headline": "ESPN Execs Stiff-Arm Questions About Joe Buck And Troy Aikman At Disney Super Bowl Briefing",
-          "summary": "ESPN executives stiff-armed questions about one of the football season’s hottest topics at a press briefing Tuesday, declining to discuss the behind-the-scenes conflict roiling their Monday Night Football booth. During a brief media session at the end of the two-and-a-half-hour Disney Super Bowl preview event, ESPN Chairman Jimmy Pitaro offered brief…",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/espn-joe-buck-troy-aikman-disney-super-bowl-1237236936/"
-        },
-        {
           "headline": "Meg Ryan Sued by Ex-Personal Assistant For Discrimination, Retaliation",
           "summary": "Kyle Stoudnour claims he was fired after disclosing his treatment for anxiety and depression following the deaths of three family members.",
           "source": "The Hollywood Reporter",
@@ -1001,28 +1001,28 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "PJ Harvey Salutes Late Manager Paul McGuinness",
+          "summary": "PJ Harvey has remembered Paul McGuinness as her “guide” during a 20-year period in her career during which she achieved the kind of critical acclaim that can be explored further in the record books. “I would like to pay tribute to Paul McGuinness, my manager of twenty years between 1993 and 2013, who died yesterday morning,” the British singer and…",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/pj-harvey-salutes-ex-manager-paul-mcguinness-1236392506/"
+        },
+        {
+          "headline": "Ann Wilson Gives Surgery Update After Breaking Her Leg",
+          "summary": "The singer canceled her upcoming Sydney concerts after breaking her femur",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/ann-wilson-surgery-update-broken-leg-1235667758/"
+        },
+        {
           "headline": "Alicia Keys to Kick Off 2027 Super Bowl With Pre-Game Performance: ‘There’s No Stage in the World Like the Super Bowl’",
           "summary": "An “Empire State of Mind” is coming to Los Angeles. The NFL, ESPN, Disney and Roc Nation announced Tuesday (Dec.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/rb-hip-hop/alicia-keys-2027-super-bowl-opening-ceremony-performance-1236392337/"
         },
         {
-          "headline": "Latin Christmas Songs & Albums for Your 2026 Playlist: Chino Pacas, Ryan Castro, Leslie Grace & More",
-          "summary": "December is officially here, extending a warm welcome to the holiday season — and what better way to celebrate than with new music? With Christmas and New Year’s Eve just around the corner, Billboard curated a list of Latin songs and albums released in 2026 that you should add to your festive playlist, including Chino Pacas ‘ Que Siga Llegando la Navidad .",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/"
-        },
-        {
           "headline": "All the Albums Coming Out in December",
           "summary": "Check out our roundup for this month’s biggest new releases to watch for, including Slayyyter, Panda Bear, and Don Toliver",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/best-new-album-releases-december-2026-calendar-1235654738/"
-        },
-        {
-          "headline": "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
-          "summary": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\"",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/richard-drummie-go-west-dead-obituary-1235667425/"
         },
         {
           "headline": "Power Trip Launch 2027 North American Tour",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T22:13:14-05:00"
+  "updatedAt": "2026-12-01T22:43:41-05:00"
 }
