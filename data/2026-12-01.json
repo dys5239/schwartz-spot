@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Live Updates: Jensen Huang testifies; Schumer wins leadership vote",
-          "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term.",
+          "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Man charged with threatening to kill FBI agents, blow up mosque",
+          "summary": "",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/new-york-man-charged-threatening-kill-fbi-agents/story?id=138579513"
+        },
+        {
+          "headline": "Warren Buffett: \"I don't believe in lots of inherited wealth\" | 60 Minutes Archive",
+          "summary": "Warren Buffett gave billions to the Gates Foundation. He explained to 60 Minutes that he doesn't \"believe in lots of inherited wealth.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+          "url": "https://www.cbsnews.com/video/warren-buffett-i-dont-believe-lots-inherited-wealth-60-minutes-archive/"
         },
         {
           "headline": "Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt",
@@ -54,22 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-          "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
-        },
-        {
           "headline": "Vance urges GOP to address wealth inequality and healthcare after GOP midterm losses",
           "summary": "Vice President JD Vance said Republicans failed to understand and address Americans’ needs during the midterm elections.",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/vances-midterm-postmortem-republicans-failed-address-americans-struggles/story?id=138578151"
-        },
-        {
-          "headline": "California officials vote to strip John Wayne's name from airport",
-          "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127980981583786322",
+          "created_at": "2026-12-02T04:19:36.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Yemeni Houthi rebels report Saudi airstrikes near Sanaa International Airport following overnight attacks on the city.",
+          "url": "https://x.com/Osint613/status/2127980981583786322",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2127977242097844628",
           "created_at": "2026-12-02T04:04:45.000Z",
@@ -509,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127914437420142918",
-          "created_at": "2026-12-01T23:55:11.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Statement from Berkshire Hathaway on Warren Buffett's death: https://t.co/knK6d6inVC https://t.co/jwfY3foXTg",
-          "url": "https://x.com/Osint613/status/2127914437420142918",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127912961784398034",
           "created_at": "2026-12-01T23:49:19.000Z",
           "author_name": "SightBringer",
@@ -797,12 +797,6 @@
           "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274"
         },
         {
-          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
-          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
-        },
-        {
           "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
           "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska. (Image credit: Finn Gomez)",
           "source": "NPR",
@@ -813,6 +807,12 @@
           "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate. (Image credit: Andrew Harnik/Getty Images)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
+        },
+        {
+          "headline": "DeCosta backs Minter after Baltimore's losing streak reaches 7 games",
+          "summary": "Baltimore general manager Eric DeCosta says first-year coach Jesse Minter is “the right person” to lead the Ravens",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/decosta-backs-minter-after-baltimores-losing-streak-reaches-138550716"
         }
       ]
     },
@@ -821,10 +821,10 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-          "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+          "headline": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+          "summary": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+          "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
         },
         {
           "headline": "Truck stop company Pilot drove up California gas prices, state says",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Avalanche surge past Bruins 6-3, stretching a season-best 5-game win streak",
-          "summary": "BOSTON (AP) — Cale Makar had two goals, including a late empty-netter, Gabriel Landeskog had a goal and two assists, and the Colorado Avalanche extended their season-best win streak to five games with a 6-3 victory over the Boston Bruins on Tuesday night. Nazem Kadri added a goal and assist, and Jaden Schwartz tapped in a loose puck in the third period.",
+          "headline": "Carrington hits 5 3s, scores 21 points and Wisconsin beat Northwestern 82-73 in Big Ten opener",
+          "summary": "Braeden Carrington made five 3-pointers and scored 21 points to lead Wisconsin to an 82-73 win over Northwestern in a Big Ten opener on Tuesday night. Owen Foxwell added 14 points and Eian Elmer 13 for the Badgers (6-2).",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/avalanche-surge-past-bruins-6-040214924.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/carrington-hits-5-3s-scores-043809760.html"
         },
         {
-          "headline": "US women stunned by Jamaica in CONCACAF championship",
-          "summary": "Jamaica's players celebrate after Drew Spence scores to set up a shock 1-0 victory over the United States in the CONCACAF W Championship (Stacy Revere) Jamaica sent defending champions the United States crashing out of the CONCACAF W Championship on Tuesday with a shock 1-0 semi-final victory in Texas. A second-half strike from midfielder Drew Spence…",
+          "headline": "Devils Catch Sharks Out of Water, Score Three Power Play Goals in 5-2 Win",
+          "summary": "NEWARK, NJ - DECEMBER 01: Connor Brown #16 of the New Jersey Devils celebrates his goal during the first period of the game against the San Jose Sharks on December 1, 2026 at the Prudential Center in Newark, New Jersey. (Photo by Rich Graessle/NHLI via Getty Images) | NHLI via Getty Images First Period While Connor Hellebuyck was tested early and came up…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/us-women-stunned-jamaica-concacaf-033718407.html"
+          "url": "https://sports.yahoo.com/nhl/articles/devils-catch-sharks-water-score-043655696.html"
         },
         {
           "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
@@ -881,10 +881,10 @@
           "url": "https://www.bbc.co.uk/sport/american-football/articles/c6808xepznl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
-          "summary": "Alperen Sengun had 27 points, Amen Thompson added 22 and the Houston Rockets earned a 110-105 victory over the Los Angeles Lakers to extend their winning streak to four games",
+          "headline": "Gia Cooke, Divine Tumba help No. 23 West Virginia women cruise past Coppin State 82-30",
+          "summary": "Gia Cooke scored 14 points, freshman reserve Divine Tumba posted her second double-double and No. 23 West Virginia beat Coppin State 82-30",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sengun-powers-rockets-past-lakers-110-105-4th-138553497"
+          "url": "https://abcnews.com/Sports/wireStory/gia-cooke-divine-tumba-23-west-virginia-women-138551226"
         }
       ]
     },
@@ -929,8 +929,20 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘My Favorite Murder’ Review: Karen Kilgariff and Georgia Hardstark’s Comedy Crime Podcast Gets an HBO Showcase That’s Mostly for Murderinos",
-          "summary": "The pair travel to Chicago, Boston, Pasadena and New York, telling stories and welcoming their ever-enthusiastic fandom.",
+          "headline": "‘South Park’ Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped",
+          "summary": "In the first major programming synergy move since HBO Max and Paramount+ came together following Paramount’s $110 billion acquisition of Warner Bros. Discovery, HBO Max is getting back the one that got away: the South Park library.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/"
+        },
+        {
+          "headline": "‘Pride & Prejudice’ Series Premiere Red Carpet Photos: Jack Lowden, Emma Corrin, Rufus Sewell, Olivia Colman & More",
+          "summary": "The cast of Netflix’s Pride & Prejudice reunited at the BFI Southbank in London to celebrate its premiere. Jack Lowden, Emma Corrin, Rufus Sewell and Olivia Colman attended the event, where Netflix co-CEO Ted Sarandos was also present.",
+          "source": "Deadline",
+          "url": "https://deadline.com/gallery/pride-prejudice-series-premiere-red-carpet-photos-netflix/"
+        },
+        {
+          "headline": "‘My Favorite Murder’ Review: Karen Kilgariff and Georgia Hardstark’s Podcast Gets an HBO Showcase That’s Mostly for Murderinos",
+          "summary": "The pair travel to Chicago, Boston, Pasadena and New York, telling crime stories and welcoming their ever-enthusiastic fandom.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-reviews/my-favorite-murder-review-hbo-podcast-1236766644/"
         },
@@ -945,18 +957,6 @@
           "summary": "“Hunting Wives” star Brittany Snow recently appeared on “Watch What Happens Live With Andy Cohen” and revealed she was once tasked with filming a sex scene with a male actor who “did not believe in deodorant.” Snow appeared alongside her co-star on the Netflix mystery-thriller, Malin Akerman, and the two took part in a segment […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/brittany-snow-sex-scene-actor-deodorant-1236962899/"
-        },
-        {
-          "headline": "‘The Gilded Age’ Names Davita Scarlett as Season 5 Co-Showrunner",
-          "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/"
-        },
-        {
-          "headline": "Versant Chairman David Novak Resigns For Health Reasons",
-          "summary": "Versant Media chairman David Novak has stepped down due to personal health reasons, the company said Tuesday as it appointed current directors Gerald Hassell and Rebecca Campbell as, respectively, chairman of the board and member of the Compensation and Culture Committee, replacing Novak. Novak notified the company of his exit Nov.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/versant-chairman-david-novak-resigns-health-reasons-1237237883/"
         }
       ]
     },
@@ -971,28 +971,28 @@
           "url": "https://deadline.com/2026/12/mlb-lockout-agreement-expires-salary-cap-dispute-1237237971/"
         },
         {
-          "headline": "Skydance DTC Communications Chief Jeff Cusson Unveils Leadership Team, Six Executives To Depart",
-          "summary": "EXCLUSIVE: Jeff Cusson, EVP and Head of Communications, Skydance Direct to Consumer, has set his senior executive team, the latest Skydance corporate leader to do so following Paramount’s $110 billion acquisition of Warner Bros. Discovery.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/skydance-jeff-cusson-communications-dtc-leadership-layoffs-1237235503/"
-        },
-        {
           "headline": "Baseball Labor Strike Could Threaten 2027 Season as MLB Locks Out Players",
           "summary": "Absent a last-minute deal with the MLBPA, MLB will lock out the players at 12:01 a.m. Wednesday, putting the 2027 MLB season in jeopardy.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/baseball-labor-strike-2027-season-mlb-1236962833/"
         },
         {
-          "headline": "Warren Buffett, Former Berkshire Hathaway CEO, Dies at 96",
-          "summary": "His son, Howard Buffett, announced that he died Tuesday in a statement.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/warren-buffett-dead-former-berkshire-hathaway-ceo-1236766688/"
+          "headline": "Versant Chairman David Novak Resigns For Health Reasons",
+          "summary": "Versant Media chairman David Novak has stepped down due to personal health reasons, the company said Tuesday as it appointed current directors Gerald Hassell and Rebecca Campbell as, respectively, chairman of the board and member of the Compensation and Culture Committee, replacing Novak. Novak notified the company of his exit Nov.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/versant-chairman-david-novak-resigns-health-reasons-1237237883/"
         },
         {
           "headline": "Puck Buys Tina Brown’s “Fresh Hell” Newsletter",
           "summary": "The newsletter will be folded into Puck's Air Mail brand.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/digital/tina-brown-sells-substack-newsletter-puck-1236766530/"
+        },
+        {
+          "headline": "Meg Ryan Sued by Ex-Personal Assistant For Discrimination, Retaliation",
+          "summary": "Kyle Stoudnour claims he was fired after disclosing his treatment for anxiety and depression following the deaths of three family members.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/meg-ryan-sued-by-ex-personal-assistant-1236766125/"
         }
       ]
     },
@@ -1000,6 +1000,12 @@
       "id": "music",
       "title": "Music",
       "stories": [
+        {
+          "headline": "‘A Real Inspiration’: Rick Astley, Bros, Nik Kershaw & More Remember Go West’s Richard Drummie",
+          "summary": "Tributes are flooding in from the music community for Richard Drummie, the co-founder and guitarist with British pop group Go West , who died Sunday, Nov. 29 .",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/rick-astley-bros-nik-kershaw-react-go-west-richard-drummie-1236392518/"
+        },
         {
           "headline": "PJ Harvey Salutes Late Manager Paul McGuinness",
           "summary": "PJ Harvey has remembered Paul McGuinness as her “guide” during a 20-year period in her career during which she achieved the kind of critical acclaim that can be explored further in the record books. “I would like to pay tribute to Paul McGuinness, my manager of twenty years between 1993 and 2013, who died yesterday morning,” the British singer and…",
@@ -1011,12 +1017,6 @@
           "summary": "The singer canceled her upcoming Sydney concerts after breaking her femur",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/ann-wilson-surgery-update-broken-leg-1235667758/"
-        },
-        {
-          "headline": "Alicia Keys to Kick Off 2027 Super Bowl With Pre-Game Performance: ‘There’s No Stage in the World Like the Super Bowl’",
-          "summary": "An “Empire State of Mind” is coming to Los Angeles. The NFL, ESPN, Disney and Roc Nation announced Tuesday (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rb-hip-hop/alicia-keys-2027-super-bowl-opening-ceremony-performance-1236392337/"
         },
         {
           "headline": "All the Albums Coming Out in December",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T23:14:12-05:00"
+  "updatedAt": "2026-12-01T23:47:40-05:00"
 }
