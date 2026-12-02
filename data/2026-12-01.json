@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
-          "summary": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
+          "headline": "Live Updates: Jensen Huang testifies; Schumer wins leadership vote",
+          "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/"
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+        },
+        {
+          "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+          "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
+        },
+        {
+          "headline": "Vance urges GOP to address wealth inequality and healthcare after GOP midterm losses",
+          "summary": "Vice President JD Vance said Republicans failed to understand and address Americans’ needs during the midterm elections.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/vances-midterm-postmortem-republicans-failed-address-americans-struggles/story?id=138578151"
         },
         {
           "headline": "California officials vote to strip John Wayne's name from airport",
@@ -58,18 +70,6 @@
           "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-          "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
-        },
-        {
-          "headline": "China tested space weapon in October: Sources",
-          "summary": "China carried out a space weapons test in late October in low-Earth orbit, according to two sources familiar with the test.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2127962223507284234",
+          "created_at": "2026-12-02T03:05:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Bank of America CEO Brian Moynihan says Warren Buffett called him and said \"Brian, I want to put $5 billion in Bank of America\" and then skipped the due diligence\n\n\"Do you want me to send the CFO out to do work? He said, I'm done with the work. We're ready to go. We can do it\" https://t.co/Ll3fRiKWhh",
+          "url": "https://x.com/_Investinq/status/2127962223507284234",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2127960934471827650",
+          "created_at": "2026-12-02T02:59:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TURNING POINT TONIGHT https://t.co/UNZO56yeF5",
+          "url": "https://x.com/RealAmVoice/status/2127960934471827650",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2127957401689063734",
+          "created_at": "2026-12-02T02:45:54.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang has concluded his closed-door testimony with US House lawmakers, which lasted more than 11 hours.\n\nSome lawmakers from both parties reportedly emerged from the meeting \"dissatisfied\" with Huang's responses, with several raising national",
+          "url": "https://x.com/KobeissiLetter/status/2127957401689063734",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2127956976311415259",
           "created_at": "2026-12-02T02:44:13.000Z",
@@ -247,16 +277,6 @@
           "url": "https://x.com/Timcast/status/2127930901526872065",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2127929742389362908",
-          "created_at": "2026-12-02T00:56:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CASEY FLEMING: AI IS THE MANHATTAN PROJECT OF OUR TIME\n\n@TCaseyFleming discusses the investigation surrounding Nvidia CEO Jensen Huang and the national security risks of advanced American AI chips reaching China.\n\n“Whoever controls it likely will control the world because of the https://t.co/qLfxNLTuX7",
-          "url": "https://x.com/RealAmVoice/status/2127929742389362908",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2127929382186500180",
@@ -589,16 +609,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2127896794944454692",
-          "created_at": "2026-12-01T22:45:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "BlackRock's Wei Li says hyperscaler capex plans went from $2 trillion to $6 trillion in less than two years, and there is downside risk to that\n\n\"Token consumption is not the same as economic value\"\n\n\"We still don't know which AI application is going to create most economic value https://t.co/ZbRu7Dc64r",
-          "url": "https://x.com/_Investinq/status/2127896794944454692",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2127888410681442398",
           "created_at": "2026-12-01T22:11:46.000Z",
           "author_name": "Tim Pool",
@@ -615,16 +625,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Nvidia's, $NVDA, Vice President of Healthcare, Kimberly Powell, who reportedly had an affair with Jensen Huang, is now on leave, per Bloomberg.\n\nPowell was also scheduled to speak at an Nvidia conference in Washington this week but was removed from the speaker line-up.",
           "url": "https://x.com/KobeissiLetter/status/2127881426666135888",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2127875804847816753",
-          "created_at": "2026-12-01T21:21:40.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The Nasdaq 100 closes the day up +1.7%, now up more than +10% from its November 25th low. https://t.co/GQeKX4qL1W",
-          "url": "https://x.com/KobeissiLetter/status/2127875804847816753",
           "verified": true,
           "verified_type": "business"
         },
@@ -785,10 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Ohio county finds ballots that flip state House seat",
+          "headline": "Ohio county finds hundreds of missing ballots that appear to change an election result",
           "summary": "A recount found hundreds of more votes for Democrat David Fournier in a state House race against Republican Edward Schimmel.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274"
+        },
+        {
+          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
+          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
         },
         {
           "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
@@ -807,12 +813,6 @@
           "summary": "The House voted to pass a sweeping overhaul of permitting rules aimed at simplifying the process of building energy and infrastructure projects.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
-        },
-        {
-          "headline": "We Ask the Inventor of Trump Accounts: Why Aren't People Claiming Free Cash?",
-          "summary": "Free money is on the table, so why aren't Americans claiming it? Every child under 18 is eligible for a Trump account, and a few billionaires are donating to them.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/we-ask-inventor-trump-accounts-why-arent-people-claiming-free-cash/"
         }
       ]
     },
@@ -845,10 +845,10 @@
           "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
         },
         {
-          "headline": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets",
-          "summary": "President Donald Trump says Turkey has agreed to remove Russian-made missile defense systems so it can buy American F-35 fighter jets",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/trump-turkey-agreed-remove-russian-defense-systems-buy-138580157"
+          "headline": "We Ask the Inventor of Trump Accounts: Why Aren't People Claiming Free Cash?",
+          "summary": "Free money is on the table, so why aren't Americans claiming it? Every child under 18 is eligible for a Trump account, and a few billionaires are donating to them.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/we-ask-inventor-trump-accounts-why-arent-people-claiming-free-cash/"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Tyrese Maxey, LeBron James help the 76ers rally for a 103-97 win over the Grizzlies",
-          "summary": "PHILADELPHIA (AP) — Tyrese Maxey scored 29 points, LeBron James added 20 and Joel Embiid had 14 points and 11 rebounds to help the Philadelphia 76ers rally for a 103-97 win over the Memphis Grizzlies on Tuesday night. Maxey sealed the win with two free throws in the waning seconds as “MVP!” chants echoed throughout the arena.",
+          "headline": "Anthony Ruffolo’s 32 points lead Charleston Southern past Citadel 83-75",
+          "summary": "NORTH CHARLESTON, S.C. (AP) — Anthony Ruffolo’s 32 points, 10 rebounds and six assists led Charleston Southern past Citadel 83-75 on Tuesday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-lebron-james-help-023835962.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/anthony-ruffolo-32-points-lead-030345924.html"
         },
         {
-          "headline": "West Virginia wins 87-46 against Mercyhurst",
-          "summary": "MORGANTOWN, W.Va. (AP) — Finley Bizjack's 14 points helped West Virginia defeat Mercyhurst 87-46 on Tuesday.",
+          "headline": "Kory Mincy leads South Carolina back after Gamecocks blow big lead, defeat N.C. State 72-68",
+          "summary": "RALEIGH, N.C. (AP) — Kory Mincy scored 14 of his 22 points in the second half and South Carolina recovered after blowing a big lead to edge N.C.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/west-virginia-wins-87-46-023721113.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kory-mincy-leads-south-carolina-030206116.html"
         },
         {
           "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
@@ -881,10 +881,10 @@
           "url": "https://www.bbc.co.uk/sport/american-football/articles/c6808xepznl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Gia Cooke, Divine Tumba help No. 23 West Virginia women cruise past Coppin State 82-30",
-          "summary": "Gia Cooke scored 14 points, freshman reserve Divine Tumba posted her second double-double and No. 23 West Virginia beat Coppin State 82-30",
+          "headline": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
+          "summary": "Alperen Sengun had 27 points, Amen Thompson added 22 and the Houston Rockets earned a 110-105 victory over the Los Angeles Lakers to extend their winning streak to four games",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/gia-cooke-divine-tumba-23-west-virginia-women-138551226"
+          "url": "https://abcnews.com/Sports/wireStory/sengun-powers-rockets-past-lakers-110-105-4th-138553497"
         }
       ]
     },
@@ -929,16 +929,16 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Pirates of the Caribbean’ Writer Stuart Beattie and the Filmmakers Behind Skydance-Selected Singapore Projects on Taking Local Stories Global",
-          "summary": "Hollywood screenwriter Stuart Beattie and the filmmakers behind the first two Singapore projects chosen for a Skydance unscripted pitch initiative are weighing in on how local stories can reach international buyers at the Singapore Media Festival. The IMDA–Skydance Unscripted initiative, a partnership between Skydance and Singapore’s Infocomm Media…",
+          "headline": "‘The Gilded Age’ Names Davita Scarlett as Season 5 Co-Showrunner",
+          "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/markets-festivals/pirates-of-the-caribbean-writer-skydance-singapore-stories-1236962685/"
+          "url": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/"
         },
         {
-          "headline": "‘The Gilded Age’ Taps New Season 5 Co-Showrunner",
-          "summary": "Davita Scarlett will step in to lead the show with creator Julian Fellowes in its upcoming season, while former co-showrunner Sonja Warfield will stay on as an executive producer.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-gilded-age-new-season-5-co-showrunner-1236766786/"
+          "headline": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
+          "summary": "Tan Kiat How, Singapore’s Senior Minister of State for Digital Development and Information and for Health, used his keynote at the opening of the Asia TV Forum & Market (ATF) to argue that a flood of AI-assisted content makes the human touch more valuable. He also launched a scheme to draw international creative and technical […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/markets-festivals/singapore-minister-human-touch-attention-economy-atf-1236962890/"
         },
         {
           "headline": "Versant Chairman David Novak Resigns For Health Reasons",
@@ -947,16 +947,16 @@
           "url": "https://deadline.com/2026/12/versant-chairman-david-novak-resigns-health-reasons-1237237883/"
         },
         {
-          "headline": "‘Phony’ Creator on the Finale’s Mind-Bending Twist, That Dead Body and How They Landed [SPOILER] to Play Sonny’s Dad",
-          "summary": "SPOILER ALERT: This post contains spoilers from “You’ve Got a Good Life,” the Season 1 finale of “Phony,” now streaming on Hulu. The moral of Season 1 of Hulu’s puzzle-box series “Phony” is a simple one: avoid Bucket’s Pond at all costs.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/phone-finale-parallel-universe-sonny-dead-body-1236961065/"
-        },
-        {
           "headline": "Starz’s ‘Power: Legacy’ Adds Series Regulars, Including Carmela Zumbado and Chloe Bailey",
           "summary": "Alice Hewkin, Alexander Hodge and Anthony Lee Medina also get lead roles as Joseph Sikora and Michael Rainey Jr. return to the streets of New York.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/starzs-power-legacy-carmela-zumbado-chloe-bailey-1236766690/"
+        },
+        {
+          "headline": "‘Survivor 51’ Star Maggie Nestor on Her Blindside, Frustrations and Biggest Regret",
+          "summary": "The farmer also reveals how she saw through Devin’s fake idol, the strategic thinking behind giving away her two extra votes and why she was proud of the players who voted her out.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-51-maggie-nestor-exit-interview-1236764629/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T21:45:34-05:00"
+  "updatedAt": "2026-12-01T22:12:04-05:00"
 }
