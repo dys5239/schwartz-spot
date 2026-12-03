@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+          "summary": "It's unclear whether the high court will weigh in on the execution, which was set to take place on Thursday.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Trump condemns decision to strip John Wayne's name from California airport",
           "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
           "source": "BBC News",
@@ -52,12 +58,6 @@
           "summary": "ICE slashed training for thousands of newly hired deportation officers as it expanded its workforce, according to a federal watchdog report.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/"
-        },
-        {
-          "headline": "Afghans face deportation from US despite fears for their safety",
-          "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "New federal school lunch rules would cut sugar, boost protein",
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128341400647299086",
+          "created_at": "2026-12-03T04:11:47.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Explosions have been reported as a huge fire broke out at a chemical plant in Comodoro Rivadavia, Argentina. https://t.co/Nz35lDawlz",
+          "url": "https://x.com/Osint613/status/2128341400647299086",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128338465049989459",
+          "created_at": "2026-12-03T04:00:07.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Fundstrat's Tom Lee says the setup for 2027 is one of the best in years, with six positive inflections lining up that haven't happened together in 20 years\n\n\"We've had a sentiment reset, a narrative reset on AI, people are cautious\"\n\n\"In 20 years, you haven't had these six https://t.co/1yab4AIyc6",
+          "url": "https://x.com/_Investinq/status/2128338465049989459",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128332160948146523",
           "created_at": "2026-12-03T03:35:04.000Z",
@@ -207,16 +227,6 @@
           "url": "https://x.com/RealAmVoice/status/2128307754464837633",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2128307004410413474",
-          "created_at": "2026-12-03T01:55:06.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Former Trump deputy national security adviser KT McFarland says Iran's currency has collapsed to 3 million rials per dollar and the US blockade is starving the regime\n\n\"This is throwing Iran a lifeline as this economy is spiraling into collapse\"\n\n\"Their currency is virtually https://t.co/BOOcEd4n0b",
-          "url": "https://x.com/_Investinq/status/2128307004410413474",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2128304890199880150",
@@ -425,16 +435,6 @@
           "author_handle": "SportNState",
           "text": "Who's gotten the most traction on Sports Media Twitter in 2026?\n\nHere’s a top 10 list: \n\n2️⃣ Tom Brady\n5️⃣ Adam Schefter\n🔟 Clay Travis\n\n✍️ @markjburns88\nhttps://t.co/9AJKs3ZKto",
           "url": "https://x.com/SportNState/status/2128262633749156153",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128261892934082945",
-          "created_at": "2026-12-02T22:55:51.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NOW: Reports from Riyadh describe very powerful explosions, possibly from air defense activity.",
-          "url": "https://x.com/Osint613/status/2128261892934082945",
           "verified": true,
           "verified_type": "blue"
         },
@@ -719,6 +719,16 @@
           "verified_type": "blue"
         },
         {
+          "id": "2127951277493760460",
+          "created_at": "2026-12-02T02:21:34.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "https://t.co/cROhzDmvPU",
+          "url": "https://x.com/elonmusk/status/2127951277493760460",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2127331223408132364",
           "created_at": "2026-11-30T09:17:42.000Z",
           "author_name": "SpaceX",
@@ -765,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Fort Hood shooter to be executed Saturday, Army says",
+          "summary": "The execution of Nidal Hasan is set to take place on Saturday, the U.S. Army announced hours after a three-judge appellate panel cleared the way, for now, for his execution by firing squad.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
+        },
+        {
           "headline": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
           "summary": "Nvidia general counsel Tim Teter testified that CEO Jensen Huang's alleged paramour — an accused Chinese intelligence asset — asked Huang for a job at the company, a House Democrat said.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
-        },
-        {
-          "headline": "Trump says U.S. doesn't need a deal with Iran to end the war",
-          "summary": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
         },
         {
           "headline": "Judge grills DOJ official over misconduct claims in failed case against ICE protesters",
@@ -837,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Norris, Noard lead Samford over UAB 85-83",
-          "summary": "BIRMINGHAM, Ala. (AP) — Cade Norris scored 24 points and Cooper Noard secured the victory with a layup with 19 seconds left as Samford defeated UAB 85-83 on Wednesday.",
+          "headline": "Ohio State vs Nebraska basketball: Buckeyes win Big Ten opener 85-75",
+          "summary": "The Ohio State basketball team finally has a statement win against a ranked team. The Buckeyes walked into Pinnacle Bank Arena on Wednesday night and beat No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/norris-noard-lead-samford-over-033616120.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ohio-state-vs-nebraska-basketball-040852132.html"
         },
         {
-          "headline": "Milan Momcilovic helps Kentucky rally for potential season-changing win, 76-73 over No. 2 Virginia",
-          "summary": "CHARLOTTESVILLE, Va. — Milan Momcilovic scored 26 points and Kentucky rallied from a 15-point deficit for a potentially season-changing victory, 76-73 over No.",
+          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
+          "summary": "DALLAS (AP) — Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night. Desmond Bane added 22 points for the Magic, who won their third straight game after being eliminated from NBA Cup contention with a 104-86 loss to Detroit .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/milan-momcilovic-helps-kentucky-rally-033349063.html"
+          "url": "https://sports.yahoo.com/nba/articles/franz-wagner-scores-26-points-040339741.html"
         },
         {
           "headline": "Five days after critical gaffes, Mark Pope's sharp pivots leads Kentucky to a stunning upset of No. 2 Virginia",
@@ -873,6 +883,12 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before ‘Dune’ and James Bond",
+          "summary": "\"I knew he was interested to work with me and I wanted to work with him,\" the filmmaker told The Hollywood Reporter at the 'Dune: Part Three' premiere in Los Angeles.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601/"
+        },
+        {
           "headline": "What’s Coming to Tubi in December 2026",
           "summary": "Tubi is gearing up for winter with a fresh slate of romantic comedies, holiday classics and old-Hollywood favorites this December. The free, ad-supported streamer features a line-up of comedies including “Mrs.",
           "source": "Variety",
@@ -889,12 +905,6 @@
           "summary": "Emmy and Golden Globe-winning actor Paul Walter Hauser and his wife and producer Amy Boland Hauser have signed on to executive produce “Renovating Hope,” a documentary about disability advocate Katherine Wolf. Husband and wife filmmaking team Jaye and Adam Fenderson direct the documentary, which chronicles Wolf’s journey after she suffers a catastrophic…",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/paul-walter-hauser-renovating-hope-1236963862/"
-        },
-        {
-          "headline": "Previewing the Big Four Guilds’ Noms: What Is and Isn’t Eligible — and What Will Be Nominated?",
-          "summary": "The Hollywood Reporter's executive editor of awards coverage weighs in ahead of the start of guild voting in mid-December.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/previewing-big-four-guilds-noms-1236766610/"
         },
         {
           "headline": "Small moments lead to larger truths in new documentary about Richard Avedon",
@@ -981,6 +991,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Calvin Harris and Dua Lipa’s ‘One Kiss’ Passes 1 Billion Views on YouTube",
+          "summary": "Pucker up: Calvin Harris and Dua Lipa ’s “ One Kiss ” has joined YouTube’s Billion Views Club. The cruisy all-British collaboration from 2018 was a huge hit in their homeland, logging eight weeks at No.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/calvin-harris-dua-lipas-one-kiss-1-billion-views-youtube-1236393653/"
+        },
+        {
           "headline": "New Edition’s Johnny Gill Sues UMG Over Ownership of 1990 Solo Album",
           "summary": "Johnny Gill of New Edition has launched a lawsuit against Universal Music Group (UMG) over his catalog ownership rights. Gill sued UMG on Tuesday (Dec.",
           "source": "Billboard",
@@ -999,12 +1015,6 @@
           "url": "https://www.rollingstone.com/music/music-news/alicia-keys-swizz-beatz-joint-album-release-date-1235668371/"
         },
         {
-          "headline": "EBiDAN’s ‘Yes! Tokyo’ Returns to No. 1 on Japan Hot 100 for 4th Total Week as ENHYPEN’s ‘I Want You’ Debuts",
-          "summary": "EBiDAN’s “Yes! Tokyo” returns to No.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/ebidan-yes-tokyo-returns-number-1-japan-hot-100-4th-week-1236393522/"
-        },
-        {
           "headline": "Mandy, Indiana Line Up Brief U.S. Tour",
           "summary": "Dates in Brooklyn, Los Angeles, Chicago, and Seattle are set for March 2027",
           "source": "Pitchfork",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T22:48:41-05:00"
+  "updatedAt": "2026-12-02T23:16:45-05:00"
 }
