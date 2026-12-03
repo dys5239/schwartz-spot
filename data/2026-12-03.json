@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "What to know about the bipartisan permitting reform law",
-          "summary": "President Trump signed the bipartisan law — designed to speed up approvals for both renewable and fossil fuel projects — on Thursday, after it pitted unions and the clean energy industry against environmental and tribal groups.",
+          "headline": "Trump issues more than 60 pardons and commutations",
+          "summary": "Trump \"pardon czar\" Alice Johnson was preparing to make phone calls to families for those expected to receive acts of clemency from the president, sources said.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/"
+          "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/"
         },
         {
-          "headline": "Trump signs bipartisan bill aimed at boosting energy projects",
-          "summary": "The bipartisan legislation is the biggest overhaul in decades to the delay-plagued process for federal energy and infrastructure projects.",
+          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        },
+        {
+          "headline": "Trump grants pardons, commutations to 63 individuals",
+          "summary": "The White House did not immediately provide a full list of individuals pardoned.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331"
         },
         {
           "headline": "King Charles and Idris Elba to appear as double act for charity film",
@@ -64,12 +70,6 @@
           "summary": "Uncrustables surpassed $1 billion in net sales, and J.M. Smucker says it will expand production facilities to meet demand.",
           "source": "ABC News",
           "url": "https://abcnews.com/video/138593911/"
-        },
-        {
-          "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-          "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
         }
       ]
     },
@@ -78,6 +78,176 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128597848690511975",
+          "created_at": "2026-12-03T21:10:49.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump says Fed Chair Warsh called him this morning and said “high” jobs numbers are expected.\n\nThe November jobs report is set to be released at 8:30 AM ET tomorrow.\n\nTrump also says it is time for the Fed to lower interest rates.",
+          "url": "https://x.com/KobeissiLetter/status/2128597848690511975",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128597342056014012",
+          "created_at": "2026-12-03T21:08:48.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Tesla shareholder meeting underway! https://t.co/VGtunh4quC",
+          "url": "https://x.com/elonmusk/status/2128597342056014012",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128596901071069412",
+          "created_at": "2026-12-03T21:07:03.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "NEWS: LSU isn't going anywhere.\n\nThe SEC and LSU have reached an agreement to resolve their ongoing dispute, putting an end to the possibility of the Tigers being expelled from the conference.\n\nSEC Commissioner Greg Sankey, Tennessee Chancellor Donde Plowman and LSU President https://t.co/Wo7a9n9Lb0",
+          "url": "https://x.com/SportNState/status/2128596901071069412",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128596455833125346",
+          "created_at": "2026-12-03T21:05:17.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "I would have loved to read his take on AI. His essay after using ChatGPT for a week would have been one for the ages. It’s a shame.",
+          "url": "https://x.com/MattWalshBlog/status/2128596455833125346",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128596143370334401",
+          "created_at": "2026-12-03T21:04:02.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "COUPLE DONATES KIDNEYS: ONE KIDNEY AND STILL MOVING\n\nThe couple brings awareness through KDA, Kidney Donor Athletes. They hike the most amazing places encouraging people to be more willing to donate by showing life does not stop after transplants.\n\n@stevegrubershow https://t.co/yzdBuI1hyj",
+          "url": "https://x.com/RealAmVoice/status/2128596143370334401",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128596092086366601",
+          "created_at": "2026-12-03T21:03:50.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": ".@ClayTravis had a rough day at the airport 😂\n\nJoin @JoeRaineri @kellyinvegas &amp; @ArielEpstein as they delve into Clay's airport arrival issues, Thursday Night Football, and NFL Week 13 predictions:\nhttps://t.co/IveVuJkJaf",
+          "url": "https://x.com/SportNState/status/2128596092086366601",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128595885424537607",
+          "created_at": "2026-12-03T21:03:01.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "DFW diagnosed the modern condition extremely well. He was totally right about this and about a lot of other things. Infinite Jest is insane and ridiculously frustrating to read and wildly self indulgent and all the other things people say about it, but he captured the fundamental https://t.co/ySnnJCSKPz",
+          "url": "https://x.com/MattWalshBlog/status/2128595885424537607",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128594321054298384",
+          "created_at": "2026-12-03T20:56:48.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Michigan football is an absolute disaster. Between coaching buyouts, athletic department turnover and millions spent on NIL, the Wolverines are burning through money only to lose 45-0 to Ohio State. How did Michigan become this dysfunctional? https://t.co/6Xovk2bkmc",
+          "url": "https://x.com/ClayTravis/status/2128594321054298384",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128593652918423579",
+          "created_at": "2026-12-03T20:54:08.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "ANOTHER EARTHQUAKE ROCKS LOS ANGELES, 3.7\n\nThis coming days after a magnitude 5.0 quake struck the same area. Aftershocks are reported to last up to a week.\n\nhttps://t.co/ShL0r6Xsqy",
+          "url": "https://x.com/RealAmVoice/status/2128593652918423579",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128593472437522656",
+          "created_at": "2026-12-03T20:53:25.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "LSU bends the knee to the SEC as I told you they would. SEC agrees not to kick LSU out of the conference, as I told you they would. This drama is over for now. https://t.co/4BV0IODgow",
+          "url": "https://x.com/ClayTravis/status/2128593472437522656",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128593241419452556",
+          "created_at": "2026-12-03T20:52:30.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The S&amp;P 500 Equal-Weight Index is outperforming the S&amp;P 500 by +4.2 percentage points so far in the 2nd half of 2026, on track for its largest semi-annual outperformance since 2009.\n\nThis also puts the index on track for its 2nd consecutive semi-annual outperformance, https://t.co/dBjpyWRX47",
+          "url": "https://x.com/KobeissiLetter/status/2128593241419452556",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128592785016283408",
+          "created_at": "2026-12-03T20:50:41.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on the fall out: \nhttps://t.co/4IfsQiZuKE",
+          "url": "https://x.com/Outkick/status/2128592785016283408",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128592398590828596",
+          "created_at": "2026-12-03T20:49:09.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Things got UGLY inside the Florida women's basketball program.\n\nSEC leading scorer Kiyomi McMiller appears to go after teammate Moriah Murray in newly surfaced video. https://t.co/0GRuh4plPW",
+          "url": "https://x.com/Outkick/status/2128592398590828596",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128592292667851139",
+          "created_at": "2026-12-03T20:48:44.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Shameless proud dad moment 😅 https://t.co/x3tYIc5ceH",
+          "url": "https://x.com/glennbeck/status/2128592292667851139",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128591374442508718",
+          "created_at": "2026-12-03T20:45:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Sen. Tom Cotton says Nvidia has spent more lobbying against China export controls than it has on complying with them\n\n\"NVIDIA has spent more on lobbying against export controls to China than on compliance with export controls to China\"\n\n\"You can't reconcile those two claims\" https://t.co/mieOQW8uW7",
+          "url": "https://x.com/_Investinq/status/2128591374442508718",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128591351625445472",
+          "created_at": "2026-12-03T20:45:00.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Broadcast TV ran circles around Netflix in the NFL's Thanksgiving ratings battle.\n\nSo, why would FIFA also put the men's World Cup behind a paywall?\n\nPut simply, it shouldn’t, writes @markjburns88.\nhttps://t.co/n1G5MY8IFe",
+          "url": "https://x.com/SportNState/status/2128591351625445472",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128590641592721902",
+          "created_at": "2026-12-03T20:42:10.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "REPORT: Lloyd’s List says - Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz now signals wider acceptance of Tehran’s toll scheme. “About 30% of the transits along the Iranian route each month are actually non-Iranian-linked ships,” explained",
+          "url": "https://x.com/Osint613/status/2128590641592721902",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128588498009800723",
           "created_at": "2026-12-03T20:33:39.000Z",
@@ -219,26 +389,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128578405490982966",
-          "created_at": "2026-12-03T19:53:33.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran's Ghalibaf:\n\nBound by one region and a common destiny, the security and economic development of Iran and its neighbors are inseparable. \nIran welcomes any move toward regional security reflecting all countries’ legitimate concerns and stands ready to build it together.",
-          "url": "https://x.com/Osint613/status/2128578405490982966",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128577916703474073",
-          "created_at": "2026-12-03T19:51:37.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AMERICA, THIS IS ALL CHANGING: $2T PROJECTS BLOCKS, NOT ANYMORE!\n\nBipartisan American Affordability &amp; Jobs Act delivering:\n\n-Lower costs\n-Stronger infrastructure\n-$1,300 back to hardworking Americans each year\n-Less red tape\n-American energy\n-Faster permitting\n\n@POTUS https://t.co/tOaMALc92x",
-          "url": "https://x.com/RealAmVoice/status/2128577916703474073",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128577481846219103",
           "created_at": "2026-12-03T19:49:53.000Z",
           "author_name": "The Kobeissi Letter",
@@ -267,16 +417,6 @@
           "url": "https://x.com/LauraLoomer/status/2128575665494524386",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128575514365579289",
-          "created_at": "2026-12-03T19:42:04.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "LANDMARK BILL: $1300 BACK IN THE POCKETS OF AMERICANS PER YEAR\n\n\"This is a day for ALL AMERICANS to be proud. Thrilled that this bill represents the most significant BIPARTISAN victories. It is a BIG DEAL.\" @POTUS to sign the American Affordability and Jobs Act. https://t.co/SH8AIC7Kx7",
-          "url": "https://x.com/RealAmVoice/status/2128575514365579289",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128574892442579288",
@@ -379,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128550549540712728",
-          "created_at": "2026-12-03T18:02:52.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "New footage from the alleged off-campus altercation involving Florida women’s basketball players has surfaced—and it raises even more questions after three dismissals, a lopsided loss, and a pending battery complaint.\nhttps://t.co/mZzlP679Td",
-          "url": "https://x.com/SportNState/status/2128550549540712728",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128547579759591611",
           "created_at": "2026-12-03T17:51:04.000Z",
           "author_name": "Elon Musk",
@@ -429,26 +559,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128539840173994236",
-          "created_at": "2026-12-03T17:20:18.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": ".@ClayTravis represented Sport &amp; State in Miami on Wednesday night for The @HardRockBet Party at Art Basel 📸 https://t.co/joAigTBTZL",
-          "url": "https://x.com/SportNState/status/2128539840173994236",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128539122499195309",
-          "created_at": "2026-12-03T17:17:27.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US Commerce Secretary Howard Lutnick confirms he will attend a public hearing on December 17th.\n\n“See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then,” he says. https://t.co/fbynqMaXHC",
-          "url": "https://x.com/KobeissiLetter/status/2128539122499195309",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128537261960757554",
           "created_at": "2026-12-03T17:10:04.000Z",
           "author_name": "StockMarket.News",
@@ -479,26 +589,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128527432345080049",
-          "created_at": "2026-12-03T16:31:00.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "$NVDA just swung from -3.4% to green while Jensen Huang testified under oath before the Senate Banking Committee.\n\nShares hit a $146.60 low right after the open, then ripped to $151.99 about an hour into the hearing, a swing of over $100 billion in market value.\n\nThe biggest https://t.co/9DEKtDiJcZ",
-          "url": "https://x.com/_Investinq/status/2128527432345080049",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128527171966693655",
-          "created_at": "2026-12-03T16:29:58.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang:\n\nTrump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.\n\nTrump also says we \"almost had a complete market https://t.co/myPlPpsF7J",
-          "url": "https://x.com/KobeissiLetter/status/2128527171966693655",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128527142581579914",
           "created_at": "2026-12-03T16:29:51.000Z",
           "author_name": "Glenn Beck",
@@ -519,26 +609,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128526054155337845",
-          "created_at": "2026-12-03T16:25:32.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "If you thought cancelling the ghosts of history was something we left back in Woke 1.0, think again. \n\nNearly five decades after John Wayne’s death, three California county supervisors decided it was time to scrub his likeness off an Orange County airport. Yes, we’re doing this",
-          "url": "https://x.com/SportNState/status/2128526054155337845",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128518040316698627",
-          "created_at": "2026-12-03T15:53:41.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "An all-time quote from Chuck Martin 😂 https://t.co/1PZLZKOYZw",
-          "url": "https://x.com/Outkick/status/2128518040316698627",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128508699081678947",
           "created_at": "2026-12-03T15:16:34.000Z",
           "author_name": "Matt Walsh",
@@ -549,32 +619,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128504531340124282",
-          "created_at": "2026-12-03T15:00:00.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“I have not met one person in the know that believes the season is gonna start on time.” 😬\n\n@GovRonDeSantis joins @TomiLahren to break down the MLB lockout and why baseball fans should be concerned. ⚾️ https://t.co/XQwAp64ch2",
-          "url": "https://x.com/Outkick/status/2128504531340124282",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128489947686482204",
           "created_at": "2026-12-03T14:02:03.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "Positive: I had plenty of time to get a coffee before the flight if I’d been at the right airport. (Fort Lauderdale vs Miami, btw.)",
           "url": "https://x.com/ClayTravis/status/2128489947686482204",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128489312563904897",
-          "created_at": "2026-12-03T13:59:32.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/3/26 https://t.co/0RpY9RXY9j",
-          "url": "https://x.com/glennbeck/status/2128489312563904897",
           "verified": true,
           "verified_type": "blue"
         },
@@ -629,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128377390011191429",
-          "created_at": "2026-12-03T06:34:47.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "First Neuralink Blindsight implant coming soon https://t.co/njXkjHkqKw",
-          "url": "https://x.com/elonmusk/status/2128377390011191429",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128372554809430522",
           "created_at": "2026-12-03T06:15:34.000Z",
           "author_name": "Tim Pool",
@@ -649,42 +689,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128343681317089676",
-          "created_at": "2026-12-03T04:20:50.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "No one watched Netflix’s Wednesday night NFL game. It’s crazy to give the World Cup to Netflix for 2030 and 2034. It will cost way more and way fewer people will watch. Awful combo. The 2030 and 2034 World Cup needs to be on broadcast TV for free. Discussion with @seanhannity. https://t.co/MaS1WTX7R4",
-          "url": "https://x.com/ClayTravis/status/2128343681317089676",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128331914591510816",
           "created_at": "2026-12-03T03:34:05.000Z",
           "author_name": "SightBringer",
           "author_handle": "_The_Prophet__",
           "text": "⚡️One of the beautiful things about this platform is that an anonymous account can dismantle the entire argument of a Harvard professor in front of a million people.\n\nThe hierarchy of credentials is suspended. \n\nYour ability to discern signal from noise is the ultimate advantage. https://t.co/bsoTgj8wCz",
           "url": "https://x.com/_The_Prophet__/status/2128331914591510816",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128322086909227195",
-          "created_at": "2026-12-03T02:55:02.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "“Paper Tiger” is an excellent film. I’m a big fan of the director James Gray who I think has more to say about fatherhood and familial love than any other filmmaker working today. He’s made two of the most criminally underrated films of the century in Ad Astra and The Lost City",
-          "url": "https://x.com/MattWalshBlog/status/2128322086909227195",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128273004069269877",
-          "created_at": "2026-12-02T23:40:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "John Wayne is being canceled over an interview he gave 55 years ago, while Johnny Depp just had his first $100 million movie since 2018. The woke left hasn't given up on cancel culture, but the overwhelming majority of Americans reject it. https://t.co/uKNIQY0rcp",
-          "url": "https://x.com/ClayTravis/status/2128273004069269877",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,16 +775,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "What to know about the bipartisan permitting reform law",
+          "summary": "President Trump signed the bipartisan law — designed to speed up approvals for both renewable and fossil fuel projects — on Thursday, after it pitted unions and the clean energy industry against environmental and tribal groups.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/"
+        },
+        {
+          "headline": "Trump signs bipartisan bill aimed at boosting energy projects",
+          "summary": "The bipartisan legislation is the biggest overhaul in decades to the delay-plagued process for federal energy and infrastructure projects.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
+        },
+        {
           "headline": "DOJ drops Minnesota ICE protester cases posted on social media by Pam Bondi",
           "summary": "The federal criminal cases against all 16 protesters named in social media posts by then-Attorney General Pam Bondi in January are now on track to be dismissed.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652"
-        },
-        {
-          "headline": "Senate Banking Committee authorizes subpoena to Howard Lutnick",
-          "summary": "Howard Lutnick is expected to appear before the committee on Dec. 17 to answer questions about Nvidia.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"
         },
         {
           "headline": "In an election where Democrats made big gains, the South Dakota Senate was the exception",
@@ -783,16 +799,10 @@
           "url": "https://abcnews.com/Politics/wireStory/election-democrats-made-big-gains-south-dakota-senate-138642490"
         },
         {
-          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-        },
-        {
-          "headline": "Trump administration wades into legal fight over NYC's pied-à-terre tax",
-          "summary": "President Donald Trump's administration has joined the fight against New York City’s tax on luxury second homes",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/trump-administration-wades-legal-fight-nycs-pied-terre-138641567"
+          "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
         }
       ]
     },
@@ -801,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-          "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+          "headline": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+          "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+          "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
         },
         {
-          "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-          "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
+          "headline": "Bitcoin drops 12% as quantum security worries grow",
+          "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
         },
         {
           "headline": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
@@ -837,6 +847,12 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "3 Reasons Texas Will Upset Georgia in SEC Championship Game",
+          "summary": "Nov 27, 2026; College Station, Texas, USA; Texas Longhorns head coach Steve Sarkisian celebrates after a game against the Texas A&M Aggies at Kyle Field. Mandatory Credit: Maria Lysaker-Imagn Images Credit: IMAGN IMAGES via Reuters Connect (Reuters) Saturday afternoon is going to be a fun one to watch as the Texas Longhorns take on the Georgia Bulldogs.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/3-reasons-texas-upset-georgia-205635939.html"
+        },
+        {
           "headline": "Utah, Miami on upset alert? Utes, Hurricanes face tests that could alter College Football Playoff seeding",
           "summary": "There are two Power Four conference championship games with one-possession spreads this week",
           "source": "CBS Sports",
@@ -859,12 +875,6 @@
           "summary": "T",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/tj-nadeau-scores-27-off-bench-spark-tulane-138624586"
-        },
-        {
-          "headline": "Who has the edge in Texas vs. Georgia? Position-by-position breakdown for SEC Championship Game",
-          "summary": "The tale of the tape for this heavyweight title bout in the final SEC Championship Game",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-georgia-position-by-position-breakdown-sec-championship-game/"
         }
       ]
     },
@@ -872,6 +882,18 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Marvel Studios Promotes Stephen Broussard, Jonathan Schwartz to Co-Heads of Feature Film (Exclusive)",
+          "summary": "Both execs are longtime veterans of the company, with Broussard currently producing 'X-Men' and 'Ghost Rider,' while Schwartz is producing the upcoming 'Avengers' films.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/marvel-studios-promotes-stephen-broussard-jonathan-schwartz-1236768858/"
+        },
+        {
+          "headline": "Siena Agudong Talks ‘Carrie’ Future, Saying Goodbye to ‘Sidelined’ and ‘Extraction 3’",
+          "summary": "The Hawaiian-born actor breaks down the 'Carrie' finale, bids farewell to her 'Sidelined' YA romance trilogy and discusses joining Chris Hemsworth's 'Extraction' franchise.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/siena-agudong-carrie-sidelined-extraction-1236767807/"
+        },
         {
           "headline": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’",
           "summary": "Emma Watson made a surprise and ultra-rare public appearance at the Hollywood walk of fame ceremony for Chris Columbus, who directed her in “Harry Potter and the Sorcerer Stone” and “Harry Potter and the Chamber of Secrets.” As the original helmer of the “Potter” franchise, Columbus played a key role in casting Watson at 10 […]",
@@ -883,18 +905,6 @@
           "summary": "National Lampoon is hosting a one-night-only, live arena show featuring stars including Chevy Chase and Bill Murray to celebrate more than 50 years of the comedy brand. Organized by Kate Simmons, daughter of National Lampoon co-founder Matty Simmons, the event will take place Jan.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650/"
-        },
-        {
-          "headline": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks",
-          "summary": "Other notable projects making the cut include 'Dune: Part Three,' 'I Play Rocky,' 'The Invite' and 'Obsession.'",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/afi-top-10-movies-tv-shows-2026-list-1236768912/"
-        },
-        {
-          "headline": "Yvette Nicole Brown Joins ‘Bliss,’ Short Exploring Alzheimer’s, as Executive Producer (Exclusive)",
-          "summary": "Says the star about the Polish-American drama from Paulina Jaśkiewicz, starring Amy Hargreaves and Małgorzata Potocka: \"It is the most heart-wrenching yet beautiful depiction of Alzheimer’s I’ve seen outside of my own life.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/yvette-nicole-brown-joins-bliss-short-film-alzheimers-1236768839/"
         },
         {
           "headline": "Small moments lead to larger truths in new documentary about Richard Avedon",
@@ -909,6 +919,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Abbott Elementary’ Casts Kristin Davis & Dylan McDermott In Guest Roles For Season 6",
+          "summary": "We’ll be meeting Jacob’s (Chris Perfetti) parents in an upcoming episode of Abbott Elementary. Kristin Davis and Dylan McDermott are set to guest star as Jacob’s (Chris Perfetti) parents Mallory and Ethan, ABC announced Thursday.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/abbott-elementary-kristin-davis-dylan-mcdermott-cast-s6-1237240026/"
+        },
+        {
           "headline": "‘Pride & Prejudice’ Stars Jack Lowden & Emma Corrin Share Hopeful Takeaways For New Adaptation: “Just Say It”",
           "summary": "Dolly Alderton’s latest iteration on the Jane Austen classic Pride and Prejudice revisits the enemies to lovers romance between Elizabeth Bennet and Mr. Fitzwilliam Darcy, portrayed respectively by Emma Corrin and Jack Lowden, who stressed that his main takeaway from the new version is to not leave things unsaid.",
           "source": "Deadline",
@@ -916,7 +932,7 @@
         },
         {
           "headline": "‘The Morning Show’ First Look Revealed, as Final Season Sets Premiere Date",
-          "summary": "The Jennifer Aniston and Reese Witherspoon-starring Apple series was renewed back in September 2025, hours before season four premiered. Here are a slew of first-look photos at the returning and new characters when the show returns in 2027.",
+          "summary": "The Jennifer Aniston and Reese Witherspoon-starring Apple series was renewed in September 2025, hours before season four premiered. Here are a slew of first-look photos of returning and new characters when the show returns in 2027.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/the-morning-show-season-5-release-date-first-look-1236768921/"
         },
@@ -925,12 +941,6 @@
           "summary": "Legendary NPR host Diane Rehm has announced she is planning a medically assisted death amid her cancer battle. The 90-year-old Rehm explained in a video on her Substack that doctors gave her about a year to live upon being diagnosed with dedifferentiated liposarcoma, a cancer of the connective tissue.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/npr-host-diane-rehm-medically-assisted-death-cancer-1236964785/"
-        },
-        {
-          "headline": "‘The Gilded Age’ Hits New Series Viewership High With Bertha-Agnes Presidential Dinner Showdown",
-          "summary": "Tensions ran high in Episode 405 of The Gilded Age, “Dinner Is Served” — and so did ratings. The episode set a new series viewership record for the HBO period drama, logging 5.2 million U.S.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/the-gilded-age-ratings-secord-viewership-high-season-4-1237239952/"
         },
         {
           "headline": "YouTube Will Pay $415 Million for Oscars Under Five-Year Rights Deal, Far Less Than ABC",
@@ -981,6 +991,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Can Drake Save His Lawsuit Over Kendrick Lamar’s ‘Not Like Us’? His Lawyers Are About to Try",
+          "summary": "It was November 2024 when a strange case popped up in a Manhattan courthouse. A corporate entity called Frozen Moments LLC was demanding documents from Universal Music Group (UMG) and Spotify over allegations of an illegal scheme to boost the popularity of Kendrick Lamar ’s “Not Like Us.” You might know the rest.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/drake-lawsuit-kendrick-lamar-not-like-us-court-explainer/"
+        },
+        {
           "headline": "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
           "summary": "Performance features on upcoming Back to the Beginning release",
           "source": "Rolling Stone",
@@ -1003,15 +1019,9 @@
           "summary": "New York band perform tracks from new album This Mirror Weighs a Ton and two fan favorites for NPR",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/interpol-tiny-desk-concert-1235669353/"
-        },
-        {
-          "headline": "Tiny Desk Radio: Mickey Guyton, Jonas Brothers, Ledisi",
-          "summary": "Morning Edition host Michel Martin returns to share some of her personal favorite performances at the Tiny Desk. Look for Tiny Desk Radio on your local NPR station.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156840/tiny-desk-radio-mickey-guyton-jonas-brothers-ledisi"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-03T15:41:26-05:00"
+  "updatedAt": "2026-12-03T16:11:47-05:00"
 }
