@@ -6,22 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+        },
+        {
           "headline": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
           "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
-        },
-        {
-          "headline": "New Human Rights Complaint Targets OpenAI’s Emissions",
-          "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
-        },
-        {
-          "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
         },
         {
           "headline": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
@@ -34,6 +28,12 @@
           "summary": "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+          "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "What to know about the permitting reform bill Trump is expected to sign this week",
-          "summary": "Climate and environment groups are split on BAAJA, which would overhaul permitting.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782"
-        },
-        {
-          "headline": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
-          "summary": "House Foreign Affairs Committee chairman Brian Mast said Nvidia general counsel Tim Teter was \"beyond forthright\" in his interview.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
-        },
-        {
-          "headline": "Trump says U.S. doesn't need a deal with Iran to end the war",
-          "summary": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-        },
-        {
           "headline": "Afghans face deportation from US despite fears for their safety",
           "summary": "Some Afghan nationals - including those who had helped the US - have been issued deportation notices, and fear reprisal if they are to return home.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Got the winter itch? Here's why - and how to treat it",
-          "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to treat it.",
+          "headline": "What to know as Jensen Huang prepares for public Senate testimony",
+          "summary": "Nvidia CEO Jensen Huang on Thursday will testify publicly before the Senate Banking Committee about his affair with an alleged Chinese spy. CBS News' Major Garrett and Nikole Killion report and Lee Holmes, former chief counsel for the Senate Judiciary Committee, joins with his thoughts.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/what-to-know-as-jensen-huang-prepares-for-public-senate-testimony/"
+        },
+        {
+          "headline": "What we learned from 2026's Spotify Wrapped",
+          "summary": "Spotify Wrapped 2026 is here and Bad Bunny has topped global rankings for the fifth time. SiriusXM radio host Lamar Dawson joins \"The Daily Report\" to break down what we learned from this year's Wrapped.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/what-we-learned-from-the-2026-spotify-wrapped/"
+        },
+        {
+          "headline": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+          "summary": "It's unclear whether the high court will weigh in on the execution, which was set to take place on Thursday.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "What to know about the permitting reform bill Trump is expected to sign this week",
+          "summary": "Climate and environment groups are split on BAAJA, which would overhaul permitting.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128311041998127119",
+          "created_at": "2026-12-03T02:11:09.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "US consumer spending is losing momentum:\n\nUS personal consumption expenditures (PCE) rose at an annualized rate of +3.5% in October, the lowest growth rate since July 2026 and 3rd-lowest this year.\n\nThis also marks the 2nd consecutive monthly deceleration in spending growth. https://t.co/YXJ3ew4tCE",
+          "url": "https://x.com/KobeissiLetter/status/2128311041998127119",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128310233864749334",
+          "created_at": "2026-12-03T02:07:56.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I said this 2 years ago by the way…\n\nPeople of course attacked me.\n\nOnce again, I am right. \n\n@EliLake https://t.co/Chzeb77AHM",
+          "url": "https://x.com/LauraLoomer/status/2128310233864749334",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128307754464837633",
+          "created_at": "2026-12-03T01:58:05.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NFL THANKSGIVING RATINGS SHATTER RECORDS\n\n@slickricksports reports that Thanksgiving Day NFL games shattered viewership records across CBS, FOX, and NBC, with the Bears-Lions matchup peaking at a staggering 65.8 million viewers.\n\n@paul_eggsNolan has his own theory behind the https://t.co/259QWAmhDF",
+          "url": "https://x.com/RealAmVoice/status/2128307754464837633",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128307004410413474",
+          "created_at": "2026-12-03T01:55:06.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Former Trump deputy national security adviser KT McFarland says Iran's currency has collapsed to 3 million rials per dollar and the US blockade is starving the regime\n\n\"This is throwing Iran a lifeline as this economy is spiraling into collapse\"\n\n\"Their currency is virtually https://t.co/BOOcEd4n0b",
+          "url": "https://x.com/_Investinq/status/2128307004410413474",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128304890199880150",
           "created_at": "2026-12-03T01:46:42.000Z",
@@ -189,16 +229,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128288261097349160",
-          "created_at": "2026-12-03T00:40:37.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Democrats don’t want to beat China. They want to be China. https://t.co/qVsSNJxFrM",
-          "url": "https://x.com/RealAmVoice/status/2128288261097349160",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128286984359534619",
           "created_at": "2026-12-03T00:35:33.000Z",
           "author_name": "Laura Loomer",
@@ -245,16 +275,6 @@
           "author_handle": "glennbeck",
           "text": "Almost anyone can try and do a Michael Caine voice; it was that distinct.\n\nWhat most people don’t know is where that voice came from. In 1950s Britain, the second you opened your mouth, people knew your class, and a Cockney accent was supposed to kill an acting career before it https://t.co/TuoTJSbyVy",
           "url": "https://x.com/glennbeck/status/2128281177719242860",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128280621424295995",
-          "created_at": "2026-12-03T00:10:16.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "💪🏻 thank you. \n\nGlad you enjoyed our interview. \n\nI miss doing that type of undercover journalism. https://t.co/yPCijPbLVn",
-          "url": "https://x.com/LauraLoomer/status/2128280621424295995",
           "verified": true,
           "verified_type": "blue"
         },
@@ -335,16 +355,6 @@
           "author_handle": "Osint613",
           "text": "Israel is redesigning its next tank from the chassis up in its first major overhaul in 30 years.\n\nThe Eitan armored personnel carrier is also getting an upgrade so it can operate alongside robots and autonomous systems. Soldiers will remain in control.\n\nVideo: Israel’s Ministry https://t.co/WFLjDsPkAY",
           "url": "https://x.com/Osint613/status/2128264940209250457",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128262996006998495",
-          "created_at": "2026-12-02T23:00:14.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Former NASA chief Jim Bridenstine says the US is building space defenses so a $500 million anti-satellite missile only kills a $50 million satellite, and the fight now extends \"all the way out to the moon\"\n\n\"Think of a satellite designed to kill other satellites\"\n\n\"When they https://t.co/dty59BfgMA",
-          "url": "https://x.com/_Investinq/status/2128262996006998495",
           "verified": true,
           "verified_type": "blue"
         },
@@ -579,16 +589,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128208848460849199",
-          "created_at": "2026-12-02T19:25:04.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The number of unique addresses holding tokenized stocks has surged +3,800% year-to-date, to a record 6.3 million.\n\nThis marks a +14% increase over the last month alone.\n\nInvestors are increasingly turning to onchain markets to gain exposure to publicly traded and https://t.co/bN7bRKCs6n",
-          "url": "https://x.com/KobeissiLetter/status/2128208848460849199",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128208291553841310",
           "created_at": "2026-12-02T19:22:51.000Z",
           "author_name": "Glenn Beck",
@@ -775,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Shrinking diplomatic ranks has weakened U.S. influence, report says",
-          "summary": "The ranks of the Senior Foreign Service, the diplomatic equivalent of military generals, have shrunk by roughly 40% since January 2025, falling from approximately 1,200 to 725 in October 2026.",
+          "headline": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
+          "summary": "House Foreign Affairs Committee chairman Brian Mast said Nvidia general counsel Tim Teter was \"beyond forthright\" in his interview.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/shrinking-diplomatic-ranks-weakened-us-overseas-influence-report-state-department/"
+          "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
         },
         {
-          "headline": "Supreme Court considers bans on AR-15 guns",
-          "summary": "AR-15s are the most popular rifles in the U.S. and have also been used in many of the country's deadliest mass shootings.",
+          "headline": "Trump says U.S. doesn't need a deal with Iran to end the war",
+          "summary": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/supreme-court-considers-bans-ar-15-guns/"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
         },
         {
           "headline": "Judge grills DOJ official over misconduct claims in failed case against ICE protesters",
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+          "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+        },
+        {
           "headline": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
           "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
-        },
-        {
-          "headline": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-          "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html"
         },
         {
           "headline": "U.S. rents expected to rise in 2027, after easing for several years",
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Instant observations from UConn women’s basketball’s win over UNLV",
-          "summary": "STORRS — It was never even close. Playing one of its only buy-games of the season, UConn destroyed visiting UNLV 91-57 at home on Wednesday, Dec.",
+          "headline": "Fears overcomes slow start and leads No. 8 Michigan State to 81-67 win over Minnesota",
+          "summary": "EAST LANSING, Mich. (AP) — Jeremy Fears Jr.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/instant-observations-uconn-women-basketball-012415881.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/fears-overcomes-slow-start-leads-020759695.html"
         },
         {
-          "headline": "Jaloni Cambridge leads No. 19 Ohio State women's 94-46 rout of Akron",
-          "summary": "COLUMBUS, Ohio (AP) — Jaloni Cambridge scored 24 points and had six assists as the No. 19 Ohio State women rolled past Akron 94-46 on Wednesday night.",
+          "headline": "New Hampshire beats Harvard 55-48",
+          "summary": "DURHAM, N.H. (AP) — Ryan Zan's 12 points helped New Hampshire defeat Harvard 55-48 on Wednesday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/jaloni-cambridge-leads-no-19-012319461.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/hampshire-beats-harvard-55-48-015251669.html"
         },
         {
           "headline": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
@@ -871,10 +871,10 @@
           "url": "https://abcnews.com/Sports/wireStory/real-madrid-scores-4-times-2nd-half-rout-138612399"
         },
         {
-          "headline": "MLB thrown major curveball with lockout underway",
-          "summary": "The Major League Baseball lockout went into effect on Wednesday as owners demanded a salary cap, while players fought it. Ian Lee has more details.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/mlb-thrown-major-curveball-lockout-underway/"
+          "headline": "No. 23 Mississippi rallies to beat Virginia Tech 72-66 in SEC/ACC Challenge",
+          "summary": "Budd Clark scored 22 points, while Corey Stephenson added 17, and No. 23 Mississippi came from behind to beat Virginia Tech 72-66 in the SEC/ACC Challenge",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/23-mississippi-rallies-beat-virginia-tech-72-66-138590182"
         }
       ]
     },
@@ -882,6 +882,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "What’s Coming to Tubi in December 2026",
+          "summary": "Tubi is gearing up for winter with a fresh slate of romantic comedies, holiday classics and old-Hollywood favorites this December. The free, ad-supported streamer features a line-up of comedies including “Mrs.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/new-tubi-movies-tv-shows-1236046975/"
+        },
         {
           "headline": "‘Behemoth!’ Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra",
           "summary": "For Gilroy, the honor is personal. His new film 'Behemoth!' dives deep into orchestral music and features some LACO artists on the score and briefly on screen.",
@@ -893,12 +899,6 @@
           "summary": "Emmy and Golden Globe-winning actor Paul Walter Hauser and his wife and producer Amy Boland Hauser have signed on to executive produce “Renovating Hope,” a documentary about disability advocate Katherine Wolf. Husband and wife filmmaking team Jaye and Adam Fenderson direct the documentary, which chronicles Wolf’s journey after she suffers a catastrophic…",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/paul-walter-hauser-renovating-hope-1236963862/"
-        },
-        {
-          "headline": "Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
-          "summary": "Christopher Nolan is widely regarded as one of the greatest living filmmakers, but he’s not without fault on his movie sets. Speaking to Vulture alongside Matt Damon for their latest interview on “The Odyssey” press circuit, the Oscar winner admitted that Emily Blunt told him to “shut up” on the set of their best picture […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/"
         },
         {
           "headline": "Previewing the Big Four Guilds’ Noms: What Is and Isn’t Eligible — and What Will Be Nominated?",
@@ -919,16 +919,22 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Scrubs’ Hits 200 Episodes With a Touching Tribute to a Former Colleague",
-          "summary": "Star and executive producer Zach Braff discusses the \"very meta\" memorial to the late Sam Lloyd's character, hospital lawyer Ted.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/scrubs-200th-episode-zach-braff-sam-lloyd-1236767677/"
+          "headline": "‘Scrubs’: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore",
+          "summary": "SPOILER ALERT: The story includes details about Episode 209 of ABC’s Scrubs revival, “My Worthless Peon.” For its 200th episode, Scrubs brought back a dozen popular recurring cast members from the original series to pay tribute to beloved alum Sam Lloyd, who died in 2020 at the age of 56. The OG characters returned to […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/"
         },
         {
-          "headline": "Pedro Pascal On Mastering The Cello In ‘Behemoth!’, The Fantastic Secrets Of ‘Avengers: Doomsday’, And Replacing Joaquin Phoenix In The Provocative Todd Haynes Film ‘De Noche’ – The Actor’s Side",
-          "summary": "When you look at the filmography of Pedro Pascal it seems like a what’s what of one blockbuster title after another. He was Oberyn Martell in the 4th season of Game Of Thrones; Javier Pena in Narcos; Din Djarin in The Mandalorian, and this year’s feature version, The Mandalorian & Grugu; Reed Richards aka Mister […]",
+          "headline": "Chuck Lorre Calls Tech Takeover of Hollywood “A Little Unnerving”",
+          "summary": "The super producer goes deep on the newest episode of 'In Depth with Graham Bensinger,' opening up on everything from Charlie Sheen's dark days and why he regrets changing his last name to his philosophy around philanthropy.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/chuck-lorre-interview-charlie-sheen-graham-bensinger-1236768234/"
+        },
+        {
+          "headline": "‘Abbott Elementary’ At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth",
+          "summary": "It didn’t take long for buzz to spread that the cast of Abbott Elementary was filming inside Disneyland Resort. Videos surfaced online in early October of the beloved Philadelphia school teachers assembled in front of Sleeping Beauty’s castle.",
           "source": "Deadline",
-          "url": "https://deadline.com/video/pedro-pascal-video-interview-behemoth/"
+          "url": "https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767/"
         },
         {
           "headline": "‘Chicken Shop Date’ Turned Down Joe Biden and Kamala Harris; Amelia Dimoldenberg ‘Didn’t Want to Be Part of an Election Campaign’",
@@ -941,12 +947,6 @@
           "summary": "It’s that time of year again, when New Yorkers and tourists alike gather around an iconic 76-foot-tall Christmas tree to watch it light up Rockefeller Center. Along with the Macy’s Thanksgiving Day Parade, the annual event serves an unofficial kickoff to Christmas in the Big Apple, with a star-studded night of performances and appearances before […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/rockefeller-christmas-tree-lighting-2026-livestream-online-free-1236963684/"
-        },
-        {
-          "headline": "‘How To Kill A Crime Writer’: M. Dickson Murder Mystery Series In Works At NBC",
-          "summary": "EXCLUSIVE: NBC is developing How to Kill a Crime Writer, a new murder-mystery drama from writer/executive producer M. Dickson, Deadline has learned.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/how-to-kill-a-crime-writer-m-dickson-nbc-series-1237238933/"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T20:48:26-05:00"
+  "updatedAt": "2026-12-02T21:17:33-05:00"
 }
