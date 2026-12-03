@@ -6,8 +6,14 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "New Human Rights Complaint Targets OpenAI’s Emissions",
+          "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+        },
+        {
           "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-          "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
         },
@@ -28,12 +34,6 @@
           "summary": "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-        },
-        {
-          "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-          "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
         }
       ]
     },
@@ -41,6 +41,18 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
+          "summary": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
+        },
+        {
+          "headline": "Father and 2 sons accused of torturing, killing dozens of bears",
+          "summary": "The men are accused of killing approximately 35 black bears, taunting the injured and dying bears, kicking and stomping them and taking photos before killing the bears or leaving them to die.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/north-carolina-man-2-sons-trapping-torturing-killing-black-bears/"
+        },
         {
           "headline": "Rubio warns Ukraine war risks spreading into other countries",
           "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
@@ -52,18 +64,6 @@
           "summary": "The House on Tuesday passed passed the Epstein Files Transparency Act II by a vote of 419-4.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
-        },
-        {
-          "headline": "Rep. Stephen Lynch on the Nvidia scandal",
-          "summary": "Democratic Rep. Stephen Lynch, a member of the House Oversight Committee, joins \"The Takeout\" to discuss Nvidia CEO Jensen Huang's testimony this week on Capitol Hill.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/rep-stephen-lynch-on-the-nvidia-scandal-how-congress-might-handle-it/"
-        },
-        {
-          "headline": "Pentagon defends handling of strike that killed 6 soldiers",
-          "summary": "CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/"
         },
         {
           "headline": "Appeals court clears the way for Nidal Hasan's execution",
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128281177719242860",
+          "created_at": "2026-12-03T00:12:28.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Almost anyone can try and do a Michael Caine voice; it was that distinct.\n\nWhat most people don’t know is where that voice came from. In 1950s Britain, the second you opened your mouth, people knew your class, and a Cockney accent was supposed to kill an acting career before it https://t.co/TuoTJSbyVy",
+          "url": "https://x.com/glennbeck/status/2128281177719242860",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128280621424295995",
+          "created_at": "2026-12-03T00:10:16.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "💪🏻 thank you. \n\nGlad you enjoyed our interview. \n\nI miss doing that type of undercover journalism. https://t.co/yPCijPbLVn",
+          "url": "https://x.com/LauraLoomer/status/2128280621424295995",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128279044282016108",
+          "created_at": "2026-12-03T00:04:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "SNAP recipient Danielle Grant says she's starving.\n\nAnd yes, this is a 100% real news report. https://t.co/Q7bg8IxzWL",
+          "url": "https://x.com/RealAmVoice/status/2128279044282016108",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128278072277528601",
+          "created_at": "2026-12-03T00:00:08.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "BlackRock's head of digital assets Robert Mitchnick says the biggest driver of Bitcoin's 40% drawdown is the AI buildout competing for capital\n\n\"This is an incredibly competitive environment for capital, and first and foremost, of course, that's being driven by the enormous scale https://t.co/Wb7EwU6L76",
+          "url": "https://x.com/_Investinq/status/2128278072277528601",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128278023871070290",
+          "created_at": "2026-12-02T23:59:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "GRANT STINCHFIELD TONIGHT SHOW https://t.co/LIlhbzrz2H",
+          "url": "https://x.com/RealAmVoice/status/2128278023871070290",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128277449930850438",
+          "created_at": "2026-12-02T23:57:40.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Gaslighting and actual threats https://t.co/C0fPJafxux",
+          "url": "https://x.com/LauraLoomer/status/2128277449930850438",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128277030752157913",
+          "created_at": "2026-12-02T23:56:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "DR. LAURA: AMERICA HAS TRADED LOGIC FOR EMOTION\n\n@drlauraprogram discusses America’s growing divisions, the loss of meaningful conversation, and the importance of reclaiming personal responsibility.\n\n“We've turned into creatures of emotion and not logic and rational thinking.” https://t.co/QSe5c0Gq2N",
+          "url": "https://x.com/RealAmVoice/status/2128277030752157913",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2128273004069269877",
           "created_at": "2026-12-02T23:40:00.000Z",
@@ -139,16 +209,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128268027988676946",
-          "created_at": "2026-12-02T23:20:13.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "DUFFY SEEKS $50 BILLION TO OVERHAUL ‘BREAKING’ FAA SYSTEM\n\n@jsolomonReports reports on the fallout from the FAA’s nationwide ground stop in November, as Transportation Secretary Sean Duffy requests $50 billion to modernize America’s air traffic control system.\n\nDuffy warned the https://t.co/OxE1GwiOMF",
-          "url": "https://x.com/RealAmVoice/status/2128268027988676946",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128267975392211056",
           "created_at": "2026-12-02T23:20:01.000Z",
           "author_name": "The Kobeissi Letter",
@@ -187,16 +247,6 @@
           "url": "https://x.com/Osint613/status/2128264940209250457",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128263693481955678",
-          "created_at": "2026-12-02T23:03:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "FORMER NFL STAR WARREN SAPP ARRESTED\n\nWarren Sapp was arrested Tuesday after authorities say he became “irate and combative” while making a public records request.\n\nThe NFL Hall of Famer faces charges of battery on a law enforcement officer, resisting arrest with violence, and",
-          "url": "https://x.com/RealAmVoice/status/2128263693481955678",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128262996006998495",
@@ -247,16 +297,6 @@
           "url": "https://x.com/Osint613/status/2128261892934082945",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128261336291213740",
-          "created_at": "2026-12-02T22:53:38.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "‘THE PROCESS IS THE PUNISHMENT’: CRIMINAL CHARGES DROPPED AGAINST NC CONSERVATIVE\n\n@NoelFritsch reports that criminal stalking and cyberstalking charges against a North Carolina conservative have been dropped, but her legal battle is far from over.\n\nSpeaking with Steve Bannon, https://t.co/H6EyOCHRyB",
-          "url": "https://x.com/RealAmVoice/status/2128261336291213740",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128259062899015997",
@@ -375,16 +415,6 @@
           "author_handle": "glennbeck",
           "text": "We cannot lose our story. Some regional airport in America needs to step up and claim the name John Wayne Airport right now. Stop buying the lie that Orange County stripped the Duke’s name off the airport over a 1971 interview. They did it because of what he actually stood for. https://t.co/JC2pCcv9zt",
           "url": "https://x.com/glennbeck/status/2128241599369126358",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128240881421680916",
-          "created_at": "2026-12-02T21:32:21.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "The Dow just closed higher for a 7th straight day\n\nDow +357 points (+0.70%) to 51,292.57, now up 3,190 points (+6.6%) since the Nov 20 close\n\nS&amp;P 500 finished flat at 7,403.96, down just 0.24 points\n\nNasdaq slipped 0.43% to 24,694.55 as money rotated out of tech and into the Dow https://t.co/QOQk4D6j87",
-          "url": "https://x.com/_Investinq/status/2128240881421680916",
           "verified": true,
           "verified_type": "blue"
         },
@@ -659,36 +689,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128148661066408122",
-          "created_at": "2026-12-02T15:25:54.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "WATCH:\n\nBefore Thomas Massie @RepThomasMassie and Ro Khanna @RoKhanna’s “Epstein transparency” press conference this morning, Ro Khanna, who is running for President on a DSA ticket in 2028, refused to call on the Democrats’ House Majority PAC @HouseMajPAC to return the millions https://t.co/PEDlUX4FfJ",
-          "url": "https://x.com/LauraLoomer/status/2128148661066408122",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128130866924949599",
-          "created_at": "2026-12-02T14:15:12.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Thank you, Jaimee! Looking forward to going on my good friend @JamesOKeefeIII’s podcast today. \n\nHe’s one of a kind. https://t.co/J9o4aSr8Qi",
-          "url": "https://x.com/LauraLoomer/status/2128130866924949599",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128126522351608195",
-          "created_at": "2026-12-02T13:57:56.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/2/26 https://t.co/J01dP9EOlT",
-          "url": "https://x.com/glennbeck/status/2128126522351608195",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128121187616043341",
           "created_at": "2026-12-02T13:36:44.000Z",
           "author_name": "Matt Walsh",
@@ -785,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Pentagon defends handling of strike that killed 6 soldiers",
+          "summary": "CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/"
+        },
+        {
           "headline": "New federal school lunch rules would cut sugar, boost protein",
           "summary": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions. Officials also unveiled their first proposed definition of ultraprocessed food.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
-        },
-        {
-          "headline": "Fort Hood shooter's execution can proceed, appeals court rules",
-          "summary": "A D.C. judge had blocked Nidal Hasan's execution, which was scheduled to take place Thursday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
         },
         {
           "headline": "How Democrats’ red-state senators will navigate abortion politics",
@@ -803,10 +803,10 @@
           "url": "https://www.nbcnews.com/politics/politics-news/democrats-red-state-senators-will-navigate-abortion-politics-rcna612362"
         },
         {
-          "headline": "New stock trading restrictions for Congress and the president show signs of life",
-          "summary": "House Speaker Mike Johnson, R-La., struck a deal with GOP rebels for a vote next week to impose new restrictions on stock trading by Congress and the president.",
+          "headline": "Appeals court rules execution of Fort Hood shooter can continue tomorrow",
+          "summary": "A federal appeals court has ruled the firing squad execution of former Army Maj.",
           "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/new-stock-trading-restrictions-congress-president-show-signs-life-rcna612248"
+          "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968"
         },
         {
           "headline": "College football picks: No. 1 Georgia picked to beat No. 5 Texas again in SEC championship game",
@@ -821,28 +821,28 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-          "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+          "headline": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+          "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+          "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html"
         },
         {
-          "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-          "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+          "headline": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+          "summary": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+          "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html"
         },
         {
-          "headline": "After easing for several years, U.S. rents expected to rise in 2027",
+          "headline": "U.S. rents expected to rise in 2027, after easing for several years",
           "summary": "Renters are likely to face higher housing costs next year in many parts of the U.S., a new analysis found.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/rent-housing-costs-2027-realtor/"
         },
         {
-          "headline": "What made Warren Buffett, the \"Oracle of Omaha,\" a once-in-a-lifetime investor?",
-          "summary": "Buffett's Berkshire Hathaway returned 20% a year over the past six decades — almost double the S&P 500's performance. Here's how he did it.",
+          "headline": "MLB union head accuses owners of trying to bully players with lockout",
+          "summary": "The second MLB lockout in five years has halted player signings and team trades in a dispute that threatens opening day on March 24 and perhaps the entire 2027 season.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/warren-buffett-investing-strategy/"
+          "url": "https://www.cbsnews.com/news/mlb-lockout-players-union-head-accuses-owners-bully/"
         },
         {
           "headline": "Edmunds Top Rated vehicle awards are out for 2027",
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Liverpool 2-1 Sunderland: David Lynch’s Five Key Takeaways",
-          "summary": "Liverpool 2-1 Sunderland: David Lynch Highlights Potential Defining Moment for Andoni Iraola Football seasons can turn on individual moments. Bradley Barcola’s dramatic stoppage-time winner against Sunderland could prove particularly significant for Andoni Iraola and Liverpool.",
+          "headline": "Aston Villa boss Emery hails match-winner Madjo’s development – and provides update on injury worry",
+          "summary": "Unai Emery has confirmed Boubacar Kamara was forced off at half-time of Aston Villa’s 2-1 win over Everton because of pain in his knee. Kamara was replaced by Taylor Harwood-Bellis, who moved into midfield and helped Villa turn the game around after the break.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/liverpool-2-1-sunderland-david-233200445.html"
+          "url": "https://sports.yahoo.com/soccer/articles/aston-villa-boss-emery-hails-000000670.html"
+        },
+        {
+          "headline": "Yamal shines as Barca beat Atletico, Real Madrid thrash Sociedad",
+          "summary": "Barcelona winger Lamine Yamal curled home his team's second goal as they beat Atletico Madrid in La Liga (Josep LAGO) Teenage winger Lamine Yamal shone as Barcelona beat Atletico Madrid 2-1 on Wednesday to move six points clear at the top of La Liga. Raphinha converted a first-half penalty won by Yamal after a brilliant dribble, and then the Spain…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/yamal-shines-barca-beat-atletico-235118048.html"
         },
         {
           "headline": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
@@ -869,22 +875,16 @@
           "url": "https://www.cbssports.com/soccer/news/coppa-italia-shock-second-tier-cremonese-stun-como-with-2-0-victory/"
         },
         {
-          "headline": "Real Madrid scores 4 times in 2nd half to rout Real Sociedad, Leipzig edges Leverkusen in German Cup",
-          "summary": "Real Madrid has scored four times in the second half as it rebounded from a home loss by defeating Real Sociedad 4-0 in the Spanish league",
+          "headline": "No. 23 Mississippi rallies to beat Virginia Tech 72-66 in SEC/ACC Challenge",
+          "summary": "Budd Clark scored 22 points, while Corey Stephenson added 17, and No. 23 Mississippi came from behind to beat Virginia Tech 72-66 in the SEC/ACC Challenge",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/real-madrid-scores-4-times-2nd-half-rout-138612399"
+          "url": "https://abcnews.com/Sports/wireStory/23-mississippi-rallies-beat-virginia-tech-72-66-138590182"
         },
         {
-          "headline": "Kuminga leads shorthanded Timberwolves past Trail Blazers 113-104",
-          "summary": "Jonthan Kuminga scored 20 points, Rudy Gobert had 13 points and 12 rebounds and Bones Hyland added 16 points off the bench as the Minnesota Timberwolves beat the Portland Trail Blazers 113-104 on Tuesday night",
+          "headline": "Adrian Kempe's shootout winner sends the Kings past the Golden Knights 4-3",
+          "summary": "Adrian Kempe scored the winner and Darcy Kuemper stopped all three Vegas attempts in the shootout to give the Los Angeles Kings a 4-3 victory over the Golden Knights",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/kuminga-leads-shorthanded-timberwolves-past-trail-blazers-113-138591303"
-        },
-        {
-          "headline": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
-          "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss"
+          "url": "https://abcnews.com/Sports/wireStory/adrian-kempes-shootout-winner-sends-kings-past-golden-138591104"
         }
       ]
     },
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Chicken Shop Date’ Turned Down Joe Biden and Kamala Harris; Amelia Dimoldenberg ‘Didn’t Want to Be Part of an Election Campaign’",
+          "summary": "Amelia Dimoldenberg ended her interview series “Chicken Shop Date” after 12 years in November, and now she’s spilling secrets about which famous guests turned her down and which she herself rejected. “Biggest name I’ve said no to?",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/chicken-shop-date-turned-down-joe-biden-kamala-harris-1236963298/"
+        },
+        {
           "headline": "How to Watch the Rockefeller Center Christmas Tree Lighting, With Performances from Cynthia Erivo, Kelly Clarkson and More",
           "summary": "It’s that time of year again, when New Yorkers and tourists alike gather around an iconic 76-foot-tall Christmas tree to watch it light up Rockefeller Center. Along with the Macy’s Thanksgiving Day Parade, the annual event serves an unofficial kickoff to Christmas in the Big Apple, with a star-studded night of performances and appearances before […]",
           "source": "Variety",
@@ -951,12 +957,6 @@
           "summary": "From more details on those Faith Evans claims to a graphic threat against Mobb Deep, the raw tape the radio host sat on for 30 years is finally out on Netflix.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/tupac-tapes-interview-revelations-angie-martinez-1236767700/"
-        },
-        {
-          "headline": "‘The Hunting Wives’ Stars Malin Akerman and Brittany Snow on Sex Scenes, Friendship and Titillating Questions for Season 3",
-          "summary": "The co-stars and friends, in a spoiler-filled chat about season two, talk with THR about their shared approach to intimate scenes, where they split from their characters most and their hopes after a wild finale: \"There are lot of big question marks we're going to have to answer.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/the-hunting-wives-finale-season-3-malin-akerman-brittany-snow-1236766729/"
         }
       ]
     },
@@ -1001,6 +1001,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Troye Sivan and Role Model Switch Places in Hilarious Spotify Wrapped Videos",
+          "summary": "The artists' top fans got a surprise message from the streaming platform",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/role-model-troye-sivan-switch-places-spotify-wrapped-1235668460/"
+        },
+        {
           "headline": "Alicia Keys and Swizz Beatz Set Release Date for Joint Album ‘Lovers Rose’",
           "summary": "The record will arrive on Feb. 5, just over a week before Keys performs at the Super Bowl LXI opening ceremony",
           "source": "Rolling Stone",
@@ -1013,25 +1019,19 @@
           "url": "https://www.billboard.com/music/chart-beat/ebidan-yes-tokyo-returns-number-1-japan-hot-100-4th-week-1236393522/"
         },
         {
-          "headline": "What Taylor Swift Thinks It Takes to Be a Leader",
-          "summary": "Superstar accepts Sherry Lansing Leadership Award at the Women in Entertainment Gala by imparting hard-earned wisdom",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/taylor-swift-sherry-lansing-women-leadership-award-speech-1235667913/"
+          "headline": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
+          "summary": "Taylor Swift has voiced apprehension about AI music, calling the technology “weird” in a rare cover interview with The Hollywood Reporter . The cover story , which ran on Wednesday (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/"
         },
         {
           "headline": "Mandy, Indiana Line Up Brief U.S. Tour",
           "summary": "Dates in Brooklyn, Los Angeles, Chicago, and Seattle are set for March 2027",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/mandy-indiana-line-up-brief-us-tour/"
-        },
-        {
-          "headline": "Naomi Scott Announces F.I.G - Live From the Bowery Ballroom",
-          "summary": "The live album features a cover of Anita Baker’s “Sweet Love”",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/naomi-scott-announces-fig-live-from-the-bowery-ballroom/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-02T18:48:40-05:00"
+  "updatedAt": "2026-12-02T19:15:10-05:00"
 }
