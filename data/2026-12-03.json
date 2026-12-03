@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+          "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        },
+        {
+          "headline": "Tech firms back US call to upgrade encryption systems as cybersecurity fears mount",
+          "summary": "Major U.S. tech companies, including OpenAI, Anthropic, and Google, have issued a joint statement supporting a government call to upgrade encryption standards",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/tech-companies-back-us-call-upgrade-encryption-systems-138627025"
+        },
+        {
           "headline": "Can Ford democratize hands-free driving?",
           "summary": "When it goes on sale next year, Ford's all-new Fathom electric truck will have some unexpected perks, like bidirectional charging , embedded Apple Maps , and a sleek, aerodynamic shape for improved battery range . But the Fathom will also have something most sub-$30,000 vehicles don't typically include in their list of features: a hands-free highway…",
           "source": "The Verge",
@@ -18,22 +30,10 @@
           "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
         },
         {
-          "headline": "Tech firms back US call to upgrade encryption systems as cybersecurity fears mount",
-          "summary": "Major U.S. tech companies, including OpenAI, Anthropic, and Google, have issued a joint statement supporting a government call to upgrade encryption standards",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/tech-companies-back-us-call-upgrade-encryption-systems-138627025"
-        },
-        {
           "headline": "Read Nvidia CEO Jensen Huang's opening statement to the Senate",
           "summary": "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom of\" the scandal.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
-        },
-        {
-          "headline": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-          "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
         }
       ]
     },
@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+          "headline": "Palestine Action group guilty of £1m factory damage",
+          "summary": "The group were convicted of criminal damage relating to a raid at the Instro Precision site in Kent.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr894yx2yqj2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "New federal school lunch rules would cut sugar, boost protein",
-          "summary": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions. Officials also unveiled their first proposed definition of ultraprocessed food.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
+          "headline": "Jensen Huang testimony live updates: Nvidia CEO in the hot seat",
+          "summary": "Nvidia CEO Jensen Huang is set to testify publicly before the Senate Banking Committee days after his closed-door transcribed interview with several House lawmakers.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
+        },
+        {
+          "headline": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+          "summary": "The number of Americans filing for unemployment benefits tumbled last week, another sign that layoffs remain scarce and most Americans enjoy job security",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499"
         },
         {
           "headline": "Electricity grid operator boss resigns as government backs fresh leadership",
@@ -60,16 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Palestine Action group guilty of £1m factory damage",
-          "summary": "The group were convicted of criminal damage relating to a raid at the Instro Precision site in Kent.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr894yx2yqj2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Jensen Huang testimony live updates: Nvidia CEO to testify publicly",
-          "summary": "Nvidia CEO Jensen Huang is set to testify publicly before the Senate Banking Committee days after his closed-door transcribed interview with several House lawmakers.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
+          "headline": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
+          "summary": "As President Trump's Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128501530097488321",
+          "created_at": "2026-12-03T14:48:05.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Cloudflare stock, $NET, surges +15% to its highest level on record after issuing statements on concerns surrounding AI and cryptographic security.\n\nCloudflare then announced they will be \"fully post-quantum\" in 2027 in response to their statements. https://t.co/Gll8eWBNOV https://t.co/6rWRH6nGPA",
+          "url": "https://x.com/KobeissiLetter/status/2128501530097488321",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128498356489974269",
+          "created_at": "2026-12-03T14:35:28.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Anthropic stock, $ANT, surges +7% to its highest level on record amid AI security concerns.\n\nThe stock is now up +62% from its November 25th bottom. https://t.co/ebLMhABHbp https://t.co/Fvz2pEOINw",
+          "url": "https://x.com/KobeissiLetter/status/2128498356489974269",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128498001710821671",
+          "created_at": "2026-12-03T14:34:03.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Just 181,000 Americans filed for unemployment last week, the fewest since May 1969\n\nThat's a 57-year low\n\nInitial jobless claims fell 10,000 from a revised 191,000 and came in well below the 195,000 economists expected, per the Labor Department\n\nThe 4-week average dropped to https://t.co/TAMWvnnxXd",
+          "url": "https://x.com/_Investinq/status/2128498001710821671",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128497394224382127",
+          "created_at": "2026-12-03T14:31:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Syrian troops deployed to Saudi Arabia under a military cooperation deal signed one month ago. Now four of their senior officers are dead after a Houthi missile hit a Saudi naval base, the Associated Press reports.\n\n• Brig. Gen. Mohammed al-Saud: Commander of the Syrian Navy\n• https://t.co/RMOSRgWECr",
+          "url": "https://x.com/Osint613/status/2128497394224382127",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128495313845448866",
+          "created_at": "2026-12-03T14:23:23.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Jewish soldiers fighting in Sloviansk and Kramatorsk, in Ukraine's Donetsk region, received menorahs, candles and Hanukkah gifts by drone. Ukraine's Jewish Federation organized the delivery using large drones.\n\nKann news. https://t.co/SeJ4aWrKSX",
+          "url": "https://x.com/Osint613/status/2128495313845448866",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128495222157926523",
+          "created_at": "2026-12-03T14:23:01.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Thank you! \n\nIt was great meeting you as well. It’s nice to see my friend James O’Keefe flourishing in his new office. @JamesOKeefeIII https://t.co/vFdUKIx8gx",
+          "url": "https://x.com/LauraLoomer/status/2128495222157926523",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128494731634385317",
+          "created_at": "2026-12-03T14:21:04.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Four Syrian officials: Senior Syrian military officers on a mission to Saudi Arabia died in a Houthi strike. https://t.co/RMOSRgXcrZ",
+          "url": "https://x.com/Osint613/status/2128494731634385317",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128493922582450549",
           "created_at": "2026-12-03T14:17:51.000Z",
@@ -169,32 +239,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128488111814664434",
-          "created_at": "2026-12-03T13:54:45.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump reiterates he could end the Iran war very quickly.",
-          "url": "https://x.com/Osint613/status/2128488111814664434",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128487789599809839",
           "created_at": "2026-12-03T13:53:29.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "Once again, the media is smearing and lying about Secretary of War Pete Hegseth @PeteHegseth.\n\nPresident Trump just called reports that he’s looking to remove Hegseth “False and completely without merit”.\n\nHegseth is a patriot. @SecWar  https://t.co/ZP7KtBpQBu",
           "url": "https://x.com/LauraLoomer/status/2128487789599809839",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128487277957693767",
-          "created_at": "2026-12-03T13:51:27.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Sen. John Fetterman:\n\nBring the Iranian regime to its knees and break them. So I support that. I've been the only Democrat.\n\nI'm a proud Democrat to stand with Israel, too. And I'm going to call out the extremists in the party.",
-          "url": "https://x.com/Osint613/status/2128487277957693767",
           "verified": true,
           "verified_type": "blue"
         },
@@ -217,16 +267,6 @@
           "url": "https://x.com/RealAmVoice/status/2128483509777870962",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2128482748482375748",
-          "created_at": "2026-12-03T13:33:27.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Mikhail Akinchenko, Washington correspondent for Russian state broadcaster Channel One, is held at the Caroline Detention Facility in Virginia, per ICE records. DHS agents took him into custody December 2.\n\nRussia's Foreign Ministry warns of reciprocal measures unless the U.S. https://t.co/LrOtnaBC2O",
-          "url": "https://x.com/Osint613/status/2128482748482375748",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2128481934661525780",
@@ -419,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128332160948146523",
-          "created_at": "2026-12-03T03:35:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Sen. Dave McCormick says he will press Jensen Huang at Thursday's Senate hearing on whether any laws were broken and whether national security was compromised\n\n\"Were any laws broken? Was any national security compromised by this relationship with this woman?\"\n\n\"The inspector in https://t.co/qgD8Vx9uSp",
-          "url": "https://x.com/_Investinq/status/2128332160948146523",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128331914591510816",
           "created_at": "2026-12-03T03:34:05.000Z",
           "author_name": "SightBringer",
@@ -437,16 +467,6 @@
           "url": "https://x.com/_The_Prophet__/status/2128331914591510816",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128326972946162045",
-          "created_at": "2026-12-03T03:14:27.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US household equity holdings as a % of disposable personal income are now up to a record 309%.\n\nThis ratio has more than doubled since the 2020 pandemic.\n\nThis means household stock market holdings have grown more than twice as fast as after-tax income available for https://t.co/dL7Auh8tKq",
-          "url": "https://x.com/KobeissiLetter/status/2128326972946162045",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128324101215527110",
@@ -477,16 +497,6 @@
           "url": "https://x.com/SportNState/status/2128318838777446740",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128311041998127119",
-          "created_at": "2026-12-03T02:11:09.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US consumer spending is losing momentum:\n\nUS personal consumption expenditures (PCE) rose at an annualized rate of +3.5% in October, the lowest growth rate since July 2026 and 3rd-lowest this year.\n\nThis also marks the 2nd consecutive monthly deceleration in spending growth. https://t.co/YXJ3ew4tCE",
-          "url": "https://x.com/KobeissiLetter/status/2128311041998127119",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128310233864749334",
@@ -525,16 +535,6 @@
           "author_handle": "LauraLoomer",
           "text": "Gee… the people who were up in arms about aid to Israel are awfully quiet today about the US sending military aid to Syria, whose President is literally an Islamic terrorist once wanted by the US for $10 million. \n\nIt’s almost like they are biased toward Islam… \n\nOr paid. https://t.co/X7r1LPj2Tm",
           "url": "https://x.com/LauraLoomer/status/2128291654335635898",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128286984359534619",
-          "created_at": "2026-12-03T00:35:33.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "So true. \n\nAnd they deny my resume which is the funniest part. But, as James pointed out today, I deliver the goods. https://t.co/oMRVXE94Re",
-          "url": "https://x.com/LauraLoomer/status/2128286984359534619",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,16 +775,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "DOJ withholds memo on Qatari Air Force One, invoking privilege",
-          "summary": "The Justice Department is refusing to make public the legal analysis that determined President Trump could accept a luxury jumbo jet from the Qatari government, now in use as Air Force One.",
+          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
         },
         {
-          "headline": "Fort Hood shooter to be executed Saturday, Army says",
-          "summary": "The execution of Nidal Hasan is set to take place on Saturday, the U.S. Army announced hours after a three-judge appellate panel cleared the way, for now, for his execution by firing squad.",
+          "headline": "New federal school lunch rules would cut sugar, boost protein",
+          "summary": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions. Officials also unveiled their first proposed definition of ultraprocessed food.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
+          "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
+        },
+        {
+          "headline": "State Department sees high-level departures before Democrats take control of Congress",
+          "summary": "A number of high-level State Department officials have left the agency in recent months, choosing to retire or resign or having been asked to leave as the Trump administration gears up for what are expected to be multiple congressional investigations into foreign policy decisions when Democrats take control of Congress in the new year.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-state-department-departures-democrats-congress-investigations-rcna612586"
         },
         {
           "headline": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
@@ -797,12 +803,6 @@
           "summary": "Democrats on the House Judiciary Committee are asking the Trump administration for details on ICE custody deaths",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/immigration/democrats-seek-details-deaths-immigration-detention-trump-rcna612445"
-        },
-        {
-          "headline": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-          "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals. (Image credit: Rod Lamkey)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
         }
       ]
     },
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Tech companies give markets a scare about encryption. What investors need to know",
-          "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+          "headline": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+          "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+          "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
         },
         {
-          "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+          "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the best-selling vehicles in the U.S. for a decade but sales have fallen in 2026.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+          "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
         },
         {
           "headline": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
@@ -847,18 +847,6 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Kilmarnock sack manager McCann after Hibs defeat",
-          "summary": "Kilmarnock sack manager Neil McCann after less than a year in charge with the club rooted to the bottom of the Scottish Premiership.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "3 things from Charlotte's 105-99 loss to Boston",
-          "summary": "Wednesday marked another close defeat for the Charlotte Hornets , who now sit 5-15 after their first 20 games. Charlotte lost to Boston 105-99, as the Celtics earned their 14th victory of the 2026-27 season.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/3-things-charlottes-105-99-140130975.html"
-        },
-        {
           "headline": "Milan Momcilovic helps Kentucky rally for potential season-changing win, 76-73 over No. 2 Virginia",
           "summary": "Milan Momcilovic scored 26 points and Kentucky rallied from a 15-point deficit for a potentially season-changing victory, 76-73 over No. 2 Virginia",
           "source": "ABC News",
@@ -875,6 +863,18 @@
           "summary": "Kentucky shocked No. 2 Virginia with an out-of-nowhere, 15-point comeback on the road.",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-basketball/news/kentucky-upsets-virginia-mark-pope-milan-momcilovic/"
+        },
+        {
+          "headline": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
+          "summary": "Cesc Fabregas' Como crashed out of the Coppa Italia with a home loss to Serie B side Cremonese",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/coppa-italia-shock-second-tier-cremonese-stun-como-with-2-0-victory/"
+        },
+        {
+          "headline": "T.J. Nadeau scores 27 off bench to spark Tulane to 94-84 victory over Southern Miss",
+          "summary": "T",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/tj-nadeau-scores-27-off-bench-spark-tulane-138624586"
         }
       ]
     },
@@ -882,6 +882,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Tilly Norwood Creator Claims People Are ‘Starting to Accept’ AI Actress More: ‘I Think 2027 Is Going to Change Everything’",
+          "summary": "Just over a year on from her somewhat incendiary unveiling on the world stage, AI actress Tilly Norwood is — slowly — winning over sceptics. At least that’s the claim from her creator Eline van der Velden.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/tilly-norwood-creator-says-ai-actress-more-accepted-1236964176/"
+        },
         {
           "headline": "‘Newport & the Great Folk Dream’ Sells to Magnolia, Sets Release Date (EXCLUSIVE)",
           "summary": "“Newport & the Great Folk Dream,” a documentary narrated by Jack White that captures Newport Folk Festivals in the mid 1960s, has sold to Magnolia Pictures. It will be released at New York’s Film Forum on March 19 with additional cities to follow.",
@@ -901,12 +907,6 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/robbie-muller-award-the-beast-dp-josee-deshaies-jury-1236768561/"
         },
         {
-          "headline": "‘November 1963’ Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It",
-          "summary": "If the conspiracy laid out by \"November 1963\" were true, and the Warren Commission had affirmed the scenario the movie presents, then the Warren Report would only be about 15 pages long. Because that’s how sketchy and basic and grade-Z-thriller slipshod \"November 1963\" is.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/reviews/november-1963-review-john-travolta-1236963268/"
-        },
-        {
           "headline": "Small moments lead to larger truths in new documentary about Richard Avedon",
           "summary": "In the American West series, c. 1985.'/> Over the course of 60 years, Avedon captured iconic images of Audrey Hepburn, James Baldwin, The Beatles and many others.",
           "source": "NPR",
@@ -919,28 +919,28 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Yule Be Late For That Meeting: Holiday Season Puts NBCU 30 Rock Staffers In NY To The Test",
-          "summary": "NBCUniversal has long been a holiday destination for viewers, airing annual specials like the Macy’s Thanksgiving Day Parade and the Rockefeller Center Christmas tree lighting. Off-camera, though, the season is more manic than merry for the roughly 7,000 workers reporting to the company’s Manhattan base at 30 Rock.",
+          "headline": "‘Tinder Swindler’ Maker Marking Dolly The Sheep Anniversary With Human Cloning Podcast",
+          "summary": "EXCLUSIVE: The Tinder Swindler producer Raw is making a podcast about the global race to clone a human. The Human Race is being forged for Canada’s CBC and marks the 30th anniversary of the cloning of Dolly the Sheep.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/nbcuniversal-30-rock-christmas-tree-tourists-employees-1237238676/"
+          "url": "https://deadline.com/2026/12/raw-podcast-human-cloning-dolly-sheep-griffin-blumer-1237239470/"
         },
         {
-          "headline": "Kelly Ripa & Mark Consuelos’ ‘Squatters: Get The F*** Out Of My House’ Docuseries Renewed For Season 2 At Hulu",
-          "summary": "EXCLUSIVE: Hulu is exploring more cases of squatting. The streamer has renewed Squatters: Get the F*** Out of My House, which comes from Kelly Ripa and Mark Consuelos, for a second season.",
+          "headline": "CBS’ Saturday Educational Lineup From Hearst Media Production Group Adds New Series “TradeMasters”",
+          "summary": "CBS’ Saturday morning educational/informational programming block “CBS Wknd,” produced and distributed by Hearst Media Production Group, has added the new series “TradeMasters” to its lineup. The series, hosted by professional contractor/carpenter/renovator Dave Marrs (“Fixer to Fabulous”), debuts on Saturday, Jan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/cbs-saturday-educational-lineup-trademasters-1236963767/"
+        },
+        {
+          "headline": "Prime Video Hunts A British ‘Yellowstone’ – “A Big, Dynastic Saga With An Iconic Central Lead”",
+          "summary": "What would dynastic family drama like Yellowstone look like at Prime Video? That’s a question its British commissioning team has been wrestling with over recent months.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/kelly-ripa-mark-consuelos-squatters-renewed-season-2-hulu-1237237908/"
+          "url": "https://deadline.com/2026/12/prime-video-hunts-yellowstone-style-dynastic-saga-1237239401/"
         },
         {
           "headline": "Netflix to Open Las Vegas Entertainment Venue in Summer 2027, Including Wonka’s Chocolate Factory Tour",
           "summary": "Netflix will open its third Netflix House entertainment venue next summer, this one stationed on the Las Vegas Strip. Inside the BLVD Las Vegas shopping center, the free-to-enter location will feature a Willy Wonka chocolate factory tour (a node to Netflix’s upcoming 2027 animated film, “Charlie vs the Chocolate Factory” and its “Wonka’s The Golden […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/netflix-house-las-vegas-willy-wonka-factory-summer-2027-1236963649/"
-        },
-        {
-          "headline": "Creator Economy Audiences Are Enormously Undervalued Compared to Linear TV: Comscore Analysis",
-          "summary": "Comscore has crunched the numbers and come out with a provocative analysis that advertisers are leaving big money on the table by prioritizing traditional TV outlets over top creators who distribute content largely via social video platforms. Comscore’s analysis suggests that digital ad inventory tied to YouTube and other social video platforms has been…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/ishowspeed-comscore-creator-undervalued-linear-tv-1236963979/"
         },
         {
           "headline": "‘EastEnders,’ ‘Silent Witness’ Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry",
@@ -954,6 +954,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "Yule Be Late For That Meeting: Holiday Season Puts NBCU 30 Rock Staffers In NY To The Test",
+          "summary": "NBCUniversal has long been a holiday destination for viewers, airing annual specials like the Macy’s Thanksgiving Day Parade and the Rockefeller Center Christmas tree lighting. Off-camera, though, the season is more manic than merry for the roughly 7,000 workers reporting to the company’s Manhattan base at 30 Rock.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/nbcuniversal-30-rock-christmas-tree-tourists-employees-1237238676/"
+        },
         {
           "headline": "Netflix Is Recreating Willy Wonka’s Chocolate Factory for Its Latest Experiential Push",
           "summary": "The streamer's upcoming Netflix House in Las Vegas will include a 'Charlie & The Chocolate Factory' experience alongside a familiar 'Squid Game' activation, and will debut an \"& Chill\" bar.",
@@ -973,12 +979,6 @@
           "url": "https://deadline.com/2026/12/trump-fcc-nomination-hold-1237238808/"
         },
         {
-          "headline": "Judge Considers Whether Trump Can Ban CNN, MS NOW And Politico From White House Pool Access To Oval Office and Air Force One",
-          "summary": "A federal judge heard arguments on Wednesday on whether Donald Trump can restrict CNN, MS NOW and Politico from the Oval Office, Air Force One and other areas where the White House has invited other members of the media. After Trump raged at the outlets and issued a blanket ban from the White House grounds […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/trump-oval-office-ban-cnn-politico-ms-now-1237238633/"
-        },
-        {
           "headline": "Instagram Bans ‘Unlabeled Realistic AI Content’ From Recommendations",
           "summary": "Instagram said on Wednesday it would immediately ban any realistic AI content posted without a label indicating its status from appearing in users’ recommendations, hoping to strike a more transparent tone while helping users better distinguish real posts from generated ones. The Meta-owned social network said it would prompt users who post content it…",
           "source": "Variety",
@@ -991,37 +991,37 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Waxahatchee and Kevin Morby Head “South on 95” on New Song",
+          "headline": "Pink Floyd Release Early Version of ‘Dogs’ to Mark 50th Anniversary of Animals Cover Shoot",
+          "summary": "Fifty years ago today, Pink Floyd made rock history by launching an inflatable pig named \"Algie\" into the sky above London's Battersea Power Station",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/pink-floyd-dogs-50th-animals-1235668354/"
+        },
+        {
+          "headline": "CD Baby Relaunches Distribution Platform Under Virgin Music",
+          "summary": "CD Baby announced on Wednesday (Dec. 2) that it was relaunching its distribution platform and is now aligned with IFPI’s Streaming Integrity Initiative (SII).",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/cd-baby-relaunches-distribution-platform-virgin-music/"
+        },
+        {
+          "headline": "A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of ‘Dance Moms: New Era’: ‘Welcome to California’",
+          "summary": "JoJO Siwa is going back to the start. The 23-year-old dancer and pop star who launched her career as an 11-year-old on the competition show Dance Moms is returning to the franchise for the upcoming third season of the spin-off Dance Moms: A New Era .",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/tv-film/jojo-siwa-star-season-3-dance-moms-new-era-1236393783/"
+        },
+        {
+          "headline": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
           "summary": "The new parents debuted the track on Caleb Hearon’s HBO special Model Comedian",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/"
-        },
-        {
-          "headline": "Adéla, Slayyyter, Sienna Spiro & More Nominated for 2027 TikTok Awards US: Full Nominations List",
-          "summary": "Adéla ’s team didn’t submit her name for best new artist consideration at the 2027 Grammy Awards, but she is nominated for breakthrough artist of the year at the 2027 TikTok US Awards, where she’ll compete with Slayyyter and Sienna Spiro , both of whom are nominated for the best new artist Grammy, as well as Bella Kay and Jamie Miller . All of these…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/2027-tiktok-awards-us-nominees-list-adela-slayyyter/"
-        },
-        {
-          "headline": "In Rare Interview, Britney Spears Calls Her 45th Birthday ‘Forever’ Zine a ‘Trip Down Memory Lane’",
-          "summary": "Britney Spears dropped a new merch collection and the online magazine Britney The Forever Zine on Wednesday (Dec. 2) to celebrate her 45th birthday.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/britney-spears-interview-45th-birthday-forever-zine-merch-1236393764/"
         },
         {
           "headline": "Interpol: Tiny Desk Concert",
           "summary": "Interpol, a touchstone of New York indie rock, bookends this beautifully languid performance with a couple fan favorites. (Image credit: Photo: Lexy Beale/NPR)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/03/g-s1-156635/interpol-tiny-desk-concert"
-        },
-        {
-          "headline": "Paul McCartney looks back: 'These little memories, I do love them'",
-          "summary": "McCartney looks back on his early life in post-war Liverpool, bonding with John Lennon over the loss of their moms and, later, breaking up with The Beatles. His new album is The Boys of Dungeon Lane.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6054030/paul-mccartney-beatles"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-03T09:19:16-05:00"
+  "updatedAt": "2026-12-03T09:49:59-05:00"
 }
