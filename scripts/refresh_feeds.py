@@ -240,7 +240,9 @@ SPORTS_BETTING_RE = re.compile(
     re.I,
 )
 # Editor (Nov 22): BBC "The Papers" press review and CBS "Sunday Morning" promo posts.
-JUNK_NEWS_RE = re.compile(r"^the papers:|^this week on .?sunday morning", re.I)
+# Editor (Dec 2): ABC's 24/7 livestream placeholder ("LIVE: ABC News Live", /video/41463246/)
+# held a News slot 2 runs today, 11 runs since Nov 15.
+JUNK_NEWS_RE = re.compile(r"^the papers:|^this week on .?sunday morning|^live: abc news live\b", re.I)
 # Editor (Nov 22): Sports — AP automated small-college score templates
 # ("Lipscomb secures 92-67 win over Milligan", "George Mason defeats South
 # Florida 73-62") and betting odds/picks posts. Not a team filter.
@@ -264,6 +266,9 @@ SPORTS_TEMPLATE_RE = re.compile(
     # games against non-Division I opponents ("... victory over NAIA's Peru State",
     # "Ball State thumps D-III's Spalding 94-36"). Ranked games still pass the first.
     r"^(?!.*\bNo\. \d)[^,]+ wins \d+-\d+ (against|over) [^,]+$|\b(NAIA|D-II|D-III|Division II|Division III)['’]s\b|"
+    # Editor (Dec 2): multi-name variant "Larane, Williams and Boston score 13 apiece as
+    # Seattle U beats Norfolk State 89-38" (7 runs). Ranked games still pass.
+    r"^(?!.*\bNo\. \d).+ score \d+ (apiece|each) (as|in) [^,]+ \d+-\d+|"
     r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
     re.I,
 )
@@ -508,6 +513,7 @@ SPORTS_TERMS_RE = re.compile(
     r"goalkeeper|goalie|striker|midfielder|hat[- ]trick|Premier League|La Liga|Serie A|Bundesliga|"
     r"Champions League|Europa League|World Cup qualif\w*|Grand Slam|PGA Tour|NASCAR|UFC|"
     r"(first|second) (NFL|NBA|career) start|QB|LB|WR|RB|CB|AFC|NFC|"
+    r"[Cc]ollege football picks|Football Bowl Subdivision|FBS|(SEC|ACC|Big Ten|Big 12) championship games?|"  # Editor (Dec 2)
     r"kickers?|punters?|rushing yards|won \d+ straight|division lead|bye week|(from|after|out of|coming off) the bye|road (games?|wins?|loss(es)?)|wild[- ]card (race|spot|berth|round)|\d+-game (skid|winning streak|losing streak))\b|"
     r"\b[Oo]ffense\b.*\b[Dd]efense\b|\b[Dd]efense\b.*\b[Oo]ffense\b|"
     r"\b(Super Bowl|FIFA|LIV|PGA|snapped an? [\w-]+ (losing|winning) streak|"
