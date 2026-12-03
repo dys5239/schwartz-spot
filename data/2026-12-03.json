@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "My AI shopping agent failed me on Black Friday",
+          "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        },
+        {
+          "headline": "LinkedIn still has a ton of AI posts",
+          "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg . That's despite a policy announced in May to limit the visibility of AI slop posts , comments, and responses on its platform, which it…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+        },
+        {
           "headline": "Bitcoin is tanking amid quantum computing risks. Here's why.",
           "summary": "Bitcoin tumbled to a two-year low on Thursday after a cybersecurity warning from the National Security Agency.",
           "source": "CBS News",
@@ -18,22 +30,10 @@
           "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
         },
         {
-          "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
-          "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-        },
-        {
           "headline": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
           "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
-        },
-        {
-          "headline": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
-          "summary": "A coalition of state and local prosecutors is urging artificial intelligence companies to expand safeguards to prevent their services from being used to plan gun violence",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Watch Live: Nvidia's Huang testifies at Senate hearing",
-          "summary": "Nvidia CEO Jensen Huang is appearing before the Senate Banking Committee in his first public testimony about the AI chip scandal. Follow live updates.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
-        },
-        {
           "headline": "Co-op Live substance likely to have been CS spray, police say",
           "summary": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "WATCH: Stunning discovery of ancient tombs that could rewrite Mayan history",
-          "summary": "Hidden deep within the jungles of Guatemala, National Geographic explorers discovered two untouched royal Mayan tombs that are more than 1,650 years old.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/video/138628477/"
-        },
-        {
-          "headline": "Flu in five charts: How bad could it get this winter?",
-          "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
+          "headline": "Telegram announcing Pearl Harbor attack recovered 85 years later",
+          "summary": "The message sent from Pearl Harbor to Washington, D.C. is just nine words long and marked \"URGENT.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+          "url": "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/"
+        },
+        {
+          "headline": "'Landlord tax' to be introduced in Scotland, SNP announces in budget",
+          "summary": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Watch Live: Nvidia's Huang testifies at Senate hearing",
+          "summary": "Nvidia CEO Jensen Huang is appearing before the Senate Banking Committee in his first public testimony about the AI chip scandal. Follow live updates.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+        },
+        {
+          "headline": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+          "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128546497520160994",
+          "created_at": "2026-12-03T17:46:46.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "🚨 VICTORY! 🚨 \n\n200+ MISSING ANIMALS FROM FLORIDA HALAL SLAUGHTERHOUSE HAVE BEEN FOUND ALIVE \n\nLast night, four cows and an estimated 200 goats were found and rescued from an undisclosed location in Moore Haven, Florida after they vanished from the Halal Islamic slaughterhouse https://t.co/Fcot24ZK29 https://t.co/q11MhM7mzf",
+          "url": "https://x.com/LauraLoomer/status/2128546497520160994",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128544818158817789",
+          "created_at": "2026-12-03T17:40:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Former Amex CEO Ken Chenault says Warren Buffett told him that if he'd claimed to understand the risk behind a $1.4 billion write-off, he'd have thought he was \"either a crook or incompetent\"\n\n\"I'm sorry, I'm accountable for what happened\"\n\n\"Warren said to me, stop. I read the https://t.co/EAq0HxYDn2",
+          "url": "https://x.com/_Investinq/status/2128544818158817789",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128543450031419424",
+          "created_at": "2026-12-03T17:34:39.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "DID DEM SEN. GALLEGO JUST THREATEN JENSEN HUANG?\n\n\"If we should find any information later for this...we will fully try to prosecute you. I think you sold out your country. In a couple months there is going to be a BIG change of leadership power here...more subpoena power.\" https://t.co/YnQIJfRORB",
+          "url": "https://x.com/RealAmVoice/status/2128543450031419424",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128543285136261449",
+          "created_at": "2026-12-03T17:34:00.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Footage shows the aftermath of the Houthi strike that killed the senior Syrian military officers including the Navy Commander. https://t.co/xHt9rCQpPL https://t.co/K9yWFoo1N6",
+          "url": "https://x.com/Osint613/status/2128543285136261449",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128542147200569740",
+          "created_at": "2026-12-03T17:29:28.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Is there any human on earth who, when placing a beverage order at a restaurant, is happy to find out that the restaurant carries Pepsi products rather than Coke? Is this not a universal disappointment for all humans everywhere? Why then does Pepsi exist? Why does anyone serve it?",
+          "url": "https://x.com/MattWalshBlog/status/2128542147200569740",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128541020904108033",
+          "created_at": "2026-12-03T17:25:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Utah, this is your warning.\n\nTexas thought they’d never flip, and arrogance cost them. Now the Democrats are circling @SenMikeLee’s 2028 seat. They know they can’t just go in and win so they’re letting the press and the establishment go after Mike Lee by painting him as a https://t.co/jyjJ6ujRby",
+          "url": "https://x.com/glennbeck/status/2128541020904108033",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128539840173994236",
+          "created_at": "2026-12-03T17:20:18.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": ".@ClayTravis represented Sport &amp; State in Miami on Wednesday night for The @HardRockBet Party at Art Basel 📸 https://t.co/joAigTBTZL",
+          "url": "https://x.com/SportNState/status/2128539840173994236",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128539122499195309",
+          "created_at": "2026-12-03T17:17:27.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US Commerce Secretary Howard Lutnick confirms he will attend a public hearing on December 17th.\n\n“See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then,” he says. https://t.co/fbynqMaXHC",
+          "url": "https://x.com/KobeissiLetter/status/2128539122499195309",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2128538115409170746",
           "created_at": "2026-12-03T17:13:27.000Z",
@@ -209,16 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128528713939824869",
-          "created_at": "2026-12-03T16:36:06.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: @POTUS TORCHES \"POCHANTAS\" SEN. WARREN ON JENSEN'S HEARING...\n\nhttps://t.co/TxTAx5CycK",
-          "url": "https://x.com/RealAmVoice/status/2128528713939824869",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128528153723162790",
           "created_at": "2026-12-03T16:33:52.000Z",
           "author_name": "Open Source Intel",
@@ -299,16 +369,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128522491576434978",
-          "created_at": "2026-12-03T16:11:22.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "This Jensen Huang hearing is a total shit show.\n\nNot good for Republicans.",
-          "url": "https://x.com/LauraLoomer/status/2128522491576434978",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128521977589854444",
           "created_at": "2026-12-03T16:09:20.000Z",
           "author_name": "The Kobeissi Letter",
@@ -317,16 +377,6 @@
           "url": "https://x.com/KobeissiLetter/status/2128521977589854444",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2128521930982789248",
-          "created_at": "2026-12-03T16:09:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Israeli Defense Minister Katz: \"Iran is advancing its capability to launch missiles carrying chemical warheads containing lethal gas. The IDF is prepared, and there is a way to remove this threat.\"",
-          "url": "https://x.com/Osint613/status/2128521930982789248",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2128520801557311511",
@@ -357,16 +407,6 @@
           "url": "https://x.com/Outkick/status/2128518040316698627",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2128513354272772174",
-          "created_at": "2026-12-03T15:35:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Robinhood head of investment strategy Stephanie Guild says the AI encryption threat is \"a really big deal\" and explains why her portfolios have stayed out of Bitcoin\n\n\"I think it's a really big deal\"\n\n\"AI I think actually was speeding up finding those things\"\n\n\"We haven't https://t.co/6PNl6YQsLs",
-          "url": "https://x.com/_Investinq/status/2128513354272772174",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2128510821261357222",
@@ -425,16 +465,6 @@
           "author_handle": "Outkick",
           "text": "Luka Doncic has been an absolute menace lately 😳 https://t.co/7DklJ4TRSd",
           "url": "https://x.com/Outkick/status/2128503557364056131",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128503466175922676",
-          "created_at": "2026-12-03T14:55:46.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Cloudflare releases a guide on \"how you can use Cloudflare to make the post-quantum transition\" after issuing a statement on AI cryptography risks.\n\nCloudflare stock, $NET, extends gains to +30% over the last week. https://t.co/I1vZcDjN57",
-          "url": "https://x.com/KobeissiLetter/status/2128503466175922676",
           "verified": true,
           "verified_type": "business"
         },
@@ -589,16 +619,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128318838777446740",
-          "created_at": "2026-12-03T02:42:08.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "“Culture to me is everything. Morality is everything.” \n\nFlorida coach Tammi Reiss stood firm on program standards after dismissing 3 players—including the SEC’s leading scorer—after a reported altercation with another Gator. \n\n@kayceeunplugged story: https://t.co/1aKNpQM9jr https://t.co/juDtn42mOG",
-          "url": "https://x.com/SportNState/status/2128318838777446740",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128295290654634386",
           "created_at": "2026-12-03T01:08:33.000Z",
           "author_name": "Tim Pool",
@@ -645,16 +665,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️The most dangerous outcome in life is succeeding for reasons you misunderstand.\n\nFailure exposes a fracture between your internal model of reality and reality itself. Success can conceal that fracture for years, rewarding flawed assumptions, reinforcing bad judgment and https://t.co/Y1SOhlvbcv",
           "url": "https://x.com/_The_Prophet__/status/2128269201454620687",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128266434988154971",
-          "created_at": "2026-12-02T23:13:54.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "I’m sick and tired of Christians tearing each other apart over denomination and doctrine.\n\nWe got into this on the Torch Insider show today, and honestly, I think it’s something every Christian needs to hear. \n\nLook at the evil gathering against us right now. Stop for a second https://t.co/f3j2KpQ2BT",
-          "url": "https://x.com/glennbeck/status/2128266434988154971",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        },
+        {
           "headline": "Recount begins in Ohio county where results from over 2,500 ballots went uncounted",
           "summary": "A recount ordered by Ohio’s elections chief has begun in a county that discovered votes from more than 2,500 ballots were excluded from its final tally",
           "source": "ABC News",
@@ -787,22 +803,16 @@
           "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
         },
         {
-          "headline": "DOJ withholds memo on Qatari Air Force One, invoking privilege",
-          "summary": "The Justice Department is refusing to make public the legal analysis that determined President Trump could accept a luxury jumbo jet from the Qatari government, now in use as Air Force One.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/"
-        },
-        {
-          "headline": "State Department sees high-level departures before Democrats take control of Congress",
-          "summary": "A number of high-level State Department officials have left the agency in recent months, choosing to retire or resign or having been asked to leave as the Trump administration gears up for what are expected to be multiple congressional investigations into foreign policy decisions when Democrats take control of Congress in the new year.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/trump-state-department-departures-democrats-congress-investigations-rcna612586"
-        },
-        {
           "headline": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
           "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government. (Image credit: ROBERTO SCHMIDT)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
+        },
+        {
+          "headline": "Democrats seek details on deaths in immigration detention under Trump",
+          "summary": "Democrats on the House Judiciary Committee are asking the Trump administration for details on ICE custody deaths",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/immigration/democrats-seek-details-deaths-immigration-detention-trump-rcna612445"
         }
       ]
     },
@@ -811,16 +821,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
-          "summary": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
+          "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+          "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html"
+          "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
         },
         {
-          "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-          "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+          "headline": "Bitcoin drops 10% as quantum security worries grow",
+          "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+        },
+        {
+          "headline": "Hershey acquiring protein bar maker Built Brands as consumers hunt for healthier snacks",
+          "summary": "The Hershey Co. said Thursday it’s buying protein bar maker Built Brands as part of a continuing effort to sprinkle healthier snacks into its sweet-heavy portfolio",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/hershey-acquiring-protein-bar-maker-built-brands-consumers-138638994"
         },
         {
           "headline": "NSA urges tech industry to prep for \"post-quantum\" security threats",
@@ -833,12 +849,6 @@
           "summary": "Russian aerial attacks on Ukraine have killed four people in Kyiv",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/straight-day-russian-daylight-strikes-kills-4-kyiv-138625910"
-        },
-        {
-          "headline": "Trump will sign a bill to speed up permitting for energy projects, promising $1.5T in investment",
-          "summary": "President Donald Trump plans to sign a bill to speed up the federal approval process for energy and infrastructure projects",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/trump-sign-bill-speed-permitting-energy-projects-promising-138627679"
         }
       ]
     },
@@ -853,18 +863,6 @@
           "url": "https://www.cbssports.com/college-football/news/texas-georgia-position-by-position-breakdown-sec-championship-game/"
         },
         {
-          "headline": "Why didn’t Kim Mulkey show up to postgame press conference after LSU win over UNC?",
-          "summary": "CHAPEL HILL, NC — Following LSU’s 84-66 win over North Carolina on Wednesday, Dec. 2, a room full of reporters had questions for Hall of Fame head coach Kim Mulkey.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/why-didn-t-kim-mulkey-170544394.html"
-        },
-        {
-          "headline": "Brazil beat Morocco 2-0 to reach U17 World Cup quarter-finals",
-          "summary": "Brazil's under-17 team are through to the quarter-finals of the U17 World Cup. In a decisive round-of-16 clash, Brazil beat Morocco 2–0 on Thursday afternoon (December 3, 2026), with both goals coming in the second half.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-sports/articles/brazil-beat-morocco-2-0-170300182.html"
-        },
-        {
           "headline": "Luka Doncic achieves an NBA first with his 45-point triple-double as the Lakers beat the Pelicans",
           "summary": "Luka Doncic made NBA history with a 45-point, 12-rebound, 11 assist and five-steal performance in New Orleans",
           "source": "ABC News",
@@ -875,6 +873,18 @@
           "summary": "Milan Momcilovic scored 26 points and Kentucky rallied from a 15-point deficit for a potentially season-changing victory, 76-73 over No. 2 Virginia",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/milan-momcilovic-helps-kentucky-rally-potential-season-changing-138620937"
+        },
+        {
+          "headline": "Judd, Bouda lead Earthquakes to 3-1 victory over Dynamo; top-seeded Whitecaps next in West semis",
+          "summary": "Preston Judd scored in each half and Ousseni Bouda had a goal and an assist to spark the San Jose Earthquakes to a 3-1 victory over the Houston Dynamo in the rubber match of the first-round series",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/judd-bouda-lead-earthquakes-3-1-victory-dynamo-138624543"
+        },
+        {
+          "headline": "Drake Maye Eyes Playoff Return After Ankle Injury Nearly Ended His Season—Inside the Massachusetts Home Where He’s Been Recovering",
+          "summary": "New England Patriots quarterback Drake Maye could be returning to the football field much sooner than anticipated after injuring his ankle against the Detroit Lions in Munich. According to reports, the athlete may have fractured his ankle.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/drake-maye-suffers-potentially-season-210718996.html"
         }
       ]
     },
@@ -883,28 +893,28 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Pamela Anderson Underwent ‘A Complete Transformation’ Working on Michael Cera’s Directorial Debut: ‘It Made Me a Better Person, a Better Actress’",
-          "summary": "Pamela Anderson is riding high. This year alone, she’s become a fixture on the prestige circuit, bringing “Rosebush Pruning” to Berlin and “Place to Be” to Venice before claiming the spotlight herself with a lifetime achievement honor at the Torino Film Festival.",
+          "headline": "Rihanna, a 360-Degree Shot and One Very Personal Hail Mary: The Making of ‘Club Kid’",
+          "summary": "First-time director Jordan Firstman called in every favor he could and put his own acting fee back into the indie about a gay party promoter turned unexpected dad.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/making-of-club-kid-1236767474/"
+        },
+        {
+          "headline": "Survival Doc ‘Four Down’ From Executive Producers Snoop Dogg and Mark Wahlberg Acquired by Abramorama (EXCLUSIVE)",
+          "summary": "Abramorama has acquired North American rights to the rescue-at-sea documentary “Four Down,” Variety can reveal exclusively. Directed by Emmy-winning documentarian Steven Cantor, “Four Down” will debut on Feb.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/pamela-anderson-michael-cera-1236964225/"
+          "url": "https://variety.com/2026/film/news/four-down-documentary-acquired-abramorama-1236961123/"
+        },
+        {
+          "headline": "Critical Role Sets Live-Action ‘Exandria’ Movie",
+          "summary": "Popular tabletop role-playing game media company Critical Role is developing a live-action movie based on its “Exandria” IP under a new partnership with Fox Creator Studios. Critical Role will executive produce the film and steer the story and creative while Fox Creator Studios (FCS) will finance the film and Fox Entertainment Studios will produce.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504/"
         },
         {
           "headline": "Vin Diesel Remembers Close Friend Michael Caine in Emotional Tribute",
           "summary": "The action star looked back on his time working with the late actor who called him \"son.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/vin-diesel-michael-caine-tribute-1236768643/"
-        },
-        {
-          "headline": "Berlin Winner Daniel Hendler and Lux Pascal Star in ‘Fauna,’ From Top Spanish-Language Director Federico Veiroj (EXCLUSIVE)",
-          "summary": "Daniel Hendler, a Berlin Best Actor winner for “Lost Embrace,” and Lux Pascal (“Queen of Coal”), sister of Pedro Pascal, are set to deliver a star punch to “Fauna,” the latest film from Uruguay’s Federico Veiroj (“A Useful Life,” “The Moneychanger”), which marks a new title to track from Latin America. “Fauna” also reps the […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/daniel-hendler-lux-pascal-federico-veiroj-infinity-hill-1236964394/"
-        },
-        {
-          "headline": "‘Sense and Sensibility’ Star Daisy Edgar-Jones on Why She Really Wanted to Play Elinor Dashwood: “I Found Her Scary in a Very Exciting Way”",
-          "summary": "The actress also delves into the sense of community she and her co-stars built while filming Georgia Oakley’s adaptation of the Jane Austen novel.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/daisy-edgar-jones-interview-sense-and-sensibility-1236766679/"
         },
         {
           "headline": "Small moments lead to larger truths in new documentary about Richard Avedon",
@@ -919,28 +929,28 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘RuPaul’s Drag Race’ Season 19 Cast Photos & Release Date Set At MTV",
-          "summary": "The search for America’s Next Drag Superstar is on, as MTV has set the release date for RuPaul’s Drag Race Season 19 for Friday, January 8 at 8 p.m. ET/PT.",
-          "source": "Deadline",
-          "url": "https://deadline.com/gallery/rupauls-drag-race-season-19-cast-photos-mtv/"
-        },
-        {
-          "headline": "Queer Romance Series ‘Enigma Variations’ at Netflix Casts ‘Sex Lives of College Girls’ Star Gavin Leatherwood (EXCLUSIVE)",
-          "summary": "Gavin Leatherwood has joined the cast of Netflix’s upcoming drama “Enigma Variations.” The series is a queer romance drama based on the 2017 novel of the same name by André Aciman, the author of “Call Me By Your Name.” “Enigma Variations” is led by Aaron Taylor Johnson, who plays Paul. According to the official series […]",
+          "headline": "Zendaya Gave Up ‘Euphoria’ Producer Credit Due to ‘Tough’ Season 3 and Practiced ‘Dune 3’ Language on HBO Set: ‘It Was Better for Me Not to Be as Involved’",
+          "summary": "When “Euphoria” Season 3 aired on HBO earlier this year, eagle-eyed viewers noticed the series’ Emmy-winning star Zendaya was no longer credited as an executive producer. The actor finally explained why in a new Vogue cover story, saying the show’s grueling final season arc for Rue resulted in her needing some distance from her other […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/enigma-variations-netflix-gavin-leatherwoo-1236951858/"
+          "url": "https://variety.com/2026/tv/news/zendaya-euphoria-producer-credit-season-3-tough-1236964277/"
         },
         {
-          "headline": "YouTube TV Raises Price Of Its Base Plan, Citing Increase In Programming Costs",
-          "summary": "YouTube TV is raising the price of its base subscription plan from $82.99 to $89.99 a month, citing an increase in programming costs. The hike is the third since March 2023, when the package was still at $64.99.",
+          "headline": "Roseanne Barr Documentary Lands At Netflix As EverWonder Doubles Down On Pop Culture Projects",
+          "summary": "EXCLUSIVE: EverWonder, the nonfiction studio backed by Jeff Zucker’s RedBird IMI, has made documentary projects about the likes of Mike Tyson, Paris Hilton, Wendy Williams and Tyra Banks. The company is now working with an even more colorful character on its next documentary: Roseanne Barr.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/youtube-tv-price-increase-2-1237239721/"
+          "url": "https://deadline.com/2026/12/roseanne-barr-documentary-netflix-everwonder-interview-1237236568/"
         },
         {
-          "headline": "Bratz Dolls Speak: MGA Entertainment, iHeart Podcasts and Virtue Team to Launch ‘Bratz Chatz’ Video Podcast",
-          "summary": "Toy giant MGA Entertainment is adapting one of its most valuable brands — the Bratz dolls that famously have “a passion for fashion” — into a video podcast. Los Angeles-based MGA has teamed with iHeartPodcasts, Vice Media’s branded content unit Virtue and London Alley to produce the weekly series “Bratz Chatz,” that is set to […]",
+          "headline": "‘Only Fools & Horses’ Star David Jason Speaks Out on Sexual Abuse Allegations: ‘Nasty and False’",
+          "summary": "David Jason, considered part of British TV royalty for his starring role in the BBC’s classic sitcom “Only Fools and Horses,” has addressed online speculation over sexual assault allegations. In an interview with The Times, the 86-year-old denied taking out an injunction to silence alleged victims and slammed the spread of online rumors as “nasty […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/bratz-aliyahs-interlude-mina-le-bridgers-podcast-mga-iheart-1236964060/"
+          "url": "https://variety.com/2026/tv/global/david-jason-speaks-out-sexual-abuse-allegations-nasty-false-1236961854/"
+        },
+        {
+          "headline": "‘The Hunting Wives’ Promotes Duo, Adds Christian Clemenson As Series Regular, Confirms More Returning Cast As Season 3 Production Begins",
+          "summary": "EXCLUSIVE: Netflix and Lionsgate Television have cast the last of three major new characters that are being introduced in Season 3, which has officially started production in Atlanta. Emmy winner Christian Clemenson (Widow’s Bay, Boston Legal) joined the Season 3 cast as a series regular.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/the-hunting-wives-season-3-cast-production-begins-1237239338/"
         },
         {
           "headline": "Issa Rae’s HBO Pilot Adds Five to Cast as Production Starts (Exclusive)",
@@ -955,10 +965,22 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "YouTube TV Raises Price Of Its Base Plan, Citing Increase In Programming Costs",
+          "summary": "YouTube TV is raising the price of its base subscription plan from $82.99 to $89.99 a month, citing an increase in programming costs. The hike is the third since March 2023, when the package was still at $64.99.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/youtube-tv-price-increase-2-1237239721/"
+        },
+        {
           "headline": "Activision Acquires Methodical Games to Develop Next ‘Halo’",
           "summary": "Ha-lo, new studio.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/activision-acquires-methodical-games-to-develop-new-halo-1236768621/"
+        },
+        {
+          "headline": "Bratz Dolls Speak: MGA Entertainment, iHeart Podcasts and Virtue Team to Launch ‘Bratz Chatz’ Video Podcast",
+          "summary": "Toy giant MGA Entertainment is adapting one of its most valuable brands — the Bratz dolls that famously have “a passion for fashion” — into a video podcast. Los Angeles-based MGA has teamed with iHeartPodcasts, Vice Media’s branded content arm Virtue and its sibling London Alley production unit to produce the weekly series “Bratz Chatz,” […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/bratz-aliyahs-interlude-mina-le-bridgers-podcast-mga-iheart-1236964060/"
         },
         {
           "headline": "Tubi CCO on Lessons From ‘Sidelined’ Success and Expanding Into Dark Romance with Wattpad’s ‘Costantino’ (Exclusive)",
@@ -971,18 +993,6 @@
           "summary": "Netflix says its third Netflix House location, opening next summer in Las Vegas, will allow visitors to tour Willy Wonka’s chocolate factory. The experience is tied in to the streamer’s release next year of Charlie vs.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/netflix-house-las-vegas-willy-wonka-chocolate-factory-squid-game-1237239474/"
-        },
-        {
-          "headline": "Indie Doc Platform Jolt.Film Rolls Out Audience Targeting Tool, Will Make It Free For Filmmakers In 2027",
-          "summary": "Jolt.film, an independent documentary platform co-founded by former Sundance Chief Product Officer Tara Hein-Phillips, has launched a new digital tool aimed at helping filmmakers identify and connect with audiences. The distributor intends to make the tool, called Audience Insight Modeler (AIM), available for free to all filmmakers in 2027.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/documentary-jolt-film-audience-targeting-distribution-1237238814/"
-        },
-        {
-          "headline": "Instagram Bans ‘Unlabeled Realistic AI Content’ From Recommendations",
-          "summary": "Instagram said on Wednesday it would immediately ban any realistic AI content posted without a label indicating its status from appearing in users’ recommendations, hoping to strike a more transparent tone while helping users better distinguish real posts from generated ones. The Meta-owned social network said it would prompt users who post content it…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/digital/news/instagram-bans-unlabeled-realistic-ai-recommendations-1236963227/"
         }
       ]
     },
@@ -991,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "How the Recording Academy Is ‘Reimagining Diversity’ With Its DREAM Network",
-          "summary": "It’s no secret that over the years the Recording Academy has had its share of struggles in the area of diversity, ­equity and inclusion (DEI) — dating back to 1989, when DJ Jazzy Jeff and Fresh Prince, among other artists, declined to attend the Grammy Awards because the first rap award presentation wasn’t going to be televised. (That duo went on to win…",
+          "headline": "‘American Idol’ Season 25 Preview To Air After 2027 Grammy Awards",
+          "summary": "A preview of the upcoming 25th season of American Idol will debut on ABC (as well as Disney+ and Hulu) following the 2027 Grammy Awards on Feb. 7.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/dream-network-recording-academy-initiative-1236393061/"
+          "url": "https://www.billboard.com/culture/tv-film/american-idol-season-25-preview-debut-after-2027-grammys-1236393967/"
         },
         {
-          "headline": "Ella Langley Extends The Dandelion Tour With New 2027 Shows",
-          "summary": "Ella Langley is bringing her fans more Dandelion in 2027! The reigning CMA entertainer of the year just announced the extension of her sold-out The Dandelion Tour, with 34 new dates spanning North America, the U.K.",
+          "headline": "RAYE, Ella Langley and… All of ‘Grand Theft Auto VI’? Which Pop Stars Won November 2026?",
+          "summary": "Only one month remains in 2026 — but before we get too deep into year-end list season, we’ve got to recap the penultimate month on the calendar. And while November was not the biggest month for new albums or new singles from our biggest pop stars, there were plenty of big moments to go around — between the reveals of next year’s Grammy nominations and…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/ella-langley-extends-dandelion-tour-new-shows-2027-dates-1236393844/"
+          "url": "https://www.billboard.com/music/pop/greatest-pop-stars-november-2026-raye-ella-langley-gta-vi-1236393817/"
         },
         {
           "headline": "Japanese Breakfast’s Michelle Zauner Announces North American Tour for New Memoir",
@@ -1023,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T12:18:05-05:00"
+  "updatedAt": "2026-12-03T12:48:20-05:00"
 }
