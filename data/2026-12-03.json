@@ -6,6 +6,24 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "NSA urges tech industry to prep for \"post-quantum\" security threats",
+          "summary": "America's adversaries are already harvesting encrypted data to decrypt it once quantum computing becomes available, National Security Agency warns.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/"
+        },
+        {
+          "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+        },
+        {
+          "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+          "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        },
+        {
           "headline": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
           "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
           "source": "TechCrunch",
@@ -16,24 +34,6 @@
           "summary": "A coalition of state and local prosecutors is urging artificial intelligence companies to expand safeguards to prevent their services from being used to plan gun violence",
           "source": "ABC News",
           "url": "https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592"
-        },
-        {
-          "headline": "Dew’s new web browser is an Arc alternative with AI agents",
-          "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-        },
-        {
-          "headline": "The head of Zocdoc is preparing for a world without websites",
-          "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
-        },
-        {
-          "headline": "Tech firms back US call to upgrade encryption systems as cybersecurity fears mount",
-          "summary": "Major U.S. tech companies, including OpenAI, Anthropic, and Google, have issued a joint statement supporting a government call to upgrade encryption standards",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/tech-companies-back-us-call-upgrade-encryption-systems-138627025"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Watch Live: Nvidia's Huang testifies at Senate hearing",
-          "summary": "Nvidia CEO Jensen Huang is appearing before the Senate Banking Committee in his first public testimony about the AI chip scandal. Follow live updates.",
+          "headline": "Jensen Huang testimony live updates: Huang says he believes Nvidia chips are smuggled",
+          "summary": "Nvidia CEO Jensen Huang is testifying publicly before the Senate Banking Committee days after his closed-door transcribed interview with several House lawmakers.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
+        },
+        {
+          "headline": "Bitcoin is tanking amid quantum computing risks. Here's why.",
+          "summary": "Bitcoin tumbled to a two-year low on Thursday after a cybersecurity warning from the National Security Agency.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+          "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
         },
         {
-          "headline": "Vatican panel finds nuns and friars suffered abuse by superiors",
-          "summary": "In a highly critical in-house report, the Vatican abuse prevention commission identified Catholic religious orders as a perfect storm of potential for abuse.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/vatican-commission-abuse-victims-nuns-friars/"
+          "headline": "Recount begins in Ohio county where results from over 2,500 ballots went uncounted",
+          "summary": "A recount ordered by Ohio’s elections chief has begun in a county that discovered votes from more than 2,500 ballots were excluded from its final tally",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/recount-begins-ohio-county-results-2500-ballots-uncounted-138636950"
         },
         {
-          "headline": "Burnham says government 'not dragging our feet' over Rosebank decision",
-          "summary": "There are splits in the Labour ranks over whether to give the green light to the project.",
+          "headline": "What we know about the Senegal migrant boat tragedy",
+          "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Three charged over alleged steelworks breach",
-          "summary": "Three men are accused of trying to gain entry to a Ministry of Defence-owned steelworks.",
+          "headline": "England and Wales saw record number of abortions in 2024, latest data shows",
+          "summary": "It is the highest rate per women aged 15 to 44 since the Abortion Act came into effect in 1968.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj04w156x797o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "There's a better way to FaceTime with your grandkids",
-          "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids"
+          "url": "https://www.bbc.co.uk/news/articles/c6evrnepp21mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,146 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128530832482881599",
+          "created_at": "2026-12-03T16:44:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JENSEN RECEIVES SCOLDING FROM SEN. KENNEDY\n\nA heated exchange between the Senator and Huang unfolds:\n\n\"What was the first clue SHERLOCK...I just find this hard to believe, how could you NOT suspect?!\" https://t.co/ecEeIkgXKh",
+          "url": "https://x.com/RealAmVoice/status/2128530832482881599",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128529530302484685",
+          "created_at": "2026-12-03T16:39:20.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "When Jensen Huang's relationship started and ended with Alice...\n\n\"In late, in the second half of ’24. Late ’24. And, I believe late ’25 or early ’25- excuse me, early ’26, something like that.\" https://t.co/6BZ83zbugY",
+          "url": "https://x.com/RealAmVoice/status/2128529530302484685",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128528987752378502",
+          "created_at": "2026-12-03T16:37:11.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "German FM Wadephul:\n\nTold Russian ambassador that Moscow's dangerous behavior unacceptable. Expect Russia to end war, avoid civilian casualties. https://t.co/Lfe43PaGLs",
+          "url": "https://x.com/Osint613/status/2128528987752378502",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128528713939824869",
+          "created_at": "2026-12-03T16:36:06.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NOW: @POTUS TORCHES \"POCHANTAS\" SEN. WARREN ON JENSEN'S HEARING...\n\nhttps://t.co/TxTAx5CycK",
+          "url": "https://x.com/RealAmVoice/status/2128528713939824869",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128528153723162790",
+          "created_at": "2026-12-03T16:33:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Trump: If nothing is found, the Nvidia probe should be ended; Jensen should be allowed to focus on growing Nvidia.",
+          "url": "https://x.com/Osint613/status/2128528153723162790",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128527755235201029",
+          "created_at": "2026-12-03T16:32:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Democrat Sen. Van Hollen tries to trick Jensen Huang on Mar-a-lago visit:\n\n\"I did not pay a MILLION DOLLARS for DINNER, sir.\"\n\nIt is reported tat Nvidia has donated to the WH ballroom project, which is a project for all future presidents and the inagural fund. https://t.co/Sp9reqbVAB",
+          "url": "https://x.com/RealAmVoice/status/2128527755235201029",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128527432345080049",
+          "created_at": "2026-12-03T16:31:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "$NVDA just swung from -3.4% to green while Jensen Huang testified under oath before the Senate Banking Committee.\n\nShares hit a $146.60 low right after the open, then ripped to $151.99 about an hour into the hearing, a swing of over $100 billion in market value.\n\nThe biggest https://t.co/9DEKtDiJcZ",
+          "url": "https://x.com/_Investinq/status/2128527432345080049",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128527171966693655",
+          "created_at": "2026-12-03T16:29:58.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang:\n\nTrump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.\n\nTrump also says we \"almost had a complete market https://t.co/myPlPpsF7J",
+          "url": "https://x.com/KobeissiLetter/status/2128527171966693655",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128527142581579914",
+          "created_at": "2026-12-03T16:29:51.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Jensen Huang is in the hot seat on Capitol Hill at the moment, partially over the issue of alleged chip smuggling to China. But Trade Representative Ambassador @jamiesongreer joined me today to explain that they’ve closed off any loophole that could be used to get chips to China: https://t.co/EGMTR53m1j",
+          "url": "https://x.com/glennbeck/status/2128527142581579914",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128527030081958376",
+          "created_at": "2026-12-03T16:29:24.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Tiger loading 🐅 https://t.co/Ayg5DH6wPW",
+          "url": "https://x.com/Outkick/status/2128527030081958376",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128526394250461527",
+          "created_at": "2026-12-03T16:26:53.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Back in August, I exposed how Mercor \n@mercor, @turingcom, and @HelloSurgeAI were selling American AI training data to Communist China while chasing US government contracts, and I regret to inform everyone that this is STILL happening.\n\nWhile the American people would prefer https://t.co/CpAuiFPHtS https://t.co/uvhPaesu11",
+          "url": "https://x.com/LauraLoomer/status/2128526394250461527",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128526054155337845",
+          "created_at": "2026-12-03T16:25:32.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "If you thought cancelling the ghosts of history was something we left back in Woke 1.0, think again. \n\nNearly five decades after John Wayne’s death, three California county supervisors decided it was time to scrub his likeness off an Orange County airport. Yes, we’re doing this",
+          "url": "https://x.com/SportNState/status/2128526054155337845",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128523848765022457",
+          "created_at": "2026-12-03T16:16:46.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The rich just keep getting richer.\n\nIf Tesla and SpaceX actually merge, Elon could be building one of the most powerful companies in history, spanning AI, robotics, autonomous vehicles, energy, satellite internet, and space infrastructure.\n\nCould this eventually become the https://t.co/hVA0QY1UBP https://t.co/UpHJP0KbbT",
+          "url": "https://x.com/_Investinq/status/2128523848765022457",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128522491576434978",
+          "created_at": "2026-12-03T16:11:22.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "This Jensen Huang hearing is a total shit show.\n\nNot good for Republicans.",
+          "url": "https://x.com/LauraLoomer/status/2128522491576434978",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128521977589854444",
           "created_at": "2026-12-03T16:09:20.000Z",
@@ -159,26 +299,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128514661737742816",
-          "created_at": "2026-12-03T15:40:15.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Regional source to i24NEWS on death of Syrian navy commander: \n\nCurrent official assessment points to a Houthi assassination operation. https://t.co/RMOSRgWECr",
-          "url": "https://x.com/Osint613/status/2128514661737742816",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128514125756043685",
-          "created_at": "2026-12-03T15:38:08.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Jensen Huang: \n\n“I do believe that computers are being smuggled with our chips in it,” noting the complexity of monitoring every section of a vast supply chain. “Along the path, there are sources of leakages.”",
-          "url": "https://x.com/Osint613/status/2128514125756043685",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128513354272772174",
           "created_at": "2026-12-03T15:35:04.000Z",
           "author_name": "StockMarket.News",
@@ -197,16 +317,6 @@
           "url": "https://x.com/SportNState/status/2128510821261357222",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128510561239359717",
-          "created_at": "2026-12-03T15:23:58.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Nvidia CEO Jensen Huang admits to infidelity but DENIES sharing confidential information during today’s Senate hearing.\n\n“I was unfaithful to my wife. My actions hurt her, our children, our families.”\n\nHuang apologized for his personal conduct, taking full responsibility for his https://t.co/8DDWWKyoCx",
-          "url": "https://x.com/RealAmVoice/status/2128510561239359717",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128510457518432282",
@@ -249,16 +359,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128505232531263812",
-          "created_at": "2026-12-03T15:02:47.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "All eyes on Nvidia CEO Jensen Huang as he arrives for PUBLIC Senate testimony!\n\nCameras swarm Huang as he returns to Capitol Hill following a marathon 12-hour visit earlier this week.\n\nPresident Trump maintains that Huang did not jeopardize national security. While current DOJ https://t.co/ANDseRLNnT",
-          "url": "https://x.com/RealAmVoice/status/2128505232531263812",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128504531340124282",
           "created_at": "2026-12-03T15:00:00.000Z",
           "author_name": "OutKick",
@@ -299,56 +399,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128502738812375269",
-          "created_at": "2026-12-03T14:52:53.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Can bitcoin and crypto holders really survive another round of sell offs??? https://t.co/ynTq6dsPCf https://t.co/Amw6ZHLP2B",
-          "url": "https://x.com/_Investinq/status/2128502738812375269",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128502309059506487",
-          "created_at": "2026-12-03T14:51:10.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "@Real_AM_Music GET THE VINYL at https://t.co/21oaE7ckUb",
-          "url": "https://x.com/RealAmVoice/status/2128502309059506487",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128502127051874688",
-          "created_at": "2026-12-03T14:50:27.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "The perfect Christmas gift for someone who loves God, country and @Real_AM_Music!\n\nCelebrate the season with Real America’s Christmas, featuring your favorite Real America’s Music artists in a special 12-inch vinyl edition.\n\nFaith. Family. Freedom. The timeless sound of vinyl. 🇺🇸 https://t.co/7RYzbVvQjo",
-          "url": "https://x.com/RealAmVoice/status/2128502127051874688",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128501530097488321",
-          "created_at": "2026-12-03T14:48:05.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Cloudflare stock, $NET, surges +15% to its highest level on record after issuing statements on concerns surrounding AI and cryptographic security.\n\nCloudflare then announced they will be \"fully post-quantum\" in 2027 in response to their statements. https://t.co/Gll8eWBNOV https://t.co/6rWRH6nGPA",
-          "url": "https://x.com/KobeissiLetter/status/2128501530097488321",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128498001710821671",
-          "created_at": "2026-12-03T14:34:03.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Just 181,000 Americans filed for unemployment last week, the fewest since May 1969\n\nThat's a 57-year low\n\nInitial jobless claims fell 10,000 from a revised 191,000 and came in well below the 195,000 economists expected, per the Labor Department\n\nThe 4-week average dropped to https://t.co/TAMWvnnxXd",
-          "url": "https://x.com/_Investinq/status/2128498001710821671",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128495222157926523",
           "created_at": "2026-12-03T14:23:01.000Z",
           "author_name": "Laura Loomer",
@@ -357,16 +407,6 @@
           "url": "https://x.com/LauraLoomer/status/2128495222157926523",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128493922582450549",
-          "created_at": "2026-12-03T14:17:51.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "JOEY CHESTNUT IS ELITE 🐐🔥 https://t.co/wlzMiwqzyD",
-          "url": "https://x.com/Outkick/status/2128493922582450549",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128489947686482204",
@@ -549,16 +589,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128310233864749334",
-          "created_at": "2026-12-03T02:07:56.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "I said this 2 years ago by the way…\n\nPeople of course attacked me.\n\nOnce again, I am right. \n\n@EliLake https://t.co/Chzeb77AHM",
-          "url": "https://x.com/LauraLoomer/status/2128310233864749334",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128295290654634386",
           "created_at": "2026-12-03T01:08:33.000Z",
           "author_name": "Tim Pool",
@@ -575,16 +605,6 @@
           "author_handle": "Timcast",
           "text": "NSA Issues EMERGENCY on AI, Fears of ANOTHER Cyber Attack | Timcast IRL https://t.co/trb5jf95CG",
           "url": "https://x.com/Timcast/status/2128293337593475272",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128291654335635898",
-          "created_at": "2026-12-03T00:54:06.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Gee… the people who were up in arms about aid to Israel are awfully quiet today about the US sending military aid to Syria, whose President is literally an Islamic terrorist once wanted by the US for $10 million. \n\nIt’s almost like they are biased toward Islam… \n\nOr paid. https://t.co/X7r1LPj2Tm",
-          "url": "https://x.com/LauraLoomer/status/2128291654335635898",
           "verified": true,
           "verified_type": "blue"
         },
@@ -639,16 +659,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128262633749156153",
-          "created_at": "2026-12-02T22:58:47.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Who's gotten the most traction on Sports Media Twitter in 2026?\n\nHere’s a top 10 list: \n\n2️⃣ Tom Brady\n5️⃣ Adam Schefter\n🔟 Clay Travis\n\n✍️ @markjburns88\nhttps://t.co/9AJKs3ZKto",
-          "url": "https://x.com/SportNState/status/2128262633749156153",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128241599369126358",
           "created_at": "2026-12-02T21:35:12.000Z",
           "author_name": "Glenn Beck",
@@ -685,16 +695,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️A new Anthropic study found that 25% of young adults surveyed reported a decline in at least one skill as they adopted AI.\n\nAI is creating a human capital depletion cycle that conventional productivity metrics will initially mistake for economic progress.\n\nThe very activities",
           "url": "https://x.com/_The_Prophet__/status/2128223413944873094",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128208291553841310",
-          "created_at": "2026-12-02T19:22:51.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Everybody’s been worried about massive AI data centers moving into their town and sending electric bills through the roof. Which is completely valid. Those centers SHOULD NOT pull from a civilian grid.\n\nBut thankfully, Congress just passed a MAJOR permitting reform bill that https://t.co/UZvpO18Xxm",
-          "url": "https://x.com/glennbeck/status/2128208291553841310",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Nvidia chip smuggling cases \"died inside Commerce,\" source says",
-          "summary": "As Nvidia chip smuggling cases \"died inside Commerce,\" a source said, department investigators turned to the FBI.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/"
-        },
-        {
           "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
           "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        },
+        {
+          "headline": "New federal school lunch rules would cut sugar, boost protein",
+          "summary": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions. Officials also unveiled their first proposed definition of ultraprocessed food.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
         },
         {
           "headline": "State Department sees high-level departures before Democrats take control of Congress",
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+          "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
         },
         {
-          "headline": "AI, quantum computing and encryption security explained",
-          "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+          "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+          "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
+          "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
         },
         {
           "headline": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
@@ -847,16 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Three things you might have missed from Barcelona 2-1 Atletico Madrid",
-          "summary": "Barcelona strengthened their position at the top of La Liga with a 2 -1 victory over Atletico Madrid on Wednesday, delivering another important result against one of their closest title rivals. Raphinha opened the scoring from the penalty spot before Lamine Yamal doubled the advantage shortly after half-time, while Jonathan David’s late goal made the…",
+          "headline": "Enzo Maresca gives Rayan Cherki update after Manchester City win over Leeds United",
+          "summary": "Rayan Cherki remained on the Manchester City bench during Wednesday's win against Leeds United -Credit:Lexy Ilsley, Manchester City FC via Getty Images Enzo Maresca has 'no doubts' that Rayan Cherki will make his way back into the Manchester City lineup. After being left out of the squad entirely for their 2-2 draw with Arsenal, Maresca brought Cherki…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/three-things-might-missed-barcelona-160000565.html"
-        },
-        {
-          "headline": "Georgia Tech Football: Things I Think I Know – Regular Season Recap",
-          "summary": "When I was writing my best- and worst-case scenarios in the preseason, I never could have imagined that this is how south our season would turn. Needless to say, 2026 was not quite what anyone had envisioned for the Yellow Jackets coming off a successful 2025 campaign.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/georgia-tech-football-things-think-160000170.html"
+          "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-gives-rayan-cherki-162126057.html"
         },
         {
           "headline": "T.J. Nadeau scores 27 off bench to spark Tulane to 94-84 victory over Southern Miss",
@@ -875,6 +869,12 @@
           "summary": "K",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/kj-cochran-scores-30-santa-clara-101-76-138624588"
+        },
+        {
+          "headline": "Bowl projections: Where the Auburn Tigers are forecasted to spend the postseason",
+          "summary": "Auburn football won its eighth game of the season in Week 13 by defeating No. 13 Alabama in the Iron Bowl.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/bowl-projections-where-auburn-tigers-163434681.html"
         }
       ]
     },
@@ -883,28 +883,28 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Chris Columbus on ‘Gremlins 3’ and Why His ‘Harry Potter’ Legacy Feels ‘Slightly Tainted’: J.K. Rowling Controversy ‘Breaks My Heart’",
-          "summary": "As Chris Columbus gets closer to his Hollywood Walk of Fame star ceremony, one song keeps playing in his head: the Kinks’ “Celluloid Heroes,” Ray Davies’ melancholy tribute to the names set into Hollywood Boulevard, a track he fell for as a young rock fan. “All of these people who inspired me as a filmmaker […]",
+          "headline": "Pamela Anderson Underwent ‘A Complete Transformation’ Working on Michael Cera’s Directorial Debut: ‘It Made Me a Better Person, a Better Actress’",
+          "summary": "Pamela Anderson is riding high. This year alone, she’s become a fixture on the prestige circuit, bringing “Rosebush Pruning” to Berlin and “Place to Be” to Venice before claiming the spotlight herself with a lifetime achievement honor at the Torino Film Festival.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/directors/chris-columbus-harry-potter-jk-rowling-gremlins-3-walk-of-fame-1236956567/"
+          "url": "https://variety.com/2026/film/festivals/pamela-anderson-michael-cera-1236964225/"
+        },
+        {
+          "headline": "Vin Diesel Remembers Close Friend Michael Caine in Emotional Tribute",
+          "summary": "The action star looked back on his time working with the late actor who called him \"son.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/vin-diesel-michael-caine-tribute-1236768643/"
+        },
+        {
+          "headline": "Berlin Winner Daniel Hendler and Lux Pascal Star in ‘Fauna,’ From Top Spanish-Language Director Federico Veiroj (EXCLUSIVE)",
+          "summary": "Daniel Hendler, a Berlin Best Actor winner for “Lost Embrace,” and Lux Pascal (“Queen of Coal”), sister of Pedro Pascal, are set to deliver a star punch to “Fauna,” the latest film from Uruguay’s Federico Veiroj (“A Useful Life,” “The Moneychanger”), which marks a new title to track from Latin America. “Fauna” also reps the […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/daniel-hendler-lux-pascal-federico-veiroj-infinity-hill-1236964394/"
         },
         {
           "headline": "‘Sense and Sensibility’ Star Daisy Edgar-Jones on Why She Really Wanted to Play Elinor Dashwood: “I Found Her Scary in a Very Exciting Way”",
           "summary": "The actress also delves into the sense of community she and her co-stars built while filming Georgia Oakley’s adaptation of the Jane Austen novel.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/daisy-edgar-jones-interview-sense-and-sensibility-1236766679/"
-        },
-        {
-          "headline": "‘Dune’ Stars Weigh in on Going Up Against ‘Avengers: Doomsday’ for “Dunesday” Weekend",
-          "summary": "Zendaya, Jason Momoa and Denis Villeneuve spoke about the upcoming box office showdown at the 'Dune: Part Three' premiere on Wednesday.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-up-against-avengers-doomsday-dunesday-weekend-1236768445/"
-        },
-        {
-          "headline": "Ciarán Hinds Boards Irish Oscar Entry ‘Aontas’ (EXCLUSIVE)",
-          "summary": "Oscar nominee Ciarán Hinds has boarded heist drama “Aontas,” Ireland’s official selection for the international feature Oscar race, as executive producer. Written and directed by Belfast-based filmmaker Damian McCann, “Aontas” stars Carrie Crowley (“The Quiet Girl”), Bríd Brennan and Eva-Jane Gaffney.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/ciaran-hinds-boards-irish-oscar-entry-aontas-1236964352/"
         },
         {
           "headline": "Small moments lead to larger truths in new documentary about Richard Avedon",
@@ -919,34 +919,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Hallmark Expands Christmas Franchise To The Stage With New Musical From Jonathan Bennett",
-          "summary": "Hallmark is expanding its popular and longstanding Christmas franchise to the stage, with what it calls a “Broadway-style musical” created by and starring Jonathan Bennett expected to debut next November in Tampa, Florida, ahead of a 2028 tour. The Hallmark musical, Merry Christmas, Mr.",
+          "headline": "Chiwetel Ejiofor Joins Joel Edgerton In Netflix’s Action Drama Series ‘Trigger Point’",
+          "summary": "EXCLUSIVE: Fresh off a starring role in Backrooms, one of the year’s biggest horror films and the top-grossing A24 film of all time, Chiwetel Ejiofor has inked a deal to join Joel Edgerton in Trigger Point, Netflix’s new action drama series from Harrison Query and A24. An eight-episode series, Trigger Point follows a group of […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/hallmark-jonathan-bennett-christmas-musical-1237239536/"
+          "url": "https://deadline.com/2026/12/chiwetel-ejiofor-joins-trigger-point-netflix-1237239605/"
+        },
+        {
+          "headline": "ICG Publicists Awards TV Noms: ‘Harry Potter,’ ‘Star Trek,’ ‘S.W.A.T. Exiles’ & More",
+          "summary": "The International Cinematographers Guild is out with the TV nominees for its 2027 ICG Publicists Awards, which will be handed out in March. Seven of the nine shows in the running for the marquee Maxwell Weinberg Award for Television Publicity Campaign prize are first-year programs, including one — HBO’s Harry Potter and the Philosopher’s Stone […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/publicists-awards-2027-nominations-1237239594/"
+        },
+        {
+          "headline": "YouTube TV Base Plan Price Is Going Up by $7 per Month",
+          "summary": "As inevitable as death and taxes, here comes another streaming price hike. Google’s YouTube TV premium service is again increasing the price of the base plan for all subscribers.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/"
+        },
+        {
+          "headline": "Long Waits Between Seasons Are Ruining Some of TV’s Best Shows",
+          "summary": "Increasingly common in the business, years-long breaks are killing narrative momentum and sapping audience investment.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/long-waits-seasons-ruining-tv-shows-1236766391/"
         },
         {
           "headline": "Super Bowl Commercials Have Rules. Disney Hopes to Craft New Ones",
           "summary": "Should TV’s biggest game become a better haven for some of the medium’s smaller sponsors? Disney says it has signed 18 brands to advertisers in next year’s telecast of Super Bowl LXI that have never appeared in it before.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/super-bowl-commercials-disney-new-rules-1236964316/"
-        },
-        {
-          "headline": "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
-          "summary": "Actress and producer Connie Britton, known for her roles in “American Horror Story,” “Nashville,” “The White Lotus” and “Friday Night Lights,” will chair the jury for the 10th edition of TV drama festival Canneseries. The event runs Feb.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/connie-britton-canneseries-1236964362/"
-        },
-        {
-          "headline": "Netflix House In Las Vegas To Feature Willy Wonka Chocolate Factory Tour, ‘Squid Game’ Challenge",
-          "summary": "Netflix says its third Netflix House location, opening next summer in Las Vegas, will allow visitors to tour Willy Wonka’s chocolate factory. The experience is tied in to the streamer’s release next year of Charlie vs.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/netflix-house-las-vegas-willy-wonka-chocolate-factory-squid-game-1237239474/"
-        },
-        {
-          "headline": "‘EastEnders,’ ‘Silent Witness’ Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry",
-          "summary": "The partners promise \"fast-paced vertical drama series, designed specifically for smartphone viewing\" that can reach \"new audiences and build lasting value in these enduring brands.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/eastenders-silent-witness-stories-vertical-drama-versions-1236768552/"
         }
       ]
     },
@@ -955,28 +955,28 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Geoff Macnaughton Promoted to TIFF: The Market Head",
+          "summary": "The veteran industry programmer replaces an outgoing Charles Tremblay at the helm of the Toronto Film Festival’s formal market after its inaugural edition.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/geoff-macnaughton-tiff-the-market-head-1236768741/"
+        },
+        {
           "headline": "EA’s Long-Awaited ‘Iron Man’ Video Game to Finally Be Released Next Year",
           "summary": "'Marvel’s Iron Man,' from Electronic Arts and Motive Studio, has been in the works for years, and now has a release window.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/digital/marvel-iron-man-video-game-2027-release-date-1236768292/"
         },
         {
-          "headline": "‘Dune 3’ Forecasts and ‘Baywatch’ Escapism: What Mattered as Hollywood Hit Content London’s Stage",
-          "summary": "A sunny Sony, microdrama slaps and Kevin Mayer were also among the attractions of the annual industry conference in the British capital.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/dune-3-forecasts-baywatch-escapism-1236767386/"
+          "headline": "Netflix House In Las Vegas To Feature Willy Wonka Chocolate Factory Tour, ‘Squid Game’ Challenge",
+          "summary": "Netflix says its third Netflix House location, opening next summer in Las Vegas, will allow visitors to tour Willy Wonka’s chocolate factory. The experience is tied in to the streamer’s release next year of Charlie vs.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/netflix-house-las-vegas-willy-wonka-chocolate-factory-squid-game-1237239474/"
         },
         {
           "headline": "Indie Doc Platform Jolt.Film Rolls Out Audience Targeting Tool, Will Make It Free For Filmmakers In 2027",
           "summary": "Jolt.film, an independent documentary platform co-founded by former Sundance Chief Product Officer Tara Hein-Phillips, has launched a new digital tool aimed at helping filmmakers identify and connect with audiences. The distributor intends to make the tool, called Audience Insight Modeler (AIM), available for free to all filmmakers in 2027.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/documentary-jolt-film-audience-targeting-distribution-1237238814/"
-        },
-        {
-          "headline": "Yule Be Late For That Meeting: Holiday Season Puts NBCU 30 Rock Staffers In NY To The Test",
-          "summary": "NBCUniversal has long been a holiday destination for viewers, airing annual specials like the Macy’s Thanksgiving Day Parade and the Rockefeller Center Christmas tree lighting. Off-camera, though, the season is more manic than merry for the roughly 7,000 workers reporting to the company’s Manhattan base at 30 Rock.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/nbcuniversal-30-rock-christmas-tree-tourists-employees-1237238676/"
         },
         {
           "headline": "Instagram Bans ‘Unlabeled Realistic AI Content’ From Recommendations",
@@ -991,37 +991,37 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Ella Langley Announces 2027 Arena Tour",
-          "summary": "The country traditionalist has dozens of new dates in North America, the UK, and Ireland",
+          "headline": "Taylor Swift Gives An Update on Her Feature Film Writing/Directing Debut, But It’s Not the News Swifties Wanted",
+          "summary": "First the good news: Taylor Swift has been busy working on her big screen screenwriting debut. Then the bad news: who knows when, or if, you’ll ever get to see the finished product.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/taylor-swift-update-feature-film-writing-directing-debut-1236393792/"
+        },
+        {
+          "headline": "Ella Langley’s ‘Dandelion’ Tour Just Got a Whole Lot Bigger",
+          "summary": "\"Choosin' Texas\" singer to play two-night stands in Dallas, New York, Los Angeles, Nashville, and other cities on 2027 tour",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/ella-langley-dandelion-tour-dates-2027-1235669049/"
+        },
+        {
+          "headline": "Watch @ Perform Five Songs in an Old Mine",
+          "summary": "Victoria Rose and Stone Filipczak went underground to record live versions of “Autosmile,” “Bird,” and more",
           "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/ella-langley-announces-2027-arena-tour/"
+          "url": "https://pitchfork.com/story/watch-perform-five-songs-in-an-old-mine/"
+        },
+        {
+          "headline": "Justice Share Two ‘GTA VI’ Instrumentals Ahead of Score’s Release",
+          "summary": "French duo unveil \"Ambulance Ride\" and \"Speedboat Sunset\" from their three-hour score for the game, due out Dec. 11",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/justice-gta-vi-instrumentals-score-ambulance-ride-1235669058/"
         },
         {
           "headline": "Before ‘Bob’s Burgers’ Holiday Short, Dive Into the Snowy New Song ‘Louise’s Christmas Wish’",
           "summary": "In the new Bob’s Burgers holiday short, all the Belcher kids want for Christmas is snow. A lot of snow.",
           "source": "Billboard",
           "url": "https://www.billboard.com/culture/tv-film/bobs-burgers-holiday-special-song-louises-christmas-wish-1236393550/"
-        },
-        {
-          "headline": "2027 NAACP Image Awards to Introduce 10 New African Categories",
-          "summary": "The 2027 NAACP Image Awards will introduce 10 new African categories across motion picture, television and streaming and recording. The new honors include outstanding African motion picture, outstanding actor in an African motion picture, outstanding actress in an African motion picture, outstanding directing in an African motion picture, outstanding…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/2027-naacp-image-awards-new-african-categories-1236393527/"
-        },
-        {
-          "headline": "Justice Drop Two More GTA VI Songs",
-          "summary": "The French duo’s full score for the video game arrives next week",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/justice-drop-two-more-gta-vi-songs/"
-        },
-        {
-          "headline": "Mastodon Mark Ozzy Osbourne’s Birthday With ‘Supernaut’ Cover",
-          "summary": "Atlanta band first performed Black Sabbath's Vol. 4 classic at Back to the Beginning concert before adding it their own setlist over the past year",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/mastodon-ozzy-osbourne-birthday-black-sabbath-supernaut-1235668954/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-03T11:11:31-05:00"
+  "updatedAt": "2026-12-03T11:48:45-05:00"
 }
