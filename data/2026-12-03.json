@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Dew’s new web browser is an Arc alternative with AI agents",
+          "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+        },
+        {
+          "headline": "The head of Zocdoc is preparing for a world without websites",
+          "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+        },
+        {
           "headline": "Amid reorganization, Automattic buys an AI design tool for WordPress",
           "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
           "source": "TechCrunch",
@@ -22,18 +34,6 @@
           "summary": "When it goes on sale next year, Ford's all-new Fathom electric truck will have some unexpected perks, like bidirectional charging , embedded Apple Maps , and a sleek, aerodynamic shape for improved battery range . But the Fathom will also have something most sub-$30,000 vehicles don't typically include in their list of features: a hands-free highway…",
           "source": "The Verge",
           "url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving"
-        },
-        {
-          "headline": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-          "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
-        },
-        {
-          "headline": "Read Nvidia CEO Jensen Huang's opening statement to the Senate",
-          "summary": "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom of\" the scandal.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Palestine Action group guilty of £1m factory damage",
-          "summary": "The group were convicted of criminal damage relating to a raid at the Instro Precision site in Kent.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr894yx2yqj2o?at_medium=RSS&at_campaign=rss"
+          "headline": "Watch Live: Nvidia's Huang testifies at Senate hearing",
+          "summary": "Nvidia CEO Jensen Huang is appearing before the Senate Banking Committee in his first public testimony about the AI chip scandal. Follow live updates.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
         },
         {
-          "headline": "Jensen Huang testimony live updates: Nvidia CEO in the hot seat",
-          "summary": "Nvidia CEO Jensen Huang is set to testify publicly before the Senate Banking Committee days after his closed-door transcribed interview with several House lawmakers.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
+          "headline": "Husband, 93, who killed wife spared time in prison",
+          "summary": "Court told \"devoted husband\" will spend the rest of his life in a care home.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmge3z7v10qzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "H.R. McMaster reacts to Rubio's warning that Ukraine war could spread: \"It's already happening\"",
+          "summary": "Russia's war in Ukraine is intensifying, renewing fears that the conflict could spread into other areas. Retired Lt.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/hr-mcmaster-reacts-to-rubios-warning-ukraine-war-could-spread-its-already-happening/"
         },
         {
           "headline": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
           "summary": "The number of Americans filing for unemployment benefits tumbled last week, another sign that layoffs remain scarce and most Americans enjoy job security",
           "source": "ABC News",
           "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499"
-        },
-        {
-          "headline": "Electricity grid operator boss resigns as government backs fresh leadership",
-          "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
-          "summary": "As President Trump's Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/"
         }
       ]
     },
@@ -78,6 +78,126 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128508699081678947",
+          "created_at": "2026-12-03T15:16:34.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "My most unpopular opinion (which is saying something) is that actually when there’s a wide gulf between the critic and audience score on Rotten Tomatoes, generally the critic score is more reliable. The exception is when there’s some blatantly obvious political reason why critics https://t.co/tTO3IyhiEU",
+          "url": "https://x.com/MattWalshBlog/status/2128508699081678947",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128507128797426012",
+          "created_at": "2026-12-03T15:10:19.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "US Trade Representative Jamieson Greer says the tariff on China could rise to about 45% all in, and the trade deficit with China has already fallen from $400 billion to $160 billion\n\n\"We have proposed adding about 20 percentage points on top of that 25%, so it would be maybe all https://t.co/E4bZGcuwnE",
+          "url": "https://x.com/_Investinq/status/2128507128797426012",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128505882296135754",
+          "created_at": "2026-12-03T15:05:22.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WAR ROOM WITH STEVE BANNON AM EDITION https://t.co/bZx05D8yg6",
+          "url": "https://x.com/RealAmVoice/status/2128505882296135754",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128505494398533888",
+          "created_at": "2026-12-03T15:03:50.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Have the Eagles stumbled upon a legitimate successor to Jalen Hurts? Or will another QB-needy NFL team give “Rocket Joe” Milton a bag?\n\nSo far, Eagles HC Nick Sirianni says what’s impressed him most about Milton has little to do with his ridiculous arm talent, writes @mattyfoles",
+          "url": "https://x.com/SportNState/status/2128505494398533888",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128505232531263812",
+          "created_at": "2026-12-03T15:02:47.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "All eyes on Nvidia CEO Jensen Huang as he arrives for PUBLIC Senate testimony!\n\nCameras swarm Huang as he returns to Capitol Hill following a marathon 12-hour visit earlier this week.\n\nPresident Trump maintains that Huang did not jeopardize national security. While current DOJ https://t.co/ANDseRLNnT",
+          "url": "https://x.com/RealAmVoice/status/2128505232531263812",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128504531340124282",
+          "created_at": "2026-12-03T15:00:00.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "“I have not met one person in the know that believes the season is gonna start on time.” 😬\n\n@GovRonDeSantis joins @TomiLahren to break down the MLB lockout and why baseball fans should be concerned. ⚾️ https://t.co/XQwAp64ch2",
+          "url": "https://x.com/Outkick/status/2128504531340124282",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128503557364056131",
+          "created_at": "2026-12-03T14:56:08.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Luka Doncic has been an absolute menace lately 😳 https://t.co/7DklJ4TRSd",
+          "url": "https://x.com/Outkick/status/2128503557364056131",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128503466175922676",
+          "created_at": "2026-12-03T14:55:46.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Cloudflare releases a guide on \"how you can use Cloudflare to make the post-quantum transition\" after issuing a statement on AI cryptography risks.\n\nCloudflare stock, $NET, extends gains to +30% over the last week. https://t.co/I1vZcDjN57",
+          "url": "https://x.com/KobeissiLetter/status/2128503466175922676",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128502877656137915",
+          "created_at": "2026-12-03T14:53:26.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "These horse names can’t be real 😭 https://t.co/DomDfrExS7",
+          "url": "https://x.com/Outkick/status/2128502877656137915",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128502738812375269",
+          "created_at": "2026-12-03T14:52:53.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Can bitcoin and crypto holders really survive another round of sell offs??? https://t.co/ynTq6dsPCf https://t.co/Amw6ZHLP2B",
+          "url": "https://x.com/_Investinq/status/2128502738812375269",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128502309059506487",
+          "created_at": "2026-12-03T14:51:10.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "@Real_AM_Music GET THE VINYL at https://t.co/21oaE7ckUb",
+          "url": "https://x.com/RealAmVoice/status/2128502309059506487",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128502127051874688",
+          "created_at": "2026-12-03T14:50:27.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "The perfect Christmas gift for someone who loves God, country and @Real_AM_Music!\n\nCelebrate the season with Real America’s Christmas, featuring your favorite Real America’s Music artists in a special 12-inch vinyl edition.\n\nFaith. Family. Freedom. The timeless sound of vinyl. 🇺🇸 https://t.co/7RYzbVvQjo",
+          "url": "https://x.com/RealAmVoice/status/2128502127051874688",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2128501530097488321",
           "created_at": "2026-12-03T14:48:05.000Z",
@@ -269,36 +389,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128481934661525780",
-          "created_at": "2026-12-03T13:30:13.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Trump accuses Norway’s political establishment of BLOCKING his Nobel Peace Prize!\n\nFollowing the reported ouster of the Nobel Committee’s head, President Trump alleges political interference prevented him from receiving the award despite his claimed role in ending or preventing https://t.co/UxojEu7NFX",
-          "url": "https://x.com/RealAmVoice/status/2128481934661525780",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128478619747922021",
-          "created_at": "2026-12-03T13:17:02.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Trump shuts down reports that he’s looking to REPLACE Pete Hegseth!\n\nPresident Trump blasted The Washington Post’s reporting as “FALSE AND COMPLETELY WITHOUT MERIT,” reaffirming his confidence in his Secretary of War.\n\n“I agree that Pete is a ‘Bad Ass,’ but actually, for the https://t.co/hwUr9WKyVv",
-          "url": "https://x.com/RealAmVoice/status/2128478619747922021",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128476553684164960",
-          "created_at": "2026-12-03T13:08:50.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "🚨 ChatGPT deactivates Real America’s Voice account over alleged “election interference” — without identifying a specific violation!\n\nNo prior warning. No detailed explanation. RAV says its paid account, used for news research, script preparation, graphics and coding, was https://t.co/JxhseJiqF9",
-          "url": "https://x.com/RealAmVoice/status/2128476553684164960",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128475134168318090",
           "created_at": "2026-12-03T13:03:11.000Z",
           "author_name": "Sport & State",
@@ -309,16 +399,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128474340794704222",
-          "created_at": "2026-12-03T13:00:02.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Of all the numbers the Chiefs could've given Justin Tucker, they gave him Jamaal Charles' No. 25. 🤦‍♂️\n\n@craigcartonlive says it's a slap in the face to the greatest running back in franchise history. https://t.co/skYUQNMfLh",
-          "url": "https://x.com/Outkick/status/2128474340794704222",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128468657563185292",
           "created_at": "2026-12-03T12:37:27.000Z",
           "author_name": "StockMarket.News",
@@ -327,16 +407,6 @@
           "url": "https://x.com/_Investinq/status/2128468657563185292",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128453161405100350",
-          "created_at": "2026-12-03T11:35:53.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Bitcoin collapses over -10%, falling below $53,000, after the NSA and CISA urge a shift to post-quantum encryption due to AI-related security concerns.\n\nETH falls toward $1,500, its lowest level since April 2025. https://t.co/vx41KdAzgd",
-          "url": "https://x.com/KobeissiLetter/status/2128453161405100350",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128392948840858095",
@@ -429,32 +499,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128344743994429901",
-          "created_at": "2026-12-03T04:25:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Oaktree's Howard Marks says Berkshire Hathaway after Warren Buffett will be run by mortals, and its performance will be more mortal\n\n\"You can't simultaneously say that Berkshire was this great thing because it employed one or two of the best investors in history, and also say https://t.co/2Z8EMnDNIf",
-          "url": "https://x.com/_Investinq/status/2128344743994429901",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128343681317089676",
           "created_at": "2026-12-03T04:20:50.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "No one watched Netflix’s Wednesday night NFL game. It’s crazy to give the World Cup to Netflix for 2030 and 2034. It will cost way more and way fewer people will watch. Awful combo. The 2030 and 2034 World Cup needs to be on broadcast TV for free. Discussion with @seanhannity. https://t.co/MaS1WTX7R4",
           "url": "https://x.com/ClayTravis/status/2128343681317089676",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128338465049989459",
-          "created_at": "2026-12-03T04:00:07.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Fundstrat's Tom Lee says the setup for 2027 is one of the best in years, with six positive inflections lining up that haven't happened together in 20 years\n\n\"We've had a sentiment reset, a narrative reset on AI, people are cautious\"\n\n\"In 20 years, you haven't had these six https://t.co/1yab4AIyc6",
-          "url": "https://x.com/_Investinq/status/2128338465049989459",
           "verified": true,
           "verified_type": "blue"
         },
@@ -467,16 +517,6 @@
           "url": "https://x.com/_The_Prophet__/status/2128331914591510816",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128324101215527110",
-          "created_at": "2026-12-03T03:03:02.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Flooding tears through the Las Vegas flood control tunnels, a known hotspot for homeless encampments, as water surges past carts and debris. https://t.co/JF5yieO9jI",
-          "url": "https://x.com/RealAmVoice/status/2128324101215527110",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128322086909227195",
@@ -559,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128271330579816706",
-          "created_at": "2026-12-02T23:33:21.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "My dog eating the same meal for the 700th day in a row https://t.co/IAh4QtEL0q",
-          "url": "https://x.com/Outkick/status/2128271330579816706",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128269201454620687",
           "created_at": "2026-12-02T23:24:53.000Z",
           "author_name": "SightBringer",
@@ -607,16 +637,6 @@
           "url": "https://x.com/SportNState/status/2128262633749156153",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128256906187972740",
-          "created_at": "2026-12-02T22:36:02.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "More on Sam Ngata following in his father's footsteps 💚\n\n✍️: @ArmandoSalguero \nhttps://t.co/RzVUVi8T5S",
-          "url": "https://x.com/Outkick/status/2128256906187972740",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128242057193935207",
@@ -665,16 +685,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️A new Anthropic study found that 25% of young adults surveyed reported a decline in at least one skill as they adopted AI.\n\nAI is creating a human capital depletion cycle that conventional productivity metrics will initially mistake for economic progress.\n\nThe very activities",
           "url": "https://x.com/_The_Prophet__/status/2128223413944873094",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128215691496980980",
-          "created_at": "2026-12-02T19:52:15.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "This probably isn’t the Antonio Brown headline you expected to read. The former Steelers star got emotional while reuniting with Ben Roethlisberger, admitting he took Pittsburgh for granted and “ruined” his life by leaving.\n\nA rare throwback to the AB fans once loved, writes",
-          "url": "https://x.com/SportNState/status/2128215691496980980",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-          "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-        },
-        {
           "headline": "New federal school lunch rules would cut sugar, boost protein",
           "summary": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions. Officials also unveiled their first proposed definition of ultraprocessed food.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
+        },
+        {
+          "headline": "DOJ withholds memo on Qatari Air Force One, invoking privilege",
+          "summary": "The Justice Department is refusing to make public the legal analysis that determined President Trump could accept a luxury jumbo jet from the Qatari government, now in use as Air Force One.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/"
         },
         {
           "headline": "State Department sees high-level departures before Democrats take control of Congress",
@@ -811,16 +821,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-          "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+          "headline": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+          "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
         },
         {
-          "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-          "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the best-selling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+          "headline": "Warren Buffett mourned as far more than a great investor",
+          "summary": "The world is sharing its love and admiration for Warren Buffett, who died \"peacefully\" yesterday at the age of 96.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
+          "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
+        },
+        {
+          "headline": "Read Nvidia CEO Jensen Huang's opening statement to the Senate",
+          "summary": "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom of\" the scandal.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
         },
         {
           "headline": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
@@ -833,12 +849,6 @@
           "summary": "President Donald Trump plans to sign a bill to speed up the federal approval process for energy and infrastructure projects",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/trump-sign-bill-speed-permitting-energy-projects-promising-138627679"
-        },
-        {
-          "headline": "Russian diesel tankers blocked from entering New Jersey port",
-          "summary": "New Jersey turns away two Russian diesel tankers as the governor blasts Trump's deal with Putin to ship the fuel \"corrupt and illegal.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/"
         }
       ]
     },
@@ -846,6 +856,12 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
+        {
+          "headline": "Mark Pope was living his best life in lead-up to Kentucky’s upset win vs. Virginia",
+          "summary": "Jordan Prather-Imagn Images Mark Pope was living his best life in lead-up to Kentucky’s upset win vs. Virginia appeared first on ClutchPoints .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/mark-pope-living-best-life-150109276.html"
+        },
         {
           "headline": "Milan Momcilovic helps Kentucky rally for potential season-changing win, 76-73 over No. 2 Virginia",
           "summary": "Milan Momcilovic scored 26 points and Kentucky rallied from a 15-point deficit for a potentially season-changing victory, 76-73 over No. 2 Virginia",
@@ -859,22 +875,16 @@
           "url": "https://abcnews.com/Sports/wireStory/judd-bouda-lead-earthquakes-3-1-victory-dynamo-138624543"
         },
         {
-          "headline": "Five days after critical gaffes, Mark Pope's sharp pivots leads Kentucky to a stunning upset of No. 2 Virginia",
-          "summary": "Kentucky shocked No. 2 Virginia with an out-of-nowhere, 15-point comeback on the road.",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/kentucky-upsets-virginia-mark-pope-milan-momcilovic/"
-        },
-        {
-          "headline": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
-          "summary": "Cesc Fabregas' Como crashed out of the Coppa Italia with a home loss to Serie B side Cremonese",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/coppa-italia-shock-second-tier-cremonese-stun-como-with-2-0-victory/"
-        },
-        {
           "headline": "T.J. Nadeau scores 27 off bench to spark Tulane to 94-84 victory over Southern Miss",
           "summary": "T",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/tj-nadeau-scores-27-off-bench-spark-tulane-138624586"
+        },
+        {
+          "headline": "Lamine Yamal ruled out until January as Barcelona confirm mild right hamstring injury",
+          "summary": "FBL-ESP-LIGA-BARCELONA-ATLETICO MADRID - AFP Barcelona have been dealt a major setback after confirming that Lamine Yamal will be sidelined until the new year with a mild right hamstring injury. The 19-year-old winger was forced off during Wednesday's 2-1 victory over Atletico Madrid, leaving Hansi Flick without his standout performer for a crucial run…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/lamine-yamal-ruled-until-january-150330705.html"
         }
       ]
     },
@@ -883,28 +893,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’",
+          "summary": "Josh Safdie is keeping quiet about his next directorial outing after “Marty Supreme,” but as a producer, the recent Oscar nominee has plenty to share. After all, 2027 looks like a big year for Central Pictures, the company he co-founded in 2024 with Ronald Bronstein and Eli Bush.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/"
+        },
+        {
+          "headline": "Paramount’s New Powerhouse Finally Breaks Her Silence",
+          "summary": "She spent three decades making movies without ever sitting for a profile. Now, Skydance's Dana Goldberg co-runs Paramount and Warner Bros.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/dana-goldberg-paramount-warner-bros-skydance-1236766008/"
+        },
+        {
           "headline": "Tilly Norwood Creator Claims People Are ‘Starting to Accept’ AI Actress More: ‘I Think 2027 Is Going to Change Everything’",
           "summary": "Just over a year on from her somewhat incendiary unveiling on the world stage, AI actress Tilly Norwood is — slowly — winning over sceptics. At least that’s the claim from her creator Eline van der Velden.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/tilly-norwood-creator-says-ai-actress-more-accepted-1236964176/"
         },
         {
-          "headline": "‘Newport & the Great Folk Dream’ Sells to Magnolia, Sets Release Date (EXCLUSIVE)",
-          "summary": "“Newport & the Great Folk Dream,” a documentary narrated by Jack White that captures Newport Folk Festivals in the mid 1960s, has sold to Magnolia Pictures. It will be released at New York’s Film Forum on March 19 with additional cities to follow.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/newport-the-great-folk-dream-release-date-sells-magnolia-1236963159/"
-        },
-        {
           "headline": "Tribeca Studios, Lin-Manuel Miranda Family Fellowship, Hispanic Federation Set Second Colectivo Filmmaking Cohort (Exclusive)",
           "summary": "The three Latino filmmaking teams will develop original short films to world premiere at the 2027 Tribeca Festival, with the New York City Mayor's Office of Media and Entertainment providing grant support.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lin-manuel-miranda-colectivo-2026-short-film-teams-1236768366/"
-        },
-        {
-          "headline": "Rotterdam Film Fest to Honor ‘The Beast’ Cinematographer Josée Deshaies, Sets Jury Including ‘Roma’ Producer",
-          "summary": "The director of photography receiving the 2027 Robby Müller Award will also bring the Dutch premiere of Ira Sachs’ The Man I Love’ to IFFR.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/robbie-muller-award-the-beast-dp-josee-deshaies-jury-1236768561/"
         },
         {
           "headline": "Small moments lead to larger truths in new documentary about Richard Avedon",
@@ -919,28 +929,28 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Tinder Swindler’ Maker Marking Dolly The Sheep Anniversary With Human Cloning Podcast",
-          "summary": "EXCLUSIVE: The Tinder Swindler producer Raw is making a podcast about the global race to clone a human. The Human Race is being forged for Canada’s CBC and marks the 30th anniversary of the cloning of Dolly the Sheep.",
+          "headline": "Annecy Winner ‘The Violinist’ Takes Two Asian Academy Creative Awards, Including Best Feature Film, as Japan Tops Tally",
+          "summary": "Animated epic “The Violinist” won best feature film and best animation at the Asian Academy Creative Awards on Thursday, giving Singapore a coveted win in the feature category, though Japan topped the overall tally with eight wins after the night’s final prize went to a tie-breaker. “Thank you to the jury members for recognizing animation […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/awards/annecy-winner-the-violinist-asian-academy-creative-awards-1236964323/"
+        },
+        {
+          "headline": "Netflix House In Las Vegas To Feature Willy Wonka Chocolate Factory Tour, ‘Squid Game’ Challenge",
+          "summary": "Netflix says its third Netflix House location, opening next summer in Las Vegas, will allow visitors to tour Willy Wonka’s chocolate factory. The experience is tied in to the streamer’s release next year of Charlie vs.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/raw-podcast-human-cloning-dolly-sheep-griffin-blumer-1237239470/"
+          "url": "https://deadline.com/2026/12/netflix-house-las-vegas-willy-wonka-chocolate-factory-squid-game-1237239474/"
+        },
+        {
+          "headline": "‘The Morning Show’ Season 5: Release Date & First-Look Photos Of Reese Witherspoon, Jennifer Aniston In Final Season Of Apple TV Series",
+          "summary": "Apple TV has set the premiere date for the fifth and final season of The Morning Show, dropping the first two episodes on Wednesday, March 31, 2027. Season 5, starring and executive produced by Reese Witherspoon and Jennifer Aniston, has 10 episodes, with new episodes premiering weekly until the series finale on May 26, 2027.",
+          "source": "Deadline",
+          "url": "https://deadline.com/gallery/the-morning-show-season-5-release-date-photos/"
         },
         {
           "headline": "CBS’ Saturday Educational Lineup From Hearst Media Production Group Adds New Series “TradeMasters”",
           "summary": "CBS’ Saturday morning educational/informational programming block “CBS Wknd,” produced and distributed by Hearst Media Production Group, has added the new series “TradeMasters” to its lineup. The series, hosted by professional contractor/carpenter/renovator Dave Marrs (“Fixer to Fabulous”), debuts on Saturday, Jan.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/cbs-saturday-educational-lineup-trademasters-1236963767/"
-        },
-        {
-          "headline": "Prime Video Hunts A British ‘Yellowstone’ – “A Big, Dynastic Saga With An Iconic Central Lead”",
-          "summary": "What would dynastic family drama like Yellowstone look like at Prime Video? That’s a question its British commissioning team has been wrestling with over recent months.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/prime-video-hunts-yellowstone-style-dynastic-saga-1237239401/"
-        },
-        {
-          "headline": "Netflix to Open Las Vegas Entertainment Venue in Summer 2027, Including Wonka’s Chocolate Factory Tour",
-          "summary": "Netflix will open its third Netflix House entertainment venue next summer, this one stationed on the Las Vegas Strip. Inside the BLVD Las Vegas shopping center, the free-to-enter location will feature a Willy Wonka chocolate factory tour (a node to Netflix’s upcoming 2027 animated film, “Charlie vs the Chocolate Factory” and its “Wonka’s The Golden […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/netflix-house-las-vegas-willy-wonka-factory-summer-2027-1236963649/"
         },
         {
           "headline": "‘EastEnders,’ ‘Silent Witness’ Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry",
@@ -955,28 +965,28 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "TikTok Brings Back the TikTok Awards for a Second Year",
+          "summary": "Ariana Madix will host the event at L.A.'s Shrine Expo Hall next month.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/digital/tiktok-awards-return-ariana-madix-host-1236768598/"
+        },
+        {
+          "headline": "Indie Doc Platform Jolt.Film Rolls Out Audience Targeting Tool, Will Make It Free For Filmmakers In 2027",
+          "summary": "Jolt.film, an independent documentary platform co-founded by former Sundance Chief Product Officer Tara Hein-Phillips, has launched a new digital tool aimed at helping filmmakers identify and connect with audiences. The distributor intends to make the tool, called Audience Insight Modeler (AIM), available for free to all filmmakers in 2027.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/documentary-jolt-film-audience-targeting-distribution-1237238814/"
+        },
+        {
           "headline": "Yule Be Late For That Meeting: Holiday Season Puts NBCU 30 Rock Staffers In NY To The Test",
           "summary": "NBCUniversal has long been a holiday destination for viewers, airing annual specials like the Macy’s Thanksgiving Day Parade and the Rockefeller Center Christmas tree lighting. Off-camera, though, the season is more manic than merry for the roughly 7,000 workers reporting to the company’s Manhattan base at 30 Rock.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/nbcuniversal-30-rock-christmas-tree-tourists-employees-1237238676/"
         },
         {
-          "headline": "Netflix Is Recreating Willy Wonka’s Chocolate Factory for Its Latest Experiential Push",
-          "summary": "The streamer's upcoming Netflix House in Las Vegas will include a 'Charlie & The Chocolate Factory' experience alongside a familiar 'Squid Game' activation, and will debut an \"& Chill\" bar.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/netflix-recreating-willy-wonka-chocolate-factory-vegas-1236768273/"
-        },
-        {
           "headline": "Film Shoots On New York City Streets Are Soaring. That’s By Design",
           "summary": "Under Mayor Zohran Mamdani and commissioner Rafael Espinal, more movies, TV and commercial projects are filming on public property than at any time since the pandemic hit.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/film-shoots-new-york-city-streets-1236767433/"
-        },
-        {
-          "headline": "GOP Senator Puts Hold On Trump’s Nominee To The FCC",
-          "summary": "The Trump administration’s effort to get a third Republican commissioner on the FCC during the Senate’s lame duck session has stalled out, for now. Danielle Thumann Severs was nominated to serve on the commission earlier this year, a prospect that would give Republicans a 3-1 majority, with one vacancy.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/trump-fcc-nomination-hold-1237238808/"
         },
         {
           "headline": "Instagram Bans ‘Unlabeled Realistic AI Content’ From Recommendations",
@@ -991,37 +1001,37 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Pink Floyd Release Early Version of ‘Dogs’ to Mark 50th Anniversary of Animals Cover Shoot",
+          "headline": "Mastodon Mark Ozzy Osbourne’s Birthday With ‘Supernaut’ Cover",
+          "summary": "Atlanta band first performed Black Sabbath's Vol. 4 classic at Back to the Beginning concert before adding it their own setlist over the past year",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/mastodon-ozzy-osbourne-birthday-black-sabbath-supernaut-1235668954/"
+        },
+        {
+          "headline": "Tunji Balogun Named President of Urban Music at Warner Records",
+          "summary": "Warner Records announced Thursday (Dec. 3) that Tunji Balogun has been named president of urban music at the record label.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/tunji-balogun-warner-records-head-urban-music/"
+        },
+        {
+          "headline": "‘He Would Have Loved To See It Continue’: Barry Manilow, Brandi Carlile and More On Best Clive Davis Pre-Grammy Gala Memories",
+          "summary": "When Barry Manilow was nominated for record of the year for “Mandy” at the 1976 Grammys, his label, Arista Records, was still relatively new — and thus, there was no big party in place to fete the young crooner. So his label head, Clive Davis, decided to throw his own the evening before the ceremony.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/clive-davis-pre-grammy-gala-stories/"
+        },
+        {
+          "headline": "Pink Floyd Release Early Version of ‘Dogs’ to Mark 50th Anniversary of ‘Animals’ Cover Shoot",
           "summary": "Fifty years ago today, Pink Floyd made rock history by launching an inflatable pig named \"Algie\" into the sky above London's Battersea Power Station",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/pink-floyd-dogs-50th-animals-1235668354/"
-        },
-        {
-          "headline": "CD Baby Relaunches Distribution Platform Under Virgin Music",
-          "summary": "CD Baby announced on Wednesday (Dec. 2) that it was relaunching its distribution platform and is now aligned with IFPI’s Streaming Integrity Initiative (SII).",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/pro/cd-baby-relaunches-distribution-platform-virgin-music/"
-        },
-        {
-          "headline": "A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of ‘Dance Moms: New Era’: ‘Welcome to California’",
-          "summary": "JoJO Siwa is going back to the start. The 23-year-old dancer and pop star who launched her career as an 11-year-old on the competition show Dance Moms is returning to the franchise for the upcoming third season of the spin-off Dance Moms: A New Era .",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/culture/tv-film/jojo-siwa-star-season-3-dance-moms-new-era-1236393783/"
         },
         {
           "headline": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
           "summary": "The new parents debuted the track on Caleb Hearon’s HBO special Model Comedian",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/"
-        },
-        {
-          "headline": "Interpol: Tiny Desk Concert",
-          "summary": "Interpol, a touchstone of New York indie rock, bookends this beautifully languid performance with a couple fan favorites. (Image credit: Photo: Lexy Beale/NPR)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156635/interpol-tiny-desk-concert"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-03T09:49:59-05:00"
+  "updatedAt": "2026-12-03T10:19:19-05:00"
 }
