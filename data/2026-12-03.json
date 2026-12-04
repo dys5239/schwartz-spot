@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "US 'concerned' by reported plans to fund BBC with streaming service fee",
           "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
           "source": "BBC News",
@@ -60,12 +66,6 @@
           "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/"
         },
         {
-          "headline": "Number of billionaires hits record high, banking giant says",
-          "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "Mississippi lawmakers approve new state Supreme Court voting districts",
           "summary": "Mississippi's Republican-led Legislature has approved new voting districts for the state Supreme Court",
           "source": "ABC News",
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128709499993436580",
+          "created_at": "2026-12-04T04:34:28.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Imagine being the last generation capable of remembering a world that evolved at human speed. https://t.co/m2BhJcToyb",
+          "url": "https://x.com/_The_Prophet__/status/2128709499993436580",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128707132296196345",
+          "created_at": "2026-12-04T04:25:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Sen. Chris Coons says Commerce Secretary Howard Lutnick \"should either resign or be fired\" over Nvidia chips reaching China\n\n\"How did Howard Lutnick, the Secretary of Commerce, decide that it was a great idea to make money off of exporting chips rather than doing his job\"\n\n\"A https://t.co/Ui0rEJcvkI",
+          "url": "https://x.com/_Investinq/status/2128707132296196345",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128704400285671667",
           "created_at": "2026-12-04T04:14:13.000Z",
@@ -269,16 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128685725419995366",
-          "created_at": "2026-12-04T03:00:00.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️The qualities that brought you to one level of existence can become the very qualities preventing you from reaching the next.\n\nThe rarest individuals develop a sense of identity that transcends any particular version of themselves. Their allegiance is to their own evolution. https://t.co/W47a1AnYGJ",
-          "url": "https://x.com/_The_Prophet__/status/2128685725419995366",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128685472457388097",
           "created_at": "2026-12-04T02:59:00.000Z",
           "author_name": "The Kobeissi Letter",
@@ -335,16 +345,6 @@
           "author_handle": "LauraLoomer",
           "text": "I don’t understand why some people are freaking out about a mosque in Texas catching on fire. \n\nIt was probably just an accident like the fire that burned down Notre Dame Cathedral.",
           "url": "https://x.com/LauraLoomer/status/2128675863277564263",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128675675456606592",
-          "created_at": "2026-12-04T02:20:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "President Trump says US growth near 4.4% is \"not great\" and \"should be 15%, it should be 20%,\" and that the Fed has \"inflation yips\"\n\n\"Every time you start showing growth and good, good momentum, they raise interest rates\"\n\n\"Let's kill it. Let's kill the economy. It's going too https://t.co/ApeHb26m1c",
-          "url": "https://x.com/_Investinq/status/2128675675456606592",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi",
+          "summary": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/analysis-indias-parliamentary-expansion-draws-scrutiny-gerrymandering-gains-138655549"
+        },
+        {
           "headline": "Trump's East Potomac Park golf course plan approved despite overwhelming public opposition",
           "summary": "The National Capital Planning Commission has approved President Donald Trump's preliminary plans to convert a historic park into a championship golf course",
           "source": "ABC News",
@@ -807,12 +813,6 @@
           "summary": "Minnesota Democrat Jake Johnson, a high school math teacher running for office for the first time, has defeated Republican Rep.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407"
-        },
-        {
-          "headline": "Russia kills Ukrainian civilians in shopping mall and opera attacks",
-          "summary": "The fighting between Russia and Ukraine has worsened in the two weeks since President Trump met with Russian President Vladimir Putin and called him a friend. Russia has killed dozens of Ukrainian civilians in the past few days.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/russia-kills-ukrainian-civilians-shopping-mall-opera-attacks/"
         }
       ]
     },
@@ -821,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+          "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+        },
+        {
           "headline": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
           "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
-        },
-        {
-          "headline": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-          "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
         },
         {
           "headline": "5 major takeaways from Jensen Huang's Senate testimony today",
@@ -857,22 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "NHL scoring leader Connor McDavid has a goal and 2 assists in Oilers' 4-2 win over Capitals",
-          "summary": "EDMONTON, Alberta (AP) — NHL scoring leader Connor McDavid had a goal and two assists, Vasily Podkolzin added two goals and an assist and the Edmonton Oilers beat the Washington Capitals 4-2 on Thursday night for their third straight victory. McDavid has scored in five straight, giving him 18 for the season.",
+          "headline": "Hidalgo has 29 points, 10 steals and 8 assists, No. 12 Notre Dame women beat No. 13 Vanderbilt",
+          "summary": "NASHVILLE, Tenn. (AP) — Hannah Hidalgo had 29 points, 10 steals and eight assists, Leah Macy added 18 points and 11 rebounds and No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/nhl-scoring-leader-connor-mcdavid-041024173.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/hidalgo-29-points-10-steals-042429814.html"
         },
         {
-          "headline": "Rams fall short vs. Chiefs, 17-10: Instant analysis of Week 13 loss",
-          "summary": "As flashy and exciting as the Los Angeles Rams and Kansas City Chiefs have been on offense for the last 10 years, Thursday night's game was all about the defense. It was a far cry from their 54-51 shootout eight years ago, but that was to be expected with the way each defense had been playing coming in.",
+          "headline": "Monday Night Football: Chiefs stymie Rams 17-10",
+          "summary": "The Rams had five drives into Kansas City territory. They scored 10 points.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/rams-fall-short-vs-chiefs-040845662.html"
-        },
-        {
-          "headline": "Grading every SEC team after first month of hoops: Top takeaways, red flags, standout players, early concerns",
-          "summary": "How do we grade teams like Alabama, Vanderbilt, Kentucky, Tennessee and Florida after an illuminating first month of the college basketball season",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/sec-basketball-grades-november-takeaways-red-flags-standout-players/"
+          "url": "https://sports.yahoo.com/nfl/articles/monday-night-football-chiefs-stymie-041950066.html"
         },
         {
           "headline": "The upsets, the angst and the glory of an unforgettable college football season",
@@ -885,6 +879,12 @@
           "summary": "Luka Doncic made NBA history with a 45-point, 12-rebound, 11 assist and five-steal performance in New Orleans",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/luka-doncic-achieves-nba-45-point-triple-double-138634989"
+        },
+        {
+          "headline": "NHL scoring leader Connor McDavid has a goal and 2 assists in Oilers' 4-2 win over Capitals",
+          "summary": "EDMONTON, Alberta (AP) — NHL scoring leader Connor McDavid had a goal and two assists, Vasily Podkolzin added two goals and an assist and the Edmonton Oilers beat the Washington Capitals 4-2 on Thursday night for their third straight victory. McDavid has scored in five straight, giving him 18 for the season.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/nhl-scoring-leader-connor-mcdavid-041024173.html"
         }
       ]
     },
@@ -965,10 +965,10 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "MS Now & WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail",
-          "summary": "EXCLUSIVE and updated: Contract negotiations between MS Now and the Writers Guild of America East are ongoing towards a midnight ET deadline. With a possible strike in the cards beginning Friday, hosts, talking-head guests and Capitol Hill politicians have made it known to both sides they don’t plan on crossing any picket lines, literally or […]",
+          "headline": "MS NOW And WGAE Reach Tentative Agreement On New Contract",
+          "summary": "MS NOW said that they have reached an agreement in principle on a four-year contract with the Writers Guild of America, East, which represents about 300 staffers at the network. The union confirmed that a tentative agreement had been reached, with a vote in the coming days.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/msnow-wga-union-contract-talks-1237240145/"
+          "url": "https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469/"
         },
         {
           "headline": "Twitch Names New CEO One Day After The Departure Of Dan Clancy",
@@ -1001,6 +1001,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Slayyyter Suits Up for ‘Wor$t Man in America’: Stream It Now",
+          "summary": "You’ve met the worst girl in America — now meet her brother. Slayyyter has followed up her breakthrough LP Wor$t Girl in America with counterpart Wor$t Man in America , featuring nine new songs.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/slayyyter-wort-man-in-america-is-here-listen-1236394511/"
+        },
+        {
           "headline": "The 15 Biggest Revelations From Angie Martinez’s Full ‘Tupac Tapes’ Interview",
           "summary": "Following the explosive arrival of Angie Martinez’s The Tupac Tapes in November, Netflix released the full interview on Thursday (Dec. 3) between the radio legend and 2Pac from May 1996, and their two-hour chat at Pac’s California apartment has been added as the fifth episode in the docuseries.",
           "source": "Billboard",
@@ -1019,12 +1025,6 @@
           "url": "https://www.rollingstone.com/music/music-news/cardi-b-jamaican-festival-organizer-lawsuit-1235669733/"
         },
         {
-          "headline": "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
-          "summary": "Houston rapper Sauce Walka has been arrested in Texas on federal human trafficking charges. The FBI’s Houston field office announced on X on Thursday (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/pro/rapper-sauce-walka-arrested-human-trafficking-charges/"
-        },
-        {
           "headline": "Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
           "summary": "A Bronx judge signed the ruling five months after the hip-hop pioneer's death",
           "source": "Rolling Stone",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T23:19:11-05:00"
+  "updatedAt": "2026-12-03T23:47:11-05:00"
 }
