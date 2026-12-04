@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "School bus driver faces drunk driving, child abuse charges following crash",
+          "summary": "The Grand Blanc Community Schools bus driver was captured on surveillance footage leaving the roadway and ramming into a parked vehicle and two mailboxes.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/michigan-school-bus-driver-faces-drunk-driving-child/story?id=138667656"
+        },
+        {
+          "headline": "Princeton student released from ICE custody after judge's order",
+          "summary": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/"
+        },
+        {
+          "headline": "Huang lost security clearance after leaving Nvidia last month",
+          "summary": "Although Jensen Huang was reinstated as Nvidia CEO on Nov. 23, as of Friday — 11 days later — his security clearance had not been restored, according to three sources.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/"
+        },
+        {
           "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
           "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents",
-          "summary": "President Trump's former national security adviser, John Bolton, has been sentenced to six months in prison for unlawfully retaining classified information.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
-        },
-        {
           "headline": "Trump signs permitting bill: How it could reshape the energy landscape",
           "summary": "Climate and environment groups are split on BAAJA, which would overhaul permitting.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782"
-        },
-        {
-          "headline": "Chef brutally beaten in subway assault dies, his family announces",
-          "summary": "The Brooklyn chef who was beaten in a vicious attack when he stepped off a D train in Borough Park on Thanksgiving Eve has died, his family announced Friday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
-        },
-        {
-          "headline": "Rocky Huang hearing is a big setback for Nvidia, experts say",
-          "summary": "If the Nvidia CEO hoped his trip to Capitol Hill would defuse the scandal, he was wrong. \"The knives are going to get sharpened,\" one Wall Street analyst said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jensen-huang-senate-hearing-nvidia-china-megaspeed/"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128975130768367970",
+          "created_at": "2026-12-04T22:10:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "As someone who is notorious for mispronouncing words on live radio, even I don’t understand how you read “Alibaba” on a piece of paper during a Senate hearing and come up with “Ali-ABBA” three times in a row.\n\nEither Elizabeth Warren was partaking in the classic Democrat ritual https://t.co/qaCVRNpqTt",
+          "url": "https://x.com/glennbeck/status/2128975130768367970",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128973560916152539",
+          "created_at": "2026-12-04T22:03:45.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "HORRIFYING: School principal beaten by a mob of teens after using his own body as a human shield to protect a young girl.\n\nDisturbing footage out of St. Louis reportedly shows the principal shielding the girl from an attack before the group turns its violence on him.\n\nA man",
+          "url": "https://x.com/RealAmVoice/status/2128973560916152539",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128972322115584353",
+          "created_at": "2026-12-04T21:58:50.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "SUMMARY OF NVIDIA'S, $NVDA, STATEMENT ON 10-Q DELAY:\n\n1. Nvidia now expects to file its 10-Q by December 9th\n\n2. Identifies \"material weaknesses\" in internal controls over financial reporting\n\n3. No misstatements of previously issued financial statements identified as a result of",
+          "url": "https://x.com/KobeissiLetter/status/2128972322115584353",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128971250064388556",
+          "created_at": "2026-12-04T21:54:35.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, says it will be unable to file its 10-Q by the 5:30 PM ET deadline on December 4th, but expects to file within the standard 5-day extension window.\n\nNvidia says it is also re-evaluating and reviewing its disclosures following recent hearings before US",
+          "url": "https://x.com/KobeissiLetter/status/2128971250064388556",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128969598662054053",
+          "created_at": "2026-12-04T21:48:01.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Two ways it could be cheaper than this estimate:\n\n1.  Custom chips instead of GPUs. Even 100 times better per watt still leaves roughly 90 years per key at 100 MW. That would be a government project for a few prize keys, not a thief's tool. \n\n2.  A one-time setup cost per https://t.co/HkvYUnOqzb",
+          "url": "https://x.com/_The_Prophet__/status/2128969598662054053",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128969034448404823",
           "created_at": "2026-12-04T21:45:46.000Z",
@@ -269,16 +319,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128950659600851395",
-          "created_at": "2026-12-04T20:32:45.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "“Richer, stronger, safer, and more magnificent than ever before!”\n\nPresident Trump delivers a powerful message about America’s future before officially breaking ground on TSMC’s massive semiconductor manufacturing expansion in Arizona.\n\nTrump says his administration is restoring https://t.co/aPunCWMMAT",
-          "url": "https://x.com/RealAmVoice/status/2128950659600851395",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128947507879149751",
           "created_at": "2026-12-04T20:20:14.000Z",
           "author_name": "OutKick",
@@ -347,26 +387,6 @@
           "url": "https://x.com/_The_Prophet__/status/2128942622748373006",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128941408497332415",
-          "created_at": "2026-12-04T19:56:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Sentiment update:\n\nThe newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion.\n\nJust 24 hours ago, the narrative was that the world was ending due to AI's ability to \"break encryption.\"\n\nDays ago, the",
-          "url": "https://x.com/KobeissiLetter/status/2128941408497332415",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128930687721877601",
-          "created_at": "2026-12-04T19:13:24.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: MicroStrategy, $MSTR, extends losses to nearly -10% on the day as unrealized losses on the company’s Bitcoin holdings near -$23 billion.\n\nThe stock is now down -88% from its record high. https://t.co/A86fV8EEAj",
-          "url": "https://x.com/KobeissiLetter/status/2128930687721877601",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128930081397510319",
@@ -679,16 +699,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128851294534422696",
-          "created_at": "2026-12-04T13:57:55.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/4/26 https://t.co/eUzFI7fB2l",
-          "url": "https://x.com/glennbeck/status/2128851294534422696",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128848713133007236",
           "created_at": "2026-12-04T13:47:39.000Z",
           "author_name": "SpaceX",
@@ -749,16 +759,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128709499993436580",
-          "created_at": "2026-12-04T04:34:28.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️Imagine being the last generation capable of remembering a world that evolved at human speed. https://t.co/m2BhJcToyb",
-          "url": "https://x.com/_The_Prophet__/status/2128709499993436580",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128690148779110649",
           "created_at": "2026-12-04T03:17:35.000Z",
           "author_name": "Tim Pool",
@@ -803,16 +803,16 @@
           "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/"
         },
         {
+          "headline": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president. (Image credit: Chip Somodevilla)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+        },
+        {
           "headline": "Recount nearing completion in Ohio county where results from over 2,500 ballots went uncounted",
           "summary": "Elections officials in northwest Ohio are almost done recounting a legislative race whose outcome appeared to be reversed after more than 2,500 ballots excluded from final results were counted",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/recount-nearing-completion-ohio-county-results-2500-ballots-138670446"
-        },
-        {
-          "headline": "FBI interviews former USAID officials about documents newly posted on agency website",
-          "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
         }
       ]
     },
@@ -821,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+          "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+        },
+        {
           "headline": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
           "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html"
-        },
-        {
-          "headline": "Bitcoin faces a race against time to prepare for quantum threat",
-          "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
         },
         {
           "headline": "Warren Buffett has been buried in a small ceremony, his son tells the AP",
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Player Ratings: Bayern Munich 1-0 Paderborn",
-          "summary": "Photo by Getty Images | Getty Images Bayern Munich outlasted Paderborn with a 1-0 outing at the Allianz Arena. Michael Olise scored the game winner and Sven Ulreich played out of his mind to secure the clean sheet.",
+          "headline": "Trailfinders edge out Bears to go top of PWR",
+          "summary": "Trailfinders hooker Cristina Blanco plays international rugby for Spain [Getty Images] Cristina Blanco ran over two tries as Trailfinders climbed to the top of the Premiership Women's Rugby table with a 48-33 victory over Bristol Bears. Trailfinders had chalked up wins over Loughborough Lightning and Harlequins in their opening two matches and the…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/player-ratings-bayern-munich-1-212815988.html"
+          "url": "https://sports.yahoo.com/general/articles/trailfinders-edge-bears-top-pwr-220451096.html"
+        },
+        {
+          "headline": "Coleraine beat Limavady United after controversial red card",
+          "summary": "Irish Premiership Limavady United 0 - 4 Coleraine FT Coleraine cut Linfield's lead at the top of the Irish Premiership to a single point as they eased to victory over 10-man Limavady United. The Roesiders came into the game with their north-west neighbours full of expectation after winning five out of their last six home games.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/coleraine-beat-limavady-united-controversial-220112477.html"
         },
         {
           "headline": "Chiefs' win over the Rams tightens the NFC playoff race for the 7th playoff spot",
@@ -875,16 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/avdija-henderson-lead-trail-blazers-118-109-victory-138657093"
         },
         {
-          "headline": "Defenseman Shea Theodore scores twice in the Golden Knights' 6-1 win over the Mammoth",
-          "summary": "Defenseman Shea Theodore scored twice to help the Vegas Golden Knights beat the Utah Mammoth 6-1 on Thursday night",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/defenseman-shea-theodore-scores-golden-knights-6-1-138657272"
-        },
-        {
-          "headline": "Where to watch Indiana vs. UCLA: Big Ten Championship Game live stream, TV, kickoff time, prediction",
-          "summary": "A College Football Playoff spot is on the line in Indianapolis when the Hoosiers and Bruins meet for the Big Ten crown",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/indiana-ucla-where-to-watch-tv-channel-streaming-kickoff-time-big-ten-championship-game-2026/"
+          "headline": "PSG beat Toulouse to consolidate grip on Ligue 1",
+          "summary": "PSG's Spanish forward Ferran Torres celebrates scoring against Toulouse (Lionel BONAVENTURE) Paris Saint-Germain, five days ahead of a Champions League trip to Aston Villa, beat Toulouse 2-0 on Friday to consolidate their grip on Ligue 1. The reigning European champions had American defender Mark McKenzie to thank for an own goal to open their account.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/psg-beat-toulouse-consolidate-grip-220100586.html"
         }
       ]
     },
@@ -893,20 +893,20 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "‘Spider-Man: Beyond the Spider-Verse’ Reveals Emotional First Trailer",
-          "summary": "Shameik Moore joined directors Bob Persichetti and Justin K. Thompson on stage at CCXP in Brazil to tease Sony's animated sequel that hits theaters next summer.",
+          "headline": "No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie ‘Tickle Monster’ in a 5-Studio Bidding War (Exclusive)",
+          "summary": "They planned to submit their low-budget horror movie to festivals and hope to find a buyer there. Now the movie starring Emma Myers and Shawn Hatosy is headed for a major studio release.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/"
         },
         {
-          "headline": "David Harbour Talks ‘Violent Night 2’ and the Day Real Thieves Robbed a Fake Jewelry Store on Set",
-          "summary": "The recent Emmy winner also discusses his confidence in 'Avengers: Doomsday,' the end of 'Stranger Things' and his upcoming Rambo prequel.",
+          "headline": "How Disney Became Vexed by ‘Hexed’",
+          "summary": "A last-minute creative overhaul couldn't save a movie, which opened to just $32 million over a long holiday weekend and highlights the challenges of launching original animated movies.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/david-harbour-violent-night-2-avengers-doomsday-1236769760/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/hexed-disney-movie-bombed-1236769759/"
         },
         {
-          "headline": "Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors Because It’s ‘Slop’: It ‘Will Be a Tool We Use’",
-          "summary": "Matt Damon isn’t worried about AI replacing actors anytime soon. During a “BAFTA: Life in Pictures” event on Friday night, Damon was asked by Paul Greengrass — who has directed him in four movies, including three from the Jason Bourne franchise — what he thinks AI means for the future of filmmaking.",
+          "headline": "Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’",
+          "summary": "Matt Damon isn’t worried about AI replacing actors or directors anytime soon. During a “BAFTA: Life in Pictures” event in London on Friday night, Damon was asked by Paul Greengrass — who has directed him in four movies, including three from the Jason Bourne franchise — what he thinks AI means for the future of […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/"
         },
@@ -929,6 +929,18 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Olivia Colman Unpacks Monologue That “Totally Clinched” Mrs. Bennet Role For Her In Netflix’s ‘Pride And Prejudice’; Co-Star Rufus Sewell Praises Her “Last Word” Moments",
+          "summary": "Olivia Colman’s Mrs. Bennet anchors Netflix’s new take on Pride and Prejudice, adapted by Dolly Alderton from Jane Austen’s beloved novel, in several key moments involving intimate speeches to family members.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/olivia-colman-monologue-mrs-bennet-pride-and-prejudice-1237241113/"
+        },
+        {
+          "headline": "China Cracks Down on 500,000 “Harmful, Vulgar” Microdramas in Thriving Sector",
+          "summary": "Around 195,000 offending vertical dramas have been taken down, and another 280,000 short works have been “cleaned up” by Chinese authorities.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/china-cracks-down-microdramas-1236769836/"
+        },
+        {
           "headline": "Bernadette Peters Joins ‘NCIS: New York’ As Guest Star",
           "summary": "Bernadette Peters will join the cast of CBS’ LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer’s (Scott Caan) mom.",
           "source": "Deadline",
@@ -945,18 +957,6 @@
           "summary": "Paramount Skydance, the predecessor company to Skydance prior to its merger with Warner Bros. Discovery, is the target of a proposed class-action lawsuit brought by a former CBS News IT manager alleging the company failed to protect private personal information for thousands of current and former employees.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/"
-        },
-        {
-          "headline": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
-          "summary": "ESPN has reshuffled its top executive ranks, giving Burke Magnus and Rosalyn Durant updated roles and responsibilities. Durant, who had been EVP of Programming & Acquisitions, has been named Head of Sports Integration, Optimization, and Innovation.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/espn-executives-rosalyn-durant-burke-magnus-1237240949/"
-        },
-        {
-          "headline": "Elisabeth Moss to Lead ‘The Break-In’ Limited Series at Peacock",
-          "summary": "The series comes from the producing team behind 'All Her Fault,' including creator Megan Gallagher.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/elisabeth-moss-the-break-in-peacock-1236769745/"
         }
       ]
     },
@@ -964,6 +964,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
+          "summary": "ESPN has reshuffled its top executive ranks, giving Burke Magnus and Rosalyn Durant updated roles and responsibilities. Durant, who had been EVP of Programming & Acquisitions, has been named Head of Sports Integration, Optimization, and Innovation.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/espn-executives-rosalyn-durant-burke-magnus-1237240949/"
+        },
         {
           "headline": "Paramount Hit With Class Action Over Employee Data Breach",
           "summary": "The allegedly stolen data includes a directory of roughly 99,000 company employees, payroll records, social security numbers, home addresses and dates of birth, among other sensitive information.",
@@ -977,22 +983,16 @@
           "url": "https://deadline.com/2026/12/john-wayne-airport-name-trump-sean-duffy-1237240864/"
         },
         {
-          "headline": "‘Ted Lasso’ & ‘Industry’ Actor Toheeb Jimoh Signs With UTA",
-          "summary": "EXCLUSIVE: United Talent Agency has signed Toheeb Jimoh for representation in all areas. Jimoh broke out as Nigerian footballer Sam Obisanya in Apple TV+’s Ted Lasso, earning a Primetime Emmy nomination for Outstanding Supporting Actor in a Comedy Series.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/toheeb-jimoh-signs-uta-agency-1237240810/"
-        },
-        {
-          "headline": "ESPN Shakes Up C-Suite as Super Bowl Looms",
-          "summary": "Burke Magnus will oversee all programming, sports rights and league relationships, while Rosalyn Durant will work to bring ESPN to other parts of Disney, as well as the company's AI efforts.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/espn-shakes-up-c-suite-burke-magnus-rosalynt-durant-role-1236769567/"
-        },
-        {
           "headline": "‘Unauthorised Absence’: A Rallying Cry From Children and Parents to Change School Systems That Cause ‘Harm and Trauma’",
           "summary": "A failure to recognize and support neurodivergent children’s needs underpins the upsetting experience for many families eager to educate their children within a system that appears stubborn to change. “Unauthorised Absence” follows a 9-year-old child named Thea, who is becoming increasingly distressed in school.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/unauthorised-absence-rallying-cry-from-children-parents-to-change-school-systems-1236965285/"
+        },
+        {
+          "headline": "‘Child of the Rouge’ Acquired by Mubi Ahead of Bill Nighy-Hosted London Screening With Director Taz F. Stark",
+          "summary": "Taz F. Stark wrote a film, assembled an entire cast and crew and made it to his first day on set as a director.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/child-of-the-rouge-taz-f-stark-directorial-debut-1236963496/"
         }
       ]
     },
@@ -1000,6 +1000,18 @@
       "id": "music",
       "title": "Music",
       "stories": [
+        {
+          "headline": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
+          "summary": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing Friday",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/"
+        },
+        {
+          "headline": "TV Show ‘Cupertino’ Claimed a Song Had 300,000 Daily Downloads. How Many Do Songs Really Get?",
+          "summary": "In the TV drama Cupertino, two Silicon Valley lawyers realize all the law firms in the area are making big paydays working with the tech companies rather than the little guys. In an episode titled “Yungwood,” named after a fictional rapper, the show explores real-world issues impacting the music industry as AI-generated songs continue to disrupt streaming.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/cupertino-fact-check-ai-music-episode-download-streaming/"
+        },
         {
           "headline": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
           "summary": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
@@ -1013,25 +1025,13 @@
           "url": "https://www.billboard.com/music/chart-beat/dan-shays-say-so-tops-country-airplay-chart-1236395934/"
         },
         {
-          "headline": "YFN Lucci Scores First No. 1 Rap Album With ‘everything I said I am. / everything she said she is’",
-          "summary": "YFN Lucci achieves his first No. 1 on Billboard ’s Top Rap Albums chart as everything I said I am.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/yfn-lucci-everything-said-number-1-top-rap-albums-chart-1236393960/"
-        },
-        {
           "headline": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
           "summary": "Country legend's estate and soda makers reach agreement over a year after lawsuit brought forth by the ELVIS Act",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/"
-        },
-        {
-          "headline": "What song hit you hard in 2026?",
-          "summary": "Tell us about a new song from 2026 that hit you particularly hard this year — one you ugly cried to, had on constant repeat, or just spoke to you in a way unlike any other. (Image credit: Keith Oshiro)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/04/g-s1-156812/what-song-hit-you-hard-in-2026"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-04T16:46:55-05:00"
+  "updatedAt": "2026-12-04T17:14:56-05:00"
 }
