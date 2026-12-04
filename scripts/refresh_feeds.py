@@ -242,7 +242,11 @@ SPORTS_BETTING_RE = re.compile(
 # Editor (Nov 22): BBC "The Papers" press review and CBS "Sunday Morning" promo posts.
 # Editor (Dec 2): ABC's 24/7 livestream placeholder ("LIVE: ABC News Live", /video/41463246/)
 # held a News slot 2 runs today, 11 runs since Nov 15.
-JUNK_NEWS_RE = re.compile(r"^the papers:|^this week on .?sunday morning|^live: abc news live\b", re.I)
+# Editor (Dec 3): CBS MoneyWatch monthly rate listicles ("Best CD rates of
+# December 2026", "High-yield savings accounts: Best rates and top picks of ...")
+# are evergreen service pieces, not news.
+JUNK_NEWS_RE = re.compile(r"^the papers:|^this week on .?sunday morning|^live: abc news live\b"
+                          r"|^best (cd|savings|money market) rates\b|^high-yield savings accounts:", re.I)
 # Editor (Nov 22): Sports — AP automated small-college score templates
 # ("Lipscomb secures 92-67 win over Milligan", "George Mason defeats South
 # Florida 73-62") and betting odds/picks posts. Not a team filter.
@@ -708,6 +712,25 @@ def headline_words(story: dict) -> frozenset:
     return frozenset(w for w in words if len(w) > 2 and w not in STOP_WORDS)
 
 
+HEADLINE_FIGURE_RE = re.compile(r"\$?(\d[\d,.]*)")
+
+
+def headline_figures(story: dict) -> frozenset:
+    """Editor (Dec 3): distinctive figures ("$415", "3,000") for near-dup checks.
+
+    headline_words drops numbers, so "YouTube Will Pay $415 Million for Oscars..."
+    (TV) and "YouTube's $415 Million Oscars Deal Revealed..." (Media) shared only
+    4 words and both ran 3 times. Years and 1-2 digit numbers are ignored.
+    """
+    out = set()
+    for raw in HEADLINE_FIGURE_RE.findall(story.get("headline") or ""):
+        n = raw.rstrip(".,").replace(",", "")
+        if re.fullmatch(r"(19|20)\d\d", n) or len(n.replace(".", "")) < 3:
+            continue
+        out.add("#" + n)
+    return frozenset(out)
+
+
 def near_duplicate(a: frozenset, b: frozenset) -> bool:
     """Editor (Nov 21): same story, lightly reworded headline (e.g. CBS vs ABC wire)."""
     small = min(len(a), len(b))
@@ -1091,7 +1114,7 @@ def pick_section(
         hkey = headline_key(story)
         if not key or key in seen or key in used or hkey in seen or hkey in used:
             return
-        words = headline_words(story)
+        words = headline_words(story) | headline_figures(story)
         if any(near_duplicate(words, w) for w in seen_words + used_words):
             return
         if per_source.get(story.get("source") or "", 0) >= cap[0]:
@@ -1172,7 +1195,7 @@ def pick_section(
     picked = picked[:MAX_PER_SECTION]
     used.update(story_key(s) for s in picked)
     used.update(headline_key(s) for s in picked)
-    used_words.extend(headline_words(s) for s in picked)
+    used_words.extend(headline_words(s) | headline_figures(s) for s in picked)
     return picked
 
 
