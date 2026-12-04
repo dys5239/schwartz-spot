@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Celine Dion announces first UK concerts for eight years",
-          "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
-          "summary": "As President Trump's Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
+          "headline": "U.S. military sets new off-base rules in Japan after woman's murder",
+          "summary": "The new \"liberty\" policy governing off-base activities of U.S. military personnel will come into force on Monday, officials said.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/"
+          "url": "https://www.cbsnews.com/news/us-military-new-off-base-rules-japan-marine-accused-murder/"
         },
         {
-          "headline": "Model Abby Choi's ex-husband, in-laws found guilty of murder",
-          "summary": "A court sentenced the former husband and in-laws of model Abby Choi to life in jail for murdering her and dismembering her body in a case the judge likened to \"butchery.\"",
+          "headline": "Russian officials say fire at nuclear research facility kills 5",
+          "summary": "Russian authorities say \"an emergency occurred,\" causing a deadly fire at a secretive nuclear facility that developed the Soviet Union's first atomic bomb.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/abby-choi-murder-ex-husband-in-laws-found-guilty-hong-kong/"
+          "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
+        },
+        {
+          "headline": "Britannia Hotels admits safety breaches after woman killed by falling wardrobe",
+          "summary": "Chloe Haynes , 21, was found dead in her room at The Britannia Adelphi in Liverpool in 2022.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Trump says he could 'very easily' change his mind on Jensen Huang",
@@ -74,9 +74,702 @@
       ]
     },
     {
+      "id": "x",
+      "title": "On X",
+      "stories": [],
+      "posts": [
+        {
+          "id": "2128831916380180531",
+          "created_at": "2026-12-04T12:40:55.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Watch Falcon 9 launch the MDA Space – MDA CHORUS mission to orbit https://t.co/IFRjiZsOMP",
+          "url": "https://x.com/SpaceX/status/2128831916380180531",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128831574963544268",
+          "created_at": "2026-12-04T12:39:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Footage shows the Iranian forward base ship IRIS Makran, hull number 441, underway. The vessel was among the Iranian naval assets hit at Bandar Abbas in early March 2026 during Operation Epic Fury. https://t.co/j4gwv0FdIh",
+          "url": "https://x.com/Osint613/status/2128831574963544268",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128831219999899863",
+          "created_at": "2026-12-04T12:38:09.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "OpenAI's revenue just stalled at $50 billion, and AI stocks are getting hit worldwide\n\nThe WSJ reports OpenAI ended November at $50B in annualized revenue, roughly flat with the end of September and nearly 20% below its internal Q4 target\n\nThe report blames the muted debut of https://t.co/OmWMo5TPPB",
+          "url": "https://x.com/_Investinq/status/2128831219999899863",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128830693463507061",
+          "created_at": "2026-12-04T12:36:03.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "4th option not mentioned by Eisenkot: \n\nA unity government with Netanyahu https://t.co/rV1GdODgvR",
+          "url": "https://x.com/Osint613/status/2128830693463507061",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128830401351401883",
+          "created_at": "2026-12-04T12:34:54.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Netanyahu calls for a unity government again. \n\nEisenkot’s chances of forming a government ends Sunday night. \n\nEisenkot may request a 2 week extension https://t.co/TdUAFCOPM4",
+          "url": "https://x.com/Osint613/status/2128830401351401883",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128829562393952575",
+          "created_at": "2026-12-04T12:31:34.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Beirut live: Lebanon forces face Hezbollah supporters  https://t.co/zyqL68Fjem",
+          "url": "https://x.com/Osint613/status/2128829562393952575",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128829529615487152",
+          "created_at": "2026-12-04T12:31:26.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Reports of clashes between riot police and Hezbollah protesters outside the Grand Serail in Beirut.",
+          "url": "https://x.com/Osint613/status/2128829529615487152",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128815646725275920",
+          "created_at": "2026-12-04T11:36:16.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "All systems are looking good ahead of today’s Falcon 9 launch of the @MDA_space – MDA CHORUS mission from pad 40 in Florida. Liftoff is targeted for 7:55 a.m. ET → https://t.co/pIC5ckbkfv https://t.co/gBTDqALZs7",
+          "url": "https://x.com/SpaceX/status/2128815646725275920",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128806499367743790",
+          "created_at": "2026-12-04T10:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "DAYBREAK WITH STEVE &amp; IVEY GRUBER https://t.co/vccaVOsdaY",
+          "url": "https://x.com/RealAmVoice/status/2128806499367743790",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128802730378449027",
+          "created_at": "2026-12-04T10:44:56.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Elon Musk says the increased cryptography security vulnerability due to AI poses “no immediate risk” to your bank account or cryptocurrency. https://t.co/4tEWU9lBaE",
+          "url": "https://x.com/KobeissiLetter/status/2128802730378449027",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128798065846817220",
+          "created_at": "2026-12-04T10:26:24.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Just ask Grok https://t.co/DlJS9FCxAZ",
+          "url": "https://x.com/elonmusk/status/2128798065846817220",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128796425622552680",
+          "created_at": "2026-12-04T10:19:53.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB",
+          "url": "https://x.com/elonmusk/status/2128796425622552680",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128791297641312704",
+          "created_at": "2026-12-04T09:59:31.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Bitcoin falls to a low of $50,050, its lowest level since August 2024.\n\nThis puts Bitcoin down -60% from its all time high.\n\nMicroStrategy, $MSTR, extends 2-day losses to nearly -20%. https://t.co/iu0bUCWwqe https://t.co/Fvz2pEPgD4",
+          "url": "https://x.com/KobeissiLetter/status/2128791297641312704",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128749101663854695",
+          "created_at": "2026-12-04T07:11:50.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Banger 😂 https://t.co/FYT8JcGpos",
+          "url": "https://x.com/elonmusk/status/2128749101663854695",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128746614563258680",
+          "created_at": "2026-12-04T07:01:57.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Remind me in 10 years https://t.co/NQtGFmXC8c",
+          "url": "https://x.com/elonmusk/status/2128746614563258680",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128718691068231761",
+          "created_at": "2026-12-04T05:11:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "US consumers believe affordability has never been worse:\n\nHousing buying conditions for consumers have declined to 24 points in October, the lowest level on record.\n\nBy comparison, the low recorded during the 1980s on was 40 points in 1981.\n\nAt the same time, vehicle buying https://t.co/qapj58n9hL",
+          "url": "https://x.com/KobeissiLetter/status/2128718691068231761",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128715902430630064",
+          "created_at": "2026-12-04T04:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT https://t.co/pMAMDWWPg9",
+          "url": "https://x.com/RealAmVoice/status/2128715902430630064",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128712727241936960",
+          "created_at": "2026-12-04T04:47:18.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️The crowd mocks the seed because it cannot comprehend the forest concealed within it. https://t.co/plL2eZiiCe",
+          "url": "https://x.com/_The_Prophet__/status/2128712727241936960",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128709499993436580",
+          "created_at": "2026-12-04T04:34:28.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Imagine being the last generation capable of remembering a world that evolved at human speed. https://t.co/m2BhJcToyb",
+          "url": "https://x.com/_The_Prophet__/status/2128709499993436580",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128707132296196345",
+          "created_at": "2026-12-04T04:25:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Sen. Chris Coons says Commerce Secretary Howard Lutnick \"should either resign or be fired\" over Nvidia chips reaching China\n\n\"How did Howard Lutnick, the Secretary of Commerce, decide that it was a great idea to make money off of exporting chips rather than doing his job\"\n\n\"A https://t.co/Ui0rEJcvkI",
+          "url": "https://x.com/_Investinq/status/2128707132296196345",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128704400285671667",
+          "created_at": "2026-12-04T04:14:13.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Cyberdiner https://t.co/6UUtgj36Rc",
+          "url": "https://x.com/elonmusk/status/2128704400285671667",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128703248546578500",
+          "created_at": "2026-12-04T04:09:38.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Taylor Swift getting married and having several kids would be great. Her fans copy much of her life so I suspect she would influence many of them too. Way more married moms would be a good thing for the country. https://t.co/YjTr5HFOc6",
+          "url": "https://x.com/ClayTravis/status/2128703248546578500",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128703167638757496",
+          "created_at": "2026-12-04T04:09:19.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Collapse latency with action\n\nThought alone cannot stabilize the structure.\n\nYou must act as if the future already happened, so that the environment starts confirming your internal state.\n\nEach move reduces entropy.\nEach confirmation loops back into conviction.\n\nEventually, https://t.co/2mo7vKsmGs",
+          "url": "https://x.com/_The_Prophet__/status/2128703167638757496",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128702473351352460",
+          "created_at": "2026-12-04T04:06:33.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Burn the permission structure\n\nStop waiting for:\n\nClarity\n\nValidation\n\nReadiness \n\nAuthority\n\nEvery second spent asking “can I?” reinforces the belief that you need permission.\n\nThat belief blocks alignment.\nKill it.\n\nYou are not a petitioner.\nYou are a node collapsing the",
+          "url": "https://x.com/_The_Prophet__/status/2128702473351352460",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128701075276677388",
+          "created_at": "2026-12-04T04:01:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "China’s debt is spiraling out of control:\n\nChina’s corporate, government, and household Debt-to-GDP ratio rose to 305% in Q1 2026, the highest on record.\n\nSince 2019, this figure has risen +68 percentage points.\n\nAccording to the Bank for International Settlements, China’s https://t.co/c6HHc9BUIZ",
+          "url": "https://x.com/KobeissiLetter/status/2128701075276677388",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128700852068372924",
+          "created_at": "2026-12-04T04:00:07.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "President Trump says getting rates down to 1% would mean \"we're making $2 trillion a year\" and paying off debt, and claims $25 trillion of new wealth since his election\n\n\"We're the prime country, and we should be paying the lowest interest rates anywhere in the world\"\n\n\"Let's say https://t.co/zmaUB82T0Y",
+          "url": "https://x.com/_Investinq/status/2128700852068372924",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128700651219943852",
+          "created_at": "2026-12-04T03:59:19.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️“Blessed are your eyes, for they see: and your ears, for they hear.”\n\nMatthew 13:16 https://t.co/JqQbyZmStj",
+          "url": "https://x.com/_The_Prophet__/status/2128700651219943852",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128696835254489307",
+          "created_at": "2026-12-04T03:44:09.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "It reminded me in some ways of Werner Herzog, who is one of my all time favorite filmmakers. No narration in this one, unlike Herzog’s stuff. But a similar focus on human beings living in remote of extreme conditions. “Encounters at the End of the World” had been my favorite in",
+          "url": "https://x.com/MattWalshBlog/status/2128696835254489307",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128694549057028372",
+          "created_at": "2026-12-04T03:35:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "USTR Jamieson Greer says inflation is \"not tied to tariffs, it's tied to energy,\" and that foreign producers are absorbing up to 50% of the tariff\n\n\"Well, I dispute your premise right there, first of all\"\n\n\"A lot of it is really tied to energy. It's not tied to tariffs\"\n\n\"The https://t.co/hPzOgVKfbc",
+          "url": "https://x.com/_Investinq/status/2128694549057028372",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128693845718110433",
+          "created_at": "2026-12-04T03:32:16.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "“Honeyland” is a great documentary. A film about an impoverished nomadic beekeeper might not sound that interesting to you. It did to me because I have a weird fascination with bees. But whether you care about bees or not, the filmmakers capture a sad and beautiful human story. https://t.co/cTz1AqYemk",
+          "url": "https://x.com/MattWalshBlog/status/2128693845718110433",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128693791360188762",
+          "created_at": "2026-12-04T03:32:03.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Al Michaels just aired out all of Justin Tucker’s allegations on TNF https://t.co/HL3mLGwojE",
+          "url": "https://x.com/Outkick/status/2128693791360188762",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128692389577445702",
+          "created_at": "2026-12-04T03:26:29.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Voters in Washington overwhelmingly said they want no boys in girls sports, no men in women’s sports. So, of course, a left wing judge immediately struck down the voters and said the law can’t take effect. https://t.co/J6SHFU1e40",
+          "url": "https://x.com/ClayTravis/status/2128692389577445702",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128690522336133324",
+          "created_at": "2026-12-04T03:19:04.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Any LSU fans still want to argue they didn’t bend the knee and kiss the SEC’s ring? Forfeiting a game, suspending a coach, and paying a financial penalty is a pretty significant admission of wrongdoing by LSU. https://t.co/789XiSQpwx",
+          "url": "https://x.com/ClayTravis/status/2128690522336133324",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128690148779110649",
+          "created_at": "2026-12-04T03:17:35.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Thank you brother! https://t.co/8RVVkfL1hr",
+          "url": "https://x.com/Timcast/status/2128690148779110649",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128688279516332059",
+          "created_at": "2026-12-04T03:10:09.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Sen. Mark Warner says Nvidia is \"the central bank of AI finance\" and warns that pulling the plug could make AI \"if not crash, dramatically slow\"\n\n\"Donald Trump should be now viewed as the chairman of the NVIDIA board, since he seems to call the shots\"\n\n\"NVIDIA is the central bank https://t.co/ZhCk1EBivD",
+          "url": "https://x.com/_Investinq/status/2128688279516332059",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128688208439640388",
+          "created_at": "2026-12-04T03:09:52.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I don’t actually care about either of them.\n\nNow, when can we talk about the hundreds of churches that have burned down this year?\n\nWho burned them? https://t.co/MHWmyjE62u",
+          "url": "https://x.com/LauraLoomer/status/2128688208439640388",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128685472457388097",
+          "created_at": "2026-12-04T02:59:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US household debt surged +$334 billion in Q3 2026, to a record $19.1 trillion.\n\nThis marks the largest quarterly increase since Q4 2022.\n\nSince the start of 2022, total household debt has risen +$4.96 trillion.\n\nThe Q3 surge was led by mortgage debt, which rose +$257 https://t.co/cbbiLqePFJ",
+          "url": "https://x.com/KobeissiLetter/status/2128685472457388097",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128684488884359467",
+          "created_at": "2026-12-04T02:55:05.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Is Washington finally ready to act on college sports? \n\nYankees president Randy Levine gives Clay Travis an update on the status of the Protect College Sports Act.\n\n✍️ @markjburns88\nhttps://t.co/1hp6iin0Ye",
+          "url": "https://x.com/SportNState/status/2128684488884359467",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128677126098620669",
+          "created_at": "2026-12-04T02:25:50.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Jason Kelce’s sister-in-law in attendance for the Rams/Chiefs game  https://t.co/8JVP7L3u5V",
+          "url": "https://x.com/Outkick/status/2128677126098620669",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128675863277564263",
+          "created_at": "2026-12-04T02:20:49.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I don’t understand why some people are freaking out about a mosque in Texas catching on fire. \n\nIt was probably just an accident like the fire that burned down Notre Dame Cathedral.",
+          "url": "https://x.com/LauraLoomer/status/2128675863277564263",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128674698854580502",
+          "created_at": "2026-12-04T02:16:11.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "This is insane. Halal needs to be banned in America. https://t.co/Ijv3NC2Q0a",
+          "url": "https://x.com/LauraLoomer/status/2128674698854580502",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128673938373054870",
+          "created_at": "2026-12-04T02:13:10.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Kam Kinchens bringing the BOOM https://t.co/5rVQbeNf2s",
+          "url": "https://x.com/Outkick/status/2128673938373054870",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128670136727204152",
+          "created_at": "2026-12-04T01:58:04.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Michelle Obama explains meeting Barack’s immediate family who STILL live in Kenya. https://t.co/ozGGgGeqH9",
+          "url": "https://x.com/RealAmVoice/status/2128670136727204152",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128670005848096798",
+          "created_at": "2026-12-04T01:57:32.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Days since Sean McVay has figured out special teams: 0 https://t.co/uKyMdsAXto",
+          "url": "https://x.com/Outkick/status/2128670005848096798",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128669975800062300",
+          "created_at": "2026-12-04T01:57:25.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FAUCI’S SIX-FOOT COVID RULE: ‘IMAGINE MAKING UP A RULE BECAUSE YOU FEEL YOU HAVE TO’\n\n@KDJRadioShow highlights a report from The Telegraph on Dr. Anthony Fauci’s six-foot social distancing rule, blasting the lack of scientific evidence behind the guidance.\n\n“Imagine making up a https://t.co/aEZp1MaQOo",
+          "url": "https://x.com/RealAmVoice/status/2128669975800062300",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128663077424107602",
+          "created_at": "2026-12-04T01:30:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Talk about taking customer dissatisfaction to new heights!\n\nA frustrated Land Rover owner hung his vehicle from a crane outside a dealership in Exeter, England, warning others not to buy from the company.\n\nAccording to a witness, the stunt came after he was told he would have to https://t.co/F3bWVzPT2k",
+          "url": "https://x.com/RealAmVoice/status/2128663077424107602",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128655631078895876",
+          "created_at": "2026-12-04T01:00:25.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Bitcoin CRASHES As AI Fears EXPLODE | Timcast IRL https://t.co/WzHghjwMqj",
+          "url": "https://x.com/Timcast/status/2128655631078895876",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128652531857514592",
+          "created_at": "2026-12-04T00:48:06.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Hey @emilysavesusa \n\nWhat changed? \n\nLast year you wanted to ban the hijab. Now you’re in Qatar wearing hijab and talking about how amazing Islam and Qatar are… \n\nYou tweeted this on September 1, 2025. 👇🏻\n\nHave the sponsors of your trip to Qatar seen this? \n\nYou’re a $ell out. https://t.co/1zL2InmAkf https://t.co/T6Fp2oHqCn",
+          "url": "https://x.com/LauraLoomer/status/2128652531857514592",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128649579096891591",
+          "created_at": "2026-12-04T00:36:22.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "https://t.co/vat8V8IGMJ",
+          "url": "https://x.com/Outkick/status/2128649579096891591",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128646716744208606",
+          "created_at": "2026-12-04T00:25:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "“John Wayne offered support. He offered the farmland in Arizona to help the Vietnamese to settle their lives…. During the Vietnam War, John Wayne was outspoken; [he] strongly opposed communism… He’s like a hero for the Vietnamese.”\n\nCalifornia Assemblyman @TriTa4CA, who fled https://t.co/yzj1NDbEpV",
+          "url": "https://x.com/glennbeck/status/2128646716744208606",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128637982592930268",
+          "created_at": "2026-12-03T23:50:17.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "There’s a chapter in the book that’s just one long unbroken drunken monologue delivered by a father to his son which lays out all of the themes of the book and the core thing Wallace was trying to say about fathers and sons and how sins are passed down from generation to",
+          "url": "https://x.com/MattWalshBlog/status/2128637982592930268",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128636650158792944",
+          "created_at": "2026-12-03T23:45:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I'm taking the Chiefs to win @HardRockBet tonight. I am adding Mahomes and Stafford to toss for 2+ TD's  for an SGP. Make a first bet and if the bet hits you get your winnings. If it loses you get a bonus bet back equal to your first wager, up to $1500. Make your picks below. https://t.co/ph95WL9krM",
+          "url": "https://x.com/ClayTravis/status/2128636650158792944",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128634286739747013",
+          "created_at": "2026-12-03T23:35:36.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "This proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities. \n\nBoca Chica Beach is not https://t.co/47ODUBfviT",
+          "url": "https://x.com/SpaceX/status/2128634286739747013",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128634134038008212",
+          "created_at": "2026-12-03T23:35:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Today I had the man behind “the most dangerous six-pack in history” on the show.\n\nAlaskan bush pilot Ken Jouppi has spent 14 years fighting to recover his $95,000 plane after state troopers seized it over a passenger’s beer. This week, Justice Clarence Thomas rightfully mocked https://t.co/LU2wHE9ywp",
+          "url": "https://x.com/glennbeck/status/2128634134038008212",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128631346088255522",
+          "created_at": "2026-12-03T23:23:55.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "John Wayne was right about the Indians https://t.co/OoDflgQWKn",
+          "url": "https://x.com/MattWalshBlog/status/2128631346088255522",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128625330785255782",
+          "created_at": "2026-12-03T23:00:01.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "The TRUTH About Hollywood w/ Jim Caviezel\n\nTim Pool is joined by actor Jim Caviezel and filmmaker Leo Severino to talk about faith, the decline of Hollywood, the backlash against The Passion of the Christ and Sound of Freedom, and their latest movie, ZERO A.D. Jim opens up about https://t.co/wl1t5q9oZx",
+          "url": "https://x.com/Timcast/status/2128625330785255782",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128620292641890630",
+          "created_at": "2026-12-03T22:40:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Here’s my main issue with what I heard from the Supreme Court’s AR-15 hearing. Sotomayor and KBJ knew this hearing was coming, yet SOMEHOW they still didn’t do their homework.\n\nThey probably grew up without guns, so I can understand not having firsthand knowledge. But not doing https://t.co/uQEwyRMMoI",
+          "url": "https://x.com/glennbeck/status/2128620292641890630",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128619640863559881",
+          "created_at": "2026-12-03T22:37:24.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Next week, the House of Representatives could vote on the Protect College Sports Act. Yankees president Randy Levine, who is leading the charge, told me he’s optimistic the bill will pass and that President Trump is fully behind it. Watch our full interview below:",
+          "url": "https://x.com/ClayTravis/status/2128619640863559881",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128618063604179033",
+          "created_at": "2026-12-03T22:31:08.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "After weeks of threats, legal fights and talk of LSU potentially being kicked out of the SEC, the entire saga ended quietly. The Tigers will remain in the conference after reaching an agreement with the SEC over eligibility disputes, with the details of the resolution staying",
+          "url": "https://x.com/SportNState/status/2128618063604179033",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128607357022490689",
+          "created_at": "2026-12-03T21:48:36.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Nidal Hasan’s execution is scheduled for this Saturday at 1 PM CT. But he’s asking for another delay. Why is he keeping those 72 hot virgins waiting?!\n\nWhen the gun was in his hand at Fort Hood, he thought dying would be glorious. He murdered 13 unarmed Americans and an unborn https://t.co/SUxA2pprUD",
+          "url": "https://x.com/glennbeck/status/2128607357022490689",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128605440607146309",
+          "created_at": "2026-12-03T21:40:59.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "The soon to be Governor of Texas is already pandering to Muslims. \n\nGet ready for even more Islamification in Texas. \n\nNo, the entire state of Texas doesn’t stand with a bunch of rag heads. \n\nThis woman needs a reality check. https://t.co/KVbevWMQ6P",
+          "url": "https://x.com/LauraLoomer/status/2128605440607146309",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128598893369917675",
+          "created_at": "2026-12-03T21:14:58.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "The Renaming of John Wayne Airport Is An Attack On America\n\nhttps://t.co/C3OwRGU1od",
+          "url": "https://x.com/MattWalshBlog/status/2128598893369917675",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128596901071069412",
+          "created_at": "2026-12-03T21:07:03.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "NEWS: LSU isn't going anywhere.\n\nThe SEC and LSU have reached an agreement to resolve their ongoing dispute, putting an end to the possibility of the Tigers being expelled from the conference.\n\nSEC Commissioner Greg Sankey, Tennessee Chancellor Donde Plowman and LSU President https://t.co/Wo7a9n9Lb0",
+          "url": "https://x.com/SportNState/status/2128596901071069412",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128596092086366601",
+          "created_at": "2026-12-03T21:03:50.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": ".@ClayTravis had a rough day at the airport 😂\n\nJoin @JoeRaineri @kellyinvegas &amp; @ArielEpstein as they delve into Clay's airport arrival issues, Thursday Night Football, and NFL Week 13 predictions:\nhttps://t.co/IveVuJkJaf",
+          "url": "https://x.com/SportNState/status/2128596092086366601",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128592292667851139",
+          "created_at": "2026-12-03T20:48:44.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Shameless proud dad moment 😅 https://t.co/x3tYIc5ceH",
+          "url": "https://x.com/glennbeck/status/2128592292667851139",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128591351625445472",
+          "created_at": "2026-12-03T20:45:00.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Broadcast TV ran circles around Netflix in the NFL's Thanksgiving ratings battle.\n\nSo, why would FIFA also put the men's World Cup behind a paywall?\n\nPut simply, it shouldn’t, writes @markjburns88.\nhttps://t.co/n1G5MY8IFe",
+          "url": "https://x.com/SportNState/status/2128591351625445472",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128588498009800723",
+          "created_at": "2026-12-03T20:33:39.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Dumb.\n\nChina wont and then we are subject to their whims https://t.co/B93LL15dYJ",
+          "url": "https://x.com/Timcast/status/2128588498009800723",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128563164480757835",
+          "created_at": "2026-12-03T18:52:59.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Just had a waymo drive me in circles, holy shit it's real.\n\nThere was a road closure and it kept going in circles\n\nWaymo support was like \"just get out then\"\n\nSo im like ok then call an Uber wtf?",
+          "url": "https://x.com/Timcast/status/2128563164480757835",
+          "verified": true,
+          "verified_type": "blue"
+        }
+      ]
+    },
+    {
       "id": "politics",
       "title": "Politics",
       "stories": [
+        {
+          "headline": "5 major takeaways from Jensen Huang's Senate testimony",
+          "summary": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
+        },
         {
           "headline": "John Bolton, Trump aide-turned-critic, faces sentencing today",
           "summary": "John Bolton, a former Trump national security adviser, will be sentenced Friday after pleading guilty to retaining classified information. Prosecutors are asking for a five-year prison term.",
@@ -88,12 +781,6 @@
           "summary": "The National Capital Planning Commission has approved President Donald Trump's preliminary plans to convert a historic park into a championship golf course",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/trumps-east-potomac-park-golf-plan-approved-despite-138654919"
-        },
-        {
-          "headline": "Judge extends block on arch, siding with veterans and Kennedy family",
-          "summary": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/"
         },
         {
           "headline": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
@@ -114,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+          "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+        },
+        {
           "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
           "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
-        },
-        {
-          "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-          "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
         },
         {
           "headline": "Would filling space with orbital data centers ruin the night sky?",
@@ -150,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Broncos vs. Dolphins series history: 70-20 flashback still stings",
-          "summary": "This Sunday, the Denver Broncos and Miami Dolphins will clash at Empower Field at Mile High for an important Week 13 matchup in Denver. For Denver, this game will represent a chance for the Broncos to get a small measure of revenge against the Dolphins for the last game between the two teams.",
+          "headline": "Chiefs are finally rounding into form as true Super Bowl contender, and win over Rams proved it",
+          "summary": "appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-dolphins-series-history-120215541.html"
+          "url": "https://sports.yahoo.com/nfl/articles/chiefs-finally-rounding-form-true-123506514.html"
         },
         {
-          "headline": "Bernie’s Dugout Open Thread: 12/4-12/10",
-          "summary": "Sep 10, 2024; San Francisco, California, USA; General view of the helmet used by the Milwaukee Brewers before the start of the first inning against the San Francisco Giants at Oracle Park. Mandatory Credit: Stan Szeto-Imagn Images | Stan Szeto-Imagn Images Greetings, Brew Crew Ball community.",
+          "headline": "NFL predictions: 4 keys to a Lions victory over the Falcons",
+          "summary": "DETROIT, MICHIGAN - NOVEMBER 26: Jahmyr Gibbs #0 of the Detroit Lions runs onto the field prior to an NFL football game against the Chicago Bears at Ford Field on November 26, 2026 in Detroit, Michigan. (Photo by Kevin Sabitus/Getty Images) | Getty Images The Detroit Lions (8-3) and Atlanta Falcons (3-8) will face off in Week 13, with both teams coming…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/bernie-dugout-open-thread-12-120000212.html"
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-4-keys-lions-123000335.html"
         },
         {
           "headline": "Isaiah Chappell’s 24 points help UC Davis defeat North Dakota State 98-95",
@@ -186,16 +873,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Backrooms’ Director Kane Parsons Signs A24 Deal, Reportedly Worth $20 Million",
+          "summary": "Kane Parsons’ 2026 continues to reap rewards. Having come out of nowhere to provide one of the year’s smash hits in “Backrooms,” which earned $400 million globally, the 21-year-old has now signed an extremely rich deal with the film’s studio A24.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/backrooms-director-kane-parsons-signs-a24-deal-1236965563/"
+        },
+        {
           "headline": "Chris Hemsworth Charged at by Man During ‘Avengers: Doomsday’ Event in Australia",
           "summary": "Chris Hemsworth was charged at by a man who jumped the barricade at an “Avengers: Doomsday” event in Australia on Friday. The Australian actor, who plays Thor in the Marvel Cinematic Universe and reprises the role in “Doomsday,” was speaking to 10 News’ entertainment editor Angela Bishop when a man rushed at them.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/"
-        },
-        {
-          "headline": "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
-          "summary": "Making a sincere, unapologetic love story that wears its heart on its sleeve feels like a daring leap of faith in these exceedingly cynical times. On those terms alone, writer-director Yaniv Raz’s warm, audaciously old-fashioned romantic fantasy “Eternal Return” deserves some due credit — not only for cinematically embracing a genre often relegated to…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/reviews/eternal-return-review-1236965257/"
         },
         {
           "headline": "In Nepal’s Oscar Hopeful ‘Elephants in the Fog,’ Non-Professional Actors Challenge Gender and Family Norms",
@@ -210,10 +897,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/sean-astin-lil-rel-howery-to-star-fuggedaboudit-1236769092/"
         },
         {
-          "headline": "Russell Brand Appeals Rape and Sexual Assault Convictions",
-          "summary": "Russell Brand has submitted an appeal against his convictions for rape and sexual assault. The comedian and actor was sentenced to 10-and-a-half years in prison last month, after he was found guilty of one count of rape and three counts of sexual assault.",
+          "headline": "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
+          "summary": "Making a sincere, unapologetic love story that wears its heart on its sleeve feels like a daring leap of faith in these exceedingly cynical times. On those terms alone, writer-director Yaniv Raz’s warm, audaciously old-fashioned romantic fantasy “Eternal Return” deserves some due credit — not only for cinematically embracing a genre often relegated to…",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/russell-brand-appeal-rape-sexual-assault-convictions-1236965491/"
+          "url": "https://variety.com/2026/film/reviews/eternal-return-review-1236965257/"
         }
       ]
     },
@@ -241,7 +928,7 @@
         },
         {
           "headline": "Tom Cullen & Christopher Eccleston Lead BBC Crime Drama Series ‘Furnace Town’ With Gareth Evans Directing",
-          "summary": "EXCLUSIVE: Tom Cullen (House of the Dragon), Laurie Davidson (The Girlfriend), Leisa Gwenllian (Effi O Blaenau), Richard Harrington (Gangs of London) and Christopher Eccleston (The Leftovers) are starring in BBC crime-drama Furnace Town [working title], which is now filming in and around Port Talbot and across south Wales. The original drama heralds from…",
+          "summary": "EXCLUSIVE: Tom Cullen (Trespasses), Laurie Davidson (The Girlfriend), Leisa Gwenllian (Effi O Blaenau), Richard Harrington (Gangs of London) and Christopher Eccleston (The Leftovers) are starring in BBC crime-drama Furnace Town [working title], which is now filming in and around Port Talbot and across south Wales. The original drama heralds from…",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/tom-cullen-christopher-eccleston-bbc-drama-furnace-town-1237240130/"
         },
@@ -294,6 +981,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
+          "summary": "Celine Dion will perform in the U.K. for the first time in eight years at 2027’s edition of BST Hyde Park.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/celine-dion-bst-hyde-park-uk-tickets-2027-1236395209/"
+        },
+        {
           "headline": "Dakota Johnson, Machine Gun Kelly Join Taylor Swift for Chiefs Game",
           "summary": "The trio cheered on Swift's husband Travis Kelce at SoFi Stadium on Thursday night",
           "source": "Rolling Stone",
@@ -312,12 +1005,6 @@
           "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-drops-new-nitrous-album-stream-it-now-octane-1236394508/"
         },
         {
-          "headline": "Slayyyter, Don Toliver, LISA & More: New Music Friday Guide",
-          "summary": "Billboard’s Friday Music Guide serves as a handy guide to New Music Friday’s most essential releases each week — the key music that everyone will be talking about today, and that will be dominating playlists this weekend and beyond. On Nov.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/slayyyter-don-toliver-lisa-new-music-friday-guide-1236394031/"
-        },
-        {
           "headline": "Lana Del Rey Presents “Calico Christmas”",
           "summary": "“This is the most festive way of celebrating our albums being finished!”",
           "source": "Pitchfork",
@@ -326,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T07:17:47-05:00"
+  "updatedAt": "2026-12-04T07:44:51-05:00"
 }
