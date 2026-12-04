@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
           "headline": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
           "summary": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
           "source": "ABC News",
@@ -28,12 +34,6 @@
           "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted.",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-        },
-        {
-          "headline": "The biggest obstacle to runaway AI is paying for compute",
-          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "summary": "Trump's former national security adviser is sentenced to six months in prison.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          "headline": "Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents",
+          "summary": "President Trump's former national security adviser, John Bolton, has been sentenced to six months in prison for unlawfully retaining classified information.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
         },
         {
-          "headline": "Leaflets demanding free elections dropped over Cuba, angering Havana",
-          "summary": "Witnesses said they saw two planes flying over the Cuban capital as people and security officials gathered near the island's Capitol.",
+          "headline": "Judge allows Kennedy Center to close for 2 years for repairs",
+          "summary": "The Kennedy Center's Board of Trustees had voted again in September to close the performing arts institution's main building for two years for repairs.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
+          "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+        },
+        {
+          "headline": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+          "summary": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+        },
+        {
+          "headline": "School bus driver faces drunk driving, child abuse charges following crash",
+          "summary": "The Grand Blanc Community Schools bus driver was captured on surveillance footage leaving the roadway and ramming into a parked vehicle and two mailboxes.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/michigan-school-bus-driver-faces-drunk-driving-child/story?id=138667656"
         },
         {
           "headline": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
           "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "headline": "A Houston-area shooting has injured 4 deputies and a child and left a suspect dead",
-          "summary": "Authorities say four sheriff’s deputies have been shot and a suspect has died in a standoff in a home north of Houston",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/houston-area-shooting-injured-4-deputies-child-left-138670448"
         }
       ]
     },
@@ -78,6 +78,126 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2128930687721877601",
+          "created_at": "2026-12-04T19:13:24.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: MicroStrategy, $MSTR, extends losses to nearly -10% on the day as unrealized losses on the company’s Bitcoin holdings near -$23 billion.\n\nThe stock is now down -88% from its record high. https://t.co/A86fV8EEAj",
+          "url": "https://x.com/KobeissiLetter/status/2128930687721877601",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128930081397510319",
+          "created_at": "2026-12-04T19:10:59.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "𝕏 keeps reaching new all-time highs of usage! https://t.co/BiZGoW2HYV",
+          "url": "https://x.com/elonmusk/status/2128930081397510319",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128929738765078831",
+          "created_at": "2026-12-04T19:09:37.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Trump’s permitting reform could unlock $1.5 TRILLION in stalled American energy infrastructure!\n\n@jarrodagen breaks down how the newly signed legislation slashes the window for legal challenges from five years to just 150 days, clearing bureaucratic hurdles for pipelines, https://t.co/Kmo1cUS14L",
+          "url": "https://x.com/RealAmVoice/status/2128929738765078831",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128928761659937166",
+          "created_at": "2026-12-04T19:05:45.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Tesla should become the official car of the Georgia Bulldogs and every player should be given a self-driving car and required to use it as a condition of their scholarship. https://t.co/RnGS0UdIN3",
+          "url": "https://x.com/ClayTravis/status/2128928761659937166",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128927366378619231",
+          "created_at": "2026-12-04T19:00:12.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "In a scene ripped from the Russia-Ukraine war, a Mexican cartel attacked a Catholic priest and human rights advocate at his Guerrero home with drones rigged with grenades. https://t.co/nflzCVsnVu",
+          "url": "https://x.com/RealAmVoice/status/2128927366378619231",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128926746808606778",
+          "created_at": "2026-12-04T18:57:44.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "RAV is on the ground in Arizona with @POTUS and headed to the chip factory!\n\n@taymitchell_tv https://t.co/Jgv58YV4Bv",
+          "url": "https://x.com/RealAmVoice/status/2128926746808606778",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128926703087206857",
+          "created_at": "2026-12-04T18:57:34.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️ Something worth keeping in mind on bitcoin:native. \n\nIf the eventual disclosure of the cryptographic breakthrough reveals that it poses no practical threat to Bitcoin, we could witness one of the most violent upside repricings in history.",
+          "url": "https://x.com/_The_Prophet__/status/2128926703087206857",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128926630596739366",
+          "created_at": "2026-12-04T18:57:16.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "ACLU lawyer says the 56% of Washington voters who voted against men competing in women’s sports were confused and didn’t understand the question and so their votes must be struck down and the law must be erased. https://t.co/ZFq3ia1N38",
+          "url": "https://x.com/ClayTravis/status/2128926630596739366",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128926560509899071",
+          "created_at": "2026-12-04T18:57:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Here’s your Daily dose of Human Events with @JackPosobiec. Tune in every M-F at 2PM ET. @HumanEventsLive https://t.co/w9eK8vYvKF",
+          "url": "https://x.com/RealAmVoice/status/2128926560509899071",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128926267424624741",
+          "created_at": "2026-12-04T18:55:50.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 Trump unloads on John Bolton following his SIX-MONTH prison sentence!\n\nCalling his former National Security Advisor a “total sleazebag,” President Trump celebrated the sentencing, announcing a $2.25 MILLION fine and the forfeiture of Bolton’s retirement benefits.\n\n“He did not https://t.co/nbX28iYfzV",
+          "url": "https://x.com/RealAmVoice/status/2128926267424624741",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2128924799271608817",
+          "created_at": "2026-12-04T18:50:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "I saw a clip from Clavicular recently where he was saying “it’s f-ing over” because he couldn’t get enough models to reply to him, despite all the looksmaxxing he has done. \n\nIt’s easy to look at that and say, “wow, that’s shallow, man.” \n\nBut I’ve been in that exact place https://t.co/We5TmZ4V6A",
+          "url": "https://x.com/glennbeck/status/2128924799271608817",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128924782192197885",
+          "created_at": "2026-12-04T18:49:56.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "It's Friday, which means the Anonymous Mailbag is live! 📬 @ClayTravis dives into: \n\n🏈 Why college football is really about family memories \n💪 Self-belief over resentment \n🔄 How to fix \"eternal free agency\" \n🎙️ Sports media + Aaron Rodgers \n\nRead the full column 👇",
+          "url": "https://x.com/SportNState/status/2128924782192197885",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2128923069339074697",
           "created_at": "2026-12-04T18:43:07.000Z",
@@ -99,26 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128922121254678940",
-          "created_at": "2026-12-04T18:39:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: Former National Security Advisor John Bolton sentenced to SIX MONTHS in prison!\n\nBolton has reportedly been sentenced to six months behind bars, followed by supervised release, for retaining classified information in connection with his book.\n\nA stunning turn of events https://t.co/VAmlV0cIDY",
-          "url": "https://x.com/RealAmVoice/status/2128922121254678940",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128921739518197931",
-          "created_at": "2026-12-04T18:37:50.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Former National Security Advisor, John Bolton Was Just Handed Down A '6 Month' Sentence For \"Mishandling Of Classified Information\".\nDO YOU BELIEVE JUSTICE WAS SERVED? 🤔",
-          "url": "https://x.com/RealAmVoice/status/2128921739518197931",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128921663043772477",
           "created_at": "2026-12-04T18:37:32.000Z",
           "author_name": "Open Source Intel",
@@ -129,16 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128921380880363978",
-          "created_at": "2026-12-04T18:36:25.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Trump celebrates major legal WIN for the Kennedy Center’s complete renovation!\n\nPresident Trump praised Judge Cooper’s decision allowing the facility’s closure, paving the way for an extensive overhaul of the iconic performing arts venue.\n\nTrump says the renovated Kennedy Center https://t.co/X3eHKZ1LXL",
-          "url": "https://x.com/RealAmVoice/status/2128921380880363978",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128920806386475490",
           "created_at": "2026-12-04T18:34:08.000Z",
           "author_name": "Clay Travis",
@@ -147,16 +237,6 @@
           "url": "https://x.com/ClayTravis/status/2128920806386475490",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128920764900311422",
-          "created_at": "2026-12-04T18:33:58.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Trump heads to Arizona for historic TSMC groundbreaking, touting a massive $265 BILLION investment in American chip manufacturing!\n\nPresident Trump says the investment will help restore America’s semiconductor manufacturing capabilities and strengthen its position in the global https://t.co/uvuV8Lv7em",
-          "url": "https://x.com/RealAmVoice/status/2128920764900311422",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128920571782250932",
@@ -209,16 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128918306841411923",
-          "created_at": "2026-12-04T18:24:12.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "U.S. forces just BLEW UP another Iranian sea drone trying to lay mines in the Strait of Hormuz\n\nhttps://t.co/BzgXySTuhO",
-          "url": "https://x.com/RealAmVoice/status/2128918306841411923",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128915487631225258",
           "created_at": "2026-12-04T18:13:00.000Z",
           "author_name": "The Kobeissi Letter",
@@ -259,32 +329,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2128912896830714261",
-          "created_at": "2026-12-04T18:02:42.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "My anonymous mailbag on @SportNState is great. You should go read and share it: https://t.co/yvh2rjnpM9",
-          "url": "https://x.com/ClayTravis/status/2128912896830714261",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128912540961067359",
           "created_at": "2026-12-04T18:01:17.000Z",
           "author_name": "Tim Pool",
           "author_handle": "Timcast",
           "text": "This is correct https://t.co/NmSsBa2bsA",
           "url": "https://x.com/Timcast/status/2128912540961067359",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128909516532068583",
-          "created_at": "2026-12-04T17:49:16.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "The protect college sports act needs to pass the House next week. I’m 100% behind it. We need basic rules in college sports to allow fair competition. https://t.co/oSX49mXLtC",
-          "url": "https://x.com/ClayTravis/status/2128909516532068583",
           "verified": true,
           "verified_type": "blue"
         },
@@ -337,16 +387,6 @@
           "url": "https://x.com/_Investinq/status/2128899651671912500",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128896490370114014",
-          "created_at": "2026-12-04T16:57:30.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Let's get this straight:\n\nThe narrative is now that Nvidia, $NVDA, is \"the next Enron\" because of an anticipated delay in its 10-Q filing?\n\nGiven the unprecedented circumstances surrounding Nvidia, would it not be reasonable to expect additional scrutiny of its regulatory",
-          "url": "https://x.com/KobeissiLetter/status/2128896490370114014",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128891541821481360",
@@ -599,16 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128837688803655922",
-          "created_at": "2026-12-04T13:03:51.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "TODAY on Hutton &amp; Withrow:\n\n▪️ LSU bends the knee to the SEC\n▪️ David Gabriel Georges injured\n▪️ The Michigan mess\n▪️ Shane Beamer talks progress\n▪️ Conference Championship previews\n▪️ Jake Plummer joins the show https://t.co/d6aenoBTor",
-          "url": "https://x.com/SportNState/status/2128837688803655922",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128837675452862937",
           "created_at": "2026-12-04T13:03:48.000Z",
           "author_name": "SpaceX",
@@ -689,16 +719,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128704400285671667",
-          "created_at": "2026-12-04T04:14:13.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Cyberdiner https://t.co/6UUtgj36Rc",
-          "url": "https://x.com/elonmusk/status/2128704400285671667",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128703167638757496",
           "created_at": "2026-12-04T04:09:19.000Z",
           "author_name": "SightBringer",
@@ -715,16 +735,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️Burn the permission structure\n\nStop waiting for:\n\nClarity\n\nValidation\n\nReadiness \n\nAuthority\n\nEvery second spent asking “can I?” reinforces the belief that you need permission.\n\nThat belief blocks alignment.\nKill it.\n\nYou are not a petitioner.\nYou are a node collapsing the",
           "url": "https://x.com/_The_Prophet__/status/2128702473351352460",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128700651219943852",
-          "created_at": "2026-12-04T03:59:19.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️“Blessed are your eyes, for they see: and your ears, for they hear.”\n\nMatthew 13:16 https://t.co/JqQbyZmStj",
-          "url": "https://x.com/_The_Prophet__/status/2128700651219943852",
           "verified": true,
           "verified_type": "blue"
         },
@@ -767,16 +777,6 @@
           "url": "https://x.com/glennbeck/status/2128646716744208606",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128634134038008212",
-          "created_at": "2026-12-03T23:35:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Today I had the man behind “the most dangerous six-pack in history” on the show.\n\nAlaskan bush pilot Ken Jouppi has spent 14 years fighting to recover his $95,000 plane after state troopers seized it over a passenger’s beer. This week, Justice Clarence Thomas rightfully mocked https://t.co/LU2wHE9ywp",
-          "url": "https://x.com/glennbeck/status/2128634134038008212",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -791,16 +791,16 @@
           "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
         },
         {
+          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
           "headline": "Recount nearing completion in Ohio county where results from over 2,500 ballots went uncounted",
           "summary": "Elections officials in northwest Ohio are almost done recounting a legislative race whose outcome appeared to be reversed after more than 2,500 ballots excluded from final results were counted",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/recount-nearing-completion-ohio-county-results-2500-ballots-138670446"
-        },
-        {
-          "headline": "Judge allows Kennedy Center to close for 2 years for repairs",
-          "summary": "The Kennedy Center's Board of Trustees had voted again in September to close the performing arts institution's main building for two years for repairs.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
         },
         {
           "headline": "FBI interviews former USAID officials about documents newly posted on agency website",
@@ -821,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Government shutdown threat could derail holiday travel",
-          "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
-        },
-        {
           "headline": "Vanguard developing target-date fund with private assets for 401(k) savers",
           "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html"
+        },
+        {
+          "headline": "Potential government shutdown could derail holiday travel",
+          "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
         },
         {
           "headline": "There's no baseball, but MLB owners and players are pitching hard to sway fans during labor fight",
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jalen Brunson on Knicks 12-10 start: 'We haven't been the team we know we could be'",
-          "summary": "Nobody is hitting the panic button over the Knicks’ 12-10 start . That said, there are reasons for some concern: The 16th ranked offense in the NBA; they are 5-8 in clutch games (within five points in the final five minutes) with a +0.4 net rating in those games, after being a great clutch team last postseason; role players such as Josh Hart, OG Anunoby…",
+          "headline": "Oilers’ Mike Babcock points out Edmonton’s weakness despite 4-2 win over Capitals",
+          "summary": "The Edmonton Oilers extended their winning streak to three games with a 4-2 victory over the Washington Capitals on Thursday. However, head coach Mike Babcock saw areas that need improvement despite another strong offensive performance.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-12-10-184210055.html"
+          "url": "https://sports.yahoo.com/nhl/articles/oilers-mike-babcock-points-edmonton-191137757.html"
+        },
+        {
+          "headline": "Heat’s 13-7 Start Proves They Can Beat The NBA’s Best Right Now",
+          "summary": "Credit: Rhona Wise-Imagn Images The Miami Heat have flipped the script on their entire season. They started with four straight losses, but now they sit at 14-7.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/heat-13-7-start-proves-190745572.html"
         },
         {
           "headline": "Garmendia and Elon secure 78-70 OT win over James Madison",
@@ -875,16 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/isaiah-chappells-24-points-uc-davis-defeat-north-138654739"
         },
         {
-          "headline": "Stamkos, Marchessault each score twice, Saros makes 11 stops, Predators beat Blackhawks 6-0",
-          "summary": "The Nashville Predators dominate the Chicago Blackhawks 6-0 victory behind Steven Stamkos with two goals and an assist",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/stamkos-marchessault-score-saros-makes-11-stops-predators-138655263"
-        },
-        {
-          "headline": "Erin Andrews Reveals the Silly Tom Brady Photos Her Son Captured on Camera in Adorable Video from Thanksgiving Game",
-          "summary": "Tom Brady and Erin Andrews’ son; Erin Andrews and her son Mack Credit: Erin Andrews/Instagram;Jesse Grant/Getty NEED TO KNOW Erin Andrews shared the adorable photos her 3-year-old son Mack took of Tom Brady during the Fox Thanksgiving game Brady made silly faces as he posed for Mack’s camera on the sidelines “His perspective of my @nflonfox family 🥹,”…",
+          "headline": "Mika Zibanejad ties Mark Messier in Rangers franchise scoring amid 10-3 Sharks rout",
+          "summary": "Brad Penner-Imagn Images Mika Zibanejad ties Mark Messier in Rangers franchise scoring amid 10-3 Sharks rout appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/erin-andrews-reveals-silly-tom-184117102.html"
+          "url": "https://sports.yahoo.com/nhl/articles/mika-zibanejad-ties-mark-messier-190218469.html"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
+          "summary": "SPOILER ALERT: This article contains spoilers for “Spider-Man: (Brand New) Brand New Day,” now playing in theaters. “Spider-Man: Brand New Day” is swinging back into theaters with new footage.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/"
+        },
         {
           "headline": "‘All of Us Strangers’ Filmmaker Andrew Haigh on ‘A Long Winter,’ His 18-Year Journey to Make a Story of Isolation and Loneliness: ‘It Felt Like It Was the Time to Make It’",
           "summary": "British filmmaker Andrew Haigh (“All of Us Strangers”) tells a story of isolation, addiction and loneliness in “A Long Winter,” which debuted earlier this year at Telluride. Distributed by Mubi, and based on a short story by Colm Tóibín, the film stars Fred Hechinger (Mike), Caitríona Balfe (Louise), Ebon Moss-Bachrach (Lester) and Kit Connor (Tommy) […]",
@@ -903,12 +909,6 @@
           "summary": "Andrius Blaževičius, whose 'How to Divorce During the War' won the Sundance directing prize, on how a sports podcaster's remark and Russia's invasion of Ukraine shaped his marital drama.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/how-to-divorce-during-the-war-lithuania-oscar-bill-simmons-1236767690/"
-        },
-        {
-          "headline": "From ‘Club Kid’ to ‘Elsinore’ Queer Stories Gain Awards Momentum: ‘What Gets My Queer Joy Going Is the Fact That They’re All Commercial Films’",
-          "summary": "Last year saw few queer films or actors score nominations during awards season, with queer representation on screen dropping at alarming rates, especially for people of color (according to GLAAD’s 2026 Where We Are in Film study). Luckily, the 2027 Oscars are shaping up to bring much-needed visibility to the table.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/focus/2027-oscars-queer-films-club-kid-elsinore-coward-1236962790/"
         },
         {
           "headline": "‘Flavia: Girl Detective’ Review: A Cozy Kid Mystery With a Bright Rising Star at Its Center",
@@ -929,16 +929,16 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter",
-          "summary": "EXCLUSIVE: ABC is developing Premonition, a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter. No stranger to IP-based fare, Klaviter previously served as showrunner for CBS’ Clarice, the sequel series to Oscar winner The Silence of the Lambs.",
+          "headline": "Roberto Aguirre-Sacasa’s ‘Afterlife With Archie’ Adds 12 To Recurring Cast",
+          "summary": "EXCLUSIVE: The upcoming Disney+ series Afterlife With Archie has added 12 recurring cast members to its growing roster. They are Nolan Almeida as Dilton Doiley, Amarr as Chuck Clayton, Jake Bakirdan as Moose Mason, Haley Gosserand as Josie McCoy, Finnegan James as Reggie Mantle, Ava Jean as Cheryl Blossom, AJ Lister as Jellybean Jones, Ollie […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/"
+          "url": "https://deadline.com/2026/12/afterlife-with-archie-cast-12-recurring-1237240910/"
         },
         {
-          "headline": "Kyra Sedgwick To EP & Possibly Star In Series Based On “Kate Fox” Mystery Books In Works At Hulu From Melissa Rosenberg & A+E Studios",
-          "summary": "EXCLUSIVE: A decade and a half after the end of The Closer, Kyra Sedgwick may headline another crime drama. The Emmy winner is executive producing a TV adaptation of Shannon Baker’s “Kate Fox” book series.",
+          "headline": "Elisabeth Moss Set For Peacock Home Invasion Drama Series ‘The Break-In’",
+          "summary": "On the heels of Apple’s Imperfect Women, and with Hulu’s Conviction upcoming, Elisabeth Moss has found her next lead TV role in The Break-In, a Peacock drama from the creatives behind the streamer’s recent Critics’ Choice and Golden Globe-nominated series All Her Fault. Megan Gallagher, creator of the Sarah Snook mystery thriller, serves as lead […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/kyra-sedgwick-kate-fox-series-hulu-melissa-rosenberg-1237240296/"
+          "url": "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/"
         },
         {
           "headline": "Resilience Triumphs Over British Media’s Abuse and Harassment Problem at Women in Film and TV Awards",
@@ -965,6 +965,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Paramount Hit With Class Action Over Employee Data Breach",
+          "summary": "The allegedly stolen data includes a directory of roughly 99,000 company employees, payroll records, social security numbers, home addresses and dates of birth, among other sensitive information.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/paramount-hit-class-action-employee-data-breach-1236769728/"
+        },
+        {
           "headline": "John Wayne Airport Name Will Remain On Federal Aviation Charts, Transportation Secretary Sean Duffy Says",
           "summary": "John Wayne Airport will remain the designation on federal aviation charts, despite a vote this week by Orange County, CA officials to remove the legendary actor’s name from the airport, Transportation Secretary Sean Duffy said on Friday. Duffy posted on X, “I’ve directed [the FAA] to officially LOCK IN John Wayne Airport’s name on federal […]",
           "source": "Deadline",
@@ -987,12 +993,6 @@
           "summary": "A failure to recognize and support neurodivergent children’s needs underpins the upsetting experience for many families eager to educate their children within a system that appears stubborn to change. “Unauthorised Absence” follows a 9-year-old child named Thea, who is becoming increasingly distressed in school.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/unauthorised-absence-rallying-cry-from-children-parents-to-change-school-systems-1236965285/"
-        },
-        {
-          "headline": "‘Child of the Rouge’ Acquired by Mubi Ahead of Bill Nighy-Hosted London Screening With Director Taz F. Stark",
-          "summary": "Taz F. Stark wrote a film, assembled an entire cast and crew and made it to his first day on set as a director.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/child-of-the-rouge-taz-f-stark-directorial-debut-1236963496/"
         }
       ]
     },
@@ -1001,37 +1001,37 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Kidd Voodoo & Maluma’s ‘Chimbiar’ & More: Vote for the Best New Latin Music Release This Week",
-          "summary": "This week, Billboard’s New Music Latin poll — curated with key recommendations by Billboard Latin and Billboard Español editors — features new music including albums by Alleh ( Cuando Sea Grande ), Ed Maverick ( Sin Agua Es Ruta Yerma ) and Jon Z ( Loco ). It also spotlights fiery collaborations such as Ozuna and De La Rose’s “Malas Ideas,” as well as…",
+          "headline": "Happy 25th Birthday, Music Streaming: A Tribute to the Service That Started It All (Guest Column)",
+          "summary": "If you live in the United States, there’s a very good chance ( over 50% in fact ) that you will listen to your favorite music streaming service today — and you have Rhapsody to thank for that. To that, you may ask: “What’s a Rhapsody”?",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/latin/best-new-latin-music-poll-kidd-voodoo-luis-miguel-vote-1236395409/"
+          "url": "https://www.billboard.com/pro/music-streaming-anniversary-history-rhapsody-spotify/"
         },
         {
-          "headline": "Executive Turntable: Sony Music Italy Names Federica Tremolada President, Chris Donohue Chief Commercial Officer at Tixel",
-          "summary": "Federica Tremolada has been named president of Sony Music Italy, effective Jan. 1, 2027.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/executive-turntable-federica-tremolada-chris-donohue/"
+          "headline": "Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs",
+          "summary": "Musician’s original songs and score features in the Luca Guadagnino-directed film, which arrives in theaters worldwide on Jan. 8",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/"
         },
         {
-          "headline": "Damon Albarn Shares Two Songs From the Artificial Soundtrack",
-          "summary": "The full project for Luca Guadagnino’s next film is out in January",
+          "headline": "Bruno Mars Wins Hearts in Spanish During Triumphant Return to Estadio GNP Seguros: ‘¡Te Quiero Mucho México!’",
+          "summary": "Bruno Mars kicked off his five-concert series at Estadio GNP Seguros in Mexico City on Thursday (Dec. 3) with a thrilling show that included nods to Mexican culture.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/bruno-mars-romantic-tour-mexico-city-1236395509/"
+        },
+        {
+          "headline": "What Happened at Pitchfork’s Zine Launch With Tinashe",
+          "summary": "At Rough Trade Below, our newly crowned Artist of the Year brought us under the hood of Popstar with writer Kiana Mickles",
           "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/damon-albarn-shares-two-songs-from-the-artificial-soundtrack/"
+          "url": "https://pitchfork.com/story/what-happened-at-pitchforks-zine-launch-with-tinashe/"
         },
         {
           "headline": "Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
           "summary": "“It would be crazy to just look at this song alone and not look at what preceded it,\" an appellate judge said during oral arguments on Friday",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/drake-kendrick-lamar-umg-not-like-us-defamation-appeal-1235670106/"
-        },
-        {
-          "headline": "‘What a Long Time Coming’: Lennon Stella Reveals 2027 Headlining Tour Dates",
-          "summary": "The singer-songwriter released her new album, Sleeping Lion , in October",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/lennon-stella-2027-tour-dates-1235670030/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-04T13:45:58-05:00"
+  "updatedAt": "2026-12-04T14:19:23-05:00"
 }
