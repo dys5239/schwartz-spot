@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
           "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
           "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
           "source": "The Verge",
           "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-        },
-        {
-          "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
-          "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
         }
       ]
     },
@@ -42,10 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Fort Hood gunman Nidal Hasan executed by firing squad",
-          "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+          "headline": "US military executes Fort Hood attacker by firing squad",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
           "headline": "Trump names Mike Waltz as White House press secretary",
@@ -60,12 +66,6 @@
           "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
         },
         {
-          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "Two men die in Channel crossing after girl's death",
           "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
           "source": "BBC News",
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129306981655560215",
+          "created_at": "2026-12-05T20:08:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "According to Reuters, prosecutors want a life sentence for Luigi Mangione, who has asked a U.S. judge to cap his prison term at 25 years. In a written apology for the 2024 killing of UnitedHealthcare CEO Brian Thompson, Mangione described his supporters' admiration as https://t.co/2CfZmutcCU",
+          "url": "https://x.com/Osint613/status/2129306981655560215",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129306633796821128",
+          "created_at": "2026-12-05T20:07:16.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Clashes also erupted in the village of Tamnin al-Tahta, in Lebanon's Bekaa Valley, as protests by Hezbollah supporters continue.\n\nLebanese Prime Minister Nawaf Salam: More than 60 Lebanese Army soldiers and 20 members of Lebanon's security forces have been injured since the https://t.co/4GzmzcNHAI",
+          "url": "https://x.com/Osint613/status/2129306633796821128",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129305594544939174",
+          "created_at": "2026-12-05T20:03:08.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Seed to Table in Naples is a monument to the free market. It's also where a man verbally assaulted my wife and screamed slurs at my staff. Management said \"we know who he is,\" then let him keep shopping.\nThe sign out front celebrates freedom. There is no freedom in chaos.\nSad. https://t.co/W9UwkuUqS6",
+          "url": "https://x.com/glennbeck/status/2129305594544939174",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129304785312731247",
+          "created_at": "2026-12-05T19:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TED NUGENT SPIRIT CAMPFIRE SHOW https://t.co/lVDIdFsZAv",
+          "url": "https://x.com/RealAmVoice/status/2129304785312731247",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129304765062381801",
+          "created_at": "2026-12-05T19:59:51.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Nidal Hasan has been executed.\n\n@davezere https://t.co/Ubn8d6ZaoB",
+          "url": "https://x.com/RealAmVoice/status/2129304765062381801",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129302465615147163",
+          "created_at": "2026-12-05T19:50:42.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "In Baalbek, Lebanese troops are taking fireworks fired straight at them by Hezbollah supporters. https://t.co/MJiM0TOAiS",
+          "url": "https://x.com/Osint613/status/2129302465615147163",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129302443490189584",
+          "created_at": "2026-12-05T19:50:37.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kick the field goal, Miami!",
+          "url": "https://x.com/ClayTravis/status/2129302443490189584",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129301448160645565",
+          "created_at": "2026-12-05T19:46:40.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "WE GOT A SNEAK ONSIDE FROM BUFFALO\n\nMACTION!! https://t.co/lSxCmmbZht",
+          "url": "https://x.com/Outkick/status/2129301448160645565",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129301383698629119",
+          "created_at": "2026-12-05T19:46:25.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Last night, Riyadh sirens send singer Asala running. https://t.co/bavomhhEPY",
+          "url": "https://x.com/Osint613/status/2129301383698629119",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129300458179285119",
           "created_at": "2026-12-05T19:42:44.000Z",
@@ -105,26 +195,6 @@
           "author_handle": "Osint613",
           "text": "Big event https://t.co/XGmEtfWYXV",
           "url": "https://x.com/Osint613/status/2129298588715061535",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129298014871138423",
-          "created_at": "2026-12-05T19:33:01.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "According to the Pentagon, the firing squad involved in Nidal Hasan’s execution consisted of 14 soldiers: four assigned to fire live rounds, nine assigned to fire blanks, and one officer. https://t.co/QEYhqxoq9G",
-          "url": "https://x.com/Osint613/status/2129298014871138423",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129297531678957619",
-          "created_at": "2026-12-05T19:31:06.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "IRGC claims 5 oil tankers on fire after explosions. \n\nCalling them \"violating\" tankers.\n\nThe claims remains unverified. https://t.co/E1fN4lxz2Y",
-          "url": "https://x.com/Osint613/status/2129297531678957619",
           "verified": true,
           "verified_type": "blue"
         },
@@ -157,26 +227,6 @@
           "url": "https://x.com/RealAmVoice/status/2129297325482758594",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129297012042445066",
-          "created_at": "2026-12-05T19:29:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "BREAKING: Nidal Hasan was executed by a firing squad of 14 soldiers at Fort Hood, Texas, the Pentagon says. He was pronounced dead at 1:17 pm CT. \n\nContributed by @AZ_Intel_. https://t.co/RGiyLdCwSf",
-          "url": "https://x.com/Osint613/status/2129297012042445066",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129296552111866368",
-          "created_at": "2026-12-05T19:27:13.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran has stepped up its attacks today, it is slowly getting out of hand. \n\nReports of heavy U.S. fighter Jets activity in the Hormuz in recent hours.\n\nWe are monitoring https://t.co/UpWFZoMpFB",
-          "url": "https://x.com/Osint613/status/2129296552111866368",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129295507352629572",
@@ -229,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129290495385825451",
-          "created_at": "2026-12-05T19:03:09.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WAR ROOM SPECIAL - FT. HOOD SHOOTER EXECUTION https://t.co/KjoxN5FzqD",
-          "url": "https://x.com/RealAmVoice/status/2129290495385825451",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129290161989042477",
           "created_at": "2026-12-05T19:01:49.000Z",
           "author_name": "Elon Musk",
@@ -279,16 +319,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129283416579358953",
-          "created_at": "2026-12-05T18:35:01.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WILD FOOTAGE: Former Navy SEAL captures a tornado ripping through an Alabama shooting range!\n\nJared Hudson was at the range in Warrior, Alabama, when a twister touched down and began tearing up his targets.\n\n“So we're out on the range and hear this crazy sound, and that's a",
-          "url": "https://x.com/RealAmVoice/status/2129283416579358953",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129282899773960357",
           "created_at": "2026-12-05T18:32:58.000Z",
           "author_name": "Elon Musk",
@@ -297,16 +327,6 @@
           "url": "https://x.com/elonmusk/status/2129282899773960357",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129282449884709062",
-          "created_at": "2026-12-05T18:31:10.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "What happened to the game I love https://t.co/0jTwGCS1uL",
-          "url": "https://x.com/Outkick/status/2129282449884709062",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129282306674446774",
@@ -499,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129245265374634060",
-          "created_at": "2026-12-05T16:03:25.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Remember when stop Asian hate was a media obsession for like two weeks until the media found out it was all black people beating up Asian people and then they dropped the entire story? I sure do. Bet y’all do too.",
-          "url": "https://x.com/ClayTravis/status/2129245265374634060",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129243969599254697",
           "created_at": "2026-12-05T15:58:16.000Z",
           "author_name": "SpaceX",
@@ -649,16 +659,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128924799271608817",
-          "created_at": "2026-12-04T18:50:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "I saw a clip from Clavicular recently where he was saying “it’s f-ing over” because he couldn’t get enough models to reply to him, despite all the looksmaxxing he has done. \n\nIt’s easy to look at that and say, “wow, that’s shallow, man.” \n\nBut I’ve been in that exact place https://t.co/We5TmZ4V6A",
-          "url": "https://x.com/glennbeck/status/2128924799271608817",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128920192256553123",
           "created_at": "2026-12-04T18:31:41.000Z",
           "author_name": "Tim Pool",
@@ -679,32 +679,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128905020414570987",
-          "created_at": "2026-12-04T17:31:24.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "If Jensen Huang is telling the truth that he didn’t know about Alice Huang’s alleged ties to China until he read it in the newspaper, he has the worst security detail I’ve ever seen.\n\nHonestly, I don’t even know if he’s telling the truth. Either way, when you’re at the center of https://t.co/o09e07KntH",
-          "url": "https://x.com/glennbeck/status/2128905020414570987",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128891327379059156",
           "created_at": "2026-12-04T16:36:59.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
           "text": "A Christian baker was in court for a decade after politely declining to make a custom cake for a gay wedding. He didn’t even refuse them service. He just simply declined to make a custom cake. He still had to take it all the way to the Supreme Court. If the baker had chased the https://t.co/YuGu09ZCTb",
           "url": "https://x.com/MattWalshBlog/status/2128891327379059156",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128890314999939443",
-          "created_at": "2026-12-04T16:32:58.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "My beautiful baby girl.  My eldest daughter Mary.  So proud. https://t.co/6HVfsPqeCR",
-          "url": "https://x.com/glennbeck/status/2128890314999939443",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,10 +765,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+          "headline": "F-16 downed near Strait of Hormuz, pilot rescued",
+          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
         },
         {
           "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
@@ -821,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+          "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+        },
+        {
           "headline": "Warren Buffett buried in 'small ceremony,' according to the AP",
           "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
-        },
-        {
-          "headline": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-          "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
         },
         {
           "headline": "Cryptocurrency prices tumble after NSA warns of AI cryptography threat",
@@ -857,28 +837,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Inter snatch last-gasp draw with dramatic fightback against Frosinone",
-          "summary": "Inter Milan recovered from 4-1 down to snatch a dramatic 4-4 draw at Frosinone on Saturday. Luis Henrique and Pio Esposito both struck with 90 minutes on the clock as Cristian Chivu’s side completed a remarkable comeback at the Benito Stirpe Stadium.",
+          "headline": "Malachi Moreno's double-double powers Kentucky over App State 76-65",
+          "summary": "LEXINGTON, Ky. (AP) — Malachi Moreno had 19 points and 10 rebounds, and Kentucky controlled the glass in a 76-65 win over Appalachian State on Saturday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/inter-snatch-last-gasp-draw-193330863.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/malachi-morenos-double-double-powers-200453517.html"
         },
         {
-          "headline": "Paulius Murauskas has 24 points, 14 rebounds in Arizona State's 59-54 victory over Oklahoma",
-          "summary": "TULSA, Okla. (AP) — Paulius Murauskas scored 24 points and grabbed 14 rebounds as Arizona State held off Oklahoma 59-54 on Saturday.",
+          "headline": "Five takeaways from Florida State's bounce-back win over Dayton",
+          "summary": "The Florida State Seminoles returned to the win column Saturday afternoon, defeating the Dayton Flyers 95-81 at the Donald L. Tucker Civic Center in Tallahassee.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/paulius-murauskas-24-points-14-193236422.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/five-takeaways-florida-states-bounce-200220197.html"
+        },
+        {
+          "headline": "Hall's big 2nd second half and clutch free throws lift No. 15 St. John's over No. 6 Arizona 64-62",
+          "summary": "Keyshawn Hall scored 19 of his 20 points in the second half, including the winning free throws with 3.7 seconds left, and 15th-ranked St. John’s beat No.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/halls-big-2nd-half-clutch-free-throws-lift-138693286"
         },
         {
           "headline": "Frank stunned as Palace suffer late heartbreak twice in four days",
           "summary": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Seton Hall wins 72-57 as Kansas State drops 5th straight game",
-          "summary": "Mihailo Petrovic scored 16 points, Devin Williams had nine points, nine rebounds and a career-high eight blocks, and Seton Hall beat Kansas State 72-57",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/seton-hall-wins-72-57-kansas-state-drops-138683288"
         },
         {
           "headline": "Vanderhorst's 28 lead Iona over Quinnipiac 86-82 in OT",
@@ -893,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100",
+          "summary": "A seven-time Emmy winner and two-time Oscar nominee, the prolific musician also worked on ‘The Music Man’ and ‘George M!’ on Broadway.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107/"
+        },
+        {
+          "headline": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
+          "summary": "Netflix and Homer are predicted to rule the Globes. Christopher Nolan’s “The Odyssey” is heading into Monday’s nominations morning as the film to beat.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/"
+        },
+        {
+          "headline": "Mike Leigh Breaks Down the Emotional Bedside Singalong in ‘Tender Loving Care’",
+          "summary": "The 83-year-old filmmaker breaks down a quiet family scene from the film which was crafted through his signature unscripted process.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696/"
+        },
+        {
           "headline": "How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston",
           "summary": "Some of cinema’s most enduring soundtracks were created on the Newman Scoring Stage at Fox and the Barbra Streisand stage at Sony — but filmgoers are more familiar with the sound of those spaces than their look. In “Behemoth!,” starring Pedro Pascal and directed by Tony Gilroy, audiences get a peek at the historic studio […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316/"
-        },
-        {
-          "headline": "Robert Pattinson’s ‘Primetime’ Rain Scene Took Three Hours to Get Right",
-          "summary": "Cinematographer David Bolen explains how the production crew hid in reflections and used Pattinson as a “lighting tool” in the A24 film about Chris Hansen.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/robert-pattinson-primetime-rain-scene-1236766711/"
-        },
-        {
-          "headline": "Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’",
-          "summary": "While audiences might be looking forward to “Dunesday” come Dec. 18, Denis Villeneuve is admitting he considered changing the release of “Dune: Part Three” after it was announced that “Avengers: Doomsday” would hit theaters on the same day.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/"
-        },
-        {
-          "headline": "We’re in for the Gayest Oscars Ever — But Voters Can Go Further",
-          "summary": "This season brings films with major LGBTQ representation, but the industry doesn’t exactly have a consistent record of supporting them.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/2027-oscars-lgbtq-films-wins-recognitions-1236766694/"
         },
         {
           "headline": "Remembering Oscar-winning actor Michael Caine",
@@ -928,6 +908,18 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48",
+          "summary": "The One Chicago family has suffered a big loss: Chicago Med original cast member Marlyne Barrett passed away earlier today, Dec. 5, after a brief illness.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/"
+        },
+        {
+          "headline": "Where to Watch UCLA vs. Indiana Big Ten Championship Game Online",
+          "summary": "On Saturday, Dec. 5, the Bruins head to Indianapolis for the Big Ten title game against the Hoosiers.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-ucla-indiana-big-ten-championship-game-2026-free-fox-1236769322/"
+        },
         {
           "headline": "Viola Davis Exits Paramount+’s Thriller Series ‘Ascent’ Due to Creative Differences",
           "summary": "The Hollywood Reporter has learned that the EGOT winner's departure was amicable.",
@@ -945,18 +937,6 @@
           "summary": "SPOILER ALERT: This story contains plot details from Netflix’s “Pride and Prejudice,” an adaptation of Jane Austen’s novel that was published more than 200 years ago. When Dolly Alderton was asked by Netflix whether she would be interested in writing the first series adaptation of “Pride and Prejudice” in 30 years, her first reaction was […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/global/pride-and-prejudice-netflix-series-book-changes-ending-explained-1236963062/"
-        },
-        {
-          "headline": "Where to Stream Amanda Seyfried’s ‘SNL’ Hosting Debut Live Online",
-          "summary": "'Saturday Night Live' returns after a three-week hiatus with first-time duo Seyfried and musical guest Don Toliver.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-amanda-seyfried-host-snl-free-nbc-live-stream-2026-1236769337/"
-        },
-        {
-          "headline": "Gianmarco Soresi on Being Heckled During Netflix Taping, Simulating Oral Sex With a Microphone and Candace Owens Sharing His Holocaust Joke",
-          "summary": "With theatrical flair and a razor-edged tongue, Gianmarco Soresi has become one of the fastest-rising voices in stand-up comedy. Over the past couple of years, his digital clipping strategy has kept him afloat on social media algorithms, with his crowd-work videos and podcast political commentary seemingly going viral every few weeks.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/gianmarco-soresi-netflix-special-1236966267/"
         }
       ]
     },
@@ -1001,16 +981,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
-          "summary": "A federal judge on Friday (Dec. 5) ruled to allow the Kennedy Center for the Performing Arts to close for two years for renovation in a victory for the center’s board, which is controlled by loyalists to President Donald Trump.",
+          "headline": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
+          "summary": "Taylor Swift is opening up about her collaboration process and what she looks for when working with other artists. During an interview with legendary actress Julia Roberts for The Hollywood Reporter , the pop superstar offered a glimpse into how she decides which artists to bring into the studio.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/"
+          "url": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/"
         },
         {
-          "headline": "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
-          "summary": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
+          "headline": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+          "summary": "Ariana Grande ’s “Petal” gets its flowers at top 40 radio, rising a spot to the top of Billboard ’s Pop Airplay chart (dated Dec. 12).",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/"
+          "url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/"
+        },
+        {
+          "headline": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+          "summary": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/"
         },
         {
           "headline": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
@@ -1023,15 +1009,9 @@
           "summary": "This year, the late Susan Stamberg's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny join Murray Horwitz to tell stories that will inspire fresh meaning for the festival of lights.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/g-s1-157533/hanukkah-lights-2026"
-        },
-        {
-          "headline": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
-          "summary": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-05T14:45:30-05:00"
+  "updatedAt": "2026-12-05T15:12:09-05:00"
 }
