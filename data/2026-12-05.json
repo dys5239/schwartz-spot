@@ -79,6 +79,46 @@
       "stories": [],
       "posts": [
         {
+          "id": "2129361294205600181",
+          "created_at": "2026-12-05T23:44:28.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "This is really cool 🔥 https://t.co/Se4EKXOaKF",
+          "url": "https://x.com/SportNState/status/2129361294205600181",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129361284709671173",
+          "created_at": "2026-12-05T23:44:26.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Is this roughing the passer?? 🤔  https://t.co/QQkDnbugx9",
+          "url": "https://x.com/Outkick/status/2129361284709671173",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129357674378854766",
+          "created_at": "2026-12-05T23:30:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "RTX CEO Chris Calio says critical munitions output is up 90% and new contracts mean another 2 to 4x ramp\n\n\"Through Q3 of this year, our critical munitions output is up 90% versus Q3 of last year\"\n\n\"On average, you're going to see a 2 to 4X increase in terms of the rate based on https://t.co/29rGBeuX3p",
+          "url": "https://x.com/_Investinq/status/2129357674378854766",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129355379737797090",
+          "created_at": "2026-12-05T23:20:58.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "We used to be a proper country https://t.co/SodGWq1cpk",
+          "url": "https://x.com/Outkick/status/2129355379737797090",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
           "id": "2129353651705553103",
           "created_at": "2026-12-05T23:14:06.000Z",
           "author_name": "Sport & State",
@@ -239,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129338282836369685",
-          "created_at": "2026-12-05T22:13:02.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Yeaahhhh… this is getting ugly early https://t.co/mXE5N4zeQr",
-          "url": "https://x.com/Outkick/status/2129338282836369685",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129336868068311094",
           "created_at": "2026-12-05T22:07:25.000Z",
           "author_name": "Open Source Intel",
@@ -257,16 +287,6 @@
           "url": "https://x.com/Osint613/status/2129336868068311094",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129336705102541041",
-          "created_at": "2026-12-05T22:06:46.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Gunner Stockton takes care of business himself 😤 https://t.co/qGtbrpmO2E",
-          "url": "https://x.com/Outkick/status/2129336705102541041",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129336265740869820",
@@ -409,16 +429,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129320029636174202",
-          "created_at": "2026-12-05T21:00:30.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "One last Saturday in Atlanta. 🏆\n\nNo. 1 Georgia and No. 3 Texas are set to square off in the final SEC Championship Game.\n\nSport &amp; State’s @StephOtey checks in from the sidelines at Mercedes-Benz Stadium to set the stage for a historic showdown between the Bulldogs and Longhorns. https://t.co/BtdlodRyzn",
-          "url": "https://x.com/SportNState/status/2129320029636174202",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129319903530250590",
           "created_at": "2026-12-05T21:00:00.000Z",
           "author_name": "Glenn Beck",
@@ -447,16 +457,6 @@
           "url": "https://x.com/SpaceX/status/2129316863784210917",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129316133429985462",
-          "created_at": "2026-12-05T20:45:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Oil traders on Saturday: \"Markets are closed, finally a quiet weekend\"\n\nIran's Revolutionary Guards: 5 oil tankers just suffered \"explosions and severe fires\" east of the Strait of Hormuz\n\nTheir claim: the ships went dark to move crude on an \"unauthorized\" route. No ships named. https://t.co/0R7EU8Rdc3",
-          "url": "https://x.com/_Investinq/status/2129316133429985462",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129310096324956185",
@@ -745,6 +745,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal",
+          "summary": "El-Sayed is one of the most prominent Democrats even before taking office.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/abdul-el-sayed-incoming-us-senator-michigan-agrees-138696439"
+        },
+        {
           "headline": "Downing of U.S. fighter jet under investigation as friendly fire incident",
           "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
           "source": "CBS News",
@@ -767,12 +773,6 @@
           "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years. (Image credit: Sarah Yenesel)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
-        },
-        {
-          "headline": "Trump fires back with executive actions after John Wayne’s name removed from airport",
-          "summary": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928"
         }
       ]
     },
@@ -817,16 +817,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Sean Blake's 35 points power Ball State in 87-83 2OT win over Eastern Michigan",
-          "summary": "Sean Blake scored 35 points, including seven in the second overtime, and Ball State beat Eastern Michigan 87-83",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sean-blakes-35-points-power-ball-state-87-138695290"
+          "headline": "Tristan Beckford has 23 points and Bowling Green ends Western Michigan's 7-game win streak, 84-64",
+          "summary": "BOWLING GREEN, Ohio (AP) — Tristan Beckford scored 23 points and Bowling Green cruised past Western Michigan 84-64 on Saturday. Beckford added nine rebounds and three blocks for the Falcons (5-4, 1-1 Mid-American Conference).",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/tristan-beckford-23-points-bowling-233935107.html"
         },
         {
-          "headline": "Gretchen Dolan's 17 points push No. 20 Illinois women past Wisconsin 76-62",
-          "summary": "Gretchen Dolan scored 17 points, and No. 20 Illinois used a convincing second quarter to beat Wisconsin 76-62 on Saturday",
+          "headline": "Alijah Arenas scores 20, leads No. 22 USC to 81-75 over Oregon",
+          "summary": "EUGENE, Ore. (AP) — Alijah Arenas scored 20 points to lead No.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/alijah-arenas-scores-20-leads-233849416.html"
+        },
+        {
+          "headline": "King, Baker lead SIU-Edwardsville over Denver 58-56",
+          "summary": "Tyler King scored 20 points to lead the SIU-Edwardsville Cougars and Darrion Baker sealed the victory with a free throw with 31 seconds remaining as the Cougars defeated the Denver Pioneers 58-56 on Saturday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/gretchen-dolans-17-points-push-20-illinois-women-138695501"
+          "url": "https://abcnews.com/Sports/wireStory/king-baker-lead-siu-edwardsville-denver-58-56-138696068"
         },
         {
           "headline": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
@@ -835,16 +841,10 @@
           "url": "https://www.cbssports.com/college-basketball/news/st-johns-arizona-first-nonconference-victory-vs-ranked-team-rick-pitino/"
         },
         {
-          "headline": "Esposito saves Inter in 4-4 draw at Frosinone, Napoli lose",
-          "summary": "Francesco Pio Esposito saved Inter Milan with a brace (Andreas SOLARO) Francesco Pio Esposito scored a stoppage-time equaliser as Inter Milan fought back from three goals down to claim a dramatic 4-4 draw away to Frosinone on a day of upsets in Serie A, as Lecce beat Napoli and Monza stunned Como. Frosinone looked set for a famous win after going 4-1 up…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/esposito-saves-inter-4-4-215258400.html"
-        },
-        {
-          "headline": "Penguins/Devils Recap: Pittsburgh rally ended by penalty woes in 7-4 loss",
-          "summary": "PITTSBURGH, PA - DECEMBER 5: Arturs Silovs #37 of the Pittsburgh Penguins defends the net against Connor Brown #16 of the New Jersey Devils at PPG PAINTS Arena on December 5, 2026 in Pittsburgh, Pennsylvania. (Photo by Joe Sargent/NHLI via Getty Images) | NHLI via Getty Images Pregame A rarity for the Penguins this season, they use the same lineup and…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/penguins-devils-recap-pittsburgh-rally-225351168.html"
+          "headline": "No. 21 BYU blasts Northwestern 91-57 for third victory over Big Ten opponent",
+          "summary": "Collin Chandler scored 21 points and Jaxson Kohler had 18 to lead No. 21 BYU to a 91-57 victory over Northwestern on Saturday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/21-byu-blasts-northwestern-91-57-victory-big-138696065"
         }
       ]
     },
@@ -852,6 +852,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Charles de Gaulle biopic is a tour de force at French box offices",
+          "summary": "A sweeping historical film about Gen. Charles de Gaulle during the Second World War is having stunning box office success in France.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices"
+        },
         {
           "headline": "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
           "summary": "Jesse Eisenberg is getting candid about working with hotshot Hollywood actors, revealing that he once did a movie with a star he deemed a “complete and utter blowhard” whom the public adores. The “A Real Pain” director made the confession in a new video interview with The New York Times, during which the star and […]",
@@ -875,12 +881,6 @@
           "summary": "A seven-time Emmy winner and two-time Oscar nominee, he also worked on ‘The Music Man’ and ‘George M!’ on Broadway.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107/"
-        },
-        {
-          "headline": "The composers behind the music of the new movie 'Behemoth!'",
-          "summary": "For his new film Behemoth! , writer-director Tony Gilroy got nine top film composers to score different scenes and movies.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6031988/the-composers-behind-the-music-of-the-new-movie-behemoth"
         }
       ]
     },
@@ -961,6 +961,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "SNL Music Director on Maceo Parker",
+          "summary": "NPR's Felix Contreras speaks with Lenny Pickett, music director of Saturday Night Live , about one of his influences, Maceo Parker, who died this week.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6062487/snl-music-director-on-maceo-parker"
+        },
+        {
           "headline": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
           "summary": "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert Saturday (Dec. 5).",
           "source": "Billboard",
@@ -983,15 +989,9 @@
           "summary": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/"
-        },
-        {
-          "headline": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
-          "summary": "Paris previously accused the estate of mismanaging funds",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-05T18:15:04-05:00"
+  "updatedAt": "2026-12-05T18:48:48-05:00"
 }
