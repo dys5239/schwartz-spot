@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "What we know about Fort Hood shooter's scheduled execution on Saturday",
-          "summary": "The gunman who carried out the deadly 2009 mass shooting at Fort Hood is set to be executed by a firing squad on Saturday after the Supreme Court declined to intervene. CBS News' Jason Allen has more.",
+          "headline": "House lawmakers release Jensen Huang transcript from interview",
+          "summary": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/what-we-know-about-fort-hood-shooters-scheduled-execution-on-saturday/"
+          "url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/"
         },
         {
-          "headline": "Lawmakers consider subpoena for Nvidia board after Huang's contentious Senate testimony",
-          "summary": "Democrats and Republicans on the Senate Banking Committee are considering subpoenas for members of Nvidia's board after Jensen Huang's contentious Senate hearing earlier this week. Huang is set to appear for another closed-door hearing next week before the full House Intelligence Committee.",
+          "headline": "Man shot by ICE in San Antonio",
+          "summary": "A man was hospitalized Friday after he was shot by an ICE agent in San Antonio, local officials said. CBS News' Camilo Montoya-Galvez has more.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/lawmakers-consider-subpoena-for-nvidia-board-after-huangs-contentious-testimony/"
+          "url": "https://www.cbsnews.com/video/man-hospitalized-after-ice-involved-shooting-in-texas/"
+        },
+        {
+          "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Warren Buffett made billions - here's what you can learn from his approach to money",
@@ -60,16 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Man in critical condition after being shot by ICE officer during pursuit, police say",
-          "summary": "The man was shot in the torso and transported to a hospital in critical condition, according to San Antonio Police Chief Jesse Salame.",
+          "headline": "Iran live updates: F-16 went down in Strait of Hormuz, pilot rescued, sources say",
+          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554"
-        },
-        {
-          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "summary": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129041588911522093",
+          "created_at": "2026-12-05T02:34:05.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Police say Jareem Wheeler fatally stabbed his girlfriend inside a Queens bagel shop on Friday in front of their 5-year-old daughter, before jumping in front of a subway train as the child chased after him.\n\nJust one month earlier, Wheeler had been arrested for allegedly https://t.co/Nv9cf8wkyp",
+          "url": "https://x.com/RealAmVoice/status/2129041588911522093",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129041446036808011",
+          "created_at": "2026-12-05T02:33:31.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "You won’t see a better pass and catch than this… \n\nDear lord 😳 https://t.co/ztkAby5mTJ",
+          "url": "https://x.com/Outkick/status/2129041446036808011",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2129036032079269990",
           "created_at": "2026-12-05T02:12:00.000Z",
@@ -189,16 +209,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129022546645324181",
-          "created_at": "2026-12-05T01:18:25.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: President Trump says he'll sign an executive order renaming Santiago Peak to John Wayne Peak, and San Bernardino National Forest to John Wayne National Forest. https://t.co/0K2G4cwmKI",
-          "url": "https://x.com/RealAmVoice/status/2129022546645324181",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129020899869540832",
           "created_at": "2026-12-05T01:11:52.000Z",
           "author_name": "Clay Travis",
@@ -269,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129014059949543568",
-          "created_at": "2026-12-05T00:44:41.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A US F-16 went down in the Strait of Hormuz. CNN reports the pilot has been rescused. More details awaited. https://t.co/ZbGJ3FRwvo",
-          "url": "https://x.com/Osint613/status/2129014059949543568",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129013801458532657",
           "created_at": "2026-12-05T00:43:40.000Z",
           "author_name": "Laura Loomer",
@@ -295,16 +295,6 @@
           "author_handle": "ClayTravis",
           "text": "Blood bank guarantee is the over in Utah-Texas Tech tonight. Six more picks for conference title game weekend here. Get rich, kids: https://t.co/KlOJ7iQihl",
           "url": "https://x.com/ClayTravis/status/2129012204594778378",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129011297429905625",
-          "created_at": "2026-12-05T00:33:43.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Live-AIS Analysis: The strike on the VISTA III appears to be a calculated, strategic hit rather than a random attack.\nAt 32 years old, crude tanker was well past the insurable age to haul cargo. Instead, she had been repurposed as a bunkering mothership - acting as a floating https://t.co/WmNPBlhb8t",
-          "url": "https://x.com/Osint613/status/2129011297429905625",
           "verified": true,
           "verified_type": "blue"
         },
@@ -345,16 +335,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: An American F-16 fighter jet “went down” near the Strait of Hormuz today and the pilot was rescued by an American drone boat, per WSJ.\n\nThe U.S. is still reportedly working to determine what caused the plane to crash.",
           "url": "https://x.com/KobeissiLetter/status/2129005329593913698",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129004530255978506",
-          "created_at": "2026-12-05T00:06:49.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "1. Work phone off \n2. Cracked my first beer \n3. Conference championship weekend starts tonight https://t.co/w2rjVACHG6",
-          "url": "https://x.com/Outkick/status/2129004530255978506",
           "verified": true,
           "verified_type": "business"
         },
@@ -589,12 +569,32 @@
           "verified_type": "blue"
         },
         {
+          "id": "2128914686850519403",
+          "created_at": "2026-12-04T18:09:49.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "CENTCOM just announced that on Dec 3rd 2026, US forces struck an Iranian USV (Unmanned Surface Vessel) that was reportedly attempting to lay mines in the Strait of Hormuz.\n\nAccording to the release, the USV was launched from Iran’s central coastal region.\nThis is reportedly the https://t.co/gW81G676Tw",
+          "url": "https://x.com/Osint613/status/2128914686850519403",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2128912540961067359",
           "created_at": "2026-12-04T18:01:17.000Z",
           "author_name": "Tim Pool",
           "author_handle": "Timcast",
           "text": "This is correct https://t.co/NmSsBa2bsA",
           "url": "https://x.com/Timcast/status/2128912540961067359",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128908402810368327",
+          "created_at": "2026-12-04T17:44:51.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Footage captured inside a small aircraft that Cuban officials say violated the country's airspace before dropping leaflets over Havana calling for independence. https://t.co/NLByqxdDsw",
+          "url": "https://x.com/Osint613/status/2128908402810368327",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,10 +775,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Supreme Court declines to stop execution of Fort Hood shooter",
-          "summary": "Nidal Hasan, the former U.S. Army soldier who killed 13 people at Fort Hood, Texas, is set to be executed by firing squad Saturday.",
+          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
           "headline": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
@@ -847,34 +847,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Former player helps deny Indiana soccer College Cup berth as top-seeded IU upset",
-          "summary": "Indiana soccer will have to wait another year to end its College Cup drought, extended to a fourth year. The top-seeded Hoosiers fell to No.",
+          "headline": "Stojakovic and Vaaks help No. 4 Illinois pound No. 16 UConn 90-68",
+          "summary": "CHICAGO (AP) — Andrej Stojakovic and Stefan Vaaks each scored 19 points to help No. 4 Illinois beat No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-sports/articles/former-player-helps-deny-indiana-020241948.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/stojakovic-vaaks-help-no-4-023307621.html"
         },
         {
-          "headline": "Takeaways From 2026 Gateway Dirt Nationals Thursday At The Dome",
-          "summary": "ST. LOUIS, Mo.",
+          "headline": "Ngongba scores 18 as No. 13 Duke beats Harvard 78-46 for fourth win in a row",
+          "summary": "DURHAM, N.C. (AP) — Patrick Ngongba II scored 18 points to help carry No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/takeaways-2026-gateway-dirt-nationals-061233519.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ngongba-scores-18-no-13-022044357.html"
         },
         {
-          "headline": "Chiefs' win over the Rams tightens the NFC playoff race for the 7th playoff spot",
-          "summary": "The NFC playoff race tightened up thanks to Patrick Mahomes and Kansas City’s tough defense",
+          "headline": "Bryce Lindsay scores 16 as unbeaten No. 19 Indiana takes the easy rout past Western Illinois, 88-57",
+          "summary": "Bryce Lindsay scored 16 points, and Aiden Sherrell finished with 15 points and nine rebounds to help No. 19 Indiana rout Western Illinois 88-57 on Thursday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/chiefs-win-rams-tightens-nfc-playoff-race-7th-138664391"
+          "url": "https://abcnews.com/Sports/wireStory/bryce-lindsay-scores-16-unbeaten-19-indiana-takes-138652945"
         },
         {
-          "headline": "Defenseman Shea Theodore scores twice in the Golden Knights' 6-1 win over the Mammoth",
-          "summary": "Defenseman Shea Theodore scored twice to help the Vegas Golden Knights beat the Utah Mammoth 6-1 on Thursday night",
+          "headline": "J.T. Miller and Alexis Lafrenière have 5 points apiece as the Rangers rout the Sharks 10-3",
+          "summary": "J",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/defenseman-shea-theodore-scores-golden-knights-6-1-138657272"
+          "url": "https://abcnews.com/Sports/wireStory/jt-miller-alexis-lafrenire-5-points-apiece-rangers-138654393"
         },
         {
-          "headline": "Eli Manning got goosebumps watching trailer for Netflix’s ‘Untold: One Giant Upset’",
-          "summary": "Credit: USA TODAY Network via Reuters Connect The New England Patriots dynasty of the 2000s and 2010s accomplished nearly everything an NFL team could. Except beat the New York Giants when it mattered most.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/eli-manning-got-goosebumps-watching-014511625.html"
+          "headline": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
+          "summary": "SoFi Stadium (Inglewood, California) — The visiting Kansas City Chiefs brought the streaking Los Angeles Rams to a halt, earning a hard-fought, 17-10 victory in a nationally televised game on Thursday night. The Chiefs earned their ninth victory of the season with the win, improving to 9-3 as they now sit a half-game ahead of the Denver Broncos in the…",
+          "source": "FOX News Sports",
+          "url": "https://www.foxnews.com/sports/chiefs-rams-takeaways"
         }
       ]
     },
@@ -919,16 +919,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
+          "summary": "More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he’s been placed on “forced retirement” by Hollywood after going five years without any “substantial work” on screen.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/"
+        },
+        {
           "headline": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien",
           "summary": "With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four key auspices have re-teamed for a new music-driven sitcom, Clyde. Hannah Montana series regulars Billy Ray Cyrus and Jason Earles are set to star in the project, which they are co-creating/executive producing with Hannah Montana…",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/"
-        },
-        {
-          "headline": "Meghann Fahy To Headline ‘Smokeshow’ Series Adaptation In Works At Netflix; David E. Kelley To Exec Produce",
-          "summary": "In a competitive situation, Netflix has landed the rights to develop Smokeshow, a drama series based on Catriona Stewart’s upcoming novel of the same name, with Meghann Fahy (The White Lotus, Sirens) attached to star. The spy thriller, scheduled for release on July 6, 2027, follows an undercover operative named Rory Campbell (whose real name […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237/"
         },
         {
           "headline": "With ‘The Body,’ Shirley Chen Finds Vulnerability and Heart: “I’m Really Searching for That Feeling of Honesty”",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T21:15:31-05:00"
+  "updatedAt": "2026-12-04T21:40:14-05:00"
 }
