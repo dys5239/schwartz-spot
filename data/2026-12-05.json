@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-        },
-        {
           "headline": "British spy chief cautions against AI risks after NSA issues warning",
           "summary": "The head of the U.K.'s foreign intelligence agency said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+        },
+        {
+          "headline": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+        },
+        {
+          "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
         },
         {
           "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
@@ -28,12 +34,6 @@
           "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security"
-        },
-        {
-          "headline": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-          "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay?",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Luigi Mangione's defense argues for sentence no more than 25 years",
-          "summary": "The filing also includes extensive comments from his family for the first time.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/luigi-mangiones-defense-argues-sentence-25-years/story?id=138688760"
-        },
-        {
-          "headline": "Eye Opener: Hanukkah begins",
-          "summary": "Hanukkah began on Friday night. Plus, President Trump pardoned the late Billie Holiday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/eye-opener-hanukkah-begins/"
-        },
-        {
-          "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
           "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
-          "headline": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-          "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast"
+          "headline": "Nidal Hasan set to die by firing squad at Army base where he committed massacre",
+          "summary": "Nidal Hasan is scheduled to face a firing squad Saturday at Fort Hood, the Texas Army base where he killed 13 people and wounded 32 others in 2009.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+        },
+        {
+          "headline": "Cryptocurrency prices tumble after NSA warns of AI cryptography threat",
+          "summary": "The National Security Agency is urging businesses to update their digital defenses, saying that AI-driven advancements could pose a threat to current encryption standards. Nicole Sganga reports.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/cryptocurrency-prices-tumble-after-nsa-warns-of-ai-cryptography-threat/"
+        },
+        {
+          "headline": "Luigi Mangione's defense argues for sentence no more than 25 years",
+          "summary": "The filing also includes extensive comments from his family for the first time.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/luigi-mangiones-defense-argues-sentence-25-years/story?id=138688760"
+        },
+        {
+          "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -79,22 +79,122 @@
       "stories": [],
       "posts": [
         {
+          "id": "2129254870767034674",
+          "created_at": "2026-12-05T16:41:35.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UN Secretary-General Guterres on Israel:\n\n\"Because of the interest that Israel has in avoiding a Palestinian state, it has shown an interest in keeping as much instability as possible in the neighborhood.\n\nAnd we see what happens in Lebanon, and we see the difficulties that the",
+          "url": "https://x.com/Osint613/status/2129254870767034674",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129254254074581243",
+          "created_at": "2026-12-05T16:39:08.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Hezbollah supporters protesting drove through Lebanese streets.\n\nContinues for a 5th day. Things are heating up. https://t.co/RWorqhidFW",
+          "url": "https://x.com/Osint613/status/2129254254074581243",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129254134268170725",
+          "created_at": "2026-12-05T16:38:39.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Crypto bros right now 😭😭 https://t.co/F5Jn7lSFtt https://t.co/XtmNrvPYq0",
+          "url": "https://x.com/_Investinq/status/2129254134268170725",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129253629416587280",
+          "created_at": "2026-12-05T16:36:39.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "If youre hearing this now youre 2 months behind https://t.co/r0wX3dxSGz",
+          "url": "https://x.com/Timcast/status/2129253629416587280",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129253039194214765",
+          "created_at": "2026-12-05T16:34:18.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Utah would definitely not be 13-0 with an average power four QB. They’re probably 8-4, definitely miss the Big 12 title game. So he’s probably worth 3-5 wins for their record. I don’t think there’s any doubt that Dampier was the most valuable player on any college team in 2026.",
+          "url": "https://x.com/ClayTravis/status/2129253039194214765",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129252812441678275",
+          "created_at": "2026-12-05T16:33:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Houthi Spokesman Yahya Saree:\n\nWe warn all airlines that the Kingdom’s airspace is unsafe, as it will be the theater of our military operations over the coming hours, with the exception of the holy airspace over Mecca and Medina.  \n\nWe call on all investors and capital holders to",
+          "url": "https://x.com/Osint613/status/2129252812441678275",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129252098441101595",
+          "created_at": "2026-12-05T16:30:34.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Hezbollah leader Naim Qassem warned that the Lebanese government's recent decisions \"do not rule out clashes in the streets between protesters and the army.\"\n\nThe dispute centers on the Dahr al-Baidar truck explosives case. The government sent it to the Judicial Council, the",
+          "url": "https://x.com/Osint613/status/2129252098441101595",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129251950688694460",
+          "created_at": "2026-12-05T16:29:59.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I don’t have a Heisman vote, but if Jeremiah Smith isn’t on 8-4 Ohio State this year what’s their record? 6-6, 7-5? It may still even be 8-4. Now if 13-0 Utah doesn’t have Devin Dampier what’s their record? Dampier is clearly more valuable to Utah than Smith was to Ohio State.",
+          "url": "https://x.com/ClayTravis/status/2129251950688694460",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129251719498309778",
+          "created_at": "2026-12-05T16:29:04.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "According to Air &amp; Space Forces Magazine, another American fighter jet is believed to have fired on the U.S. Air Force F-16 that crashed off the coast of Oman near Iran on Friday.",
+          "url": "https://x.com/Osint613/status/2129251719498309778",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129250508590186802",
+          "created_at": "2026-12-05T16:24:15.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Druski MISSES a $2M kick 🫣 https://t.co/61BUvEGwnm",
+          "url": "https://x.com/SportNState/status/2129250508590186802",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129248977014988852",
+          "created_at": "2026-12-05T16:18:10.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Great interview https://t.co/r56Nun9uM5",
+          "url": "https://x.com/elonmusk/status/2129248977014988852",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2129246979968639134",
           "created_at": "2026-12-05T16:10:14.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "Yeah, getting married and becoming a mom is an awful life goal. Women should strive harder to reach meaningless middle management roles in large organizations that don’t care if they exist rather than having families. That will really show me! https://t.co/MlRMOZPFwb",
           "url": "https://x.com/ClayTravis/status/2129246979968639134",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129246119745962146",
-          "created_at": "2026-12-05T16:06:49.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Civilian defense squads in Israeli communities near the Syrian border received an all-clear after troops finished searching the bodies of six gunmen killed a day earlier while approaching the border in southern Syria. Kalashnikov rifles, an explosive belt and an RPG were found on https://t.co/YVrURaIwdq",
-          "url": "https://x.com/Osint613/status/2129246119745962146",
           "verified": true,
           "verified_type": "blue"
         },
@@ -129,26 +229,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129243860819750971",
-          "created_at": "2026-12-05T15:57:50.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump on Midterms: Voters were angry with the Republican Party for not fulfilling my wishes. They weren’t angry at me. They like me. https://t.co/xQDHyQ4DD8",
-          "url": "https://x.com/Osint613/status/2129243860819750971",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129243282165182516",
-          "created_at": "2026-12-05T15:55:32.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Blood bank guarantee hit last night in Big 12 title game to move to a stellar 10-4 on the year. Here are six more winners for the final conference title game Saturday ever. https://t.co/KlOJ7iQihl",
-          "url": "https://x.com/ClayTravis/status/2129243282165182516",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129243147465101735",
           "created_at": "2026-12-05T15:55:00.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -157,36 +237,6 @@
           "url": "https://x.com/RealAmVoice/status/2129243147465101735",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129242424069226593",
-          "created_at": "2026-12-05T15:52:07.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump on F-16: Could’ve been hit or it could’ve been some kind of problem with the plane. Maybe it was hit. If you shoot enough, every once in a while, you’ll hit something. https://t.co/vPxJU63QXZ",
-          "url": "https://x.com/Osint613/status/2129242424069226593",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129241857477706216",
-          "created_at": "2026-12-05T15:49:52.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump: Chips. It's the power. It used to be rifles. Used to be guns. Used to be weapons. Today, it's a chip. https://t.co/kNr7KYZiMa",
-          "url": "https://x.com/Osint613/status/2129241857477706216",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129241630956011692",
-          "created_at": "2026-12-05T15:48:58.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump: Before the year is done, this Congress must pass the first ever $1.5 trillion defense investment to ensure that no one can ever dream of challenging America's armed forces https://t.co/kkTTkUk9BF",
-          "url": "https://x.com/Osint613/status/2129241630956011692",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129237897253384554",
@@ -359,16 +409,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129213326802530316",
-          "created_at": "2026-12-05T13:56:30.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Georgia really has built a player arrest dynasty the likes of which we have never seen before. https://t.co/1fSN8CCq1F",
-          "url": "https://x.com/ClayTravis/status/2129213326802530316",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129212041445384616",
           "created_at": "2026-12-05T13:51:24.000Z",
           "author_name": "Laura Loomer",
@@ -509,16 +549,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129079059963388262",
-          "created_at": "2026-12-05T05:02:58.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "UNDEFEATED UTES\n\nNo. 2 Utah rolls into the CFP as the only unbeaten team, winning the Big 12 Title, and clinching a first round bye. https://t.co/d1qFS8d8DO",
-          "url": "https://x.com/SportNState/status/2129079059963388262",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129078246025388523",
           "created_at": "2026-12-05T04:59:44.000Z",
           "author_name": "OutKick",
@@ -529,16 +559,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129075810619556119",
-          "created_at": "2026-12-05T04:50:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Bloomberg Intelligence's Mike McGlone says crude oil is headed back to $55 a barrel and producer prices could swing from 9.2% to negative next year\n\n\"It's just a matter of time for me that crude oil goes back down to $55 a barrel\"\n\n\"Now the U.S. and Canada are potentially https://t.co/RmNOn4YMOl",
-          "url": "https://x.com/_Investinq/status/2129075810619556119",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129062512251605481",
           "created_at": "2026-12-05T03:57:13.000Z",
           "author_name": "OutKick",
@@ -547,16 +567,6 @@
           "url": "https://x.com/Outkick/status/2129062512251605481",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129054886444621999",
-          "created_at": "2026-12-05T03:26:55.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Testing Starship deorbit burn https://t.co/kKKfwhRXDs",
-          "url": "https://x.com/elonmusk/status/2129054886444621999",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129052493070123304",
@@ -669,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128890314999939443",
-          "created_at": "2026-12-04T16:32:58.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "My beautiful baby girl.  My eldest daughter Mary.  So proud. https://t.co/6HVfsPqeCR",
-          "url": "https://x.com/glennbeck/status/2128890314999939443",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128885397987971381",
           "created_at": "2026-12-04T16:13:26.000Z",
           "author_name": "SpaceX",
@@ -705,16 +705,6 @@
           "author_handle": "MattWalshBlog",
           "text": "This debate about the trades is strange to me. Is anyone actually arguing that no young people at all should go into the trades, or that all young people should? Don’t we all agree that some people should pursue that path and some should not, and generally you should follow your",
           "url": "https://x.com/MattWalshBlog/status/2128878448332444152",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128875341133344983",
-          "created_at": "2026-12-04T15:33:28.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "“Mel came to me and was like, Look, you may never work in this town again”\n\nCaviezel, who played Jesus in The Passion of the Christ, tells how Mel Gibson warned him he might “never work in this town again” for taking the role, and how he still chose to play the “real,” https://t.co/SN2to5ciex",
-          "url": "https://x.com/Timcast/status/2128875341133344983",
           "verified": true,
           "verified_type": "blue"
         },
@@ -757,26 +747,6 @@
           "url": "https://x.com/MattWalshBlog/status/2128840633745903995",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128690148779110649",
-          "created_at": "2026-12-04T03:17:35.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Thank you brother! https://t.co/8RVVkfL1hr",
-          "url": "https://x.com/Timcast/status/2128690148779110649",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128655631078895876",
-          "created_at": "2026-12-04T01:00:25.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Bitcoin CRASHES As AI Fears EXPLODE | Timcast IRL https://t.co/WzHghjwMqj",
-          "url": "https://x.com/Timcast/status/2128655631078895876",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -785,10 +755,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "F-16 downed near Strait of Hormuz, pilot rescued",
-          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
+          "headline": "Fort Hood shooting victims plan to witness Nidal Hasan's execution, hoping for justice, closure",
+          "summary": "Some survivors and family members of victims of the 2009 Fort Hood shooting plan to witness the execution of gunman Nidal Hasan.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+          "url": "https://www.cbsnews.com/video/fort-hood-shooting-victims-plan-to-witness-nidal-hasans-execution-hoping-for-justice-closure/"
+        },
+        {
+          "headline": "Lawmakers grill Jensen Huang; Trump picks Mike Waltz as new White House press secretary",
+          "summary": "President Trump reacted to Nvidia CEO Jensen Huang's Senate testimony, saying that he wants Congress to close out its hearings so that Huang can \"get back to work.\" Mr. Trump also chose Mike Waltz to serve as his newest White House press secretary.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/lawmakers-grill-jensen-huang-trump-picks-mike-waltz-as-new-white-house-press-secretary/"
         },
         {
           "headline": "Historian Alexander Aviña examines Trump administration policies in Latin America",
@@ -797,22 +773,16 @@
           "url": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america"
         },
         {
-          "headline": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
-          "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
+          "headline": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+          "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties. (Image credit: Sam Mednick)",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill"
+          "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa"
         },
         {
-          "headline": "Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting",
-          "summary": "Former Army Maj. Nidal Hasan is scheduled to die by firing squad Saturday at Fort Hood",
+          "headline": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+          "summary": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
           "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830"
-        },
-        {
-          "headline": "Trump names Mike Waltz as White House press secretary",
-          "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+          "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928"
         }
       ]
     },
@@ -820,6 +790,24 @@
       "id": "economy",
       "title": "Economy",
       "stories": [
+        {
+          "headline": "November jobs report shows concerning labor market slump",
+          "summary": "A shocking November jobs report showed 6,000 U.S. jobs were lost, undermining a forecasted 90,000 gain.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/november-jobs-report-shows-concerning-labor-market-slump/"
+        },
+        {
+          "headline": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+          "summary": "Congressional Democrats believe they finally have leverage to rein in President Donald Trump over the war in Iran",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/democrats-new-leverage-restrict-trumps-war-iran-government-138687546"
+        },
+        {
+          "headline": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+          "summary": "Regional and international leaders have expressed concern at a gathering in Qatar over the lack of a clear exit strategy for the U.S.-Iran war",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/iran-war-us-remains-volatile-leaders-doha-forum-138688758"
+        },
         {
           "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
           "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
@@ -831,24 +819,6 @@
           "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
-        },
-        {
-          "headline": "How Warren Buffett's fortune quietly fueled global family planning efforts",
-          "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts"
-        },
-        {
-          "headline": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-          "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"
-        },
-        {
-          "headline": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
-          "summary": "A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar’s 2024 diss track “Not Like Us” crossed a line",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/drakes-lawyer-argues-kendrick-lamars-us-crossed-line-138676647"
         }
       ]
     },
@@ -857,16 +827,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Dream Come True: Lobos Defeat Bison, 30-27, Win First Conference Title Since 1964",
-          "summary": "What a game this was. NDSU and New Mexico entered this game with two of the best defenses in the country, so how incredibly fitting that it ended up being an offensive shootout for the last 35 minutes of the game.",
+          "headline": "Xabi Alonso celebrates an ‘important’ day as Chelsea beat Liverpool",
+          "summary": "Chelsea manager Xabi Alonso gestures during the English Premier League soccer match between Chelsea and Liverpool at Stamford Bridge. (is associated with: «Xabi Alonso celebrates an ‘important’ day as Chelsea beat Liverpool») John Walton/PA Wire/dpa Xabi Alonso hailed the most complete performance of his Chelsea tenure after 10-man Liverpool were…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/dream-come-true-lobos-defeat-160000680.html"
+          "url": "https://sports.yahoo.com/soccer/articles/xabi-alonso-celebrates-important-day-163332919.html"
         },
         {
-          "headline": "Texas EDGE Colin Simmons cleared to play in SEC title game",
-          "summary": "Texas Longhorns EDGE Colin Simmons is expected to return for the SEC championship game against Georgia. The All-American has played only once since Oct.",
+          "headline": "Schick hat-trick leads Leverkusen to comeback win over Gladbach in Rheinderby as Freiburg and Leipzig drop points",
+          "summary": "Patrik Schick scored a hat-trick off the bench, leading Bayer Leverkusen to a 3-1 comeback victory over Borussia Mönchengladbach in Saturday's Rheinderby at the BayArena. The Czech marksman was one of several Leverkusen regulars rested from the start following Wednesday's exhausting 5-4 extra-time victory over RB Leipzig in the DFB-Pokal.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/texas-edge-colin-simmons-cleared-155700945.html"
+          "url": "https://sports.yahoo.com/soccer/articles/schick-hat-trick-leads-leverkusen-163100922.html"
         },
         {
           "headline": "Zach Benson has 2 goals and 2 assists in the Sabres' 6-4 victory over the Canucks",
@@ -881,10 +851,10 @@
           "url": "https://abcnews.com/Sports/wireStory/utah-devon-dampier-rally-34-33-win-texas-138684956"
         },
         {
-          "headline": "Cutter Gauthier scores 25th goal of the season, helping the Ducks beat the Kraken 7-4",
-          "summary": "Cutter Gauthier scored for the first time in December after his historic 20-goal November, helping the Anaheim Ducks beat the Seattle Kraken 7-4 on Friday night",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cutter-gauthier-scores-25th-goal-season-helping-ducks-138685729"
+          "headline": "Bears Discussion: Jaguars preview, Week 12 recap, 2027 NFL Draft risers",
+          "summary": "DETROIT, MICHIGAN - NOVEMBER 26: Jeffery Simmons #99 of the Chicago Bears lines up before a play during an NFL football game against the Detroit Lions at Ford Field on November 26, 2026 in Detroit, Michigan. (Photo by Kevin Sabitus/Getty Images) | Getty Images The Bears have a key matchup approaching on Sunday coming up against the Jaguars.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-discussion-jaguars-preview-week-162908200.html"
         }
       ]
     },
@@ -892,6 +862,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
+          "summary": "“Violent Night 2” proved to be no match for “The Hunger Games,” which beat out the unconventional Christmas flick to continue its box office reign on Friday. Lionsgate’s “The Hunger Games: Sunrise on the Reaping” once again landed in the top spot, bringing in $6.42 million from 3,592 North American theaters.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561/"
+        },
         {
           "headline": "How the Directors of ‘Nuisance Bear’ Sought to “Dismantle the Conventions of Wildlife Storytelling”",
           "summary": "The documentary, which opened in New York, Canada and the U.K. on Friday, follows a Canadian polar bear that has seemingly lost its fear of humans and increasingly interacts with their world.",
@@ -911,12 +887,6 @@
           "url": "https://variety.com/2026/film/features/glenn-close-john-malkovich-hunger-games-vile-characters-1236965255/"
         },
         {
-          "headline": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
-          "summary": "France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/"
-        },
-        {
           "headline": "The composers behind the music of the new movie 'Behemoth!'",
           "summary": "For his new film Behemoth! , writer-director Tony Gilroy got nine top film composers to score different scenes and movies.",
           "source": "NPR",
@@ -928,6 +898,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "Gianmarco Soresi on Being Heckled During Netflix Taping, Simulating Oral Sex With a Microphone and Candace Owens Sharing His Holocaust Joke",
+          "summary": "With theatrical flair and a razor-edged tongue, Gianmarco Soresi has become one of the fastest-rising voices in stand-up comedy. Over the past couple of years, his digital clipping strategy has kept him afloat on social media algorithms, with his crowd-work videos and podcast political commentary seemingly going viral every few weeks.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/gianmarco-soresi-netflix-special-1236966267/"
+        },
         {
           "headline": "Tim Cunningham Dies: ‘Cheers’ Barfly Was 80",
           "summary": "Tim Cunningham, the actor whose recurring role on the classic sitcom Cheers made him one of the fictional bar’s most recognizable background barflies, died July 3 in South Carolina. He was 80.",
@@ -951,12 +927,6 @@
           "summary": "Spencer Hudnut, showrunner of the hit 'Yellowstone' spinoff, also opens up about the pressure and excitement around 'Marshals' success, the Reservation stories they are shining a light on and expanding the ensemble in season two.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/"
-        },
-        {
-          "headline": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
-          "summary": "Courteney Cox has found her next role in Dorothea Puente. The “Friends” and “Scream” star will play the notorious California serial killer in a Netflix series in the works titled “Dorothea,” Variety has confirmed.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/"
         }
       ]
     },
@@ -964,12 +934,6 @@
       "id": "media",
       "title": "Media",
       "stories": [
-        {
-          "headline": "Trump Plans To Rename San Bernardino National Forest After John Wayne Following OC Airport Change",
-          "summary": "As Orange County strips John Wayne’s name from its airport, Trump has responded with yet another big U.S. renaming.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/"
-        },
         {
           "headline": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
           "summary": "More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he’s been placed on “forced retirement” by Hollywood after going five years without any “substantial work” on screen.",
@@ -983,16 +947,22 @@
           "url": "https://variety.com/2026/biz/news/how-tiktok-became-music-ultimate-discovery-fandom-engine-1236964816/"
         },
         {
+          "headline": "Paramount Hit With Class Action Lawsuit Over Alleged Hack That Exposed Staffers’ Private Data",
+          "summary": "Paramount is facing a class action lawsuit in New York that claims the company failed to protect nearly 100,000 staffers from an alleged recent data breach that exposed terabytes of private data “of the most sensitive kind.” The data alleged stolen by the criminal group Inception ranges from birthdates, home addresses and bank account information […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/paramount-hack-lawsuit-private-data-1237241283/"
+        },
+        {
           "headline": "Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala",
           "summary": "“Everyone in this room is very pro-Palestinian,” Black Bear CEO Teddy Schwarzman said Thursday night as he was honored by the Jewish Federation of Los Angeles at its annual fundraising gala. Schwarzman was recognized by the Jewish Federation’s Los Angeles arm for the work that he has championed over the past 15 years with his […]",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/teddy-schwarzman-jewish-federation-la-black-bear-1236965795/"
         },
         {
-          "headline": "Paramount Hit With Class Action Over Employee Data Breach",
-          "summary": "The allegedly stolen data includes a directory of roughly 99,000 company employees, payroll records, social security numbers, home addresses and dates of birth, among other sensitive information.",
+          "headline": "ESPN Shakes Up C-Suite as Super Bowl Looms",
+          "summary": "Burke Magnus will oversee all programming, sports rights and league relationships, while Rosalyn Durant will work to bring ESPN to other parts of Disney, as well as the company's AI efforts.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/paramount-hit-class-action-employee-data-breach-1236769728/"
+          "url": "https://www.hollywoodreporter.com/business/business-news/espn-shakes-up-c-suite-burke-magnus-rosalynt-durant-role-1236769567/"
         }
       ]
     },
@@ -1000,6 +970,12 @@
       "id": "music",
       "title": "Music",
       "stories": [
+        {
+          "headline": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+          "summary": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/"
+        },
         {
           "headline": "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
           "summary": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
@@ -1023,15 +999,9 @@
           "summary": "This year, the late Susan Stamberg's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny join Murray Horwitz to tell stories that will inspire fresh meaning for the festival of lights.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/g-s1-157533/hanukkah-lights-2026"
-        },
-        {
-          "headline": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
-          "summary": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-05T11:14:47-05:00"
+  "updatedAt": "2026-12-05T11:44:37-05:00"
 }
