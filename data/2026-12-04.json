@@ -6,16 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
           "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
           "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to give itself full, unfettered,…",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-        },
-        {
-          "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
         },
         {
           "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+          "headline": "F-16 downed near Strait of Hormuz, pilot rescued",
+          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
         },
         {
-          "headline": "House lawmakers release Jensen Huang transcript from interview",
-          "summary": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
+          "headline": "Man in critical condition after being shot by ICE officer during pursuit, police say",
+          "summary": "The man was shot in the torso and transported to a hospital in critical condition, according to San Antonio Police Chief Jesse Salame.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554"
+        },
+        {
+          "headline": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
+          "summary": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/"
+          "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/"
         },
         {
           "headline": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
@@ -64,12 +70,6 @@
           "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Top Rubio aide becomes the latest senior official to leave US State Department",
-          "summary": "A top aide to Secretary of State Marco Rubio has announced his resignation, becoming the latest in a string of senior officials who have left the State Department in the past two months",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/top-rubio-aide-latest-senior-official-leave-us-138678059"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129012998966829259",
+          "created_at": "2026-12-05T00:40:28.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: President Trump says UN Ambassador Michael Waltz may be moving: \"We may be moving him to another position, a very good position.\" https://t.co/p70WXBjejz",
+          "url": "https://x.com/RealAmVoice/status/2129012998966829259",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129012204594778378",
+          "created_at": "2026-12-05T00:37:19.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Blood bank guarantee is the over in Utah-Texas Tech tonight. Six more picks for conference title game weekend here. Get rich, kids: https://t.co/KlOJ7iQihl",
+          "url": "https://x.com/ClayTravis/status/2129012204594778378",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129011583707664509",
+          "created_at": "2026-12-05T00:34:51.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NOW: @POTUS takes the stage at the Reagan Presidential Library \n\n@taymitchell_tv https://t.co/kQDaXTkeos",
+          "url": "https://x.com/RealAmVoice/status/2129011583707664509",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129011297429905625",
+          "created_at": "2026-12-05T00:33:43.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Live-AIS Analysis: The strike on the VISTA III appears to be a calculated, strategic hit rather than a random attack.\nAt 32 years old, crude tanker was well past the insurable age to haul cargo. Instead, she had been repurposed as a bunkering mothership - acting as a floating https://t.co/WmNPBlhb8t",
+          "url": "https://x.com/Osint613/status/2129011297429905625",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129011107792900175",
+          "created_at": "2026-12-05T00:32:57.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Thanks for the Tweet, Max. I was desperately wondering what you thought Taylor Swift might think about me thinking she might be pregnant. You’ve really added another important layer of analysis here. Well done. https://t.co/wqhrZ6cRpR",
+          "url": "https://x.com/ClayTravis/status/2129011107792900175",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129010437077246335",
+          "created_at": "2026-12-05T00:30:17.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "If you lived in the Nashville area and didn’t get dropped off by your parents at Opryland in the 1970’s, 1980’s or 1990’s and told to spend the entire day there while they were at work, did you ever really live?",
+          "url": "https://x.com/ClayTravis/status/2129010437077246335",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129009621574553659",
+          "created_at": "2026-12-05T00:27:03.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Park in the mall and walk back through that way. It’s free. Been doing it for twenty years. https://t.co/nYZTqMq0HJ",
+          "url": "https://x.com/ClayTravis/status/2129009621574553659",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129009056472007062",
+          "created_at": "2026-12-05T00:24:48.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡ Scorecard on our Inner Ring tactical notes, six of them since Nov 14.\n\nBitcoin direction: 11 calls resolved, 11 right.\n\nThe receipts:\n\n• Nov 14: one more push lower, then a bounce, with rallies stalling under the 200-week average near 68,000\n\n• The low of that leg near the https://t.co/bDJwxZCZzr",
+          "url": "https://x.com/_The_Prophet__/status/2129009056472007062",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129007868246737095",
+          "created_at": "2026-12-05T00:20:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "White House NEC Director Kevin Hassett says \"the buck stops with the board\" on Jensen Huang, and that Nvidia's Feynman chip due in about a year will be 100 times better\n\n\"In the end, the buck stops with the board at Nvidia. The decision is theirs\"\n\n\"The next generation chip is 10 https://t.co/4QnkXKqpZB",
+          "url": "https://x.com/_Investinq/status/2129007868246737095",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129006839459401749",
+          "created_at": "2026-12-05T00:16:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Aaron Rodgers gave the sports media a story that most journalists would kill to break themselves. Had a reporter published the same allegations using anonymous sources, they'd be celebrating the reporting. Instead, they're attacking Rodgers. Why? https://t.co/77K3goNJMp",
+          "url": "https://x.com/ClayTravis/status/2129006839459401749",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129005423218888724",
           "created_at": "2026-12-05T00:10:22.000Z",
@@ -139,26 +239,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2128999112586805301",
-          "created_at": "2026-12-04T23:45:17.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "LIVE: President Trump on China testing a space weapon: \"We test the same weapon, but ours are bigger, stronger, better.\" https://t.co/SHOTiz6L9Q",
-          "url": "https://x.com/RealAmVoice/status/2128999112586805301",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128998534833975636",
-          "created_at": "2026-12-04T23:43:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Washington state voted to keep boys out of girls' sports in the midst of a blue wave. Now a judge has temporarily blocked the measure from taking effect. Protecting women's sports isn't a partisan issue. Even voters in overwhelmingly blue states recognize that. https://t.co/5YtwiBJ9zD",
-          "url": "https://x.com/ClayTravis/status/2128998534833975636",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128997797634691203",
           "created_at": "2026-12-04T23:40:04.000Z",
           "author_name": "StockMarket.News",
@@ -167,16 +247,6 @@
           "url": "https://x.com/_Investinq/status/2128997797634691203",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128995162323886101",
-          "created_at": "2026-12-04T23:29:36.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Rep. Claudia Tenney sees the Democrat playbook coming: \"They're going to blame it all on President Trump and they're going to get away with it.\" She says they'll go into the 2028 cycle saying \"this is all President Trump. This is not us.\"\n\n@RepTenney https://t.co/CinFzrraHX",
-          "url": "https://x.com/RealAmVoice/status/2128995162323886101",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128993442793673130",
@@ -219,16 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128986958433337516",
-          "created_at": "2026-12-04T22:57:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Taylor Swift is rumored to be pregnant, and I hope she is. Millions of young women emulate everything Taylor Swift does. I genuinely believe that seeing her embrace marriage and motherhood could inspire more young women to do the same. That would be a great thing. https://t.co/7s2Bx71vAF",
-          "url": "https://x.com/ClayTravis/status/2128986958433337516",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128981878065795511",
           "created_at": "2026-12-04T22:36:48.000Z",
           "author_name": "Laura Loomer",
@@ -249,16 +309,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128978921291227379",
-          "created_at": "2026-12-04T22:25:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Former Tesla president Jon McNeill says a SpaceX-Tesla merger hands SpaceX's AI cash burn to Tesla's balance sheet, and finally gives Elon Musk control of Tesla\n\n\"On the SpaceX side, that's where most of the AI cash burn is happening\"\n\n\"What SpaceX benefits from is the Tesla https://t.co/CHAxNacy9d",
-          "url": "https://x.com/_Investinq/status/2128978921291227379",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128978790533763522",
           "created_at": "2026-12-04T22:24:32.000Z",
           "author_name": "Open Source Intel",
@@ -275,16 +325,6 @@
           "author_handle": "LauraLoomer",
           "text": "Happy Hanukkah!",
           "url": "https://x.com/LauraLoomer/status/2128977568548393191",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128976388866596927",
-          "created_at": "2026-12-04T22:15:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "LSU bent the knee and kissed the SEC ring, exactly as I told you they would. Will Wade is reportedly facing a multi-game suspension, and LSU could be forced to forfeit a game. Remember all the people who told you the SEC had no case against LSU? https://t.co/MZw30NNpH5",
-          "url": "https://x.com/ClayTravis/status/2128976388866596927",
           "verified": true,
           "verified_type": "blue"
         },
@@ -325,16 +365,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️Two ways it could be cheaper than this estimate:\n\n1.  Custom chips instead of GPUs. Even 100 times better per watt still leaves roughly 90 years per key at 100 MW. That would be a government project for a few prize keys, not a thief's tool. \n\n2.  A one-time setup cost per https://t.co/HkvYUnOqzb",
           "url": "https://x.com/_The_Prophet__/status/2128969598662054053",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128965675314008184",
-          "created_at": "2026-12-04T21:32:25.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Ohio State has opted out of playing in a bowl game, and I don't blame them at all. Once we expand to a 24-team playoff, why would fans spend money traveling to watch a meaningless football game? I think traditional bowl season is nearing its end. https://t.co/KIRGX5ZOqQ",
-          "url": "https://x.com/ClayTravis/status/2128965675314008184",
           "verified": true,
           "verified_type": "blue"
         },
@@ -425,16 +455,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️Bitcoin continues to move almost exactly as we've been forecasting in our Inner Ring tactical notes since early November.\n\nWe'll continue to track the markets closely and issue updates as needed. https://t.co/bDJwxZCZzr",
           "url": "https://x.com/_The_Prophet__/status/2128945675392237752",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128945008019464329",
-          "created_at": "2026-12-04T20:10:18.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "LSU-SEC Settlement, Taylor Swift Pregnant? &amp; CFB Conference Championship Weekend https://t.co/uAPare5REL",
-          "url": "https://x.com/ClayTravis/status/2128945008019464329",
           "verified": true,
           "verified_type": "blue"
         },
@@ -545,16 +565,6 @@
           "author_handle": "Timcast",
           "text": "This is correct https://t.co/NmSsBa2bsA",
           "url": "https://x.com/Timcast/status/2128912540961067359",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128908402810368327",
-          "created_at": "2026-12-04T17:44:51.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Footage captured inside a small aircraft that Cuban officials say violated the country's airspace before dropping leaflets over Havana calling for independence. https://t.co/NLByqxdDsw",
-          "url": "https://x.com/Osint613/status/2128908402810368327",
           "verified": true,
           "verified_type": "blue"
         },
@@ -749,16 +759,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128712727241936960",
-          "created_at": "2026-12-04T04:47:18.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️The crowd mocks the seed because it cannot comprehend the forest concealed within it. https://t.co/plL2eZiiCe",
-          "url": "https://x.com/_The_Prophet__/status/2128712727241936960",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128690148779110649",
           "created_at": "2026-12-04T03:17:35.000Z",
           "author_name": "Tim Pool",
@@ -785,34 +785,34 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+          "summary": "Jake Johnson flipped Minnesota's 1st Congressional District after a days-long recount confirmed his narrow victory over Republican Rep. Brad Finstad, CBS News projected Thursday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/"
+        },
+        {
+          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
           "headline": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
           "summary": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s"
         },
         {
-          "headline": "F-16 downed near Strait of Hormuz, pilot rescued",
-          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-        },
-        {
-          "headline": "Former DHS Secretary Kristi Noem's divorce from husband of 34 years finalized",
-          "summary": "Former Homeland Security Secretary Kristi Noem's divorce from her husband of 34 years was finalized Thursday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/former-homeland-security-secretary-kristi-noems-divorce-husband-138678859"
+          "headline": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+          "summary": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905"
         },
         {
           "headline": "110 House members and 19 senators will not return to their seats in Congress next term",
           "summary": "The 120th Congress will be ushered in with in a historic number of fresh faces, following Democrats’ massive midterm wins and a record number of open seats in the general election",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/110-house-members-19-senators-return-seats-congress-138675978"
-        },
-        {
-          "headline": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
-          "summary": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "CSC Reacts Results: Will the Saints beat the Packers the Sunday?",
-          "summary": "In this week’s reacts poll, we asked our readers: Will the Saints beat the Packers the Sunday? 11% of voters said yes, the Saints will be victorious on Sunday.",
+          "headline": "Steelers player admits he has a personal reason to beat Texans",
+          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-results-saints-beat-000816744.html"
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-player-admits-personal-reason-002012531.html"
         },
         {
-          "headline": "Germany women crush Peru 10-0 in final international match of year",
-          "summary": "Germany's women rounded off their South American tour with a 10-0 thrashing of Peru in their final international match of the year on Friday. Camilla Küver and Nicole Anyomi scored twice each, while Giulia Gwinn also netted a brace.",
+          "headline": "Sven Ulreich reveals his favorite moment in Bayern Munich’s tight win over Paderborn",
+          "summary": "Photo by Getty Images | FC Bayern via Getty Images Paderborn tested Bayern Munich’s endurance in a grueling 90-minute session that resulted in a 1-0 win for the Bavarian giants. Partly due to Paderborn’s relentless effort, Bayern’s finishing in the final third was abysmal and kept the match within striking distance.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/germany-women-crush-peru-10-000330462.html"
+          "url": "https://sports.yahoo.com/soccer/articles/sven-ulreich-reveals-favorite-moment-221900892.html"
         },
         {
           "headline": "Chiefs' win over the Rams tightens the NFC playoff race for the 7th playoff spot",
@@ -881,10 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/avdija-henderson-lead-trail-blazers-118-109-victory-138657093"
         },
         {
-          "headline": "Juan Cabal set to miss three months after injuring groin in Coppa Italia win over Sassuolo",
-          "summary": "TURIN, ITALY - DECEMBER 3: Juan Cabal of Juventus during the Coppa Italia match between Juventus and Us Sassuolo at Allianz Stadium on December 3, 2026 in Turin, Italy. (Photo by Alberto Gandolfo - Juventus/Juventus FC via Getty Images) | Juventus FC via Getty Images As it turned out, being on the bad end of an own goal was not the biggest thing he had…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/juan-cabal-set-miss-three-235513311.html"
+          "headline": "Defenseman Shea Theodore scores twice in the Golden Knights' 6-1 win over the Mammoth",
+          "summary": "Defenseman Shea Theodore scored twice to help the Vegas Golden Knights beat the Utah Mammoth 6-1 on Thursday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/defenseman-shea-theodore-scores-golden-knights-6-1-138657272"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
+          "summary": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress Iberoamericana, its industry centerpiece, “Hot Springs” (“Las Termas”), produced by Gema Juárez Allen’s…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/"
+        },
         {
           "headline": "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
           "summary": "Phil Lord and Chris Miller talked all things Miles Morales during a Q&A at the Imax headquarters in Los Angeles following a screening of the “Spider-Man: Beyond the Spider-Verse” trailer. The longtime duo touched on everything from their favorite things about franchise star Shameik Moore to the pressures of closing out the “Spider-Verse” franchise.",
@@ -915,12 +921,6 @@
           "summary": "A last-minute creative overhaul couldn't save a movie, which opened to just $32 million over a long holiday weekend and highlights the challenges of launching original animated movies.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/hexed-disney-movie-bombed-1236769759/"
-        },
-        {
-          "headline": "Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’",
-          "summary": "Matt Damon isn’t worried about AI replacing actors or directors anytime soon. During a “BAFTA: Life in Pictures” event in London on Friday night, Damon was asked by Paul Greengrass — who has directed him in four movies, including three from the Jason Bourne franchise — what he thinks AI means for the future of […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/"
         }
       ]
     },
@@ -1001,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
-          "summary": "DistroKid is fighting back against Universal Music Group (UMG) in court, accusing the music industry “colossus” of bringing a meritless lawsuit to stifle a legitimate competitor. UMG sued the world’s largest DIY music distributor in September for allegedly flooding streaming platforms with “mass AI-generated, SEO-optimized, and copyright-infringing…",
+          "headline": "Billie Holiday and Anuel AA Pardoned by President Trump",
+          "summary": "President Donald Trump’s latest clemency round includes both Billie Holiday and Anuel AA . Both artists were named on a list of more than 60 pardons issued by President Trump this week and disclosed by the Department of Justice on Friday (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/"
+          "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/"
         },
         {
-          "headline": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
-          "summary": "YouTube is in the process of demonetizing fully AI-generated music on YouTube Music, the company tells Billboard , making it the latest streaming service to take action against AI slop and its impact on the royalty pool. In a blog post written by YouTube global head of recorded music business development Waleed Diab that was shared with Billboard , the…",
+          "headline": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
+          "summary": "Carly Rae Jepsen meets Lucia and Jason. With her 2015 track “Run Away With Me” blowing up thanks to its inclusion in Grand Theft Auto VI , CRJ hopped on the sticks and played the dopamine-releasing mission in GTA herself for the first time on Friday (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/"
+          "url": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/"
         },
         {
           "headline": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
@@ -1019,19 +1019,19 @@
           "url": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/"
         },
         {
+          "headline": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
+          "summary": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/"
+        },
+        {
           "headline": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
           "summary": "Country legend's estate and soda makers reach agreement over a year after lawsuit brought forth by the ELVIS Act",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/"
-        },
-        {
-          "headline": "What song hit you hard in 2026?",
-          "summary": "Tell us about a new song from 2026 that hit you particularly hard this year — one you ugly cried to, had on constant repeat, or just spoke to you in a way unlike any other. (Image credit: Keith Oshiro)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/04/g-s1-156812/what-song-hit-you-hard-in-2026"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-04T19:15:01-05:00"
+  "updatedAt": "2026-12-04T19:43:21-05:00"
 }
