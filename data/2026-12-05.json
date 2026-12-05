@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+        },
+        {
+          "headline": "HUANG HEARINGS, AI, AND CHINA",
+          "summary": "",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china"
+        },
+        {
           "headline": "AI models from Anthropic, OpenAI find weaknesses in some ways data is protected",
           "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online",
           "source": "ABC News",
@@ -22,18 +34,6 @@
           "summary": "The head of the U.K.'s foreign intelligence agency said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
-        },
-        {
-          "headline": "Pebble’s $75 ring puts AI agents at your fingertips",
-          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
-        },
-        {
-          "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
         }
       ]
     },
@@ -42,22 +42,10 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Fort Hood gunman Nidal Hasan executed by firing squad",
-          "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+          "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
-        },
-        {
-          "headline": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-          "summary": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/"
-        },
-        {
-          "headline": "King and Queen reveal 2026 Christmas card",
-          "summary": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
           "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -66,10 +54,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "What you need to know about new White House press secretary Mike Waltz",
-          "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer.",
+          "headline": "Fort Hood gunman Nidal Hasan executed by firing squad",
+          "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
+        },
+        {
+          "headline": "Young Nigerians going off campus and getting online as social media industry booms",
+          "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms"
+        },
+        {
+          "headline": "Iran live updates: Initial indications F-16 went down due to friendly fire",
+          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129353651705553103",
+          "created_at": "2026-12-05T23:14:06.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "HALFTIME IN ATLANTA 🏆\n\nNo. 1 Georgia leads No. 3 Texas 24-10 with one half remaining in the final SEC Championship Game.\n\nSport &amp; State’s @StephOtey checks in from Mercedes-Benz Stadium to break down the first half and what to watch for in the final 30 minutes. https://t.co/olZFKOa9Fh",
+          "url": "https://x.com/SportNState/status/2129353651705553103",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129350960208339386",
+          "created_at": "2026-12-05T23:03:24.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Weren’t you supposed to be in Fort Hood today, Hasan?\n\nAll of you Hasans and Mohammeds are the same to me. https://t.co/rEki17DOoj",
+          "url": "https://x.com/LauraLoomer/status/2129350960208339386",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129350928306163813",
+          "created_at": "2026-12-05T23:03:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "ON THE INSIDE WITH JAMES O'KEEFE https://t.co/IGtS0nYrNY",
+          "url": "https://x.com/RealAmVoice/status/2129350928306163813",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129350058424623183",
+          "created_at": "2026-12-05T22:59:49.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Brock Purdy is reportedly expected to start against the Giants on Sunday as he and his wife, Jenna, prepare to welcome their second child.\nhttps://t.co/ZB7K4nZ37X",
+          "url": "https://x.com/Outkick/status/2129350058424623183",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129349201180119244",
+          "created_at": "2026-12-05T22:56:25.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Arch Manning 😳 https://t.co/iqCjXqFqHh",
+          "url": "https://x.com/Outkick/status/2129349201180119244",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129348848854413434",
+          "created_at": "2026-12-05T22:55:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "BREAKING: The Houthis said if Saudi Arabia hit Sanaa, Aramco's Riyadh HQ is next.\n\nSaudi-led jets hit a Sanaa fuel station Saturday evening.\n\nHouthis: \"Evacuate Aramco HQ and Al Faisaliah Tower.\"\n\nCoalition: *strikes anyway*\n\nOil traders: *staring at Sunday night futures*\n\nAramco https://t.co/2qi86tZPWg",
+          "url": "https://x.com/_Investinq/status/2129348848854413434",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129348733267800173",
+          "created_at": "2026-12-05T22:54:34.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "What a crazy run by Arch 👀 https://t.co/igGiaoIRYW",
+          "url": "https://x.com/SportNState/status/2129348733267800173",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129348107053969625",
+          "created_at": "2026-12-05T22:52:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "ARCH MANNING GROWN MAN RUN https://t.co/i1wHrEySoz",
+          "url": "https://x.com/Outkick/status/2129348107053969625",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129347429019353593",
+          "created_at": "2026-12-05T22:49:23.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "“Workplace violence should have never been the label. It was terrorism from the get-go. He admitted it. What was there really to appeal? He tried to justify it as stopping U.S. soldiers from going after the Taliban”\n\nDavid Zere asks Maj. Caraveo’s son about the “workplace https://t.co/gHXZbVKLA5",
+          "url": "https://x.com/RealAmVoice/status/2129347429019353593",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2129344745981800548",
           "created_at": "2026-12-05T22:38:43.000Z",
@@ -229,72 +319,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129334000187846740",
-          "created_at": "2026-12-05T21:56:01.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Tiger Woods has some strong words 👀 https://t.co/V5VvqNWF2N",
-          "url": "https://x.com/Outkick/status/2129334000187846740",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129333393653661713",
-          "created_at": "2026-12-05T21:53:36.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "You know times are tough when Drake starts doing Fortnite concerts. 😭 https://t.co/I8wZrMv1oe",
-          "url": "https://x.com/Outkick/status/2129333393653661713",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129333304096878651",
-          "created_at": "2026-12-05T21:53:15.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "FT HOOD VICTIM: \"I WISH I WAS THE ONE THAT COULD SEND HIM AWAY. I WANTED HIS NECK IN MY HANDS\"\n\nChilling account from Alonzo Lunsford who was shot by Nidal Hasan. He says he still carries the burden of that day with him everyday. https://t.co/4jnZ6VlJRJ",
-          "url": "https://x.com/RealAmVoice/status/2129333304096878651",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129332456545550682",
-          "created_at": "2026-12-05T21:49:53.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "FORT HOOD VICTIM STATES: \"LIFE WAS STOLEN...WE NEED TO LEARN, SO WE DON'T MAKE THE SAME MISTAKES TWICE\"\n\n\"Do we have a perfect system, NO. But the beautiful thing about the UNITED states of America is that we can strive to be BETTER.\" -Alonzo Lunsford https://t.co/MMByTz7HFT",
-          "url": "https://x.com/RealAmVoice/status/2129332456545550682",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129331632037367819",
-          "created_at": "2026-12-05T21:46:36.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "What are the chances these are the first games they’ve actually watched this season?\n\nCFP committee viewing room 👀 https://t.co/FPrFPh8Yok",
-          "url": "https://x.com/Outkick/status/2129331632037367819",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129329713504018869",
           "created_at": "2026-12-05T21:38:59.000Z",
           "author_name": "Sport & State",
           "author_handle": "SportNState",
           "text": "Dawgs follow up a punt return TD with an INT on the next possession  https://t.co/zSfFsTS99l",
           "url": "https://x.com/SportNState/status/2129329713504018869",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129327496122540102",
-          "created_at": "2026-12-05T21:30:10.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Nidal Hasan is the only example I need to see to believe we should not have Muslims serving in the US military. \n\nTime for a ban. @PeteHegseth",
-          "url": "https://x.com/LauraLoomer/status/2129327496122540102",
           "verified": true,
           "verified_type": "blue"
         },
@@ -429,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129313621578858914",
-          "created_at": "2026-12-05T20:35:02.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "2x Super Bowl Champ Eli Manning is on-hand to watch his nephew Arch vs. UGA https://t.co/wmiYxNia63",
-          "url": "https://x.com/SportNState/status/2129313621578858914",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129310096324956185",
           "created_at": "2026-12-05T20:21:02.000Z",
           "author_name": "SpaceX",
@@ -447,16 +467,6 @@
           "url": "https://x.com/SpaceX/status/2129310096324956185",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129309053935374478",
-          "created_at": "2026-12-05T20:16:53.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "ACC CHAMPS\n\nNo. 7 Wake Forest knocks off No. 6 Miami to claim the conference crown https://t.co/z9tF8yO2Nx",
-          "url": "https://x.com/SportNState/status/2129309053935374478",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129308491265228996",
@@ -515,16 +525,6 @@
           "author_handle": "elonmusk",
           "text": "Super Heavy https://t.co/8USpt41pXU",
           "url": "https://x.com/elonmusk/status/2129290161989042477",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129289740243603832",
-          "created_at": "2026-12-05T19:00:09.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "BREAKING: OpenAI and Anthropic confirm their unreleased AI models found weaknesses in some of the cryptography that protects the internet\n\n\"The weaknesses are in the underlying mathematics and have always existed\"\n\n\"Not an immediate threat to the public\"\n\nBoth are pulling their https://t.co/yisBRZq5nl",
-          "url": "https://x.com/_Investinq/status/2129289740243603832",
           "verified": true,
           "verified_type": "blue"
         },
@@ -745,28 +745,28 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Downing of U.S. fighter jet under investigation as friendly fire incident",
+          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        },
+        {
+          "headline": "What you need to know about new White House press secretary Mike Waltz",
+          "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+        },
+        {
           "headline": "Soldiers told to film multiple angles of Nidal Hassan execution",
           "summary": "Defense Secretary Pete Hegseth plans to post an edited version of Fort Hood shooter Nidal Hasan's firing squad execution on social media.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/"
         },
         {
-          "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
           "headline": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
           "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years. (Image credit: Sarah Yenesel)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
-        },
-        {
-          "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
-          "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction. (Image credit: Hulton Archive)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
         },
         {
           "headline": "Trump fires back with executive actions after John Wayne’s name removed from airport",
@@ -817,34 +817,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Seminoles pull away in second half for comfortable home win over Dayton",
-          "summary": "Dec 5, 2026; Tallahassee, Florida, USA; Florida State Seminoles center Marcis Ponder (11) looks to pass as Dayton Flyers forward Amael L'etand (29) defends during the second half at Donald L. Tucker Center.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/seminoles-pull-away-second-half-223656957.html"
-        },
-        {
-          "headline": "Pryce Sandfort scores 13 of his 19 points in 2nd half, No. 18 Nebraska holds off Creighton 78-73",
-          "summary": "OMAHA, Neb. — Pryce Sandfort scored 13 of his 19 points in the second half, including the clinching free throws, and No.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/pryce-sandfort-scores-13-19-223116798.html"
-        },
-        {
-          "headline": "Hall's big 2nd second half and clutch free throws lift No. 15 St. John's over No. 6 Arizona 64-62",
-          "summary": "Keyshawn Hall scored 19 of his 20 points in the second half, including the winning free throws with 3.7 seconds left, and 15th-ranked St. John’s beat No.",
+          "headline": "Sean Blake's 35 points power Ball State in 87-83 2OT win over Eastern Michigan",
+          "summary": "Sean Blake scored 35 points, including seven in the second overtime, and Ball State beat Eastern Michigan 87-83",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/halls-big-2nd-half-clutch-free-throws-lift-138693286"
+          "url": "https://abcnews.com/Sports/wireStory/sean-blakes-35-points-power-ball-state-87-138695290"
         },
         {
-          "headline": "Frank stunned as Palace suffer late heartbreak twice in four days",
-          "summary": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss"
+          "headline": "Gretchen Dolan's 17 points push No. 20 Illinois women past Wisconsin 76-62",
+          "summary": "Gretchen Dolan scored 17 points, and No. 20 Illinois used a convincing second quarter to beat Wisconsin 76-62 on Saturday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/gretchen-dolans-17-points-push-20-illinois-women-138695501"
         },
         {
-          "headline": "Final Four Rematch: Inside Illinois' Long-Awaited Statement Win Over UConn",
-          "summary": "UNITED CENTER (Chicago) — During Illinois’ meteoric rise in the college basketball landscape over the past few years — the winningest team in Big Ten play this decade and one of only four teams nationally with seven straight 20-win regular seasons — one obstacle has blocked its path to the summit of the game. Dan Hurley’s UConn Huskies.",
-          "source": "FOX News Sports",
-          "url": "https://www.foxnews.com/sports/inside-illinois-statement-win-over-uconn"
+          "headline": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
+          "summary": "The Johnnies won a close call, and in doing so, reaffirmed their status as a top-10 program in college basketball",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/st-johns-arizona-first-nonconference-victory-vs-ranked-team-rick-pitino/"
+        },
+        {
+          "headline": "Esposito saves Inter in 4-4 draw at Frosinone, Napoli lose",
+          "summary": "Francesco Pio Esposito saved Inter Milan with a brace (Andreas SOLARO) Francesco Pio Esposito scored a stoppage-time equaliser as Inter Milan fought back from three goals down to claim a dramatic 4-4 draw away to Frosinone on a day of upsets in Serie A, as Lecce beat Napoli and Monza stunned Como. Frosinone looked set for a famous win after going 4-1 up…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/esposito-saves-inter-4-4-215258400.html"
+        },
+        {
+          "headline": "Penguins/Devils Recap: Pittsburgh rally ended by penalty woes in 7-4 loss",
+          "summary": "PITTSBURGH, PA - DECEMBER 5: Arturs Silovs #37 of the Pittsburgh Penguins defends the net against Connor Brown #16 of the New Jersey Devils at PPG PAINTS Arena on December 5, 2026 in Pittsburgh, Pennsylvania. (Photo by Joe Sargent/NHLI via Getty Images) | NHLI via Getty Images Pregame A rarity for the Penguins this season, they use the same lineup and…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/penguins-devils-recap-pittsburgh-rally-225351168.html"
         }
       ]
     },
@@ -889,10 +889,10 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
-          "summary": "“The Boys” prequel “Vought Rising” has set its official premiere date on Amazon Prime Video. The highly-anticipated series will debut its first season on March 3, 2027.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/"
+          "headline": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
+          "summary": "As The Boys fans mourn the end of the show’s five-season run, a new look at Vought Rising takes the franchise back to the beginnings. On Saturday at CCXP Brazil, Prime Video released the first trailer for Vought Rising, premiering March 3, 2027 on the platform, teasing the origins of the titular corporations nefarious supe […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/"
         },
         {
           "headline": "Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48",
@@ -961,16 +961,22 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
+          "summary": "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert Saturday (Dec. 5).",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/"
+        },
+        {
           "headline": "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
           "summary": "Drake brought his music to a whole new audience with a virtual Fortnite concert that set a global record. On Saturday (Dec.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"
         },
         {
-          "headline": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
-          "summary": "Taylor Swift is opening up about her collaboration process and what she looks for when working with other artists. During an interview with legendary actress Julia Roberts for The Hollywood Reporter , the pop superstar offered a glimpse into how she decides which artists to bring into the studio.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/"
+          "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction. (Image credit: Hulton Archive)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
         },
         {
           "headline": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
@@ -983,15 +989,9 @@
           "summary": "Paris previously accused the estate of mismanaging funds",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/"
-        },
-        {
-          "headline": "Hanukkah Lights 2026",
-          "summary": "This year, the late Susan Stamberg's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny join Murray Horwitz to tell stories that will inspire fresh meaning for the festival of lights.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157533/hanukkah-lights-2026"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-05T17:44:49-05:00"
+  "updatedAt": "2026-12-05T18:15:04-05:00"
 }
