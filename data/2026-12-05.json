@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
-          "headline": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
-          "summary": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+          "headline": "Girl who died crossing Channel was 11 and Turkish",
+          "summary": "The young girl is thought to have been travelling with her mother and sibling.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
           "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
+          "headline": "26 people killed in tunnel road fire in China, state media reports",
+          "summary": "The incident, in which 26 people died, was the deadliest recorded road tunnel fire since 1999.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
         },
         {
           "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
           "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Are weather forecasts predicting a cold snap next week?",
-          "summary": "Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted for the rest of December.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129204803259773212",
+          "created_at": "2026-12-05T13:22:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "President Trump appoints U.N. Ambassador Mike Waltz as the next WHITE HOUSE PRESS SECRETARY.\n\nI’m all for it. I’ve had the opportunity to speak with Waltz on multiple occasions. The man is a true patriot, incredibly intelligent, and deeply committed to serving this country.",
+          "url": "https://x.com/RealAmVoice/status/2129204803259773212",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2129202614097031315",
           "created_at": "2026-12-05T13:13:56.000Z",
@@ -449,16 +459,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129034532703895988",
-          "created_at": "2026-12-05T02:06:02.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "PRESIDENT TRUMP: Newsom granting clemency to 548 death-row murderers is \"one of the most heinous acts of injustice in modern times.\" And the Fort Hood shooter faces a firing squad tomorrow. https://t.co/K6QkIFGyoB",
-          "url": "https://x.com/RealAmVoice/status/2129034532703895988",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129028018085810201",
           "created_at": "2026-12-05T01:40:09.000Z",
           "author_name": "Elon Musk",
@@ -747,16 +747,6 @@
           "url": "https://x.com/SpaceX/status/2128848713133007236",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2128840633745903995",
-          "created_at": "2026-12-04T13:15:33.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Agreed and also, “getting power” for the “conservative movement” or whatever should not be the first priority of a young man deciding which career path to follow. If you have personal political ambitions that’s one thing. Absolutely go chase them. But the idea that young men https://t.co/UzkOLnbGeP",
-          "url": "https://x.com/MattWalshBlog/status/2128840633745903995",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -837,12 +827,6 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "4 keys to a Commanders win over the Titans in Week 13",
-          "summary": "The Washington Commanders have a big opportunity in front of them in Week 13. The Commanders have a chance to extend their three-game winning streak against one of the worst teams in the NFL, the Tennessee Titans .",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/4-keys-commanders-win-over-130210663.html"
-        },
-        {
           "headline": "Zach Benson has 2 goals and 2 assists in the Sabres' 6-4 victory over the Canucks",
           "summary": "Zach Benson had two goals and two assists in the Buffalo Sabres’ 6-4 victory over the struggling Vancouver Canucks on Friday night",
           "source": "ABC News",
@@ -855,16 +839,22 @@
           "url": "https://abcnews.com/Sports/wireStory/utah-devon-dampier-rally-34-33-win-texas-138684956"
         },
         {
-          "headline": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
-          "summary": "SoFi Stadium (Inglewood, California) — The visiting Kansas City Chiefs brought the streaking Los Angeles Rams to a halt, earning a hard-fought, 17-10 victory in a nationally televised game on Thursday night. The Chiefs earned their ninth victory of the season with the win, improving to 9-3 as they now sit a half-game ahead of the Denver Broncos in the…",
-          "source": "FOX News Sports",
-          "url": "https://www.foxnews.com/sports/chiefs-rams-takeaways"
-        },
-        {
           "headline": "Cutter Gauthier scores 25th goal of the season, helping the Ducks beat the Kraken 7-4",
           "summary": "Cutter Gauthier scored for the first time in December after his historic 20-goal November, helping the Anaheim Ducks beat the Seattle Kraken 7-4 on Friday night",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/cutter-gauthier-scores-25th-goal-season-helping-ducks-138685729"
+        },
+        {
+          "headline": "Rams’ Blake Corum Bluntly Sums up What Happened to Frustrating Loss to the Chiefs",
+          "summary": "The Los Angeles Rams failed to keep their winning streak alive, suffering a 17-10 loss at the hands of Patrick Mahomes and the Kansas City Chiefs in a Week 13 game on Thursday. Los Angeles, playing at their home of SoFi Stadium in Inglewood, just couldn’t dig deep enough to outlast and outgrind the gritty Kansas City side.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/rams-blake-corum-bluntly-sums-133737321.html"
+        },
+        {
+          "headline": "Confirmed lineups: 1.FC Union Berlin vs. Hamburger SV",
+          "summary": "A new era under incoming head coach Jess Thorup begins this afternoon as 1.FC Union Berlin welcome Hamburger SV to the Stadion an Der Alte Försterei this afternoon. With kick-off around an hour away at the scheduled time of 15:30 CET, both head coaches have announced their starting lineups – you can see them in detail below.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-lineups-1-fc-union-133400216.html"
         }
       ]
     },
@@ -1013,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T08:15:45-05:00"
+  "updatedAt": "2026-12-05T08:40:40-05:00"
 }
