@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
+          "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        },
+        {
+          "headline": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
+          "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security"
+        },
+        {
           "headline": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
           "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay?",
           "source": "Wired",
@@ -22,18 +34,6 @@
           "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        },
-        {
-          "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full,…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-        },
-        {
-          "headline": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-          "summary": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661350"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+          "headline": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
+          "summary": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+        },
+        {
+          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
+          "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+          "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Are weather forecasts predicting a cold snap next week?",
-          "summary": "Sarah Keith-Lucas looks at whether there's any cold or snowy weather in the forecast for the rest of December.",
+          "summary": "Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted for the rest of December.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Fort Hood gunman to be executed by firing squad today",
-          "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, is set to be executed by firing squad on Saturday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
         },
         {
           "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
           "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
-        },
-        {
-          "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129202614097031315",
+          "created_at": "2026-12-05T13:13:56.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Looks like I was mentioned during the panel at @DohaForum in Qatar this morning featuring @NeilPatelTDC, Tucker Carlson’s business partner and CEO of the Tucker Carlson Network @TCNetwork, Islamic communist Hasan Piker @hasanthehun and Muslim “comedian” @Byoussef who supported https://t.co/inqFvompiZ",
+          "url": "https://x.com/LauraLoomer/status/2129202614097031315",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129201704352583912",
+          "created_at": "2026-12-05T13:10:19.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Bitcoin falls below $41,000 for the first time since January 2024.\n\nBitcoin has now erased half of its value over the last 30 days. https://t.co/sOXVJkhBnl",
+          "url": "https://x.com/KobeissiLetter/status/2129201704352583912",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129199246310351353",
+          "created_at": "2026-12-05T13:00:33.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Good morning! We invite you to join us for this week's edition of BREAKING POINT with your host, David Zere!  @DaveZere! https://t.co/z8Bx2cLFWm",
+          "url": "https://x.com/RealAmVoice/status/2129199246310351353",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129199201397387411",
+          "created_at": "2026-12-05T13:00:22.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "WATCH:\n\n🚨 TuckerCarlson’s business partner says Tucker and Hasan Piker have a lot in common while speaking at the Doha Forum 🚨 \n\nIt’s day one of the @DohaForum in Qatar and the moderator at the Doha Forum told Tucker Carlson’s @TuckerCarlson business partner Neil Patel https://t.co/yr1pmd9FvF",
+          "url": "https://x.com/LauraLoomer/status/2129199201397387411",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129199114579505451",
+          "created_at": "2026-12-05T13:00:02.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The MLBPA had the fans on its side… and might already be blowing it. 😬\n\n@craigcartonlive explains why publicizing their ability to sit out TWO seasons is a terrible way to win over baseball fans. https://t.co/06hWnwm5aR",
+          "url": "https://x.com/Outkick/status/2129199114579505451",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129197817583329770",
+          "created_at": "2026-12-05T12:54:52.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Hasan Piker loves talking about “Israeli influence” in American politics, but he’s currently sitting on stage in Doha, Qatar at the @DohaForum giving a talk “in partnership” with the international media office of Qatar. \n\nHey @hasanthehun \n\nHow much did Qatar pay you to speak? https://t.co/57bUagagH6",
+          "url": "https://x.com/LauraLoomer/status/2129197817583329770",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129197355522273627",
+          "created_at": "2026-12-05T12:53:02.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "We will continue to amplify the truth and dispel fake narratives for the sake of better, more fair markets.\n\nFollow us @KobeissiLetter for real time analysis as this develops.",
+          "url": "https://x.com/KobeissiLetter/status/2129197355522273627",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129196708949012564",
+          "created_at": "2026-12-05T12:50:28.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Latest fake news in crypto:\n\nReports circulated this morning claiming that Bitcoin wallets belonging to Satoshi Nakamoto had moved 50 BTC for the first time in 17 years.\n\nArkham has since clarified that the transactions are attributable to a separate early Bitcoin miner, NOT",
+          "url": "https://x.com/KobeissiLetter/status/2129196708949012564",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2129195334089978220",
           "created_at": "2026-12-05T12:45:00.000Z",
@@ -279,16 +359,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129067580887380270",
-          "created_at": "2026-12-05T04:17:22.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: According to our analysis of liquidation data, $1 billion worth of levered crypto positions were liquidated in under 10 minutes after today's sudden crash began at 5:35 PM ET.\n\nThis is one of the fastest liquidation events in crypto history.\n\nTotal crypto liquidations",
-          "url": "https://x.com/KobeissiLetter/status/2129067580887380270",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129067003302552063",
           "created_at": "2026-12-05T04:15:04.000Z",
           "author_name": "StockMarket.News",
@@ -315,16 +385,6 @@
           "author_handle": "Outkick",
           "text": "UTAH DIDN’T HEAR NO BELL\n\nFIREWORKS IN THE BIG 12 CHAMPIONSHIP GAME https://t.co/mDkQ3m299c",
           "url": "https://x.com/Outkick/status/2129062512251605481",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129061462815776910",
-          "created_at": "2026-12-05T03:53:03.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "KENNY JOHNSON WENT OBJ ON THEM\n\nTEXAS TECH IS FOR REAL https://t.co/JWZJ4KfAcs",
-          "url": "https://x.com/Outkick/status/2129061462815776910",
           "verified": true,
           "verified_type": "business"
         },
@@ -379,16 +439,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129044588325183870",
-          "created_at": "2026-12-05T02:46:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "The prevailing narrative is now:\n\n1. Nvidia is an accounting fraud and \"the next Enron\"\n\n2. Crypto is going to zero because AI will render it useless\n\n3. US Congress is going to ban AI because it is so dangerous\n\n4. The entire AI industry is being propped up by circular financing",
-          "url": "https://x.com/KobeissiLetter/status/2129044588325183870",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129041588911522093",
           "created_at": "2026-12-05T02:34:05.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -399,32 +449,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2129036032079269990",
-          "created_at": "2026-12-05T02:12:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US job cut announcements surged +71% MoM in November, to 75,321, the highest November total since 2022, and +59% above the 2015-2025 average for the month.\n\nConsumer Products companies led last month’s layoffs with 16,807 cuts, the largest monthly total since at least https://t.co/mafxqmd16m",
-          "url": "https://x.com/KobeissiLetter/status/2129036032079269990",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129034532703895988",
           "created_at": "2026-12-05T02:06:02.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
           "text": "PRESIDENT TRUMP: Newsom granting clemency to 548 death-row murderers is \"one of the most heinous acts of injustice in modern times.\" And the Fort Hood shooter faces a firing squad tomorrow. https://t.co/K6QkIFGyoB",
           "url": "https://x.com/RealAmVoice/status/2129034532703895988",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129033854920913342",
-          "created_at": "2026-12-05T02:03:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HAPPENING NOW: @POTUS boards Air Force One headed back to Washington D.C.\n\n@taymitchell_tv https://t.co/zMrD9uRrXg",
-          "url": "https://x.com/RealAmVoice/status/2129033854920913342",
           "verified": true,
           "verified_type": "business"
         },
@@ -469,42 +499,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128981878065795511",
-          "created_at": "2026-12-04T22:36:48.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Why are JD Vance’s advisors so obsessed with what I post? \n\nSo bizarre. https://t.co/n9wFLA4H8r",
-          "url": "https://x.com/LauraLoomer/status/2128981878065795511",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128979499949907988",
-          "created_at": "2026-12-04T22:27:21.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "A friend of mine who lives in Ohio just sent this photo to me. They are at Costco in Cleveland, Ohio.\n\nI tried to warn everyone… https://t.co/lnhIlbKbid https://t.co/dqdK4HTMTG",
-          "url": "https://x.com/LauraLoomer/status/2128979499949907988",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128978790533763522",
           "created_at": "2026-12-04T22:24:32.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
           "text": "JUST IN: A few minutes ago, an air raid alert was issued in Riyadh, according to local sources.\n\nSaudi air defences reportedly activated during this time. https://t.co/fs3hCS8aKr",
           "url": "https://x.com/Osint613/status/2128978790533763522",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128977568548393191",
-          "created_at": "2026-12-04T22:19:41.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Happy Hanukkah!",
-          "url": "https://x.com/LauraLoomer/status/2128977568548393191",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,6 +765,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "F-16 downed near Strait of Hormuz, pilot rescued",
+          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        },
+        {
           "headline": "Historian Alexander Aviña examines Trump administration policies in Latin America",
           "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
           "source": "NPR",
@@ -777,22 +783,16 @@
           "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill"
         },
         {
-          "headline": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+          "headline": "Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting",
+          "summary": "Former Army Maj. Nidal Hasan is scheduled to die by firing squad Saturday at Fort Hood",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830"
         },
         {
           "headline": "Trump names Mike Waltz as White House press secretary",
           "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
-        },
-        {
-          "headline": "Trump fires back with executive actions after John Wayne’s name removed from airport",
-          "summary": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928"
         }
       ]
     },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "AI is changing the labor market — even if it’s not killing jobs",
+          "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+        },
+        {
           "headline": "How Warren Buffett's fortune quietly fueled global family planning efforts",
           "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts"
-        },
-        {
-          "headline": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-          "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
         },
         {
           "headline": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
@@ -837,16 +837,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Miami’s Rush Defense Holds Key Edge Over Wake Forest",
-          "summary": "Credit: Sam Navarro-Imagn Images The No. 6 Miami Hurricanes enter Saturday’s ACC Championship Game with a clear path to victory, and it starts on the ground.",
+          "headline": "4 keys to a Commanders win over the Titans in Week 13",
+          "summary": "The Washington Commanders have a big opportunity in front of them in Week 13. The Commanders have a chance to extend their three-game winning streak against one of the worst teams in the NFL, the Tennessee Titans .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/miami-rush-defense-holds-key-123100125.html"
-        },
-        {
-          "headline": "Sheffield United 1-1 West Ham United: Blades Suffer Hammer Blow From West Ham’s Dark Arts",
-          "summary": "Sheffield United were forced to settle for a share of the spoils having been reduced to ten men against West Ham United on Friday night. The Blades opened the scoring when Harrison Burrows delivered a teasing cross to the back post which saw Ben Brereton Diaz flick towards goal, with Patrick Bamford tapping home from close range in what was perhaps in an…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/sheffield-united-1-1-west-123100655.html"
+          "url": "https://sports.yahoo.com/nfl/articles/4-keys-commanders-win-over-130210663.html"
         },
         {
           "headline": "Zach Benson has 2 goals and 2 assists in the Sabres' 6-4 victory over the Canucks",
@@ -865,6 +859,12 @@
           "summary": "SoFi Stadium (Inglewood, California) — The visiting Kansas City Chiefs brought the streaking Los Angeles Rams to a halt, earning a hard-fought, 17-10 victory in a nationally televised game on Thursday night. The Chiefs earned their ninth victory of the season with the win, improving to 9-3 as they now sit a half-game ahead of the Denver Broncos in the…",
           "source": "FOX News Sports",
           "url": "https://www.foxnews.com/sports/chiefs-rams-takeaways"
+        },
+        {
+          "headline": "Cutter Gauthier scores 25th goal of the season, helping the Ducks beat the Kraken 7-4",
+          "summary": "Cutter Gauthier scored for the first time in December after his historic 20-goal November, helping the Anaheim Ducks beat the Seattle Kraken 7-4 on Friday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/cutter-gauthier-scores-25th-goal-season-helping-ducks-138685729"
         }
       ]
     },
@@ -872,6 +872,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
+          "summary": "France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/"
+        },
         {
           "headline": "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
           "summary": "Ranveer Singh’s blockbuster “Dhurandhar” and its sequel, “Dhurandhar The Revenge,” will return to cinemas as a back-to-back marathon on March 19, 2027, the date the second film turns one. Aditya Dhar wrote and directed the duology, which was made under the B62 Studios banner with Jio Studios presenting.",
@@ -883,12 +889,6 @@
           "summary": "Asmahan Bkerat’s film also took home the prizes for best sound design and writing.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/"
-        },
-        {
-          "headline": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
-          "summary": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress Iberoamericana, its industry centerpiece, “Hot Springs” (“Las Termas”), produced by Gema Juárez Allen’s…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/"
         },
         {
           "headline": "The composers behind the music of the new movie 'Behemoth!'",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T07:47:58-05:00"
+  "updatedAt": "2026-12-05T08:15:45-05:00"
 }
