@@ -247,6 +247,19 @@ SPORTS_BETTING_RE = re.compile(
 # are evergreen service pieces, not news.
 JUNK_NEWS_RE = re.compile(r"^the papers:|^this week on .?sunday morning|^live: abc news live\b"
                           r"|^best (cd|savings|money market) rates\b|^high-yield savings accounts:", re.I)
+# Editor (Dec 4): NBA/NHL/NFL nicknames — pro games are exempt from the multi-word
+# possessive small-college template below ("LeBron James' 30 points lift Lakers past ...").
+PRO_NICKNAMES = (
+    "Hawks|Celtics|Nets|Hornets|Bulls|Cavaliers|Cavs|Mavericks|Mavs|Nuggets|Pistons|Warriors|Rockets|Pacers|"
+    "Clippers|Lakers|Grizzlies|Heat|Bucks|Timberwolves|Wolves|Pelicans|Knicks|Thunder|Magic|76ers|Sixers|Suns|"
+    "Trail Blazers|Blazers|Kings|Spurs|Raptors|Jazz|Wizards|"
+    "Ducks|Bruins|Sabres|Flames|Hurricanes|Blackhawks|Avalanche|Blue Jackets|Stars|Red Wings|Oilers|Panthers|"
+    "Wild|Canadiens|Predators|Devils|Islanders|Rangers|Senators|Flyers|Penguins|Sharks|Kraken|Blues|Lightning|"
+    "Maple Leafs|Mammoth|Canucks|Golden Knights|Capitals|Jets|"
+    "Cardinals|Falcons|Ravens|Bills|Bears|Bengals|Browns|Cowboys|Broncos|Lions|Packers|Texans|Colts|Jaguars|"
+    "Chiefs|Raiders|Chargers|Rams|Dolphins|Vikings|Patriots|Saints|Giants|Eagles|Steelers|49ers|Seahawks|"
+    "Buccaneers|Bucs|Titans|Commanders"
+)
 # Editor (Nov 22): Sports — AP automated small-college score templates
 # ("Lipscomb secures 92-67 win over Milligan", "George Mason defeats South
 # Florida 73-62") and betting odds/picks posts. Not a team filter.
@@ -273,6 +286,16 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Dec 2): multi-name variant "Larane, Williams and Boston score 13 apiece as
     # Seattle U beats Norfolk State 89-38" (7 runs). Ranked games still pass.
     r"^(?!.*\bNo\. \d).+ score \d+ (apiece|each) (as|in) [^,]+ \d+-\d+|"
+    # Editor (Dec 4): AP small-college variants that slipped through today: plural/OT
+    # "Garmendia and Elon secure 78-70 OT win over James Madison" (13 runs) and multi-word
+    # possessive "Isaiah Chappell's 24 points help UC Davis defeat North Dakota State
+    # 98-95" (17 runs). Replay since Nov 15: 11 hits, all small-college. Ranked games pass.
+    r"^(?!.*\bNo\. \d)[^,]+ (secure|earn)s? (an? )?\d+-\d+ (OT |overtime |2OT |double-overtime )?(win|victory) (over|against)\b|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? \d+ (points )?(help|helps|lead|leads|lift|lifts|power|powers|carry|carries) "
+    r"[^,]+ (defeat|beat|past|over|top|edge|rout|down)\w* [^,]+ \d+-\d+$|"
+    # Editor (Dec 4): fan-blog community posts syndicated by Yahoo ("Bernie's Dugout Open
+    # Thread: 12/4-12/10", "Game Thread: TCU Football vs. No. 2 Utah Utes"); 5 since Nov 15.
+    r"\b(open|game) thread\b|"
     r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
     re.I,
 )
@@ -502,8 +525,16 @@ def looks_like_ai(story: dict) -> bool:
     return bool(AI_RE.search(blob))
 
 
+# Editor (Dec 4): Yahoo stat/notes blurbs whose "headline" is a cut-off first sentence
+# ("The 76ers scored 39 points on 11-39 FG (28%) in the …", "Multiple league sources,
+# speaking on the condition of …"). A space before the ellipsis = truncated sentence;
+# real headlines ending "Comedy…" (no space) still pass.
+TRUNCATED_HEAD_RE = re.compile(r"\s(…|\.\.\.)\s*$")
+
+
 def is_junk(story: dict) -> bool:
-    return bool(JUNK_URL_RE.search(story.get("url") or "") or JUNK_HEAD_RE.search(story.get("headline") or ""))
+    head = story.get("headline") or ""
+    return bool(JUNK_URL_RE.search(story.get("url") or "") or JUNK_HEAD_RE.search(head) or TRUNCATED_HEAD_RE.search(head))
 
 
 # Editor (Nov 23): sports items that leak into News / Politics (ABC's politics
@@ -564,7 +595,11 @@ OFF_FIELD_RE = re.compile(
 MINOR_SPORT_RE = re.compile(
     r"/(rugby-union|rugby-league|cricket|motorsport|formula1|golf|tennis|boxing|mma|ufc|nascar|cycling|"
     r"athletics|darts|snooker|horse-racing|olympics|wrestling)/|\b(rugby|cricket|motogp|formula 1|\bF1\b|"
-    r"nascar|ufc|mma|golf|tennis|boxing|darts|snooker|wrestling|cycling|atp|wta|pga|lpga|grand prix|ryder cup)\b",
+    r"nascar|ufc|mma|golf|tennis|boxing|darts|snooker|wrestling|cycling|atp|wta|pga|lpga|grand prix|ryder cup|"
+    # Editor (Dec 4): volleyball recaps ("Oregon Ducks Volleyball: ... Recap" ranked as a
+    # tier-0 result), Texas prep volleyball finals, Baja 1000 desert-racing feature.
+    r"volleyball|softball|lacrosse|field hockey|water polo|swimming|gymnastics|off-road|desert racing|"
+    r"baja 1000|motocross|supercross)\b",
     re.I,
 )
 
@@ -755,7 +790,9 @@ def is_stale(story: dict, now: datetime | None = None) -> bool:
 # ---------------------------------------------------------------------------
 # Editor (Nov 23): subject-level diversity cap.
 # ---------------------------------------------------------------------------
-ENTITY_RE = re.compile(r"\b[A-Z][A-Za-z0-9&.\-]*")
+# Editor (Dec 4): digit-led team names (76ers, 49ers) count as subjects too; two
+# Hawks-76ers stories were in one Sports slate on Dec 4.
+ENTITY_RE = re.compile(r"\b(?:[A-Z][A-Za-z0-9&.\-]*|\d\ders\b)")
 # Capitalized words that are not subjects, plus names so common they would
 # gut whole sections if capped (the president, Congress, leagues, countries).
 TOPIC_STOP = set(
