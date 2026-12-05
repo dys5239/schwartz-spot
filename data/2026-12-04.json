@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Trump says he's naming Mike Waltz as new White House press secretary",
+          "summary": "President Donald Trump announced he's naming U.N. Ambassador Mike Waltz as the new White House press secretary.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343"
+        },
+        {
           "headline": "Man in surgery after being shot by ICE agent in San Antonio",
           "summary": "A man is undergoing surgery after being shot by a U.S. Immigration and Customs Enforcement officer in San Antonio on Friday, local officials said.",
           "source": "CBS News",
@@ -64,12 +70,6 @@
           "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trump renames California national forest after John Wayne days after airport removal",
-          "summary": "President Donald Trump is renaming a national forest in California to honor actor John Wayne",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129069433763025003",
+          "created_at": "2026-12-05T04:24:43.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Boise State wins the Pac-12 Championship, and is heading back to the CFP for the 2nd time in 3 years. https://t.co/SPODmEy5jL",
+          "url": "https://x.com/SportNState/status/2129069433763025003",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129067580887380270",
+          "created_at": "2026-12-05T04:17:22.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: According to our analysis of liquidation data, $1 billion worth of levered crypto positions were liquidated in under 10 minutes after today's sudden crash began at 5:35 PM ET.\n\nThis is one of the fastest liquidation events in crypto history.\n\nTotal crypto liquidations",
+          "url": "https://x.com/KobeissiLetter/status/2129067580887380270",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129067003302552063",
+          "created_at": "2026-12-05T04:15:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Chamath Palihapitiya says we should assume cryptography is basically hacked, and Bitcoin's price says the smart money now thinks it's \"when not if\"\n\n\"The reason why NVIDIA is a $4 trillion company is because of this chart. It is all a computation problem\"\n\n\"If you are holding on https://t.co/Mz2Iox6d3U",
+          "url": "https://x.com/_Investinq/status/2129067003302552063",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129065039588102242",
           "created_at": "2026-12-05T04:07:16.000Z",
@@ -315,26 +345,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: The Crypto Fear &amp; Greed Index falls to 2, Extreme Fear, its lowest level on record. https://t.co/j8UhTHGLKX",
           "url": "https://x.com/KobeissiLetter/status/2129019335100477683",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129019222290567429",
-          "created_at": "2026-12-05T01:05:12.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "We cover what actually matters in the market, as it happens.\n\nJoin the free trading Discord and stay a step ahead.\n\nhttps://t.co/NiZftVhowO",
-          "url": "https://x.com/_Investinq/status/2129019222290567429",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129017442970267876",
-          "created_at": "2026-12-05T00:58:08.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Bitcoin is now expected to fall below $40,000 by the end of this month.\n\nMarket expectations for Bitcoin to fall below $40,000 by the end of 2026 have surged to 61%. https://t.co/yJq0keQedf",
-          "url": "https://x.com/KobeissiLetter/status/2129017442970267876",
           "verified": true,
           "verified_type": "business"
         },
@@ -709,16 +719,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128869434987090108",
-          "created_at": "2026-12-04T15:10:00.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Which NFL contenders do you actually trust?\n\nWe asked, you answered. Four polls, 1,000+ votes, and exclusive betting data from @HardRockBet show which teams NFL fans are overrating, underrating, and still refusing to trust. \n\n✍️: @mattyfoles \nhttps://t.co/f3ArdGyf6n",
-          "url": "https://x.com/SportNState/status/2128869434987090108",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128866409249685550",
           "created_at": "2026-12-04T14:57:59.000Z",
           "author_name": "SpaceX",
@@ -837,16 +837,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Snowflake defeats Mica Mountain for 4A state football championship",
-          "summary": "Snowflake senior quarterback Jacob LaDuke grew up listening to stories of his uncle, Nathan, and how he became an all-time player at Arizona State during the late 1980s and early 1990s. Now, LaDuke can add a story of his own.",
+          "headline": "Wisconsin narrowly escapes in comeback win over Creighton, advance to Regionals",
+          "summary": "FISHERS, IN - NOVEMBER 25: Wisconsin Badgers OH Decelise Champion (16) celebrates a play during the 2026 Allstate Big Ten Volleyball Tournament Championship match between the Wisconsin Badgers and the Nebraska Cornhuskers on November 25, 2026 at the Fishers Event Center in Fishers, IN. (Photo by James Black/Icon Sportswire via Getty Images) | Icon…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/snowflake-defeats-mica-mountain-4a-035215724.html"
-        },
-        {
-          "headline": "Snuggerud, Hofer spark the Blues in a 3-0 win over the Blackhawks",
-          "summary": "ST. LOUIS (AP) — Jimmy Snuggerud had two goals and an assist, Joel Hofer made 19 saves for his third shutout of the season and 11th overall and the St.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/snuggerud-hofer-spark-blues-3-034629888.html"
+          "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-narrowly-escapes-comeback-win-041636683.html"
         },
         {
           "headline": "Khyala Ngodu secures another double-double as No. 23 West Virginia women beat Harvard 81-60",
@@ -855,16 +849,22 @@
           "url": "https://abcnews.com/Sports/wireStory/khyala-ngodu-secures-double-double-23-west-virginia-138683097"
         },
         {
-          "headline": "Stojakovic and Vaaks help No. 4 Illinois pound No. 16 UConn 90-68",
-          "summary": "Andrej Stojakovic and Stefan Vaaks each scored 19 points to help No. 4 Illinois beat No.",
+          "headline": "Bryce Lindsay scores 16 as unbeaten No. 19 Indiana takes the easy rout past Western Illinois, 88-57",
+          "summary": "Bryce Lindsay scored 16 points, and Aiden Sherrell finished with 15 points and nine rebounds to help No. 19 Indiana rout Western Illinois 88-57 on Thursday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/stojakovic-vaaks-4-illinois-pound-16-uconn-90-138683283"
+          "url": "https://abcnews.com/Sports/wireStory/bryce-lindsay-scores-16-unbeaten-19-indiana-takes-138652945"
         },
         {
           "headline": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
           "summary": "SoFi Stadium (Inglewood, California) — The visiting Kansas City Chiefs brought the streaking Los Angeles Rams to a halt, earning a hard-fought, 17-10 victory in a nationally televised game on Thursday night. The Chiefs earned their ninth victory of the season with the win, improving to 9-3 as they now sit a half-game ahead of the Denver Broncos in the…",
           "source": "FOX News Sports",
           "url": "https://www.foxnews.com/sports/chiefs-rams-takeaways"
+        },
+        {
+          "headline": "Stamkos, Marchessault each score twice, Saros makes 11 stops, Predators beat Blackhawks 6-0",
+          "summary": "The Nashville Predators dominate the Chicago Blackhawks 6-0 victory behind Steven Stamkos with two goals and an assist",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/stamkos-marchessault-score-saros-makes-11-stops-predators-138655263"
         }
       ]
     },
@@ -945,6 +945,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Trump Plans To Rename San Bernardino National Forest After John Wayne Following OC Airport Change",
+          "summary": "As Orange County strips John Wayne’s name from its airport, Trump has responded with yet another big U.S. renaming.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/"
+        },
+        {
           "headline": "How TikTok Became Music’s Ultimate Discovery and Fandom Engine",
           "summary": "Not long ago, making a hit record felt limited to a massive label machine, a hefty marketing budget and an intricately planned rollout centered on a single, preselected song. Today, the gatekeeping that once defined music marketing seems to be from a different time.",
           "source": "Variety",
@@ -955,12 +961,6 @@
           "summary": "Paramount is facing a class action lawsuit in New York that claims the company failed to protect nearly 100,000 staffers from an alleged recent data breach that exposed terabytes of private data “of the most sensitive kind.” The data alleged stolen by the criminal group Inception ranges from birthdates, home addresses and bank account information […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/paramount-hack-lawsuit-private-data-1237241283/"
-        },
-        {
-          "headline": "Don’t Stop ‘Til You Get Enough: Paris Jackson Scores Big Bucks Win Over Estate; Praised By Judge For Money “Recovered & Preserved” For Family",
-          "summary": "All things considered, Paris Jackson likely isn’t hurting for cash, but no one ever feels bad about getting an extra $1 million before the holidays. It’s actually a bit more than $1,000,000 to be paid to Paris for legal fees and as a consequence of seeking transparency in the long roller coaster battle Michael Jackson’s […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/paris-jackson-legal-win-1237241122/"
         },
         {
           "headline": "Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T23:15:39-05:00"
+  "updatedAt": "2026-12-04T23:43:32-05:00"
 }
