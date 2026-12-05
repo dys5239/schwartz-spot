@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "British spy chief cautions against AI risks after NSA issues warning",
+          "summary": "The head of the U.K.'s foreign intelligence agency said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+        },
+        {
           "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
           "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
           "source": "Wired",
@@ -28,12 +34,6 @@
           "summary": "President Trump visited a manufacturing plant in Phoenix that makes AI chips for Nvidia, among other companies, without Jensen Huang on Friday, following the tech leader's intense Senate grilling. Nvidia says Huang is taking care of company matters.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/trump-visits-plant-that-makes-ai-chips-for-nvidia-without-huang/"
-        },
-        {
-          "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+          "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast"
+        },
         {
           "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
           "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
@@ -64,12 +70,6 @@
           "summary": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-          "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129224496053727735",
+          "created_at": "2026-12-05T14:40:53.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Hasan Piker @hasanthehun sat on stage at the @DohaForum in Qatar today and lavished praise on Tucker Qatarlson  @TuckerCarlson. \n\n“He is sincere when he communicates about the violence that he has seen in Gaza, and I do appreciate his commentary against Islamophobia.”\n\nTucker and https://t.co/cBxMpxu3JH",
+          "url": "https://x.com/LauraLoomer/status/2129224496053727735",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129223015007404490",
+          "created_at": "2026-12-05T14:35:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "BREAKING: Willy Woo reportedly sold 80% of his Bitcoin $BTC\n\nHis reason, per a note to subscribers: AI could speed up attacks on the math that secures wallets.\n\nHe'll decide on the rest next week.\n\nBitcoin, 24 hours ago: $51,394\nBitcoin, this morning's low: $40,810\n\nWhen the",
+          "url": "https://x.com/_Investinq/status/2129223015007404490",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129221760805380139",
+          "created_at": "2026-12-05T14:30:01.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "ABSOLUTE CHAOS: A video shows a group of teens fighting employees and ransacking a Popeyes restaurant. https://t.co/JBVk9zmIr6",
+          "url": "https://x.com/RealAmVoice/status/2129221760805380139",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129221414523634064",
+          "created_at": "2026-12-05T14:28:38.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Bitcoin's daily RSI falls to 11, marking its most \"oversold\" level since November 2018. https://t.co/mXM8z9cAcy",
+          "url": "https://x.com/KobeissiLetter/status/2129221414523634064",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129220986687947091",
+          "created_at": "2026-12-05T14:26:56.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The DAWGS are ready 🐶\n\nTheir fans are confident they can pull off an SEC Title 3-peat 🏆 https://t.co/UfLhHh0HqV",
+          "url": "https://x.com/SportNState/status/2129220986687947091",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129217981167108561",
           "created_at": "2026-12-05T14:15:00.000Z",
@@ -97,16 +147,6 @@
           "url": "https://x.com/LauraLoomer/status/2129217418253705373",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129215124833489005",
-          "created_at": "2026-12-05T14:03:39.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Good morning! We invite you to join us for the ROYCE WHITE SHOW. \nTune in every Saturday at 9AM ET. @Highway_30\n https://t.co/ieD1CnBT8u",
-          "url": "https://x.com/RealAmVoice/status/2129215124833489005",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129214446849696098",
@@ -207,16 +247,6 @@
           "url": "https://x.com/Outkick/status/2129199114579505451",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129197817583329770",
-          "created_at": "2026-12-05T12:54:52.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Hasan Piker loves talking about “Israeli influence” in American politics, but he’s currently sitting on stage in Doha, Qatar at the @DohaForum giving a talk “in partnership” with the international media office of Qatar. \n\nHey @hasanthehun \n\nHow much did Qatar pay you to speak? https://t.co/57bUagagH6",
-          "url": "https://x.com/LauraLoomer/status/2129197817583329770",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129197355522273627",
@@ -399,16 +429,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129076500125090087",
-          "created_at": "2026-12-05T04:52:48.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: President Trump appoints Michael Waltz, the US Ambassador to the United Nations, as his next White House Press Secretary. https://t.co/VqoYpqVfQG",
-          "url": "https://x.com/KobeissiLetter/status/2129076500125090087",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129075810619556119",
           "created_at": "2026-12-05T04:50:04.000Z",
           "author_name": "StockMarket.News",
@@ -457,16 +477,6 @@
           "url": "https://x.com/Outkick/status/2129062512251605481",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129058194890895513",
-          "created_at": "2026-12-05T03:40:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Laffer Tengler CEO Nancy Tengler says OpenAI is the weaker link in AI, but she's sitting on more cash than she's had in recent memory and getting close to putting it to work\n\n\"I personally think, and then I'll stop talking, that OpenAI is the weaker link in the space\"\n\n\"I think https://t.co/N0V4AQre0K",
-          "url": "https://x.com/_Investinq/status/2129058194890895513",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129054886444621999",
@@ -535,16 +545,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️Two ways it could be cheaper than this estimate:\n\n1.  Custom chips instead of GPUs. Even 100 times better per watt still leaves roughly 90 years per key at 100 MW. That would be a government project for a few prize keys, not a thief's tool. \n\n2.  A one-time setup cost per https://t.co/HkvYUnOqzb",
           "url": "https://x.com/_The_Prophet__/status/2128969598662054053",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2128959879775932743",
-          "created_at": "2026-12-04T21:09:24.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Get Ready for Conference Championship Weekend with @OnTiltShow \n\nhttps://t.co/NTv7CQcPLb",
-          "url": "https://x.com/SportNState/status/2128959879775932743",
           "verified": true,
           "verified_type": "blue"
         },
@@ -727,16 +727,6 @@
           "url": "https://x.com/SpaceX/status/2128866409249685550",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2128856707359027606",
-          "created_at": "2026-12-04T14:19:25.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Interracial violence is almost entirely one sided. It's young black males and females maiming and killing everyone else. Blacks are astronomically more likely to commit interracial violence than be victims of it. And yet the media would have us believe that black people are being https://t.co/0bygsYXDWy",
-          "url": "https://x.com/MattWalshBlog/status/2128856707359027606",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -817,10 +807,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Off-season recap",
-          "summary": "We’re now a week into the long-anticipated baseball lockout and the hot stove has gone cold. Some of my esteemed colleagues believe that the lockout will be short lived, that both sides have too much to lose.",
+          "headline": "Chelsea 3-0 Liverpool, Premier League: Post-match reaction, ratings",
+          "summary": "LONDON, ENGLAND - DECEMBER 05: Moises Caicedo of Chelsea celebrates scoring his team’s first goal with teammate Danny Welbeck during the Premier League 2026/27 match between Chelsea FC and Liverpool FC at Stamford Bridge on December 05, 2026 in London, England. (Photo by Chris Lee - Chelsea FC/Chelsea FC via Getty Images) | Chelsea FC via Getty Images It…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/off-season-recap-140000216.html"
+          "url": "https://sports.yahoo.com/soccer/articles/chelsea-3-0-liverpool-premier-142936416.html"
         },
         {
           "headline": "Zach Benson has 2 goals and 2 assists in the Sabres' 6-4 victory over the Canucks",
@@ -835,16 +825,16 @@
           "url": "https://abcnews.com/Sports/wireStory/utah-devon-dampier-rally-34-33-win-texas-138684956"
         },
         {
+          "headline": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
+          "summary": "SoFi Stadium (Inglewood, California) — The visiting Kansas City Chiefs brought the streaking Los Angeles Rams to a halt, earning a hard-fought, 17-10 victory in a nationally televised game on Thursday night. The Chiefs earned their ninth victory of the season with the win, improving to 9-3 as they now sit a half-game ahead of the Denver Broncos in the…",
+          "source": "FOX News Sports",
+          "url": "https://www.foxnews.com/sports/chiefs-rams-takeaways"
+        },
+        {
           "headline": "Cutter Gauthier scores 25th goal of the season, helping the Ducks beat the Kraken 7-4",
           "summary": "Cutter Gauthier scored for the first time in December after his historic 20-goal November, helping the Anaheim Ducks beat the Seattle Kraken 7-4 on Friday night",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/cutter-gauthier-scores-25th-goal-season-helping-ducks-138685729"
-        },
-        {
-          "headline": "Predicting winners for every NFL game Week 13",
-          "summary": "NFL Week 13 features several intriguing matchups, including divisional battles, potential playoff previews and teams trying to keep their seasons alive. There are also some significant injury concerns that could impact the outcomes, particularly for teams dealing with uncertainty at quarterback.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/predicting-winners-every-nfl-game-140800612.html"
         }
       ]
     },
@@ -993,5 +983,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T09:16:10-05:00"
+  "updatedAt": "2026-12-05T09:43:09-05:00"
 }
