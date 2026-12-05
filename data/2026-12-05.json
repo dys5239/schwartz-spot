@@ -6,10 +6,10 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         },
         {
           "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -24,16 +24,16 @@
           "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
         },
         {
-          "headline": "Pebble’s $75 ring puts AI agents at your fingertips",
-          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
-        },
-        {
           "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
           "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
           "source": "The Verge",
           "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        },
+        {
+          "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
+          "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
         }
       ]
     },
@@ -46,6 +46,12 @@
           "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
@@ -64,12 +70,6 @@
           "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years. (Image credit: Sarah Yenesel)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
-        },
-        {
-          "headline": "Two men die in Channel crossing after girl's death",
-          "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -79,24 +79,144 @@
       "stories": [],
       "posts": [
         {
-          "id": "2129306981655560215",
-          "created_at": "2026-12-05T20:08:39.000Z",
+          "id": "2129315054705107101",
+          "created_at": "2026-12-05T20:40:44.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "According to Reuters, prosecutors want a life sentence for Luigi Mangione, who has asked a U.S. judge to cap his prison term at 25 years. In a written apology for the 2024 killing of UnitedHealthcare CEO Brian Thompson, Mangione described his supporters' admiration as https://t.co/2CfZmutcCU",
-          "url": "https://x.com/Osint613/status/2129306981655560215",
+          "text": "Rubber bullets, allegedly from the Lebanese army, hit an al-Mayadeen reporter live on air. The channel is affiliated with Hezbollah. https://t.co/0CU94Pj6qn",
+          "url": "https://x.com/Osint613/status/2129315054705107101",
           "verified": true,
           "verified_type": "blue"
         },
         {
-          "id": "2129306633796821128",
-          "created_at": "2026-12-05T20:07:16.000Z",
+          "id": "2129314960014450930",
+          "created_at": "2026-12-05T20:40:21.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "Clashes also erupted in the village of Tamnin al-Tahta, in Lebanon's Bekaa Valley, as protests by Hezbollah supporters continue.\n\nLebanese Prime Minister Nawaf Salam: More than 60 Lebanese Army soldiers and 20 members of Lebanon's security forces have been injured since the https://t.co/4GzmzcNHAI",
-          "url": "https://x.com/Osint613/status/2129306633796821128",
+          "text": "Chanuka at Beaufort Castle, Lebanon https://t.co/z0CNGcrO59",
+          "url": "https://x.com/Osint613/status/2129314960014450930",
           "verified": true,
           "verified_type": "blue"
+        },
+        {
+          "id": "2129313736968327649",
+          "created_at": "2026-12-05T20:35:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Kharuf, southern Lebanon. Hezbollah supporters display Iranian flags. https://t.co/qR6pA5LVx5",
+          "url": "https://x.com/Osint613/status/2129313736968327649",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129313621578858914",
+          "created_at": "2026-12-05T20:35:02.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "2x Super Bowl Champ Eli Manning is on-hand to watch his nephew Arch vs. UGA https://t.co/wmiYxNia63",
+          "url": "https://x.com/SportNState/status/2129313621578858914",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129312429557645544",
+          "created_at": "2026-12-05T20:30:18.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "14 RIFLES FIRED, NIDAL HASAN EXECUTED\n\n\"Suit he was wearing was clearly there to absorb the blood.\" The two media journalists allowed to witness Hasan's execution describe the gunshots. They say Hasan was strapped down tight. https://t.co/wC0zacxpeR",
+          "url": "https://x.com/RealAmVoice/status/2129312429557645544",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129311374589173880",
+          "created_at": "2026-12-05T20:26:07.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "JUST IN: Parts of Poland's Lublin Voivodeship are under air attack alerts as Russian strikes on Ukraine continue.",
+          "url": "https://x.com/Osint613/status/2129311374589173880",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129310770081276092",
+          "created_at": "2026-12-05T20:23:42.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Fox News reporter Lucas Tomlinson was one of only two media witnesses to Nidal Hasan's final moments before the firing squad. 55 victims and family members also watched.\n\nTomlinson's account:\n\n\"We saw the 14 shooters with their M110 rifles.\"\n\n\"When the garage door opened, there",
+          "url": "https://x.com/Osint613/status/2129310770081276092",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129310096324956185",
+          "created_at": "2026-12-05T20:21:02.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "All systems are looking good, and weather is favorable for liftoff. Propellant load is about to begin for Falcon 9’s launch of the @NRO_gov and @USSF_SSC's NROL-132 mission from California → https://t.co/q1l9065ojE https://t.co/cN9NUvvDBO",
+          "url": "https://x.com/SpaceX/status/2129310096324956185",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129309867622248687",
+          "created_at": "2026-12-05T20:20:07.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Tom Barrack needs to be FIRED. \n\nDo you know what they call him at State Department?\n\nTurkey’s Ambassador. \n\nThey said he has “gone Native”.\n\nYah, it shows. https://t.co/zEa4HQfiAk",
+          "url": "https://x.com/LauraLoomer/status/2129309867622248687",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129309329992073531",
+          "created_at": "2026-12-05T20:17:59.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FAMILIES &amp; VICTIMS OF FORT HOOD SHOOTING WERE \"WATCHING SOMEWHERE ELSE\"\n\nLucas Tomlinson describes the warehouse in which Hasan's execution took place. \"Hasan was shot...no sign of blood.\" https://t.co/hMiz353B9E",
+          "url": "https://x.com/RealAmVoice/status/2129309329992073531",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129309053935374478",
+          "created_at": "2026-12-05T20:16:53.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "ACC CHAMPS\n\nNo. 7 Wake Forest knocks off No. 6 Miami to claim the conference crown https://t.co/z9tF8yO2Nx",
+          "url": "https://x.com/SportNState/status/2129309053935374478",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129308768836165926",
+          "created_at": "2026-12-05T20:15:45.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "WAKE FOREST WINS THE ACC CHAMPIONSHIP https://t.co/i26PYq9z0a",
+          "url": "https://x.com/Outkick/status/2129308768836165926",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129308491265228996",
+          "created_at": "2026-12-05T20:14:39.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Wake Forest! What a game. What a win.",
+          "url": "https://x.com/ClayTravis/status/2129308491265228996",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129308484604944503",
+          "created_at": "2026-12-05T20:14:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "EXECUTION OF NIDAL HASAN \"WENT PRETTY QUICKLY\"\n\nLucas Tomlinson was only one of two media witnesses of Hasan's execution: he gives a detailed account. \"There was Nidal Hasan already strapped to a chair.\" https://t.co/jyRuIqpZXZ",
+          "url": "https://x.com/RealAmVoice/status/2129308484604944503",
+          "verified": true,
+          "verified_type": "business"
         },
         {
           "id": "2129305594544939174",
@@ -129,16 +249,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129302465615147163",
-          "created_at": "2026-12-05T19:50:42.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "In Baalbek, Lebanese troops are taking fireworks fired straight at them by Hezbollah supporters. https://t.co/MJiM0TOAiS",
-          "url": "https://x.com/Osint613/status/2129302465615147163",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129302443490189584",
           "created_at": "2026-12-05T19:50:37.000Z",
           "author_name": "Clay Travis",
@@ -157,16 +267,6 @@
           "url": "https://x.com/Outkick/status/2129301448160645565",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129301383698629119",
-          "created_at": "2026-12-05T19:46:25.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Last night, Riyadh sirens send singer Asala running. https://t.co/bavomhhEPY",
-          "url": "https://x.com/Osint613/status/2129301383698629119",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129300458179285119",
@@ -189,26 +289,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129298588715061535",
-          "created_at": "2026-12-05T19:35:18.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Big event https://t.co/XGmEtfWYXV",
-          "url": "https://x.com/Osint613/status/2129298588715061535",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129297486410031324",
-          "created_at": "2026-12-05T19:30:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Justice has been served!\nhttps://t.co/V8LmjLq8oG",
-          "url": "https://x.com/RealAmVoice/status/2129297486410031324",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129297371528155480",
           "created_at": "2026-12-05T19:30:28.000Z",
           "author_name": "Laura Loomer",
@@ -217,16 +297,6 @@
           "url": "https://x.com/LauraLoomer/status/2129297371528155480",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129297325482758594",
-          "created_at": "2026-12-05T19:30:17.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: The Army announces \"the conclusion of the lawful execution by firing squad\" of Fort Hood terrorist Nidal Hasan. Justice, 17 years later.\n\n@Bannons_WarRoom https://t.co/yqPOlp9XCY",
-          "url": "https://x.com/RealAmVoice/status/2129297325482758594",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129295507352629572",
@@ -239,16 +309,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129292751682351449",
-          "created_at": "2026-12-05T19:12:07.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Who let Druski take charge of a band 😭 https://t.co/02rQJHuVHu",
-          "url": "https://x.com/Outkick/status/2129292751682351449",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129291112799977481",
           "created_at": "2026-12-05T19:05:36.000Z",
           "author_name": "Clay Travis",
@@ -257,16 +317,6 @@
           "url": "https://x.com/ClayTravis/status/2129291112799977481",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129291078700609960",
-          "created_at": "2026-12-05T19:05:28.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"He's a cold-blooded murdering jihadist that is about to get his just reward.\" @maureen_bannon says the Fort Hood shooter's firing squad is \"obviously appropriate.\" Justice is coming. https://t.co/JvKACpKtN9",
-          "url": "https://x.com/RealAmVoice/status/2129291078700609960",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129290620086714816",
@@ -389,16 +439,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129275567019082117",
-          "created_at": "2026-12-05T18:03:49.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "This is truly insane.\n\nThe Islamic Republic of Iran’s Foreign Minister Abbas Araghchi @araghchi is on stage at @DohaForum in Qatar right now defending the Iranian regime’s attacks on US military bases and Iran’s murder of US soldiers in the Middle East. \n\n“We are not hitting https://t.co/9N98YAq78T https://t.co/AFoWXzwA1l",
-          "url": "https://x.com/LauraLoomer/status/2129275567019082117",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129272563310239873",
           "created_at": "2026-12-05T17:51:53.000Z",
           "author_name": "Elon Musk",
@@ -489,32 +529,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129250508590186802",
-          "created_at": "2026-12-05T16:24:15.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Druski MISSES a $2M kick 🫣 https://t.co/61BUvEGwnm",
-          "url": "https://x.com/SportNState/status/2129250508590186802",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129248977014988852",
           "created_at": "2026-12-05T16:18:10.000Z",
           "author_name": "Elon Musk",
           "author_handle": "elonmusk",
           "text": "Great interview https://t.co/r56Nun9uM5",
           "url": "https://x.com/elonmusk/status/2129248977014988852",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129246979968639134",
-          "created_at": "2026-12-05T16:10:14.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Yeah, getting married and becoming a mom is an awful life goal. Women should strive harder to reach meaningless middle management roles in large organizations that don’t care if they exist rather than having families. That will really show me! https://t.co/MlRMOZPFwb",
-          "url": "https://x.com/ClayTravis/status/2129246979968639134",
           "verified": true,
           "verified_type": "blue"
         },
@@ -537,16 +557,6 @@
           "url": "https://x.com/KobeissiLetter/status/2129237897253384554",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129234297047704038",
-          "created_at": "2026-12-05T15:19:50.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Hairy Dawg races an Arch Manning fan \n\nWho won? You decide 🏃🏻 https://t.co/xjWDlJYVr9",
-          "url": "https://x.com/SportNState/status/2129234297047704038",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129229562035032434",
@@ -649,16 +659,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128945675392237752",
-          "created_at": "2026-12-04T20:12:57.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️Bitcoin continues to move almost exactly as we've been forecasting in our Inner Ring tactical notes since early November.\n\nWe'll continue to track the markets closely and issue updates as needed. https://t.co/bDJwxZCZzr",
-          "url": "https://x.com/_The_Prophet__/status/2128945675392237752",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2128920192256553123",
           "created_at": "2026-12-04T18:31:41.000Z",
           "author_name": "Tim Pool",
@@ -687,26 +687,6 @@
           "url": "https://x.com/MattWalshBlog/status/2128891327379059156",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2128885397987971381",
-          "created_at": "2026-12-04T16:13:26.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "@MDA_space Following stage separation, Falcon 9’s first stage booster returned to Earth and landed at Landing Zone 40 https://t.co/Owerv7OQsg",
-          "url": "https://x.com/SpaceX/status/2128885397987971381",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2128885257378099676",
-          "created_at": "2026-12-04T16:12:52.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida https://t.co/YjkbuYfzwC",
-          "url": "https://x.com/SpaceX/status/2128885257378099676",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2128878448332444152",
@@ -739,16 +719,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2128866409249685550",
-          "created_at": "2026-12-04T14:57:59.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Deployment of all payloads confirmed",
-          "url": "https://x.com/SpaceX/status/2128866409249685550",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2128856707359027606",
           "created_at": "2026-12-04T14:19:25.000Z",
           "author_name": "Matt Walsh",
@@ -765,6 +735,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Soldiers told to film multiple angles of Nidal Hassan execution",
+          "summary": "Defense Secretary Pete Hegseth plans to post an edited version of Fort Hood shooter Nidal Hasan's firing squad execution on social media.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/"
+        },
+        {
           "headline": "F-16 downed near Strait of Hormuz, pilot rescued",
           "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
           "source": "CBS News",
@@ -775,12 +751,6 @@
           "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction. (Image credit: Hulton Archive)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
-        },
-        {
-          "headline": "Fort Hood shooting victims plan to witness Nidal Hasan's execution, hoping for justice, closure",
-          "summary": "Some survivors and family members of victims of the 2009 Fort Hood shooting plan to witness the execution of gunman Nidal Hasan.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/fort-hood-shooting-victims-plan-to-witness-nidal-hasans-execution-hoping-for-justice-closure/"
         },
         {
           "headline": "Historian Alexander Aviña examines Trump administration policies in Latin America",
@@ -837,16 +807,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Malachi Moreno's double-double powers Kentucky over App State 76-65",
-          "summary": "LEXINGTON, Ky. (AP) — Malachi Moreno had 19 points and 10 rebounds, and Kentucky controlled the glass in a 76-65 win over Appalachian State on Saturday.",
+          "headline": "Late Fitzpatrick double gives Blues win over Larne",
+          "summary": "Irish Premiership Linfield 2 - 0 Larne FT A late Matthew Fitzpatrick double secured a vital three points for Linfield over champions Larne to earn a 2-0 victory at Windsor Park. All of the action was in the second half, with Leroy Millar striking the post for the visitors and Rhys Brennan missing a sitter for the Blues.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/malachi-morenos-double-double-powers-200453517.html"
+          "url": "https://sports.yahoo.com/soccer/articles/fitzpatrick-double-gives-blues-win-200740955.html"
         },
         {
-          "headline": "Five takeaways from Florida State's bounce-back win over Dayton",
-          "summary": "The Florida State Seminoles returned to the win column Saturday afternoon, defeating the Dayton Flyers 95-81 at the Donald L. Tucker Civic Center in Tallahassee.",
+          "headline": "Wake Forest Edges Miami 34–31 in ACC Championship Finish in Charlotte",
+          "summary": "Credit: Bob Donnan-Imagn Images In a razor-thin showdown between two 11–1 teams at Bank of America Stadium on Saturday, December 5, 2026, the Wake Forest Demon Deacons edged the Miami Hurricanes 34–31 in the 2026 ACC Championship Game. The loss snapped Miami’s undefeated ACC slate (9–0 in conference play entering Saturday) and prevented the Hurricanes…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/five-takeaways-florida-states-bounce-200220197.html"
+          "url": "https://sports.yahoo.com/college-football/articles/wake-forest-edges-miami-34-202421667.html"
         },
         {
           "headline": "Hall's big 2nd second half and clutch free throws lift No. 15 St. John's over No. 6 Arizona 64-62",
@@ -874,7 +844,7 @@
       "stories": [
         {
           "headline": "Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100",
-          "summary": "A seven-time Emmy winner and two-time Oscar nominee, the prolific musician also worked on ‘The Music Man’ and ‘George M!’ on Broadway.",
+          "summary": "A seven-time Emmy winner and two-time Oscar nominee, he also worked on ‘The Music Man’ and ‘George M!’ on Broadway.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107/"
         },
@@ -909,6 +879,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
+          "summary": "It’s been a big year for McKenna Grace, who starred in “The Hunger Games: Sunrise on the Reaping” and scored the role of Daphne in Netflix’s forthcoming live-action “Scooby-Doo” series. But landing the latter was actually a labor of love for the “Regretting You” star, who says she almost wasn’t cast because she was told […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/mckenna-grace-too-old-daphne-scooby-doo-origins-1236966652/"
+        },
+        {
           "headline": "Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48",
           "summary": "The One Chicago family has suffered a big loss: Chicago Med original cast member Marlyne Barrett passed away earlier today, Dec. 5, after a brief illness.",
           "source": "Deadline",
@@ -931,12 +907,6 @@
           "summary": "Whitney Purvis, who appeared in the first season of MTV’s 16 and Pregnant in 2009, was sentenced to 20 years in prison on a 2025 drug-related involuntary manslaughter charge. The 34-year-old Purvis was sentenced yesterday in Floyd County Superior Court in Rome, Georgia, after taking an Alford plea last month, signifying a formal admission of […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/whitney-purvis-16-and-pregnant-prison-sentence-1237241547/"
-        },
-        {
-          "headline": "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
-          "summary": "SPOILER ALERT: This story contains plot details from Netflix’s “Pride and Prejudice,” an adaptation of Jane Austen’s novel that was published more than 200 years ago. When Dolly Alderton was asked by Netflix whether she would be interested in writing the first series adaptation of “Pride and Prejudice” in 30 years, her first reaction was […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/pride-and-prejudice-netflix-series-book-changes-ending-explained-1236963062/"
         }
       ]
     },
@@ -1013,5 +983,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T15:12:09-05:00"
+  "updatedAt": "2026-12-05T15:43:03-05:00"
 }
