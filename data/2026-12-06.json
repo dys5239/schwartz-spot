@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
+          "headline": "YouTube is demonetizing AI music",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        },
+        {
           "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
           "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
           "source": "Wired",
@@ -22,18 +34,6 @@
           "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online",
           "source": "ABC News",
           "url": "https://abcnews.com/Technology/wireStory/ai-models-anthropic-openai-found-weaknesses-ways-data-138694656"
-        },
-        {
-          "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-        },
-        {
-          "headline": "British spy chief cautions against AI risks after NSA issues warning",
-          "summary": "The head of the U.K.'s foreign intelligence agency said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
         }
       ]
     },
@@ -42,22 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+          "headline": "Sen. Chuck Schumer won't stand for reelection in 2028, his office says",
+          "summary": "Schumer, 76, has represented New York for decades.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
         },
         {
-          "headline": "Transcript: Attorney General Todd Blanche on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-          "summary": "The following is the transcript of the interview with Attorney General Todd Blanche that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
+          "headline": "Multiple tornados reported as storm system pushes across South",
+          "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/"
+          "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/"
         },
         {
-          "headline": "Full interview: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner",
-          "summary": "Watch Margaret Brennan's full panel with Reps. Brian Fitzpatrick, Republican of Pennsylvania, Michael McCaul, Republican of Texas, Don Bacon, Republican of Nebraska, and Mike Turner, Republican of Ohio.",
+          "headline": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+          "summary": "The following is the full transcript of the interview with Reps. Brian Fitzpatrick, Republican of Pennsylvania, Michael McCaul, Republican of Texas, Don Bacon, Republican of Nebraska, and Mike Turner, Republican of Ohio, a portion of which aired on \"Face the Nation with Margaret Brennan\" on Dec.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/full-interview-reps-brian-fitzpatrick-michael-mccaul-don-bacon-and-mike-turner/"
+          "url": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/"
         },
         {
           "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
@@ -79,52 +79,132 @@
       "stories": [],
       "posts": [
         {
+          "id": "2129617860360056917",
+          "created_at": "2026-12-06T16:43:58.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Hasan Piker, who spoke at the @DohaForum in Qatar this weekend alongside Tucker Qatarlson and on a panel with Tucker’s business partner @NeilPatelTDC admits the “right wing” social media influencers who were flown out to Qatar were paid off by Qatar. \n\nHasan @hasanthehun himself https://t.co/AyBeLDf2C0",
+          "url": "https://x.com/LauraLoomer/status/2129617860360056917",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129616860215676983",
+          "created_at": "2026-12-06T16:40:00.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Was surprising to learn that Gates does not understand technology and he doesn’t even try https://t.co/LSkEoL4HnT",
+          "url": "https://x.com/elonmusk/status/2129616860215676983",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129616421529477139",
+          "created_at": "2026-12-06T16:38:15.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "USAID was a slush fund for Bill Gates https://t.co/cjlqFpPxMJ",
+          "url": "https://x.com/elonmusk/status/2129616421529477139",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129615543678242971",
+          "created_at": "2026-12-06T16:34:46.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Houthis claim the attack on Riyadh's Faisaliah Tower. https://t.co/Ycy6oBEf5d",
+          "url": "https://x.com/Osint613/status/2129615543678242971",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129614762594165110",
+          "created_at": "2026-12-06T16:31:40.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Incoming Press Secretary Mike Waltz: \n\n\"If I can take on terrorists in combat, then maybe I can handle the media in the press briefing room\" https://t.co/RqD9RAnkLb https://t.co/GUerPOXazH",
+          "url": "https://x.com/Osint613/status/2129614762594165110",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129614263119696107",
+          "created_at": "2026-12-06T16:29:41.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "CHUCK SCHUMER: The time is ripe to pass the baton to the best generation of new Democratic leaders in half a century. https://t.co/59syR3KrUm https://t.co/aHnq0Ct92S",
+          "url": "https://x.com/Osint613/status/2129614263119696107",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129613682308948466",
+          "created_at": "2026-12-06T16:27:22.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "President Trump @realDonaldTrump calls me a “fantastic woman and a true patriot.” \n\nIn Qatar today, Tucker Qatarlson @TuckerCarlson called me a “suicide bomber.”\n\nYou know what they say…\n\n“One man's terrorist is another man's freedom fighter.” 🇺🇸 https://t.co/h9fSSRe6xL https://t.co/EA6IiSR8Fu",
+          "url": "https://x.com/LauraLoomer/status/2129613682308948466",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129613157005971460",
+          "created_at": "2026-12-06T16:25:17.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Kyle Whittingham lasted one season at Michigan.\n\nAfter a 6-6 year capped by a historic 45-0 loss to Ohio State, the Wolverines are starting over again, potentially eating more than $50 million in buyouts along the way.\n\n@ByGusWilson on another reset in Ann Arbor:",
+          "url": "https://x.com/SportNState/status/2129613157005971460",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129612832513953822",
+          "created_at": "2026-12-06T16:24:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Major US stock exchanges will officially begin 23-hour trading, 5 days a week, tonight at 9 PM ET.\n\nBoth the Nasdaq and NYSE Arca will transition to the new trading schedule.\n\nThis includes just a 1-hour daily pause from 8 PM to 9 PM ET during the trading week.",
+          "url": "https://x.com/KobeissiLetter/status/2129612832513953822",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129612670756180207",
+          "created_at": "2026-12-06T16:23:21.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Turkish Foreign Minister Hakan Fidan: \"It appears that the talks between Washington and Tehran are currently stalled. We are working with Pakistan and Qatar to overcome the obstacles. We want to end the wars in Iran and Ukraine as soon as possible.\" https://t.co/r0TEzmdAck",
+          "url": "https://x.com/Osint613/status/2129612670756180207",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129611339383574637",
+          "created_at": "2026-12-06T16:18:04.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 BREAKING: Senate Democrat Leader Chuck Schumer announces he will NOT seek reelection in 2028.\n\nSchumer says it’s time to “pass the baton” to a new generation of Democratic leaders, while vowing to continue the fight against President Trump’s political movement.\n\nHis https://t.co/99FLXNaems",
+          "url": "https://x.com/RealAmVoice/status/2129611339383574637",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129610926504411183",
+          "created_at": "2026-12-06T16:16:25.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "While speaking on stage at @DohaForum today in Qatar, Tucker Qatarlson was asked about me. \n\nThe Muslim moderator @Byoussef (who should be deported back to Egypt), said I am the ringleader of the “smear campaign” against Tucker and the creator of the term “Tucker Qatarlson” which https://t.co/b3ReAYEtlS https://t.co/EA6IiSR8Fu",
+          "url": "https://x.com/LauraLoomer/status/2129610926504411183",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2129609706176176248",
           "created_at": "2026-12-06T16:11:34.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
           "text": "A projectile hit an office tower in the Saudi capital, the Saudi military confirmed, with no casualties in preliminary estimates. A drone hit the Al Faisaliah skyscraper in Riyadh, Reuters reported. https://t.co/Ycy6oBEMUL",
           "url": "https://x.com/Osint613/status/2129609706176176248",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129609583987409131",
-          "created_at": "2026-12-06T16:11:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Comments are surprised by the fact  that one of Hegseth’ Security detail is wearing a Kippah https://t.co/aORReb3ZAC",
-          "url": "https://x.com/Osint613/status/2129609583987409131",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129609298003345712",
-          "created_at": "2026-12-06T16:09:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Hezbollah supporters setting off fireworks by Beirut's Hazmiya Bridge. \n\nDay 6 of protests in Lebanon. https://t.co/VLU8h11du9",
-          "url": "https://x.com/Osint613/status/2129609298003345712",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129607956056399896",
-          "created_at": "2026-12-06T16:04:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Acting US Navy Secretary Hung Cao on the size of the fleet:\n\nWe only have 286 ships in the US inventory right now. At the end of the Reagan era, we were almost at 600, so we need to build more.\n\nWe did a bad thing after the Reagan era, after the Cold War, thinking, well, let's https://t.co/uSrnh3MsYX",
-          "url": "https://x.com/Osint613/status/2129607956056399896",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129607934174748758",
-          "created_at": "2026-12-06T16:04:32.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "LEBANON RIOTS: Hazmieh, a suburb on the southeastern edge of Beirut, Lebanon. https://t.co/gQxPMR7hL6",
-          "url": "https://x.com/Osint613/status/2129607934174748758",
           "verified": true,
           "verified_type": "blue"
         },
@@ -187,16 +267,6 @@
           "url": "https://x.com/KobeissiLetter/status/2129601515660935339",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129598624988315830",
-          "created_at": "2026-12-06T15:27:32.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Tucker Qatarlson attacked me while he was speaking on stage at the @DohaForum in Qatar today. He said I am a “suicide bomber” and a “mentally unbalanced person” who “causes a lot of damage” “like an unguided missile”.\n\nMuslim “Comedian” Bassem Youssef, who said @MrsErikaKirk https://t.co/c1HqdGIVmy",
-          "url": "https://x.com/LauraLoomer/status/2129598624988315830",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129598270758420846",
@@ -269,36 +339,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129586100456788154",
-          "created_at": "2026-12-06T14:37:46.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Nvidia, $NVDA, crypto, and the Fed will be in the spotlight this week.\n\nWe just published our weekly outlook for premium members.\n\nSince 2020, our calls are up over +516%.\n\nSubscribe below to see how we are positioned into the week:\n\nhttps://t.co/kv5b3o7wKa",
-          "url": "https://x.com/KobeissiLetter/status/2129586100456788154",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129583015990907094",
-          "created_at": "2026-12-06T14:25:31.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Hey Laura @IngrahamAngle,\n\nWhere is your giant crucifix necklace that you always wear around your neck?\n\nI noticed that you aren’t wearing it today in Doha, Qatar where you’re moderating a talk at the @DohaForum.\n\nDid the Qataris ask you to remove it?\n\nOr are you really that big https://t.co/hMEG8yI54R",
-          "url": "https://x.com/LauraLoomer/status/2129583015990907094",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129581214130471053",
-          "created_at": "2026-12-06T14:18:21.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "SHOCKING VIDEO:\n\n🚨 Tucker Carlson tells @DohaForum in Qatar that YOU are “insane” for growing to dislike Muslims after 9/11 🚨 \n\nSpeaking in Doha, Qatar today, Tucker Qatarlson, a dear friend of the Vice President @VP said if you grew to dislike Muslims after  9/11, “you went https://t.co/xXAAmmrys0",
-          "url": "https://x.com/LauraLoomer/status/2129581214130471053",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129576602581488053",
           "created_at": "2026-12-06T14:00:02.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -315,16 +355,6 @@
           "author_handle": "RealAmVoice",
           "text": "The Jig Is Up \n\nWith the release of the USAID files, @aubreysamerica addressed staunch defenders of foreign aid initiatives such as USAID, stating that critics who were skeptical of the program likely had valid reasons for their reservations https://t.co/x3yjk84sDE",
           "url": "https://x.com/RealAmVoice/status/2129572818908000370",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129569044760088969",
-          "created_at": "2026-12-06T13:30:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A Necessary Step \n\n@aubreysamerica discusses how U.S. taxpayer funds have been mismanaged in the past and President Trump's efforts to combat this. https://t.co/ezmgA5RI7n",
-          "url": "https://x.com/RealAmVoice/status/2129569044760088969",
           "verified": true,
           "verified_type": "business"
         },
@@ -395,26 +425,6 @@
           "author_handle": "elonmusk",
           "text": "Checkmate 🤣🤣 https://t.co/vekhobvRJs",
           "url": "https://x.com/elonmusk/status/2129478288037089565",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129476414072402287",
-          "created_at": "2026-12-06T07:21:55.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Payola https://t.co/Xd96BtJ38W",
-          "url": "https://x.com/elonmusk/status/2129476414072402287",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129475674222317961",
-          "created_at": "2026-12-06T07:18:59.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Yeah https://t.co/IgRlSDsvSK",
-          "url": "https://x.com/elonmusk/status/2129475674222317961",
           "verified": true,
           "verified_type": "blue"
         },
@@ -549,16 +559,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129380765003550992",
-          "created_at": "2026-12-06T01:01:51.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Former Dawg CJ Allen with a special message after UGA’s 3rd straight SEC Championship 🏆 https://t.co/Bpmj1xx3sS",
-          "url": "https://x.com/SportNState/status/2129380765003550992",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129322881859604679",
           "created_at": "2026-12-05T21:11:50.000Z",
           "author_name": "SpaceX",
@@ -645,16 +645,6 @@
           "author_handle": "MattWalshBlog",
           "text": "I’m not really planning to “send” my kids anywhere. If some of my kids have that passion and skill set then I would totally support it. If they go another direction I’ll support that too. Right now I have some kids who are more academically inclined, some who are artistically https://t.co/Wcg4EuESQ1",
           "url": "https://x.com/MattWalshBlog/status/2129280425440751763",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129253629416587280",
-          "created_at": "2026-12-05T16:36:39.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "If youre hearing this now youre 2 months behind https://t.co/r0wX3dxSGz",
-          "url": "https://x.com/Timcast/status/2129253629416587280",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,8 +775,8 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Watch Live: Sen. Chuck Schumer announces 2028 retirement",
-          "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"it's time to pass the torch.\"",
+          "headline": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
+          "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"this journey of a lifetime will draw to a close.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
         },
@@ -833,8 +823,8 @@
           "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
         },
         {
-          "headline": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-          "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
+          "headline": "It's called '23/5' -- and it marks a big change for stocks in the US",
+          "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
         },
@@ -857,22 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "FCS Playoffs Round 2 Recap: Survive and Advance",
-          "summary": "The FCS playoff field has been whittled down to eight after a second round that had a little bit of everything. There were blowouts, squeakers and another couple of upsets and now the quarterfinals are set.",
+          "headline": "BUNDESLIGA PLAYER RATINGS | Schalke 0-1 Borussia Dortmund – An early Serhou Guirassy goal sends Dortmund back to the top of the Bundesliga",
+          "summary": "Schalke hosted Borussia Dortmund at the Veltins Arena, making it the first Revier Derby in three years, as well as it’s 101st edition; both teams were looking to bounce back after poor results in the past week. Dortmund were eliminated from the DFB Pokal on Wednesday after a 5-2 loss to Eintracht Frankfurt, following their first loss of the Bundesliga…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/fcs-playoffs-round-2-recap-160137562.html"
+          "url": "https://sports.yahoo.com/soccer/articles/bundesliga-player-ratings-schalke-0-163200299.html"
         },
         {
-          "headline": "NFL playoff picture Week 13: 49ers can become first team to clinch spot Sunday",
-          "summary": "Every week for the duration of the 2026 regular season , USA TODAY Sports will provide timely updates to the NFL 's ever-evolving playoff picture − typically starting Thursday night and then moving forward for the remainder of the week (through Sunday's and Monday's games ... plus Saturday's, if applicable.",
+          "headline": "Second-half slump leads to 77-51 Nebraska loss to No. 8 Iowa",
+          "summary": "Nebraska women's basketball (8-1) visited No. 8 Iowa (9-1) for a Saturday night Big Ten clash.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-week-13-160108255.html"
-        },
-        {
-          "headline": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
-          "summary": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/second-half-slump-leads-77-163053061.html"
         },
         {
           "headline": "Boston College beats UMass Lowell 75-59 behind Benjamin's 25 points",
@@ -885,6 +869,12 @@
           "summary": "Dylan Strome and Boone Jenner each scored twice, and Alex Ovechkin broke a 21-game goal drought to lead the Washington Capitals to a 10-3 victory over the Calgary Flames",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/capitals-rout-flames-10-3-alex-ovechkin-snaps-138697017"
+        },
+        {
+          "headline": "Stand-in Kopylov beats Adesanya with two days' notice",
+          "summary": "Roman Kopylov beats former middleweight champion Israel Adesanya after two days' notice by unanimous decision at UFC Saudi Arabia.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cq99ejkkm1y9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -893,16 +883,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
+          "summary": "Too early for Christmas spirit? “Violent Night 2,” starring David Harbour as a vengeful Saint Nick, couldn’t muster enough holiday cheer at the box office, debuting to a ho-hum $7.5 million from 3,025 North American theaters.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"
+        },
+        {
           "headline": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
           "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/"
-        },
-        {
-          "headline": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
-          "summary": "Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia. Zou’s first feature is set in China during the one-child policy era.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/"
         },
         {
           "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
@@ -1001,6 +991,18 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+          "summary": "Ashe has scored her first U.K. No.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/"
+        },
+        {
+          "headline": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
+          "summary": "Cliff Richard is the oldest male solo act to score a No. 1 on the U.K.’s Official Albums Chart at age 86.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/cliff-richard-number-one-uk-album-chart-1236396328/"
+        },
+        {
           "headline": "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
           "summary": "Playing his first shows at London's Royal Festival Hall since 1964, Dylan went back to that time period on Saturday by resurrecting an Another Side of Bob Dylan classic",
           "source": "Rolling Stone",
@@ -1017,21 +1019,9 @@
           "summary": "Musician's droning compositions profoundly shaped the sound of the latter half of the 20th century",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/"
-        },
-        {
-          "headline": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
-          "summary": "Don Toliver made his Saturday Night Live musical guest debut this weekend, taking the Studio 8H stage just one day after releasing his sixth studio album, NITROUS . The Houston rapper-singer appeared during Saturday’s (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/"
-        },
-        {
-          "headline": "SNL's music director remembers saxophone legend Maceo Parker",
-          "summary": "NPR's Felix Contreras speaks with Lenny Pickett, music director of Saturday Night Live , about one of his influences, Maceo Parker, who died this week.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-06T11:15:47-05:00"
+  "updatedAt": "2026-12-06T11:47:38-05:00"
 }
