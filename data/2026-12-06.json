@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
+          "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        },
+        {
+          "headline": "Secret Santa recruits an elf to spread kindness",
+          "summary": "Earlier this year, Tyler Brickley spearheaded the Kindness Mob, an effort to make the internet a kinder place. That so impressed Secret Santa that he recruited Brickley to become one of his helpers, distributing about $10,000 to random strangers in Kansas City.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/secret-santa-recruits-an-elf-to-spread-kindness/"
+        },
+        {
+          "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+          "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Israeli strike kills Hamas military chief in Gaza",
+          "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory. (Image credit: Anas Baba)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        },
+        {
           "headline": "Business secretary warns against laws to slow AI development",
           "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "\"The Debut\": A love letter to acting mentors and musical theater",
-          "summary": "Writer-director Jesse Eisenberg and actors Julianne Moore and Paul Giamatti talk about their new film, which centers on a suburban housewife with no acting experience who auditions for a community theater production.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/"
-        },
-        {
-          "headline": "Identifying Pearl Harbor's heroes",
-          "summary": "Though most of the sailors and Marines who died aboard the USS Arizona remain at rest under the waters of Pearl Harbor, some were brought ashore and buried as unknowns. Operation 85, a volunteer effort, has been working to help the identification of those remains.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/identifying-pearl-harbors-heroes/"
-        },
-        {
-          "headline": "Police probe part of Lucy Letby investigation",
-          "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Blanche: Justice Dept. has 'absolutely' no evidence Huang, Nvidia committed crime",
-          "summary": "Attorney General Todd Blanche joined \"This Week\" following Nvidia CEO Jensen Huang's bipartisan grilling on Capitol Hill.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129594049803984914",
+          "created_at": "2026-12-06T15:09:22.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Tokenized versions of Nvidia stock, $NVDA, rise over +6% on the day as crypto markets bounce and traders react to the company's 10-Q delay.\n\nThe stock is now indicated to open above $140/share. https://t.co/iSteGM9g42",
+          "url": "https://x.com/KobeissiLetter/status/2129594049803984914",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129593725655376058",
+          "created_at": "2026-12-06T15:08:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Michigan has seen enough. Kyle Whittingham is OUT after just one season, and the Wolverines are officially hitting the reset button.\n\nNow Kalen DeBoer is in the crosshairs? \n\nAnn Arbor is getting messy. \n\nhttps://t.co/JRnw1EtSt4",
+          "url": "https://x.com/Outkick/status/2129593725655376058",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129589139003609091",
+          "created_at": "2026-12-06T14:49:51.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kyle Whittingham is out at Michigan. Does Kalen DeBoer go to Michigan this time? If not, who is their hire? And, my god, how incompetent is Michigan athletics? This is now over $45 million in buyouts for Whittingham and Trev Alberts!",
+          "url": "https://x.com/ClayTravis/status/2129589139003609091",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129587924597707201",
+          "created_at": "2026-12-06T14:45:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The NYT says China-linked hackers most likely breached systems used by the CIA and the FBI.\n\nOfficials say they used an AI hacking tool.\n\nCyber stocks over the past month:\n\n$PANW +48%\n$ZS +46%\n$CRWD +23%\n\nWall Street was already pricing in the AI hacking arms race.\n\nNow https://t.co/gYhNBQw9F5",
+          "url": "https://x.com/_Investinq/status/2129587924597707201",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129586100456788154",
           "created_at": "2026-12-06T14:37:46.000Z",
@@ -449,26 +489,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129418038063833163",
-          "created_at": "2026-12-06T03:29:57.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Charlie Becker for Indiana 🔥 https://t.co/rjIUbitCt5",
-          "url": "https://x.com/Outkick/status/2129418038063833163",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129415538103447670",
-          "created_at": "2026-12-06T03:20:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "CIA Director Ratcliffe just put a date on it.\n\n\"At the end of December, there will be no more.\"\n\nIran's oil income. Zero. First time in 47 years, he says, as the last barrels outside the US blockade run out.\n\nSame day: IRGC says 5 tankers blew up near Hormuz.\n\nWTI closed Friday https://t.co/OCD0IGguGZ",
-          "url": "https://x.com/_Investinq/status/2129415538103447670",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129411348865909183",
           "created_at": "2026-12-06T03:03:22.000Z",
           "author_name": "Clay Travis",
@@ -485,16 +505,6 @@
           "author_handle": "ClayTravis",
           "text": "Actually I said the exact same thing about Notre Dame skipping a bowl game last year. https://t.co/x6cRyg5C1t",
           "url": "https://x.com/ClayTravis/status/2129404458333557079",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129400932756750596",
-          "created_at": "2026-12-06T02:21:59.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Starbucks moved thousands of jobs to Nashville because they believe Seattle has gone insane and they want their business based in a state that respects business and capitalism.  https://t.co/qlIFzsO4Dr",
-          "url": "https://x.com/ClayTravis/status/2129400932756750596",
           "verified": true,
           "verified_type": "blue"
         },
@@ -537,16 +547,6 @@
           "url": "https://x.com/SportNState/status/2129380765003550992",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129364184802439348",
-          "created_at": "2026-12-05T23:55:57.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.\n\nThis follows +60 tonnes in September and +39 tonnes in August.\n\nThis also brings the 3-month moving average of purchases up to +46 tonnes, its highest since https://t.co/B1HiRzVjaR",
-          "url": "https://x.com/KobeissiLetter/status/2129364184802439348",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129322881859604679",
@@ -775,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Sen. Chris van Hollen says he’s prepared to withhold Commerce Department funding over Nvidia scandal",
+          "summary": "Sen. Chris van Hollen said he is prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick’s handling of the Nvidia chips scandal.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074"
+        },
+        {
           "headline": "Chuck Schumer will not run for reelection in 2028",
           "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"it's time to pass the torch.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
-        },
-        {
-          "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
-          "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
           "headline": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
@@ -793,16 +793,16 @@
           "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
         },
         {
+          "headline": "Trump names Mike Waltz as White House press secretary",
+          "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+        },
+        {
           "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal",
           "summary": "El-Sayed is one of the most prominent Democrats even before taking office.",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/abdul-el-sayed-incoming-us-senator-michigan-agrees-138696439"
-        },
-        {
-          "headline": "Defense Department officials told to film multiple angles of Fort Hood gunman’s execution",
-          "summary": "KILLEEN, Texas — Defense Department personnel were directed to film the Saturday execution of former Army Maj.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027"
         }
       ]
     },
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits that can make school more stressful",
+          "headline": "AI is changing the labor market — even if it’s not killing jobs",
+          "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+        },
+        {
+          "headline": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
           "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html"
-        },
-        {
-          "headline": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-          "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
         },
         {
           "headline": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Rangers nearly pull off upset without Fox, among takeaways from OT loss to Avalanche",
-          "summary": "Right up until the 17:13 mark of the third period Saturday night at Madison Square Garden, the lede to this postgame column was going to be something like “No Fox, no problem.” That’s because the New York Rangers were on the verge of upsetting one of the best — and hottest — teams in the NHL. And were going to do so without their top defenseman, Adam Fox .",
+          "headline": "ESPN predicts Panthers will pull off upset over Vikings in Week 13",
+          "summary": "The 6-5 Carolina Panthers are getting a rare look in the late afternoon time slot later today, as they visit the 8-3 Minnesota Vikings . One glance at the schedule will tell you it's, by far, the best matchup in the NFL at that time.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/rangers-nearly-pull-off-upset-142506027.html"
+          "url": "https://sports.yahoo.com/nfl/articles/espn-predicts-panthers-pull-off-150218584.html"
         },
         {
-          "headline": "FA Cup: AFC Fylde face Luton after Blackpool beat Salisbury; two ties to follow",
-          "summary": "Four FA Cup second round ties on Sunday Two non-league sides bid to join National League Barrow in third round FT: Salisbury 0-3 Blackpool Hamilton strike followed by Yates finish and Bowler drive give League One side win AFC Fylde v Luton Town (14:30 GMT) Crewe Alexandra v Plymouth Argyle (15:15 GMT) Plymouth Parkway v Barnet (17:30 GMT) Third-round…",
+          "headline": "Napoli discussing Max Allegri’s future as De Laurentiis furious after Lecce defeat",
+          "summary": "Serie A side Napoli picked up a shock defeat to Lecce on Saturday and it could have easily been worse for them. It was one of their poorest performances of the campaign and considerations are being made about Max Allegri’s future in Naples.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/fa-cup-blackpool-lead-over-124501241.html"
+          "url": "https://sports.yahoo.com/soccer/articles/napoli-discussing-max-allegri-future-150000013.html"
         },
         {
           "headline": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
@@ -979,10 +979,10 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/sherry-lansing-actress-studio-chief-1236766159/"
         },
         {
-          "headline": "Donald Trump Names Mike Waltz As Next White House Press Secretary",
-          "summary": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary.",
+          "headline": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
+          "summary": "More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he’s been placed on “forced retirement” by Hollywood after going five years without any “substantial work” on screen.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/trump-mike-waltz-white-house-press-secretary-1237241421/"
+          "url": "https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T09:45:35-05:00"
+  "updatedAt": "2026-12-06T10:15:23-05:00"
 }
