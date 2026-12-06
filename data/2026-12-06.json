@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Israeli opposition leader says he has formed a new government",
+          "summary": "The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
+        },
+        {
           "headline": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
           "summary": "CENTCOM said the jet's pilot \"conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
         },
         {
-          "headline": "Supreme Court to hear dispute involving laws for runaway youth",
-          "summary": "The Supreme Court is weighing whether parents in Washington can challenge the state's new laws for notification for runaway youth.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/"
+          "headline": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister. (Image credit: Ohad Zwigenberg)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
         },
         {
           "headline": "Body of missing child found in pond, say police",
@@ -64,12 +70,6 @@
           "summary": "The drone attack escalates tensions in the latest front in the Iran war.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931"
-        },
-        {
-          "headline": "Gambian president wins third term in tight election",
-          "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129685041508679914",
+          "created_at": "2026-12-06T21:10:56.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Washington just lost to the Titans. They must now be relegated to the UFL. I’m sorry, these are the rules.",
+          "url": "https://x.com/ClayTravis/status/2129685041508679914",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129683553718006242",
+          "created_at": "2026-12-06T21:05:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "GOP Rep. John Moolenaar on Jensen Huang, Sunday on ABC:\n\n\"He certainly didn't tell us the whole truth.\"\n\nHis claim: what Huang told House members behind closed doors didn't match his public Senate testimony two days later.\n\n$NVDA:\nNov 5: $181.60\nThursday: $150.57\nFriday: $138.81 https://t.co/S5B5FlntKz",
+          "url": "https://x.com/_Investinq/status/2129683553718006242",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129683073562218832",
+          "created_at": "2026-12-06T21:03:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A tornado damaged 85 single-family homes, 15 multifamily residences and 40 businesses in Siloam Springs, Arkansas, officials said. Of those, 10 homes, 35 multifamily residences and seven businesses were destroyed. 30 vehicles were also damaged, including 20 that were destroyed.",
+          "url": "https://x.com/Osint613/status/2129683073562218832",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129682881316610093",
+          "created_at": "2026-12-06T21:02:21.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "I fear for the people that cannot understand or haven't been paying attention https://t.co/ZUdWqtOw3a",
+          "url": "https://x.com/Timcast/status/2129682881316610093",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129682470358634949",
+          "created_at": "2026-12-06T21:00:43.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"George Soros' tentacles.\" David Desrosiers says these NGOs were \"set on destabilizing the American political system.\"\n\n@RCPolitics https://t.co/3uTmxTwNXA",
+          "url": "https://x.com/RealAmVoice/status/2129682470358634949",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129682300963283278",
+          "created_at": "2026-12-06T21:00:02.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Vanity Fair's sources on Taylor Swift: \"controlling and manipulative,\" known \"to crucify those who cross her.\" \n\n@thebeaudavidson: no cult following without a cult leader. https://t.co/vdheIvfpyS",
+          "url": "https://x.com/RealAmVoice/status/2129682300963283278",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129682290322342391",
+          "created_at": "2026-12-06T21:00:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A bus thug assaults a Chinese passenger who just wants to get home. Hard-working people riding transit shouldn't have to pray that the crazy guy picks someone else. https://t.co/NFmQvAJq52",
+          "url": "https://x.com/RealAmVoice/status/2129682290322342391",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2129677488578261032",
           "created_at": "2026-12-06T20:40:55.000Z",
@@ -149,26 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129671811793391851",
-          "created_at": "2026-12-06T20:18:21.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Two narco-terrorists were killed in a U.S. strike on a go-fast vessel in the Caribbean on December 5.\n\nSOUTHCOM https://t.co/v7ofVVrwZ0",
-          "url": "https://x.com/Osint613/status/2129671811793391851",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129671682054934997",
-          "created_at": "2026-12-06T20:17:51.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A 2-year-old boy was reportedly run over on the Tampa Riverwalk last night by a teen cyclist doing a wheelie through a crowd of families. https://t.co/c4OyfFu3tI",
-          "url": "https://x.com/RealAmVoice/status/2129671682054934997",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129668624453439524",
           "created_at": "2026-12-06T20:05:42.000Z",
           "author_name": "Laura Loomer",
@@ -185,16 +235,6 @@
           "author_handle": "Outkick",
           "text": "Wife just told me we’re going to her parents’ for Sunday dinner  https://t.co/zhSZsSMmNe",
           "url": "https://x.com/Outkick/status/2129667907324153916",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129667194518945839",
-          "created_at": "2026-12-06T20:00:01.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"Free America from the Jews.\" That's the post Miss Rachel apologized for accidentally liking, per Beau Davidson. \n\nThe kids' YouTube star is now a political activist.\n\n@thebeaudavidson https://t.co/yVeMsfakwt",
-          "url": "https://x.com/RealAmVoice/status/2129667194518945839",
           "verified": true,
           "verified_type": "business"
         },
@@ -225,16 +265,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Gadi Eisenkot announces the formation of a new Israeli government, paving the way for him to replace Benjamin Netanyahu as prime minister.\n\nIf approved by Israel’s parliament, this wil mark the departure of Netanyahu, Israel’s longest-serving prime minister, who has",
           "url": "https://x.com/KobeissiLetter/status/2129665027141480476",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129664281612288434",
-          "created_at": "2026-12-06T19:48:26.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "There seems to be a pattern here...\n\nhttps://t.co/Jr8R13nEFe",
-          "url": "https://x.com/RealAmVoice/status/2129664281612288434",
           "verified": true,
           "verified_type": "business"
         },
@@ -449,16 +479,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129638160019882353",
-          "created_at": "2026-12-06T18:04:38.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "NFL picks for the day with @HardRockBet. I love the Bengals and the over in Washington-Titans. https://t.co/FY8Tytmccu",
-          "url": "https://x.com/ClayTravis/status/2129638160019882353",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129636369903530233",
           "created_at": "2026-12-06T17:57:31.000Z",
           "author_name": "OutKick",
@@ -477,16 +497,6 @@
           "url": "https://x.com/KobeissiLetter/status/2129635362821505069",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129634480633807222",
-          "created_at": "2026-12-06T17:50:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Trump: \"U.S. interest rates are far too high!\"\n\nFed: expected to hike on Wednesday.\n\nTrump: the housing market is \"dead\" because of the Fed.\n\n30-year mortgage: 7.21%\nFed funds: 3.75% to 4.00%\n\nHe wants a \"giant\" cut. The market is pricing a hike.\n\nOne of them is about to be very https://t.co/uliXmfI4tV",
-          "url": "https://x.com/_Investinq/status/2129634480633807222",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129633005589209523",
@@ -629,16 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129317259973734459",
-          "created_at": "2026-12-05T20:49:30.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Capitalism is ending\n\nWhat comes next will be new and interesting\n\nThe change isn't political, its technological",
-          "url": "https://x.com/Timcast/status/2129317259973734459",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129316863784210917",
           "created_at": "2026-12-05T20:47:55.000Z",
           "author_name": "SpaceX",
@@ -745,16 +745,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Supreme Court to hear dispute involving laws for runaway youth",
+          "summary": "The Supreme Court is weighing whether parents in Washington can challenge the state's new laws for notification for runaway youth.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/"
+        },
+        {
           "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
           "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "headline": "Transcript: Hugging Face CEO Clement Delangue on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-          "summary": "The following is the transcript of the interview with Hugging Face CEO Clement Delangue that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/"
         },
         {
           "headline": "Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
@@ -817,16 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Hunter scores 14 off the bench, Southern Indiana downs Indiana State 65-64",
-          "summary": "TERRE HAUTE, Ind. (AP) — Donovan Hunter helped lead Southern Indiana over Indiana State on Sunday with 14 points off of the bench in a 65-64 win.",
+          "headline": "Titans beat Commanders 27-20 to improve to 2-10",
+          "summary": "NASHVILLE, TENNESSEE - DECEMBER 06: Carnell Tate #14 of the Tennessee Titans catches a pass against Jeremy Reaves #39 of the Washington Commanders during the first half at Nissan Stadium on December 06, 2026 in Nashville, Tennessee. (Photo by Justin Ford/Getty Images) | Getty Images The Tennessee Titans no longer hold the top pick in the 2027 NFL Draft.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/hunter-scores-14-off-bench-203748058.html"
+          "url": "https://sports.yahoo.com/nfl/articles/titans-beat-commanders-27-20-210339258.html"
         },
         {
-          "headline": "Justin Ray scores career-high 28, leads Wake Forest over UMass 88-59 in Hall of Fame Classic",
-          "summary": "SPRINGFIELD, Mass. (AP) — Justin Ray scored a career-high 28 points and Wake Forest breezed to an 88-59 victory over Massachusetts on Sunday in the Hall of Fame Classic.",
+          "headline": "Kussow shines, Gophers dump Purdue in Big Ten opener to improve to 10-0",
+          "summary": "Led by breakout freshman Natalie Kussow, the No. 17 Gophers improved to 10-0 on Sunday afternoon with an 85-73 win over Purdue in their Big Ten opener.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/justin-ray-scores-career-high-203037818.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/kussow-shines-gophers-dump-purdue-210056557.html"
         },
         {
           "headline": "Boston College beats UMass Lowell 75-59 behind Benjamin's 25 points",
@@ -841,10 +841,10 @@
           "url": "https://abcnews.com/Sports/wireStory/capitals-rout-flames-10-3-alex-ovechkin-snaps-138697017"
         },
         {
-          "headline": "Packers score back-to-back TDs to take 27-13 lead",
-          "summary": "The Packers were outplayed in the first half, but outscored the Saints 17-3 in the third quarter to pull away. Green Bay leads New Orleans 27-13 into the fourth quarter.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/packers-score-back-back-tds-202625880.html"
+          "headline": "Jeremy Fears has a triple-double in No. 8 Michigan State's 77-67 win over Drake",
+          "summary": "Jeremy Fears Jr. had 19 points, 12 assists and 10 rebounds to lead No.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/jeremy-fears-triple-double-8-michigan-states-77-138695197"
         }
       ]
     },
@@ -852,6 +852,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
+          "summary": "'The Debut' filmmaker admitted his \"biggest fear is to become that person\" who is \"famous for all the wrong reasons.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jesse-eisenberg-disgusted-former-co-star-utter-blowhard-1236770344/"
+        },
         {
           "headline": "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
           "summary": "David Corenswet is addressing his future as Superman following the departure of former DC Studio co-heads James Gunn and Peter Safran. Corenswet first stepped into the role of Clark Kent for Gunn’s “Superman,” released in 2025, and reprised the iconic character in the forthcoming sequel, “Man of Tomorrow,” also directed and written by Gunn.",
@@ -865,16 +871,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/east-of-eden-movie-stars-james-dean-1236766713/"
         },
         {
-          "headline": "LAFCA Award Winners Voting Underway (Updating Live)",
-          "summary": "The first award of the day went to Lukasz Zal for 'Fatherland' for best cinematography.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/"
-        },
-        {
-          "headline": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
-          "summary": "Too early for Christmas spirit? “Violent Night 2,” starring David Harbour as a vengeful Saint Nick, couldn’t muster enough holiday cheer at the box office, debuting in third place to a ho-hum $7.5 million from 3,025 North American theaters.",
+          "headline": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
+          "summary": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST throughout the day.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"
+          "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/"
         },
         {
           "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
@@ -993,5 +993,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T15:47:12-05:00"
+  "updatedAt": "2026-12-06T16:15:24-05:00"
 }
