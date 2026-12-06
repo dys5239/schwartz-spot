@@ -42,16 +42,16 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Multiple tornados as storm system pushes across South",
+          "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/"
+        },
+        {
           "headline": "Israeli opposition leader says he has formed a new government",
           "summary": "The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
-        },
-        {
-          "headline": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
-          "summary": "CENTCOM said the jet's pilot \"conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
         },
         {
           "headline": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129691375545303187",
+          "created_at": "2026-12-06T21:36:06.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Grok Bot can preheat your oven for you while you’re on your way home https://t.co/nvNmIqVrQ1",
+          "url": "https://x.com/elonmusk/status/2129691375545303187",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129690202084086001",
+          "created_at": "2026-12-06T21:31:26.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "An emotional moment in Denver as the Broncos remember defensive line coach Jamar Cain, who passed away earlier this week. https://t.co/YActwX7zEQ",
+          "url": "https://x.com/Outkick/status/2129690202084086001",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129688681674117374",
+          "created_at": "2026-12-06T21:25:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "NEW: The Houthis attacked a power station on Farasan Island -  coalition led by Saudi Arabia said.",
+          "url": "https://x.com/Osint613/status/2129688681674117374",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129687461911498827",
+          "created_at": "2026-12-06T21:20:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UKMTO: Another tanker hit (by Iran) tonight https://t.co/clcvVkhOsM",
+          "url": "https://x.com/Osint613/status/2129687461911498827",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129685041508679914",
           "created_at": "2026-12-06T21:10:56.000Z",
@@ -179,16 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129676289267433664",
-          "created_at": "2026-12-06T20:36:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iranian Army claims a U.S. MQM-170 drone was downed south of Qeshm Island by electronic warfare and sank.\n\nThe claims remains unverified. https://t.co/XoUMPzcJFv",
-          "url": "https://x.com/Osint613/status/2129676289267433664",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129674468331286783",
           "created_at": "2026-12-06T20:28:55.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -207,16 +237,6 @@
           "url": "https://x.com/RealAmVoice/status/2129672770376130759",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129672749954265595",
-          "created_at": "2026-12-06T20:22:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Likud on Eisenkot:\n\n\"Whoever lends a hand to this disaster government, through support, resignation or abstention, will be remembered in eternal disgrace.\"\n\n\"Eisenkot never wanted unity.\"",
-          "url": "https://x.com/Osint613/status/2129672749954265595",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129668624453439524",
@@ -479,16 +499,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129636369903530233",
-          "created_at": "2026-12-06T17:57:31.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "The College Football Playoff stage is set!\n\nDid the committee nail it or blow it? 👇 https://t.co/vcPehc5ljZ",
-          "url": "https://x.com/Outkick/status/2129636369903530233",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129635362821505069",
           "created_at": "2026-12-06T17:53:31.000Z",
           "author_name": "The Kobeissi Letter",
@@ -527,16 +537,6 @@
           "url": "https://x.com/SpaceX/status/2129625872361525345",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129619553705480507",
-          "created_at": "2026-12-06T16:50:42.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Hypocrite Hamilton https://t.co/IGjkCoMyxH",
-          "url": "https://x.com/elonmusk/status/2129619553705480507",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129613157005971460",
@@ -745,16 +745,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
+          "summary": "CENTCOM said the jet's pilot \"conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+        },
+        {
           "headline": "Supreme Court to hear dispute involving laws for runaway youth",
           "summary": "The Supreme Court is weighing whether parents in Washington can challenge the state's new laws for notification for runaway youth.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/"
-        },
-        {
-          "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
-          "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
         },
         {
           "headline": "Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
@@ -817,16 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Titans beat Commanders 27-20 to improve to 2-10",
-          "summary": "NASHVILLE, TENNESSEE - DECEMBER 06: Carnell Tate #14 of the Tennessee Titans catches a pass against Jeremy Reaves #39 of the Washington Commanders during the first half at Nissan Stadium on December 06, 2026 in Nashville, Tennessee. (Photo by Justin Ford/Getty Images) | Getty Images The Tennessee Titans no longer hold the top pick in the 2027 NFL Draft.",
+          "headline": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
+          "summary": "CHICAGO (AP) — Caleb Williams threw three touchdown passes after a slow start, and the Chicago Bears beat Trevor Lawrence and the Jacksonville Jaguars 27-9 on Sunday for their seventh consecutive win. Jaylon Johnson had two interceptions and a sack as Chicago turned four Jacksonville turnovers into 13 points on a rainy afternoon at Soldier Field.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/titans-beat-commanders-27-20-210339258.html"
+          "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-passes-3-tds-213326113.html"
         },
         {
-          "headline": "Kussow shines, Gophers dump Purdue in Big Ten opener to improve to 10-0",
-          "summary": "Led by breakout freshman Natalie Kussow, the No. 17 Gophers improved to 10-0 on Sunday afternoon with an 85-73 win over Purdue in their Big Ten opener.",
+          "headline": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons",
+          "summary": "ATLANTA (AP) — Jahmyr Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling Atlanta Falcons 20-12 on Sunday. Gibbs had receptions for 42 and 20 yards on the touchdown drive before his 3-yard scoring run with 1:32 remaining in the third quarter gave the Lions (9-3) a 14-2 lead.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/kussow-shines-gophers-dump-purdue-210056557.html"
+          "url": "https://sports.yahoo.com/nfl/articles/gibbs-runs-touchdown-lions-defense-213025305.html"
         },
         {
           "headline": "Boston College beats UMass Lowell 75-59 behind Benjamin's 25 points",
@@ -835,16 +835,16 @@
           "url": "https://abcnews.com/Sports/wireStory/boston-college-beats-umass-lowell-75-59-benjamins-138697850"
         },
         {
-          "headline": "Capitals rout the Flames 10-3 as Alex Ovechkin snaps a 21-game goal drought",
-          "summary": "Dylan Strome and Boone Jenner each scored twice, and Alex Ovechkin broke a 21-game goal drought to lead the Washington Capitals to a 10-3 victory over the Calgary Flames",
+          "headline": "Tomas Hertl breaks a late tie in the Golden Knights' 3-2 victory over the Jets",
+          "summary": "Tomas Hertl scored on a power-play goal with 4:29 remaining and the Vegas Golden Knights overcame a two-goal deficit to beat the Winnipeg Jets 3-2 on Saturday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/capitals-rout-flames-10-3-alex-ovechkin-snaps-138697017"
+          "url": "https://abcnews.com/Sports/wireStory/tomas-hertl-breaks-late-tie-golden-knights-3-138698130"
         },
         {
-          "headline": "Jeremy Fears has a triple-double in No. 8 Michigan State's 77-67 win over Drake",
-          "summary": "Jeremy Fears Jr. had 19 points, 12 assists and 10 rebounds to lead No.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jeremy-fears-triple-double-8-michigan-states-77-138695197"
+          "headline": "Freshman Natalie Kussow leads No. 17 Minnesota women over Purdue 85-72 in Big Ten opener",
+          "summary": "WEST LAFAYETTE, Ind. (AP) — Freshman Natalie Kussow finished with 24 points and 14 rebounds to lead the 17th-ranked Minnesota women to an 85-72 victory over Purdue on Sunday in a Big Ten Conference opener.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/freshman-natalie-kussow-leads-no-212856494.html"
         }
       ]
     },
@@ -852,6 +852,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Gwyneth Paltrow Says Madonna Wrote a Letter Urging Her to Quit Smoking as a Teen and Signed It ‘Good Girls Live Longer’",
+          "summary": "Gwyneth Paltrow recently recalled the time she received a letter from Madonna encouraging her to stop smoking as a teenager. The actor and Goop founder revealed her father, Bruce Paltrow, had caught her smoking when she was 13.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/madonna-letter-gwyneth-paltrow-smoking-1236967177/"
+        },
         {
           "headline": "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
           "summary": "'The Debut' filmmaker admitted his \"biggest fear is to become that person\" who is \"famous for all the wrong reasons.\"",
@@ -869,12 +875,6 @@
           "summary": "The 1955 adaptation gave James Dean his first leading role, earned him an Oscar nomination and won over author John Steinbeck.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/east-of-eden-movie-stars-james-dean-1236766713/"
-        },
-        {
-          "headline": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
-          "summary": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST throughout the day.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/"
         },
         {
           "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
@@ -993,5 +993,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T16:15:24-05:00"
+  "updatedAt": "2026-12-06T16:41:35-05:00"
 }
