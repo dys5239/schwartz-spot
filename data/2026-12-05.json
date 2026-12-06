@@ -12,12 +12,6 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
         },
         {
-          "headline": "HUANG HEARINGS, AI, AND CHINA",
-          "summary": "",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china"
-        },
-        {
           "headline": "AI models from Anthropic, OpenAI find weaknesses in some ways data is protected",
           "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online",
           "source": "ABC News",
@@ -34,6 +28,12 @@
           "summary": "The head of the U.K.'s foreign intelligence agency said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+        },
+        {
+          "headline": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
         }
       ]
     },
@@ -42,10 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Nidal Hasan dies by firing squad at Army base where he committed massacre",
-          "summary": "Nidal Hasan died by firing squad Saturday at Fort Hood, the Texas Army base where he killed 13 people and wounded 32 others in 2009.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+          "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+          "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\" (Image credit: MediaNews Group)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
+        },
+        {
+          "headline": "Fort Hood gunman Nidal Hasan executed by firing squad",
+          "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
         },
         {
           "headline": "Iran live updates: Initial indications F-16 went down due to friendly fire: Sources",
@@ -54,22 +60,16 @@
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
         },
         {
+          "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal",
+          "summary": "El-Sayed is one of the most prominent Democrats even before taking office.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/abdul-el-sayed-incoming-us-senator-michigan-agrees-138696439"
+        },
+        {
           "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
           "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "headline": "Watch: What we know about attack on Pakistan mine",
-          "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
         }
       ]
     },
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129371860316119348",
+          "created_at": "2026-12-06T00:26:27.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Indiana deserves far more respect in the CFP conversation. 👀 https://t.co/AWx4vR7hxC",
+          "url": "https://x.com/Outkick/status/2129371860316119348",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2129367885608853979",
           "created_at": "2026-12-06T00:10:40.000Z",
@@ -187,16 +197,6 @@
           "url": "https://x.com/LauraLoomer/status/2129350960208339386",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129350058424623183",
-          "created_at": "2026-12-05T22:59:49.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Brock Purdy is reportedly expected to start against the Giants on Sunday as he and his wife, Jenna, prepare to welcome their second child.\nhttps://t.co/ZB7K4nZ37X",
-          "url": "https://x.com/Outkick/status/2129350058424623183",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129348848854413434",
@@ -679,12 +679,32 @@
           "verified_type": "blue"
         },
         {
+          "id": "2128969598662054053",
+          "created_at": "2026-12-04T21:48:01.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Two ways it could be cheaper than this estimate:\n\n1.  Custom chips instead of GPUs. Even 100 times better per watt still leaves roughly 90 years per key at 100 MW. That would be a government project for a few prize keys, not a thief's tool. \n\n2.  A one-time setup cost per https://t.co/HkvYUnOqzb",
+          "url": "https://x.com/_The_Prophet__/status/2128969598662054053",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2128959831939993977",
           "created_at": "2026-12-04T21:09:12.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "If you’re planning to go to any Christmas markets in Europe this year, make sure you’re prepared. The UK government has issued official warnings about the markets being a prime target for terrorism, and U.S. embassies in Europe have issued their own warnings of an attack. https://t.co/D5VsfaMWxa",
           "url": "https://x.com/glennbeck/status/2128959831939993977",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2128945675392237752",
+          "created_at": "2026-12-04T20:12:57.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Bitcoin continues to move almost exactly as we've been forecasting in our Inner Ring tactical notes since early November.\n\nWe'll continue to track the markets closely and issue updates as needed. https://t.co/bDJwxZCZzr",
+          "url": "https://x.com/_The_Prophet__/status/2128945675392237752",
           "verified": true,
           "verified_type": "blue"
         },
@@ -745,16 +765,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal",
-          "summary": "El-Sayed is one of the most prominent Democrats even before taking office.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/abdul-el-sayed-incoming-us-senator-michigan-agrees-138696439"
-        },
-        {
-          "headline": "Fort Hood shooter executed by Army firing squad",
-          "summary": "The U.S. Military has executed the Fort Hood shooter Nidal Hassan by firing squad.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad"
+          "headline": "Downing of U.S. fighter jet under investigation as friendly fire incident",
+          "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
         },
         {
           "headline": "What you need to know about new White House press secretary Mike Waltz",
@@ -763,16 +777,22 @@
           "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
         },
         {
-          "headline": "Trump fires back with executive actions after John Wayne’s name removed from airport",
-          "summary": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928"
+          "headline": "Soldiers told to film multiple angles of Nidal Hassan execution",
+          "summary": "Defense Secretary Pete Hegseth plans to post an edited version of Fort Hood shooter Nidal Hasan's firing squad execution on social media.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/"
         },
         {
-          "headline": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-          "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"
+          "headline": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+          "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years. (Image credit: Sarah Yenesel)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
+        },
+        {
+          "headline": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+          "summary": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905"
         }
       ]
     },
@@ -817,28 +837,28 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Paderborn knows it was good, just not good enough in 1-0 loss to Bayern Munich",
+          "summary": "(Photo by F. Noever/FC Bayern via Getty Images) | FC Bayern via Getty Images Paderborn might have left the Allianz Arena with a 1-0 defeat, but the visitors certainly did not leave without making an impression.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/paderborn-knows-good-just-not-003000041.html"
+        },
+        {
+          "headline": "No. 21 BYU blasts Northwestern 91-57 for third victory over Big Ten opponent",
+          "summary": "SALT LAKE CITY — Collin Chandler scored 21 points and Jaxson Kohler had 18 to lead No. 21 BYU to a 91-57 victory over Northwestern on Saturday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-21-byu-blasts-northwestern-002521851.html"
+        },
+        {
           "headline": "Capitals rout the Flames 10-3 as Alex Ovechkin snaps a 21-game goal drought",
-          "summary": "CALGARY, Alberta (AP) — Dylan Strome and Boone Jenner had two goals apiece and Alex Ovechkin snapped a 21-game goal drought with his second of the season to lead the Washington Capitals to a 10-3 rout of the Calgary Flames on Saturday. Pierre-Luc Dubois, Ryan Leonard, Ilya Protas, Tom Wilson and Ethen Frank also scored goals for Washington.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/capitals-rout-flames-10-3-000814080.html"
-        },
-        {
-          "headline": "Alexander leads Boston University past New Hampshire 80-77",
-          "summary": "BOSTON (AP) — Kyrone Alexander led Boston University with 25 points and secured the victory with a 3-pointer with 26 seconds remaining as the Terriers knocked off New Hampshire 80-77 on Saturday. Alexander went 9 of 15 from the field (5 for 9 from 3-point range) for the Terriers (7-3).",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/alexander-leads-boston-university-past-235740815.html"
-        },
-        {
-          "headline": "Alijah Arenas scores 20, leads No. 22 USC to 81-75 over Oregon",
-          "summary": "Alijah Arenas scored 20 points to lead No. 22 USC to an 81-75 win at Oregon on Saturday afternoon",
+          "summary": "Dylan Strome and Boone Jenner each scored twice, and Alex Ovechkin broke a 21-game goal drought to lead the Washington Capitals to a 10-3 victory over the Calgary Flames",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/alijah-arenas-scores-20-leads-22-usc-81-138696536"
+          "url": "https://abcnews.com/Sports/wireStory/capitals-rout-flames-10-3-alex-ovechkin-snaps-138697017"
         },
         {
-          "headline": "Freshman Jordan Smith Jr. scores season-high 31 to lead Arkansas to 80-69 victory over Oral Roberts",
-          "summary": "Freshman Jordan Smith Jr. scored a season-high 31 points and Arkansas used a game-ending 10-0 run to beat Oral Roberts 80-69 at Simmons Bank Arena",
+          "headline": "Evelyn Shores scores and the USWNT downs Mexico 3-1 for 3rd place at the W Championship",
+          "summary": "Evelyn Shores scored the go-ahead goal in the 73rd minute and the United States defeated Mexico 3-1 for third place at the CONCACAF W Championship",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/freshman-jordan-smith-jr-scores-season-high-31-138696348"
+          "url": "https://abcnews.com/Sports/wireStory/evelyn-shores-scores-uswnt-downs-mexico-3-1-138695505"
         },
         {
           "headline": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
@@ -925,6 +945,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Variety’s Hitmakers Honorees Speak From the Heart About the Road to the Top and the Fight to Stay There: ‘Dance Your Ass Off and Have Fun’",
+          "summary": "After 10 years, artists, musicians, executives and talent reps have come to expect Variety’s annual Hitmakers brunch to be a true insiders-packed celebration of leaders and the under-sung heroes of the music business whose work is behind every hit song and influential artist. On Saturday, as Hitmakers celebrated its diamond anniversary, we delivered all…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/music/news/justin-bieber-raye-variety-hitmakers-cardi-b-rodrigo-duff-1236966758/"
+        },
+        {
           "headline": "Is Reality Slipping Away from Us?",
           "summary": "Shows like ‘Phony’ highlight an uncomfortable truth: the line between simulations and actuality is getting increasingly blurry.",
           "source": "The Hollywood Reporter",
@@ -935,12 +961,6 @@
           "summary": "The former studio chief started out as an actress — but found her greatest role in the C-suite",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/sherry-lansing-actress-studio-chief-1236766159/"
-        },
-        {
-          "headline": "Trump Plans To Rename San Bernardino National Forest After John Wayne Following OC Airport Change",
-          "summary": "As Orange County strips John Wayne’s name from its airport, Trump has responded with yet another big U.S. renaming.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/"
         },
         {
           "headline": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
@@ -961,10 +981,10 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "SNL Music Director on Maceo Parker",
+          "headline": "SNL's music director remembers saxophone legend Maceo Parker",
           "summary": "NPR's Felix Contreras speaks with Lenny Pickett, music director of Saturday Night Live , about one of his influences, Maceo Parker, who died this week.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6062487/snl-music-director-on-maceo-parker"
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker"
         },
         {
           "headline": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
@@ -993,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T19:17:10-05:00"
+  "updatedAt": "2026-12-05T19:40:59-05:00"
 }
