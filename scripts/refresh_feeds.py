@@ -293,6 +293,10 @@ SPORTS_TEMPLATE_RE = re.compile(
     r"^(?!.*\bNo\. \d)[^,]+ (secure|earn)s? (an? )?\d+-\d+ (OT |overtime |2OT |double-overtime )?(win|victory) (over|against)\b|"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? \d+ (points )?(help|helps|lead|leads|lift|lifts|power|powers|carry|carries) "
     r"[^,]+ (defeat|beat|past|over|top|edge|rout|down)\w* [^,]+ \d+-\d+$|"
+    # Editor (Dec 5): AP "Name scores 18 to guide/propel X to N-N victory over Y" (3 seen
+    # since Nov 15, all unranked: Kent State-Toledo, Akron-Ball State, Wichita State-SEMO).
+    # Ranked games still pass.
+    r"^(?!.*\bNo\. \d)[^,]+ (scores|puts up|posts|totals|has) \d+ (points )?to (guide|propel|push|steer|spark) |"
     # Editor (Dec 4): fan-blog community posts syndicated by Yahoo ("Bernie's Dugout Open
     # Thread: 12/4-12/10", "Game Thread: TCU Football vs. No. 2 Utah Utes"); 5 since Nov 15.
     r"\b(open|game) thread\b|"
