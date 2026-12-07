@@ -459,16 +459,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129697401552478288",
-          "created_at": "2026-12-06T22:00:03.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Another subway harassment video is making the rounds, this time showing a man targeting an Asian woman. https://t.co/gZ8pQHGw1V",
-          "url": "https://x.com/RealAmVoice/status/2129697401552478288",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129697403616006555",
           "created_at": "2026-12-06T22:00:03.000Z",
           "author_name": "Glenn Beck",
@@ -477,6 +467,16 @@
           "url": "https://x.com/glennbeck/status/2129697403616006555",
           "verified": true,
           "verified_type": "blue"
+        },
+        {
+          "id": "2129697138049184016",
+          "created_at": "2026-12-06T21:59:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"There is nothing good that came out of this election.\" Freedom Foundation CEO @AaronWithe says the GOP should burn the game tape and start over.\n\n@RCPolitics https://t.co/uMQwbIYTAB",
+          "url": "https://x.com/RealAmVoice/status/2129697138049184016",
+          "verified": true,
+          "verified_type": "business"
         },
         {
           "id": "2129694464234914057",
@@ -821,16 +821,22 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+          "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html"
+        },
+        {
+          "headline": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
+          "summary": "The Iran war has disrupted Bangladesh's garment industry, causing power shortages and rising costs",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/hurt-iran-war-bangladeshs-colossal-clothing-industry-pushes-138712672"
+        },
+        {
           "headline": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
           "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
-        },
-        {
-          "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-          "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
         },
         {
           "headline": "It's called '23/5' -- and it marks a big change for stocks in the US",
@@ -843,12 +849,6 @@
           "summary": "Southern California soul food chain Roscoe’s House of Chicken and Waffles says it has suspended operations",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872"
-        },
-        {
-          "headline": "Cryptocurrency prices tumble after NSA warns of AI cryptography threat",
-          "summary": "The National Security Agency is urging businesses to update their digital defenses, saying that AI-driven advancements could pose a threat to current encryption standards. Nicole Sganga reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/cryptocurrency-prices-tumble-after-nsa-warns-of-ai-cryptography-threat/"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Timberwolves stun Clippers again, this time without Jaden McDaniels, LaMelo Ball or Anthony Edwards",
-          "summary": "The Minnesota Timberwolves keep finding ways to win. It’s a lesson the Los Angeles Clippers learned again Sunday night for the second time in two games.",
+          "headline": "Bears march on with victory over Jaguars, Browns shock Bengals",
+          "summary": "FILE PHOTO - A view of the NFL logo on the pitch before the 2026 NFL Game between Atalanta Falcons and Cincinnati Bengals at the Bernabéu. (is associated with: «Bears march on with victory over Jaguars, Browns shock Bengals») Nathalia Araújo/dpa NFC North leaders Chicago Bears continued their dominant form as they saw off AFC South highfliers…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-stun-clippers-again-this-time-without-jaden-mcdaniels-lamelo-ball-or-anthony-edwards-040458400.html"
+          "url": "https://sports.yahoo.com/nfl/articles/bears-march-victory-over-jaguars-043329290.html"
         },
         {
-          "headline": "Malott breaks late tie in the Ducks' 4-3 comeback victory over the Jets",
-          "summary": "ANAHEIM, Calif. (AP) — Jeff Malott scored the last of Anaheim's three third-period goals with 41 seconds left in the Ducks' 4-3 comeback victory over the Winnipeg Jets on Sunday night.",
+          "headline": "Steelers vs. Texans Takeaways: Mason Rudolph, Chris Boswell Lead Week 13 Win 13-10",
+          "summary": "The Pittsburgh Steelers improved to 8–4 and moved to 6–0 at Acrisure Stadium on Sunday Night Football after grinding out a 13–10 victory over the Houston Texans in wet, windy conditions. Behind a poised passing performance from Mason Rudolph, a franchise-record night from Chris Boswell, and another suffocating effort from Patrick Graham's defense,…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/malott-breaks-tie-ducks-4-040359906.html"
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-texans-takeaways-mason-043322553.html"
         },
         {
           "headline": "Texas A&M sets program record for victory margin in 120-42 rout of UAPB",
@@ -875,16 +875,16 @@
           "url": "https://abcnews.com/Sports/wireStory/texas-sets-program-record-victory-margin-120-42-138710295"
         },
         {
-          "headline": "Mackenly Randolph, No. 3 Louisville roll past Eastern Kentucky 100-56",
-          "summary": "Mackenly Randolph matched her career best with 20 points as No. 3 Louisville overwhelmed Eastern Kentucky 100-56",
+          "headline": "Edwards, Makeer and Lee power No. 1 South Carolina to fast start in 98-76 romp over Oklahoma State",
+          "summary": "Joyce Edwards and Agot Makeer scored 19 points apiece, Jordan Lee had 12 of her season-high 16 points in the first half and No. 1 South Carolina opened a 29-point lead by halftime and beat Oklahoma State 98-76 on Sunday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mackenly-randolph-3-louisville-roll-past-eastern-kentucky-138709948"
+          "url": "https://abcnews.com/Sports/wireStory/edwards-makeer-lee-power-1-south-carolina-fast-138709768"
         },
         {
-          "headline": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
-          "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/"
+          "headline": "JJ Redick confirms Luka Doncic suffered an injury in Lakers win over Thunder",
+          "summary": "Photo by Chris Gardner/ Getty Images Los Angeles Lakers coach JJ Redick revealed that superstar point guard Luka Doncic left their 117-113 road win over the OKC Thunder with an injury. Doncic put up 27 points, 10 rebounds and eight assists in this win, ending the night with a +11 plus/minus and comfortably outdueling rival Shai Gilgeous-Alexander.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/jj-redick-confirms-luka-doncic-043100901.html"
         }
       ]
     },
@@ -893,16 +893,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "California On Location Awards: ‘Fallout,’ ‘Further Mis-Adventures of Cliff Booth’ Take Top Honors",
+          "summary": "The Prime Video series “Fallout,” which relocated to California from New York, and Netflix’s “The Further Mis-Adventures of Cliff Booth,” which recreates the world of 1977 Hollywood, won four awards at the California On Location Awards Sunday. Location manager Mandi Dillon won Location Manager of the Year for “Fallout,” which swept the one-hour episodic…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317/"
+        },
+        {
           "headline": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
           "summary": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/"
-        },
-        {
-          "headline": "‘Ramayana,’ ‘Varanasi’ Scanning Specialist VolumX Brings Digital Double Tech to Annapurna Studios in Hyderabad (EXCLUSIVE)",
-          "summary": "VolumX, an Indian company that scans actors to create digital replicas for film, is setting up an advanced 3D scanning operation at Annapurna Studios’ Hyderabad campus, with the installation scheduled for December. The company’s credits include “Ramayana” and “Varanasi.” VolumX’s rig will sit alongside the motion capture and virtual production work…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/ramayana-varanasi-scanning-firm-volumx-annapurna-1236967019/"
         },
         {
           "headline": "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T23:11:06-05:00"
+  "updatedAt": "2026-12-06T23:40:47-05:00"
 }
