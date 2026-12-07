@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "2027 Golden Globe nominees revealed. See the list.",
-          "summary": "Christopher Nolan's \"The Odyssey\" received the most 2027 Golden Globes nominations.",
+          "headline": "Murderer escapes prison by swapping clothes with her daughter",
+          "summary": "Jessica Lancini escaped her prison just outside Brussels by swapping places with her daughter, authorities said.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list/"
+          "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
         },
         {
-          "headline": "Tesla, SpaceX call off merger discussions, regulatory filing says",
-          "summary": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
+          "headline": "Gadi Eisenkot says he formed a new government without Benjamin Netanyahu",
+          "summary": "Israeli opposition leader Gadi Eisenkot is seeking parliamentary approval for his newly formed government. CBS News' Courtney Kealy breaks down what's next.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+          "url": "https://www.cbsnews.com/video/gadi-eisenkot-says-he-formed-a-new-government-without-benjamin-netanyahu/"
+        },
+        {
+          "headline": "UK will continue to 'stand with Ukraine', PM says as he meets Zelensky in London",
+          "summary": "The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "WATCH: Thousands honor chef killed in NYC subway attack",
@@ -64,12 +70,6 @@
           "summary": "Residents near the Didcot barracks, home to Army bomb disposal experts, were evacuated on Sunday.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "UK will continue to 'stand with Ukraine', PM says as he meets Zelensky in London",
-          "summary": "The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129949048832721240",
+          "created_at": "2026-12-07T14:40:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The detail that matters is the price. Jane Street is paying $60 a unit for 50M $CRWV shares and pre-funded warrants, each with a warrant struck at $95, against a $47.94 Friday close. Hard to call that a distress raise, but it can add up to 100M shares. https://t.co/7W5NHudMTW",
+          "url": "https://x.com/_Investinq/status/2129949048832721240",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129947659750506940",
+          "created_at": "2026-12-07T14:34:29.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia stock, $NVDA, falls over -8% as investors await the company’s delayed 10-Q filing.\n\nThe stock is now down -48% from its October 6th record high. https://t.co/MqjlB53Ypf",
+          "url": "https://x.com/KobeissiLetter/status/2129947659750506940",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129946295355765019",
+          "created_at": "2026-12-07T14:29:03.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "RAF Typhoon pilots shot down a Houthi drone launched from Yemen toward HMS Prince of Wales in the Bab al-Mandeb Strait in 2025, according to footage aired by Channel 4.\n\nThe Ministry of Defence did not disclose the engagement at the time. It was the first direct threat to a https://t.co/JWtc82VHbZ",
+          "url": "https://x.com/Osint613/status/2129946295355765019",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129945216862093417",
+          "created_at": "2026-12-07T14:24:46.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Adding a few more Bowl games https://t.co/WgTKZO25qp",
+          "url": "https://x.com/Outkick/status/2129945216862093417",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129943367836377202",
+          "created_at": "2026-12-07T14:17:25.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The Bears passed another test, the Jaguars drowned in Chicago’s rain, the Bills lost to Tommy Cutlets, and Shedeur took down Joe Cool. \n\nPlus, after 3 years spent trying to replace Kirk Cousins, the Vikings finally realized they need Kirk Cousins.\n\nNever change, NFL. Week 13",
+          "url": "https://x.com/SportNState/status/2129943367836377202",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129941267434144158",
           "created_at": "2026-12-07T14:09:05.000Z",
@@ -195,16 +245,6 @@
           "author_handle": "_Investinq",
           "text": "Nvidia's problem isn't just a late 10-Q anymore. Per the WSJ, if the Megaspeed deals should have been related-party transactions, past filings may need restating, which would put a dollar figure on sales it has never disclosed. $NVDA is down about 5.7% premarket near $131. https://t.co/tLC4C8RQcw",
           "url": "https://x.com/_Investinq/status/2129930179057451275",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129928064171758026",
-          "created_at": "2026-12-07T13:16:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran has no plans to enter nuclear negotiations, Eslami told Iranian media, adding that the Leader of the Revolution has not granted permission for such talks even as the other side continues to press for them.",
-          "url": "https://x.com/Osint613/status/2129928064171758026",
           "verified": true,
           "verified_type": "blue"
         },
@@ -369,16 +409,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129799814795923668",
-          "created_at": "2026-12-07T04:47:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "China’s factory activity is contracting:\n\nChina’s Manufacturing PMI Index hit 49.4 in November, marking its 2nd consecutive monthly contraction.\n\nOver the last 5 months, this gauge has remained below the 50-point threshold separating expansion from contraction for 4 months.\n\nThis https://t.co/4M0EsjYaAL",
-          "url": "https://x.com/KobeissiLetter/status/2129799814795923668",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129799663289077811",
           "created_at": "2026-12-07T04:46:24.000Z",
           "author_name": "Laura Loomer",
@@ -445,16 +475,6 @@
           "author_handle": "Outkick",
           "text": "Darnell Washington is AWESOME https://t.co/OPOhG3WJhQ",
           "url": "https://x.com/Outkick/status/2129761766838280574",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129760322655580373",
-          "created_at": "2026-12-07T02:10:04.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Bills fans trying to find a frame where Josh Allen crossed the goal line https://t.co/gOProZ2niS",
-          "url": "https://x.com/Outkick/status/2129760322655580373",
           "verified": true,
           "verified_type": "business"
         },
@@ -579,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129718589792117194",
-          "created_at": "2026-12-06T23:24:14.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "KKR's Henry McVey says about $8 trillion will be spent on data centers, and hyperscalers have gone from buying back stock to issuing debt and equity\n\n\"We think there's going to be about $8 trillion spent on data centers, which is a massive number\"\n\n\"They used to just buy back https://t.co/twLRRef0cX",
-          "url": "https://x.com/_Investinq/status/2129718589792117194",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129718471491457430",
           "created_at": "2026-12-06T23:23:46.000Z",
           "author_name": "Tim Pool",
@@ -647,16 +657,6 @@
           "url": "https://x.com/SpaceX/status/2129625872361525345",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2129613157005971460",
-          "created_at": "2026-12-06T16:25:17.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Kyle Whittingham lasted one season at Michigan.\n\nAfter a 6-6 year capped by a historic 45-0 loss to Ohio State, the Wolverines are starting over again, potentially eating more than $50 million in buyouts along the way.\n\n@ByGusWilson on another reset in Ann Arbor:",
-          "url": "https://x.com/SportNState/status/2129613157005971460",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2129398710664823259",
@@ -803,7 +803,7 @@
           "url": "https://www.cbsnews.com/face-the-nation/transcripts/"
         },
         {
-          "headline": "Trump to celebrate Kennedy Center Honors across town as the venue itself is closed for repairs",
+          "headline": "Trump to celebrate Kennedy Center Honors across town while venue is closed for repairs",
           "summary": "The Kennedy Center is closed for renovations, and its board is fighting to put Trump’s name on the building, but the president is set to celebrate this year’s honorees in an arena just blocks from the White House.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/trump-administration/trump-kennedy-center-honors-venue-closed-repairs-rcna613262"
@@ -821,28 +821,28 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-          "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+          "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html"
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
         },
         {
-          "headline": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-          "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+          "headline": "New York Times to acquire film review platform Letterboxd",
+          "summary": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html"
-        },
-        {
-          "headline": "Early markets are mixed, Tesla and SpaceX call off merger talks",
-          "summary": "U.S. futures are mostly lower as market turmoil continues to drag down artificial intelligence companies and others in the tech sector",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/asian-shares-decline-caution-sets-ai-related-shares-138715366"
+          "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
         },
         {
           "headline": "Wall Street was up all night as 1st day of 23-hour trading kicks off",
           "summary": "The move is mostly intended to serve overseas investors.",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/us-stock-markets-launch-overnight-trading-late-sunday-138708873"
+        },
+        {
+          "headline": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
+          "summary": "Michael Jordan’s latest assist might be his biggest one",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/michael-jordan-gifts-20-million-nba-players-legacy-138719754"
         },
         {
           "headline": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
@@ -857,16 +857,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Broncos’ studs and duds from 41-10 win over Dolphins",
-          "summary": "The Denver Broncos certainly got a measure of revenge against the Miami Dolphins in their 41-10 win on Sunday. The Broncos weren't going to lose this game in a one-score contest; they had too much on the line.",
+          "headline": "Three takeaways from LSU women's basketball's win at Northwestern State",
+          "summary": "LSU women's basketball hit the road for a second straight non-conference game on Sunday and picked up a win. Head coach Kim Mulkey and her team defeated Northwestern State 106-37 in Natchitoches, LA.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-studs-duds-41-10-140142734.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/three-takeaways-lsu-womens-basketballs-143346986.html"
         },
         {
-          "headline": "Josh Downs reveals teammate bonding moment after joining the Chiefs",
-          "summary": "Kansas City Chiefs wide receiver Josh Downs continues to build chemistry within his position group since being traded from the Indianapolis Colts at the deadline. During a recent episode of his 'Downs 2 Business' podcast, Josh shared details about a new handshake he developed with the other Chiefs receivers.",
+          "headline": "What we learned from Titans' 27-20 win over Commanders",
+          "summary": "The Tennessee Titans went out and made plays in the team’s most complete games of the season in a 27-20 victory over the Washington Commanders at Nissan Stadium on Sunday. Cam Ward and the offense had one of their best outings of the season with Ward accounting for all three touchdowns and keeping the Titans’ offense on schedule.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/josh-downs-reveals-teammate-bonding-140058786.html"
+          "url": "https://sports.yahoo.com/nfl/articles/learned-titans-27-20-win-143040630.html"
+        },
+        {
+          "headline": "England to host Nations League finals if they beat Norway",
+          "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
@@ -879,12 +885,6 @@
           "summary": "Adam Olsen and Kolby King scored 18 points apiece, and Auburn beat Eastern Kentucky 95-60 on Sunday in a game that was called with 4:05 remaining due to severe weather in the area",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/olsen-king-score-18-auburn-defeats-eastern-kentucky-138711149"
-        },
-        {
-          "headline": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
-          "summary": "Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr. picked off two of Joe Milton’s passes late in the fourth quarter and the Arizona Cardinals snapped a four-game losing streak with a stunning 39-38 victory over the Philadelphia Eagles on...",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/wilson-picks-off-2-passes-4th-quarter-cardinals-138711576"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Gina Prince-Bythewood’s ‘Children of Blood and Bone’ to Make World Premiere in Lagos, Nigeria (EXCLUSIVE)",
+          "summary": "Gina Prince-Bythewood’s highly anticipated feature adaptation of “Children of Blood and Bone” will make its world premiere in Lagos, Nigeria, on Tuesday, Dec. 8.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/children-of-blood-bone-nigeria-premiere-gina-prince-bythewood-1236967601/"
+        },
         {
           "headline": "2027 Golden Globe nominations: The full list",
           "summary": "Lots of love for The Odyssey, La Bola Negra and The Invite in the Golden Globes nominations, announced Monday morning.",
@@ -903,12 +909,6 @@
           "summary": "Jake Gyllenhaal is back and kicking ass in the first trailer for “Road House 2,” the sequel to his 2023 Prime Video action movie. The trailer is action-packed with brutal fights taking place in a jail cell, a wine cellar and on top of a pool table.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/road-house-2-trailer-jake-gyllenhaal-1236966219/"
-        },
-        {
-          "headline": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
-          "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/"
         },
         {
           "headline": "‘The Dreamed Adventure’ Trailer: A Woman at War With the Bulgarian Mob (Exclusive)",
@@ -929,10 +929,16 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Golden Globes Snubs & Surprises: ‘Dune: Part Three,’ Mahershala Ali & Selena Gomez Left Out; Nicolas Cage & ‘Spider-Noir’ Makes The Cut",
+          "headline": "‘Babylon Berlin’ Season 5 Gets North American Launch Date (Exclusive)",
+          "summary": "The fifth and final season of the groundbreaking German series will drop on Kino Lorber's MHZ Choice.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/babylon-berlin-season-5-gets-north-american-launch-date-1236770525/"
+        },
+        {
+          "headline": "Golden Globes Snubs & Surprises: ‘Dune: Part Three,’ Mahershala Ali & Selena Gomez Left Out; Nicolas Cage & ‘Spider-Noir’ Make The Cut",
           "summary": "The third day of Hanukkah certainly came to a near end this morning with a celebration of Tinseltown lights for some with the pre-dawn unveiling of nominations for the 84th annual Golden Globes. Rolling out an exhaustive 28 categories across film, TV and podcasts for the CBS and Paramount+ airing January 10 ceremony, Kid Club‘s […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/golden-globes-snubs-surprises-dune-mahershala-ali-selna-gomez-1237242122/"
+          "url": "https://deadline.com/2026/12/golden-globes-snubs-surprises-dune-mahershala-ali-selena-gomez-1237242122/"
         },
         {
           "headline": "Golden Globes Nominations: The Complete List",
@@ -951,12 +957,6 @@
           "summary": "YouTube has now surpassed local free-to-air broadcasters in reach across the U.K., France, Germany, Spain and Italy combined, according to a new report by Ampere Analysis. Some 75% of viewers said they watched YouTube at least once a month, compared with 72% who used local free-to-air broadcasters, including both their linear channels and on-demand services.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/global/youtube-overtakes-free-air-broadcasters-europe-top-markets-1236967526/"
-        },
-        {
-          "headline": "How ‘The Rings of Power’ Set Up Amazon MGM Studios to “Expand Throughout the U.K.”",
-          "summary": "\"We wanted to embrace being here in the U.K. ...",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-rings-of-power-amazon-mgm-studios-wales-scotland-belfast-1236770575/"
         }
       ]
     },
@@ -983,16 +983,16 @@
           "url": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/"
         },
         {
+          "headline": "A24 Secures $400 Million Investment As It Tops All Studios in Golden Globe Nominations",
+          "summary": "The indie studio is now valued at $5 billion in the new investment from the investment firm XN.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/a24-raises-400-million-investment-you-can-see-everything-xn-1236770591/"
+        },
+        {
           "headline": "Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala",
           "summary": "“Everyone in this room is very pro-Palestinian,” Black Bear CEO Teddy Schwarzman said Thursday night as he was honored by the Jewish Federation of Los Angeles at its annual fundraising gala. Schwarzman was recognized by the Jewish Federation’s Los Angeles arm for the work that he has championed over the past 15 years with his […]",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/teddy-schwarzman-jewish-federation-la-black-bear-1236965795/"
-        },
-        {
-          "headline": "Chuck Schumer Will Not Seek Re-Election In 2028; Announcement Comes Days After He Fought Off Challenge To Serve As Senate Majority Leader",
-          "summary": "Sen. Chuck Schumer (D-NY), the incoming Senate majority leader, said that he will not seek reelection in 2028, an announcement that is coming just days after he defeated a challenge for the top post.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/chuck-schumer-to-retire-senate-2028-1237241893/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T09:17:57-05:00"
+  "updatedAt": "2026-12-07T09:42:35-05:00"
 }
