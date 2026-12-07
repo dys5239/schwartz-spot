@@ -6,16 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        },
+        {
           "headline": "Suno wants to redefine what counts as AI-generated music with new label",
           "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-        },
-        {
-          "headline": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-          "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
         },
         {
           "headline": "A California lawmaker wants to stop AI from being used to write the state's laws",
@@ -30,10 +30,10 @@
           "url": "https://www.cbsnews.com/video/controversial-robots-delivering-food-across-los-angeles/"
         },
         {
-          "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
-          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-        },
-        {
-          "headline": "How one Kalshi user won $927,000 betting on Jensen Huang's return",
-          "summary": "Edwin Dorsey, 28, won big wagering that Nvidia would rehire Jensen Huang. Now the prediction market user is placing another bet on whether the CEO will survive the scandal.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/"
-        },
-        {
           "headline": "Nasa publishes first images of the Universe from new space telescope",
           "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "What we know about New York subway killing of chef Liang Jie Cai",
-          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+          "headline": "WATCH: Roscoe’s House of Chicken and Waffles closes all locations after 51 years",
+          "summary": "The iconic Los Angeles soul food staple that welcomed former President Barack Obama, Snoop Dogg and Larry King announced it is suspending all business operations until further notice.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/138730993/"
         },
         {
-          "headline": "Guardians pitcher Emmanuel Clase found guilty of taking bribes",
-          "summary": "Three-time All-Star closer Emmanuel Clase was found guilty by a jury Monday on all charges related to a scheme to rig pitches for bettors.",
+          "headline": "House releases transcript with Nvidia general counsel Tim Teter",
+          "summary": "Two House committees have released a transcript of their hourslong interview with Nvidia general counsel Tim Teter.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/cleveland-guardians-pitcher-emmanuel-clase-bribes-luiz-ortiz/"
+          "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/"
+        },
+        {
+          "headline": "DOJ orders antitrust lawyers to help with ICE detention lawsuits",
+          "summary": "Nearly all DOJ Antitrust Division lawyers have been ordered to help defend the Trump administration against lawsuits by immigrants challenging their detention, according to a memo.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"
+        },
+        {
+          "headline": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130053452847894645",
+          "created_at": "2026-12-07T21:34:52.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I believe MLB needs a salary cap and floor system. @TomiLahren says no to a salary cap at all. We debate, you decide, @BigWeekendShow yesterday. Who ya got?  https://t.co/6XQvAiQtw2",
+          "url": "https://x.com/ClayTravis/status/2130053452847894645",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130053010155774300",
+          "created_at": "2026-12-07T21:33:06.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kalen DeBoer is treating Alabama like a backup plan while Michigan pursues him. He's made the playoff once in three years, lost five games to unranked opponents and watched Tennessee surpass Alabama as a football program. Why would Alabama fans even want him back? https://t.co/STqwAc3hPh",
+          "url": "https://x.com/ClayTravis/status/2130053010155774300",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130052231055761841",
+          "created_at": "2026-12-07T21:30:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "You can't make this stuff up!\n\nA Detroit judge was stunned after a man appeared to take a sip from a vodka bottle during a virtual court hearing.\n\n“What is he drinking?... Hold up that bottle. Tyre Green. Hold up the bottle.”\n\nGreen claimed the vodka bottle was empty, but Judge",
+          "url": "https://x.com/RealAmVoice/status/2130052231055761841",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130051637985026060",
+          "created_at": "2026-12-07T21:27:39.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Knicks Championship ring on display in the Oval Office 🔥🔥 https://t.co/KYLumVN5EY",
+          "url": "https://x.com/Outkick/status/2130051637985026060",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130051577142538496",
+          "created_at": "2026-12-07T21:27:25.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://t.co/2ToW7x5kzk https://t.co/R18VrMHbjm",
+          "url": "https://x.com/SpaceX/status/2130051577142538496",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130051193976033582",
+          "created_at": "2026-12-07T21:25:53.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Did you notice that Tucker Qatarlson didn’t have an American flag in the room in Qatar when he interviewed Iran’s Islamic terrorist Foreign Minister, who he allowed to bash @marcorubio and President Trump with zero pushback? \n\nBut he did make sure the Iranian regime’s flag was",
+          "url": "https://x.com/LauraLoomer/status/2130051193976033582",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130050935577510116",
+          "created_at": "2026-12-07T21:24:52.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US Dollar Index has risen for 6 consecutive weeks, its longest winning streak since November 2024.\n\nThis marks its 4th-longest winning streak since 2000.\n\nThe US Dollar Index has now closed higher in 10 of the last 12 weeks, rising +5.9% to its highest since March https://t.co/XKOg1FfuP8",
+          "url": "https://x.com/KobeissiLetter/status/2130050935577510116",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130050854992646609",
+          "created_at": "2026-12-07T21:24:32.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "I maintain that the violence against Asians is primarily the result of the same indiscriminate black violence that claims the lives of every other race in this country. However, I can also see why there might be bitterness towards Asians in the black community. Asians come here",
+          "url": "https://x.com/MattWalshBlog/status/2130050854992646609",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130049005145002408",
+          "created_at": "2026-12-07T21:17:11.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "If you were invited to attend Doha Forum and offered money to attend but you declined, please contact me. I would like to know who contacted you and who offered to pay, and how much was offered.\n\nContact my tip line here:\n\nhttps://t.co/Hk4ifNWIZj",
+          "url": "https://x.com/LauraLoomer/status/2130049005145002408",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130048952405725263",
+          "created_at": "2026-12-07T21:16:59.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Knicks owner James Dolan is presenting President Trump with a championship ring and custom jersey after the team declined a White House visit.\n\nTrump now has rings from all major North American sports leagues (NBA, NFL, MLB, NHL). https://t.co/WNO2prBdYl",
+          "url": "https://x.com/Outkick/status/2130048952405725263",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130046484867580094",
           "created_at": "2026-12-07T21:07:10.000Z",
@@ -155,16 +255,6 @@
           "author_handle": "RealAmVoice",
           "text": "ANDY GARCIA RECEIVES HONORS MEDALLION, GRATEFUL TO BE IN AMERICA\n\n\"Great privilege for me to be here.\" Andy Garcia explains his parents made the ultimate sacrifice to escape communist Cuba. \"God Bless America.\"\n\n@POTUS https://t.co/S4exSIx0at",
           "url": "https://x.com/RealAmVoice/status/2130037865652629738",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130036705185186281",
-          "created_at": "2026-12-07T20:28:19.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A looming government shutdown, a massive fraud crackdown and mounting pressure on the Federal Reserve — a packed day at the White House!\n\n@taymitchell_tv  breaks down the major developments dominating Washington, from tensions over Iran to President Trump’s push for lower https://t.co/2QaoyGbQQn",
-          "url": "https://x.com/RealAmVoice/status/2130036705185186281",
           "verified": true,
           "verified_type": "business"
         },
@@ -369,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130016418330812706",
-          "created_at": "2026-12-07T19:07:42.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Fox News and CNN are both covering the brutal murder of Asian chef Jacky Liyang as their lead story. MSNBC is leading with Nvidia CEO. They have still not mentioned the murder during @clayandbuck window.",
-          "url": "https://x.com/ClayTravis/status/2130016418330812706",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130016350957613430",
           "created_at": "2026-12-07T19:07:26.000Z",
           "author_name": "Glenn Beck",
@@ -519,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129997131629105384",
-          "created_at": "2026-12-07T17:51:04.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "I can’t believe this video is real. Grown man just knocks down a one year old who toddles over near him in New York City. https://t.co/QsbnqRzejH",
-          "url": "https://x.com/ClayTravis/status/2129997131629105384",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129996640421331074",
           "created_at": "2026-12-07T17:49:07.000Z",
           "author_name": "OutKick",
@@ -629,16 +699,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129975362935517200",
-          "created_at": "2026-12-07T16:24:34.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Caitlin Clark debuts her Caitlin 1 \"Christmas\" shoe 🔥 https://t.co/1U5xK1RO4v",
-          "url": "https://x.com/Outkick/status/2129975362935517200",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129975139345514870",
           "created_at": "2026-12-07T16:23:40.000Z",
           "author_name": "Laura Loomer",
@@ -679,36 +739,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129965863159627792",
-          "created_at": "2026-12-07T15:46:49.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Tucker Qatarlson is now literally serving as the mouthpiece for the Islamic regime in Iran that continues to threaten to assassinate President Trump and multiple cabinet members.\n\nHe said “it’s time Americans hear from the other side.”\n\nUh, no. How about we don’t trust the word https://t.co/jMQyr16nE5",
-          "url": "https://x.com/LauraLoomer/status/2129965863159627792",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129963419834908976",
-          "created_at": "2026-12-07T15:37:06.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Watch Falcon 9 launch the @EutelsatGroup OneWeb Launch 21 mission to orbit https://t.co/eE7zSBBL9C",
-          "url": "https://x.com/SpaceX/status/2129963419834908976",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129962678571377011",
-          "created_at": "2026-12-07T15:34:10.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The largest Bitcoin ETF, $IBIT, recorded -$1.6 billion in outflows last week, its largest weekly withdrawal since its inception in January 2024.\n\nThis also marks its 5th consecutive weekly outflow, totaling -$6.5 billion.\n\nOn Friday alone, $IBIT saw -$571 million in https://t.co/tbd82iQOUH",
-          "url": "https://x.com/KobeissiLetter/status/2129962678571377011",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129960245640262045",
           "created_at": "2026-12-07T15:24:29.000Z",
           "author_name": "Sport & State",
@@ -729,16 +759,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129958834173284512",
-          "created_at": "2026-12-07T15:18:53.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Will “taxing the rich” prevent violent black criminals from stomping on the heads of innocent citizens? https://t.co/XpzWO5BIpR",
-          "url": "https://x.com/MattWalshBlog/status/2129958834173284512",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129958232919822348",
           "created_at": "2026-12-07T15:16:30.000Z",
           "author_name": "Tim Pool",
@@ -749,32 +769,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129945216862093417",
-          "created_at": "2026-12-07T14:24:46.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Adding a few more Bowl games https://t.co/WgTKZO25qp",
-          "url": "https://x.com/Outkick/status/2129945216862093417",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2129938464422662597",
           "created_at": "2026-12-07T13:57:56.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/7/26 https://t.co/k0bbTnCB0H",
           "url": "https://x.com/glennbeck/status/2129938464422662597",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129915485626188080",
-          "created_at": "2026-12-07T12:26:38.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Yes. It is treason. Nothing will be done about it though. \n\nThe IC in America is inept and full of communist embeds.\n\nZero accountability in America.\n\nGet used to it. https://t.co/8xhLsHKSfS",
-          "url": "https://x.com/LauraLoomer/status/2129915485626188080",
           "verified": true,
           "verified_type": "blue"
         }
@@ -785,34 +785,34 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+          "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal"
+        },
+        {
+          "headline": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
+          "summary": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez"
+        },
+        {
           "headline": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free child care",
           "summary": "New York Gov. Kathy Hochul wants to raise taxes on large companies and wealthy residents to help pay for an expansive free child care program across the state, embracing a push from Mayor Zohran Mamdani and his liberal allies",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/new-york-governor-raise-taxes-big-businesses-wealthy-138733472"
         },
         {
-          "headline": "DOJ orders antitrust lawyers to help with ICE detention lawsuits",
-          "summary": "Nearly all DOJ Antitrust Division lawyers have been ordered to help defend the Trump administration against lawsuits by immigrants challenging their detention, according to a memo.",
+          "headline": "Guardians pitcher Emmanuel Clase found guilty of taking bribes",
+          "summary": "Three-time All-Star closer Emmanuel Clase was found guilty by a jury Monday on all charges related to a scheme to rig pitches for bettors.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"
+          "url": "https://www.cbsnews.com/news/cleveland-guardians-pitcher-emmanuel-clase-bribes-luiz-ortiz/"
         },
         {
           "headline": "Supreme Court hears case on parental rights, transgender minors",
           "summary": "The Supreme Court weighs whether parents whose children have experienced gender dysphoria or gender confusion have legal standing to sue over Washington's notification requirements for runaway youth.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/"
-        },
-        {
-          "headline": "Mason Rudolph isn't Aaron Rodgers. That's not necessarily a bad thing for the Steelers",
-          "summary": "Mason Rudolph is making the most of his opportunity in Pittsburgh",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/mason-rudolph-aaron-rodgers-necessarily-bad-thing-steelers-138731172"
-        },
-        {
-          "headline": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
-          "summary": "President Donald Trump and his administration plan to use $300 million that TikTok paid the U.S. government for allegedly violating children’s privacy to pay for his triumphal arch and other construction projects, the White House said Monday.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292"
         }
       ]
     },
@@ -821,16 +821,22 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+          "summary": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html"
+        },
+        {
+          "headline": "How 23/5 stock trading could change the markets",
+          "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
+        },
+        {
           "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
           "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-        },
-        {
-          "headline": "Uncle Nearest whiskey founders charged in $250 million fraud",
-          "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html"
         },
         {
           "headline": "Shipping holiday gifts? Here are USPS, UPS and FedEx deadlines.",
@@ -843,12 +849,6 @@
           "summary": "The new trading hours could lead to less liquidity, which may result in larger short-term price moves, one expert said.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/23-hour-stock-trading-how-it-works/"
-        },
-        {
-          "headline": "Congress ready to vote on aviation safety reforms to prevent another DC midair collision",
-          "summary": "All military and civilian aircraft flying in crowded airspace would be required to be equipped with systems that help pilots locate nearby aircraft — except for high-security missions — under a compromise bill that key lawmakers in Congress announced o...",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/congress-ready-vote-aviation-safety-reforms-prevent-dc-138726568"
         }
       ]
     },
@@ -856,18 +856,6 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
-        {
-          "headline": "Boston College Football Roundtable: Was 5-7 Enough Progress Under O’Brien?",
-          "summary": "CHESTNUT HILL, MA - SEPTEMBER 11: Bill O'Brien of the Boston College Eagles speaks after a game against Rutgers University at Alumni Stadium on September 11, 2026 in Chestnut Hill, Massachusetts. (Photo by Burt Granofsky/ISI Photos/ISI Photos via Getty Images) | ISI Photos via Getty Images Boston College football finished 5-7 and missed bowl eligibility…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/boston-college-football-roundtable-5-205653799.html"
-        },
-        {
-          "headline": "Gretchen Dolan scores season-high 20 and No. 19 Illinois women beat Chicago State 107-34",
-          "summary": "Gretchen Dolan scored a season-high 20 points and made six 3-pointers, Berry Wallace added 18 points, and No. 19 Illinois beat Chicago State 107-34",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/gretchen-dolan-scores-season-high-20-19-illinois-138731797"
-        },
         {
           "headline": "NBA, EuroLeague negotiations are reportedly on a 'knife's edge': Here's what it means for NBA Europe",
           "summary": "The NBA and EuroLeague are reportedly not close in negotiations over the NBA Europe venture",
@@ -885,6 +873,18 @@
           "summary": "Danny Namaso won the Under-17 World Cup with England but is now playing for Cameroon and using his profile to boost youth football in a part of the country beset by conflict.",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Olsen and King score 18 as Auburn defeats Eastern Kentucky 95-60, game called early due to weather",
+          "summary": "Adam Olsen and Kolby King scored 18 points apiece, and Auburn beat Eastern Kentucky 95-60 on Sunday in a game that was called with 4:05 remaining due to severe weather in the area",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/olsen-king-score-18-auburn-defeats-eastern-kentucky-138711149"
+        },
+        {
+          "headline": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
+          "summary": "Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr. picked off two of Joe Milton’s passes late in the fourth quarter and the Arizona Cardinals snapped a four-game losing streak with a stunning 39-38 victory over the Philadelphia Eagles on...",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/wilson-picks-off-2-passes-4th-quarter-cardinals-138711576"
         }
       ]
     },
@@ -929,10 +929,16 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Ryan Murphy Gives Updates On ‘Glee’, ‘Monster’, ‘The Watcher’ & ‘The Shards’ As ‘Love Story’ Lands Him His 69th Golden Globe Nomination",
-          "summary": "Ryan Murphy loves awards shows. The auteur just landed his 69th Golden Globe nomination, thanks to Love Story: John F.",
+          "headline": "‘Beef’ Creator Lee Sung Jin Praises ‘X Factor’ Of Season 2’s Golden Globe Nominees & Teases “On Another Planet” Acting By ‘X-Men’ Ensemble",
+          "summary": "Beef creator Lee Sung Jin is “surprised” and “truly honored” by the five Golden Globes nominations for Season 2 of Netflix’s anthology series. The second installment of the drama series scored the most nominations in on the television front — one for Best Television Limited Series, Anthology or Motion Picture Made For Television and four […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/ryan-murphy-golden-globes-love-story-glee-monster-watcher-1237243299/"
+          "url": "https://deadline.com/2026/12/beef-creator-x-men-cast-season-2-golden-globe-nominations-1237243376/"
+        },
+        {
+          "headline": "Cindy Crawford Honors Late Son Presley Gerber With Emotional Message About Grief: “I Am Searching For Hope. I Can’t Imagine Ever Feeling Joy Again”",
+          "summary": "Cindy Crawford has shared an emotional tribute to her late son, Presley Gerber, who died at the age of 27 in September. Two months after losing her son, Crawford poured her heart out with a message about grief.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/cindy-crawford-son-presley-gerber-emotional-message-1237243378/"
         },
         {
           "headline": "Netflix’s Ted Sarandos on Why He Hired Pamela Abdy and Michael De Luca, Where Streamer Sees Value of AI, Slowdown of Viewer Engagement and More",
@@ -941,16 +947,10 @@
           "url": "https://variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711/"
         },
         {
-          "headline": "Cindy Crawford Pens Heartbreaking Tribute to Late Son Presley Gerber: ‘I Can’t Imagine Feeling Joy Again Right Now’",
-          "summary": "Cindy Crawford has written an emotional tribute to her late son Presley Gerber, who died on Sept. 20 at 27.",
+          "headline": "As ‘The Diplomat’ Leads ‘The Pitt’ and ‘Slow Horses’ in Golden Globes Nominations, Is It the Drama to Beat?",
+          "summary": "Is Netflix’s “The Diplomat” TV’s new drama darling? The series, which dropped its fourth season in October, has slowly become a must-see show recommended both by critics and awards shows.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/cindy-crawford-presley-gerber-death-son-1236967969/"
-        },
-        {
-          "headline": "‘Harry Potter’ Series Art Director Says Plans Are Already Being Drawn Up For Season 3",
-          "summary": "Harry Potter and the Philosopher’s Stone is yet to premiere on HBO, but plans are already well underway for Season 3 of the television adaptation. Toby Britton, the Harry Potter series art director, has revealed that set lists for Season 3 are being drawn up ahead of anticipated filming at Warner Bros.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-art-director-plans-season-3-1237240577/"
+          "url": "https://variety.com/2026/tv/news/the-diplomat-leads-golden-globes-drama-noms-frontrunner-1236967916/"
         },
         {
           "headline": "‘Furious’ Star Emmy Rossum on Her Second Golden Globes Nod, 22 Years Later: “This Nomination Belongs to All of Us”",
@@ -1001,37 +1001,37 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)",
+          "summary": "I’ve spent my career fighting for the rights of music creators. And if there’s one thing I’ve learned, it’s that the people who write the music are too often the last people considered when the business decisions are made.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/songwriters-streaming-earnings-on-the-line-phono-v-op-ed/"
+        },
+        {
+          "headline": "Olivia Rodrigo, RAYE, Hilary Duff Headline Jingle Ball 2026: See the Best Pics",
+          "summary": "Jingle Ball 2026 rumbled through Los Angeles’ Intuit Dome on Friday night (Dec. 4) and it was a star-studded evening with the holidays in full swing.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/photos/olivia-rodrigo-raye-hilary-duff-headline-jingle-ball-photos-2026-1236397149/"
+        },
+        {
+          "headline": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
+          "summary": "It's been nearly two years since they backed the Piano Man himself, but Joel's longtime band is staying busy by booking gigs with longtime tribute band singer Mike DelGuidice on lead vocals",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/"
+        },
+        {
           "headline": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
           "summary": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/"
         },
         {
-          "headline": "Ye Settles Final Discrimination Lawsuits From Former Donda Academy Employees",
-          "summary": "Ye (formerly Kanye West ) has reached settlements to resolve the final remaining lawsuits brought by former employees of his short-lived private school Donda Academy. Three court filings from the last month, all obtained by Billboard , show that Ye has settled the claims from former Donda Academy security guard Benjamin Deshon Provo, construction manager…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/pro/kanye-west-settles-last-lawsuits-donda-academy-employees/"
-        },
-        {
-          "headline": "Electric Forest Drops 2027 Lineup With Ninajirachi b2b Porter Robinson, Martin Garrix, Pretty Lights & More",
-          "summary": "Electric Forest has announced its 2027 lineup, with a stacked bill spanning house, bass, pop, dance pop, jam and beyond. Getting the biggest font on the lineup poster are Martin Garrix, Kaskade, Alison Wonderland, Mau P, GRiZ, Subtronics, Pretty Lights and dance-pop icon Ellie Goulding.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/electric-forest-2027-lineup-1236397417/"
-        },
-        {
           "headline": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
           "summary": "The Brooklyn nonprofit has faced multiple boycotts after renting its space to the notorious surveillance company",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/"
-        },
-        {
-          "headline": "Underscores Reboots Canceled Shows for 2027",
-          "summary": "She’d postponed a chunk of her North American tour to open for Charli xcx",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-07T16:13:10-05:00"
+  "updatedAt": "2026-12-07T16:43:57-05:00"
 }
