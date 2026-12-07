@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Controversial robots delivering food across Los Angeles",
+          "summary": "More than half a million delivery robots are expected to be deployed across American cities in the next decade, with AI supercharging the growth. Akiko Fujita reports from Los Angeles, where they're already on a roll.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/controversial-robots-delivering-food-across-los-angeles/"
+        },
+        {
           "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
           "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        },
-        {
-          "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
-          "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
         }
       ]
     },
@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Multiple tornados as storm system pushes across South",
-          "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
+          "headline": "Marking attack on Pearl Harbor 85 years later",
+          "summary": "Monday marks 85 years since the Japanese attack on Pearl Harbor. Several warships were lost, including the USS Arizona battleship.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/"
+          "url": "https://www.cbsnews.com/video/marking-attack-pearl-harbor-85-years-later/"
+        },
+        {
+          "headline": "Thousands march for Chinese immigrant beaten to death on subway",
+          "summary": "A Chinese immigrant was beaten to death on the subway last week. Two teens and a 12-year-old face charges in the attack, and it is not being investigated as a hate crime.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/thousands-march-chinese-immigrant-beaten-death-subway/"
+        },
+        {
+          "headline": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Eisenkot says he's ready to form Israeli government",
@@ -54,22 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-          "summary": "On set with the stars of the new Harry Potter TV series.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "60 Minutes Transcript: Jontay Porter's gambling addiction",
-          "summary": "Former Raptors forward Jontay Porter stole from family to fuel his sports betting habit. He discusses his addiction, betting on his own games and what happened when he got caught.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jontay-porter-banned-from-the-nba-for-sports-gambling-speaks-out-60-minutes-transcript/"
-        },
-        {
-          "headline": "Israel's opposition leader seeking to oust Netanyahu says he formed new government",
-          "summary": "Weeks after Israel held its negotiations, Gadi Eisenkot, the centralist opposition leader, announced Sunday that he's formed a new government.",
+          "headline": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
+          "summary": "The closed-door interview came two days before his public testimony.",
           "source": "ABC News",
-          "url": "https://abcnews.com/International/israels-centrist-opposition-leader-seeking-oust-netanyahu-formed/story?id=138707745"
+          "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2129760322655580373",
+          "created_at": "2026-12-07T02:10:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Bills fans trying to find a frame where Josh Allen crossed the goal line https://t.co/gOProZ2niS",
+          "url": "https://x.com/Outkick/status/2129760322655580373",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129759444279963841",
+          "created_at": "2026-12-07T02:06:35.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The Nasdaq and NYSE Arca have officially transitioned to 23-hour trading, 5 days a week.\n\nUS stocks will now trade from 9 PM ET on Sunday through 8 PM ET on Friday, with just a 1-hour daily pause for maintenance.\n\nThis marks the most significant change to US stock",
+          "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129759271063789624",
+          "created_at": "2026-12-07T02:05:53.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Small, but important https://t.co/F6zK8SHror",
+          "url": "https://x.com/elonmusk/status/2129759271063789624",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129758091801460980",
+          "created_at": "2026-12-07T02:01:12.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Conversation with Tim Pool https://t.co/7O6XBd5O1a",
+          "url": "https://x.com/elonmusk/status/2129758091801460980",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129756488113525106",
+          "created_at": "2026-12-07T01:54:50.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Not a bad idea. https://t.co/ttBuPEeNV5",
+          "url": "https://x.com/LauraLoomer/status/2129756488113525106",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129756004309200926",
+          "created_at": "2026-12-07T01:52:55.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this. https://t.co/c8KRbtmEU5",
+          "url": "https://x.com/elonmusk/status/2129756004309200926",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2129753274312192003",
+          "created_at": "2026-12-07T01:42:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Sam Altman says AI models that get very good at math will find serious flaws in today's encryption\n\n\"I expect models that are very good at math to find serious flaws in current cryptographic systems\"\n\n\"I don't know of an impending immediate crisis\"\n\n\"This is going to be a hard https://t.co/r80FFKENRq",
+          "url": "https://x.com/_Investinq/status/2129753274312192003",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2129752072367354318",
           "created_at": "2026-12-07T01:37:17.000Z",
@@ -199,16 +269,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129743025903489116",
-          "created_at": "2026-12-07T01:01:20.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Guess who is not in Qatar today because we aren’t sell outs and Islamic sympathizers? \n\nThe Loomer Unleashed and Loomered Strategies team. \n\nI have a policy at my companies. Nobody who works with me is allowed to attend any Qatar parties in DC and they aren’t allowed to visit",
-          "url": "https://x.com/LauraLoomer/status/2129743025903489116",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129742690116149433",
           "created_at": "2026-12-07T01:00:00.000Z",
           "author_name": "Tim Pool",
@@ -225,16 +285,6 @@
           "author_handle": "MattWalshBlog",
           "text": "Extremely easy solution. Lock him and his family in a cage forever. Couldn’t be easier or simpler. No downside. This “child” has no future anyway and will never be a productive member of society. https://t.co/cMpowkXhSY",
           "url": "https://x.com/MattWalshBlog/status/2129741175016104345",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129738603026620554",
-          "created_at": "2026-12-07T00:43:46.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Yup https://t.co/MOPy8pcC0I",
-          "url": "https://x.com/elonmusk/status/2129738603026620554",
           "verified": true,
           "verified_type": "blue"
         },
@@ -265,16 +315,6 @@
           "author_handle": "ClayTravis",
           "text": "A honeymoon gone horribly wrong thanks to a hippo, an update on our favorite Las Vegas flamingo, and a horse kick that somehow sets a cell phone on fire. Danny G. and I break it all down on the latest edition of Animal Thunderdome:\nhttps://t.co/i6dNT9JJoQ",
           "url": "https://x.com/ClayTravis/status/2129732759639720065",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129732693239984165",
-          "created_at": "2026-12-07T00:20:17.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Gates talks nonsense https://t.co/CBEO2uyCng",
-          "url": "https://x.com/elonmusk/status/2129732693239984165",
           "verified": true,
           "verified_type": "blue"
         },
@@ -359,16 +399,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2129718744012218491",
-          "created_at": "2026-12-06T23:24:51.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong. https://t.co/wTdv9OAfEp",
-          "url": "https://x.com/elonmusk/status/2129718744012218491",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129718589792117194",
           "created_at": "2026-12-06T23:24:14.000Z",
           "author_name": "StockMarket.News",
@@ -387,16 +417,6 @@
           "url": "https://x.com/Timcast/status/2129718471491457430",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129716152234647798",
-          "created_at": "2026-12-06T23:14:33.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Joe Milton has a ROCKET for an arm 😳 https://t.co/l3wdYGdyNh",
-          "url": "https://x.com/Outkick/status/2129716152234647798",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129712502862659735",
@@ -549,16 +569,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129657129711833102",
-          "created_at": "2026-12-06T19:20:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Retail in November, per Citadel Securities:\n\nNet bought $20.3B of stocks\nNet buyers 17 of 20 sessions\nBought 10 of the 12 down days\n~$6.2B a day in options premium, 2nd-busiest month behind June\n\nThe one day they blinked: Nov 20. S&amp;P -3.6%, retail sold $2.9B.\n\nHedge funds https://t.co/vgPrdSG83U",
-          "url": "https://x.com/_Investinq/status/2129657129711833102",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129654872467235056",
           "created_at": "2026-12-06T19:11:03.000Z",
           "author_name": "Sport & State",
@@ -567,16 +577,6 @@
           "url": "https://x.com/SportNState/status/2129654872467235056",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2129649385898164362",
-          "created_at": "2026-12-06T18:49:15.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Retail investor risk appetite is through the roof:\n\nAverage daily options premium paid by retail investors on the Citadel platform surged +$1.7 billion in November, to $6.2 billion, its 2nd-highest monthly reading on record.\n\nThis is surpassed only by the record $6.7 billion in https://t.co/tVmkMPSTNl",
-          "url": "https://x.com/KobeissiLetter/status/2129649385898164362",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2129639728035102731",
@@ -785,22 +785,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "\"There will never be another\": Dems praise Schumer upon retirement",
+          "summary": "Sen. Chuck Schumer's announcement that he won't seek reelection in 2028 prompted reaction from throughout the political sphere, as leaders lauded the New York Democrat's five decades in elected office.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/"
+        },
+        {
           "headline": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
           "summary": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
-        },
-        {
-          "headline": "Senator Schumer announces plans to retire",
-          "summary": "Democrats' incoming Senate leader Chuck Schumer says he'll step down in 2028 after a half-century in public life.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire"
-        },
-        {
-          "headline": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
-          "summary": "CENTCOM said the jet's pilot \"conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
         },
         {
           "headline": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
@@ -813,6 +807,12 @@
           "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
+        },
+        {
+          "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal",
+          "summary": "El-Sayed is one of the most prominent Democrats even before taking office.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/abdul-el-sayed-incoming-us-senator-michigan-agrees-138696439"
         }
       ]
     },
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 10 UCLA opens Big Ten play with a 81-70 win over Oregon",
-          "summary": "EUGENE, Ore. (AP) — Sienna Betts scored 22 points to lead No.",
+          "headline": "Two major changes that propelled Wizards to upset of Knicks",
+          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-10-ucla-opens-big-012751233.html"
+          "url": "https://sports.yahoo.com/nba/articles/two-major-changes-propelled-wizards-020210207.html"
         },
         {
-          "headline": "Darius Slay rips Eagles’ pass defense in 39-38 loss to the Cardinals",
-          "summary": "Darius Slay still calls them his Eagles , and Sunday he sounded like a fan who had seen enough. The Super Bowl-winning cornerback called Philadelphia’s pass defense “terrible” in a post on X as two Arizona rookie receivers topped 100 yards in the Cardinals’ 39-38 win at State Farm Stadium.",
+          "headline": "Thomas Müller, Ryan Gauld help Whitecaps beat Earthquakes 4-2, advance to conference finals",
+          "summary": "VANCOUVER, British Columbia (AP) — Thomas Müller scored two goals, Ryan Gauld added a goal and three assists and the Vancouver Whitecaps beat San Jose 4-2 on Sunday to eliminate the Earthquakes from the MLS Cup playoffs. Vancouver, the No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/darius-slay-rips-eagles-pass-012454265.html"
+          "url": "https://sports.yahoo.com/soccer/articles/SOC--MLS-Earthquakes-Whitecaps-015729177.html"
         },
         {
-          "headline": "Mackenly Randolph, No. 3 Louisville roll past Eastern Kentucky 100-56",
-          "summary": "Mackenly Randolph matched her career best with 20 points as No. 3 Louisville overwhelmed Eastern Kentucky 100-56",
+          "headline": "Texas A&M sets program record for victory margin in 120-42 rout of UAPB",
+          "summary": "Jordan Pope scored 19 points, one of six in double figures, and Texas A&M set a program record for margin of victory with a 120-42 rout of Arkansas-Pine Bluff",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mackenly-randolph-3-louisville-roll-past-eastern-kentucky-138709948"
+          "url": "https://abcnews.com/Sports/wireStory/texas-sets-program-record-victory-margin-120-42-138710295"
+        },
+        {
+          "headline": "Edwards, Makeer and Lee power No. 1 South Carolina to fast start in 98-76 romp over Oklahoma State",
+          "summary": "Joyce Edwards and Agot Makeer scored 19 points apiece, Jordan Lee had 12 of her season-high 16 points in the first half and No. 1 South Carolina opened a 29-point lead by halftime and beat Oklahoma State 98-76 on Sunday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/edwards-makeer-lee-power-1-south-carolina-fast-138709768"
         },
         {
           "headline": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
           "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/"
-        },
-        {
-          "headline": "Freshman Natalie Kussow leads No. 17 Minnesota women over Purdue 85-72 in Big Ten opener",
-          "summary": "Freshman Natalie Kussow finished with 24 points and 14 rebounds to lead the 17th-ranked Minnesota women to an 85-72 victory over Purdue in a Big Ten Conference opener",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/freshman-natalie-kussow-leads-17-minnesota-women-purdue-138708511"
         }
       ]
     },
@@ -893,16 +893,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
+          "summary": "The actor reprises his role as Frodo Baggins in filmmaker Andy Serkis' 'The Hunt for Gollum,' which Warner Bros. is set to release next year.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/"
+        },
+        {
           "headline": "Netflix Unveils First Look at Antarctic Romance ‘Shiver,’ Starring Olivia De Jonge and Xavier Samuel",
           "summary": "Directed by Robert Connolly ('The Dry'), 'Shiver' is the first Australian narrative feature filmed in Antarctica and will be released in 2027.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/netflix-first-look-antarctic-romance-shiver-olivia-de-jonge-xavier-samuel-1236770451/"
-        },
-        {
-          "headline": "LAFCA Award Winners: ‘Possible Love’ Named Best Picture of the Year",
-          "summary": "'You Can See Everything' was the runner-up for the top prize and also won best documentary/nonfiction.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/"
         },
         {
           "headline": "What's the secret to crafting the perfect movie theme song?",
@@ -929,16 +929,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him”",
+          "summary": "The 'Yellowstone' spinoff ended with a major move in the relationship department for the widow played by Luke Grimes. Showrunner Spencer Hudnut weighs in on what comes next when the series returns in 2017.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461/"
+        },
+        {
           "headline": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
           "summary": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/"
-        },
-        {
-          "headline": "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Thought It Handled Monica’s Death In “Really Beautiful Way”",
-          "summary": "Although Luke Grimes delivers the second season of his Yellowstone spin-off, one familiar face is missed on set. The Marshals star recently opened up about reprising his role as Kayce Dutton the CBS show without his “great friend” Kelsey Asbille returning as wife Monica, who was revealed in the debut episode to have died of […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/"
         },
         {
           "headline": "‘90210’ Star Jennie Garth Says She Still Has a ‘Very Hard Time Accepting’ Luke Perry’s Death",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T20:40:11-05:00"
+  "updatedAt": "2026-12-06T21:13:46-05:00"
 }
