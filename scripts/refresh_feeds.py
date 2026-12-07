@@ -341,6 +341,11 @@ LOCAL_SPORTS_RE = re.compile(r"\b(high[- ]school|state playoffs?|prep (football|
 # while News already carried the quake. Disaster news is News, not TV/Media.
 ENT_NEWS_OFF_RE = re.compile(r"\b(earthquakes?|aftershocks?)\b", re.I)
 # Editor (Nov 30): sponsored / partner bylines in <dc:creator> (Variety "Partner Content").
+SPONSORED_CATEGORY_RE = re.compile(r"\S Partner$")
+# Editor (Dec 6): Deadline's business feed carries straight politics tagged "Politics"
+# (Schumer retirement 9 runs, Waltz press secretary 24 runs on Dec 6; John Wayne forest
+# 22 runs Dec 5). In Media such items rank after media-business stories (demoted, not dropped).
+MEDIA_DEMOTE_CATEGORY_RE = re.compile(r"^Politics$", re.I)
 SPONSORED_BYLINE_RE = re.compile(r"^(partner content|sponsored( content| post)?|paid (content|post)|brand ?studio|presented by\b.*)$", re.I)
 TAG_RE = re.compile(r"<[^>]+>", re.S)
 WS_RE = re.compile(r"\s+")
@@ -505,9 +510,17 @@ def parse_feed(payload: bytes) -> list[dict]:
         # Editor (Nov 23, night): syndicating feeds (Yahoo Sports) name the
         # original outlet in <source> / dc:publisher.
         origin = child_text(el, "source") or child_text(el, "publisher")
+        # Editor (Dec 6): RSS <category> tags. Variety tags paid partner pieces with a
+        # "<Name> Partner" category but a normal byline ("How TikTok Became Music's
+        # Ultimate Discovery and Fandom Engine" = "Tiktok Hitmakers Partner", Media
+        # 29/30 runs Dec 5; "UA Partner", "Stark Motion Partner").
+        categories = [strip_html(c.text or "") for c in list(el) if local_tag(c.tag) == "category"]
+        if any(SPONSORED_CATEGORY_RE.search(c) for c in categories):
+            continue
         out.append(
             {
                 "origin": strip_html(origin),
+                "categories": categories,
                 "headline": title,
                 "summary": summarize(body, title),
                 "url": link.split("?", 1)[0] if "utm_" in link else link,
@@ -1099,6 +1112,7 @@ def collect_candidates(feed: dict, items: list[dict]) -> list[dict]:
             "url": item["url"],
             "published": item.get("published") or "",
             "origin": item.get("origin") or "",
+            "categories": item.get("categories") or [],
         }
         if prefer and not url_matches(story["url"], prefer):
             continue
@@ -1119,6 +1133,7 @@ def collect_candidates(feed: dict, items: list[dict]) -> list[dict]:
                     "url": item["url"],
                     "published": item.get("published") or "",
                     "origin": item.get("origin") or "",
+                    "categories": item.get("categories") or [],
                 }
                 if off_rules(story, feed["section"]):
                     continue
@@ -1197,6 +1212,11 @@ def pick_section(
         evergreen = [s for s in fresh if MUSIC_EVERGREEN_RE.search(s.get("headline") or "")]
         fresh = [s for s in fresh if s not in evergreen]
         stale = stale + evergreen
+    if section_id == "media":
+        # Editor (Dec 6): politics-tagged items (Deadline) rank after media-business ones.
+        political = [s for s in fresh + stale if any(MEDIA_DEMOTE_CATEGORY_RE.search(c) for c in s.get("categories") or [])]
+        fresh = [s for s in fresh if s not in political]
+        stale = [s for s in stale if s not in political] + political
     passes = ((fresh, False), (fresh, True), (stale, False), (stale, True))
     if section_id == "sports":
         # Editor (Nov 23): games (results, previews, stakes, on-field news) from
