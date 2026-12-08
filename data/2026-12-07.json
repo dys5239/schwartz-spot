@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Trump threatens removal of US troops from around the world if government shuts down",
+          "summary": "Congress already kicked the can down the road on funding once this fiscal year.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
+        },
+        {
+          "headline": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
+          "summary": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is in the country illegally.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/"
+        },
+        {
           "headline": "Takeaways from Nvidia general counsel Tim Teter's House interview",
           "summary": "Two House committees have released a transcript of their hourslong interview with Nvidia general counsel Tim Teter.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/"
-        },
-        {
-          "headline": "Rare Pearl Harbor telegram discovered 85 years after attack",
-          "summary": "The National Archives Museum is displaying a rare telegram from 85 years ago alerting that the Japanese had begun their attack on Pearl Harbor. U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/rare-pearl-harbor-telegram-discovered-85-years-after-attack/"
         },
         {
           "headline": "Feeling gloomy? Parts of the UK have gone a week without sunshine",
@@ -64,12 +70,6 @@
           "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
-          "summary": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130130521065705880",
+          "created_at": "2026-12-08T02:41:06.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Kalen DeBoer says he’s staying at Alabama. That may be good news for the Crimson Tide, but after two days of uncertainty, the situation could make 2027 even more awkward in Tuscaloosa. Michigan, meanwhile, is back to Plan B.\n\n@ByGusWilson on what DeBoer’s decision means for both",
+          "url": "https://x.com/SportNState/status/2130130521065705880",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130127582846685638",
+          "created_at": "2026-12-08T02:29:26.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, expects to publish its delayed 10-Q filing on Wednesday, per Semafor.\n\nNvidia’s finance team is reportedly \"rushing\" to complete the filing and currently expects to finalize it on Wednesday.",
+          "url": "https://x.com/KobeissiLetter/status/2130127582846685638",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130126344319115395",
+          "created_at": "2026-12-08T02:24:30.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I ripped open @DohaForum.\n\nWhat was once a shadowy conference is now exposed for all to see as a cesspool of depravity.\n\nFor the second year in a row, thanks to my reporting, Doha Forum has received more negative coverage than positive. \n\nA lot of eyes were opened this weekend.",
+          "url": "https://x.com/LauraLoomer/status/2130126344319115395",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130124706036478108",
+          "created_at": "2026-12-08T02:18:00.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Not only did Tucker Qatarlson call Iran’s Foreign Minister “Your Excellency” during his interview in Qatar today, but here’s a video of Hasan Piker bragging about hanging out with Tucker in Qatar. \n\nSo Tucker spent his time in Qatar hanging out with Hasan Piker, Iranian jihadists https://t.co/5or1hi3HSg https://t.co/P8j71FMLjm",
+          "url": "https://x.com/LauraLoomer/status/2130124706036478108",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130123844631322784",
+          "created_at": "2026-12-08T02:14:35.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kalen DeBoer fires his OC Ryan Grubb. Always gotta have a fall guy!  https://t.co/DSIMDiicPF",
+          "url": "https://x.com/ClayTravis/status/2130123844631322784",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130120930701795526",
           "created_at": "2026-12-08T02:03:00.000Z",
@@ -369,16 +419,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130085039551725983",
-          "created_at": "2026-12-07T23:40:23.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Kalen DeBoer breaks his silence and says he never considered leaving Alabama and he loves it at Alabama.  https://t.co/cqgMWlqS0m",
-          "url": "https://x.com/ClayTravis/status/2130085039551725983",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130083961292640260",
           "created_at": "2026-12-07T23:36:06.000Z",
           "author_name": "OutKick",
@@ -469,16 +509,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130056471752700176",
-          "created_at": "2026-12-07T21:46:52.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "SCOOP:\n\nSource tells me Mike Needham @MikeNeedham, the Deputy National Security Advisor, may soon be leaving the Trump administration. \n\nIf this happens, it would make 2 top @marcorubio confidantes and advisors, with the departure of Dan Holler from @StateDept this week, who are",
-          "url": "https://x.com/LauraLoomer/status/2130056471752700176",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130055741323305349",
           "created_at": "2026-12-07T21:43:57.000Z",
           "author_name": "SightBringer",
@@ -497,16 +527,6 @@
           "url": "https://x.com/SpaceX/status/2130051577142538496",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130051193976033582",
-          "created_at": "2026-12-07T21:25:53.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Did you notice that Tucker Qatarlson didn’t have an American flag in the room in Qatar when he interviewed Iran’s Islamic terrorist Foreign Minister, who he allowed to bash @marcorubio and President Trump with zero pushback? \n\nBut he did make sure the Iranian regime’s flag was",
-          "url": "https://x.com/LauraLoomer/status/2130051193976033582",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130050935577510116",
@@ -709,16 +729,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130006788225585313",
-          "created_at": "2026-12-07T18:29:26.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: President Trump says the US will be “forced” to move troops from Asia, Europe, Africa, and other parts of the world “if the Democrats force a shutdown.” https://t.co/scFqj68J0C",
-          "url": "https://x.com/KobeissiLetter/status/2130006788225585313",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130005160923701585",
           "created_at": "2026-12-07T18:22:58.000Z",
           "author_name": "Matt Walsh",
@@ -759,16 +769,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2129969195047625136",
-          "created_at": "2026-12-07T16:00:03.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "The Lions beat Atlanta 20-12 despite converting just ONE third down, while the Falcons became the first team since the 1941 Steelers to have five QBs throw an INT in their season debuts.\n\nMore Week 13 takeaways from @mattyfoles in The Morning After:\nhttps://t.co/O7ZhRorNny",
-          "url": "https://x.com/SportNState/status/2129969195047625136",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129969075548016825",
           "created_at": "2026-12-07T15:59:35.000Z",
           "author_name": "SpaceX",
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Chuck Schumer lays out legislative agenda for Senate Democrats",
+          "summary": "The incoming majority leader cautioned he did not want to “overpromise,” saying he was skeptical Trump would go along with many of Democrats’ proposals.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427"
+        },
+        {
           "headline": "Lawmakers pursue DEA whistleblower's fentanyl claims",
           "summary": "The entire congressional delegation of New Mexico called for Senate action after a whistleblower claimed the DEA allowed millions of fentanyl pills to remain in circulation.",
           "source": "CBS News",
@@ -795,12 +801,6 @@
           "summary": "Days after a federal judge allowed the Kennedy Center building to close for renovations, President Trump said Monday he expects construction to start \"in the not-too-distant future.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-kennedy-center-construction-renovation-renderings/"
-        },
-        {
-          "headline": "Schumer succession jockeying begins: From the Politics Desk",
-          "summary": "In today’s edition, Sahil Kapur digs into the nascent battles to replace Chuck Schumer — both in New York and as the top Democrat in the Senate.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/politics-news/schumer-succession-jockeying-begins-politics-desk-rcna613411"
         },
         {
           "headline": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
@@ -821,16 +821,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-          "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+          "headline": "U.S. State Department payment system hacked, shut down: NBC",
+          "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html"
+          "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
         },
         {
-          "headline": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
-          "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+          "headline": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+          "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html"
+          "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
+        },
+        {
+          "headline": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
+          "summary": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616"
         },
         {
           "headline": "US temporarily halts avocado inspections in western Mexico over protests",
@@ -843,12 +849,6 @@
           "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
-        },
-        {
-          "headline": "Shipping holiday gifts? Here are USPS, UPS and FedEx deadlines.",
-          "summary": "Don't miss the following shipping deadlines to ensure your gifts arrive in time for Christmas.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/christmas-shipping-deadlines-2026-usps-ups-fedex/"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Syla Swords scores career-high 36 points and No. 2 Michigan overwhelms Kent State, 109-33",
-          "summary": "ANN ARBOR, Mich. (AP) — Syla Swords scored a career-high 36 points while playing three quarters and No.",
+          "headline": "Darren Harris scores 24 points as No. 15 Indiana remains unbeaten with 91-71 win over Iowa",
+          "summary": "IOWA CITY, Iowa (AP) — Darren Harris scored a career-high 24 points and Bryce Lindsay had 13 as No. 15 Indiana remained undefeated with a 91-71 win over Iowa on Monday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/syla-swords-scores-career-high-020330986.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/darren-harris-scores-24-points-023322295.html"
         },
         {
-          "headline": "Seahawks lead Cowboys 14-10 after the first quarter",
-          "summary": "The Cowboys have had the ball twice and have scored twice. The Seahawks have had the ball twice and have scored twice.",
+          "headline": "Zach Charbonnet scores his second TD for 21-10 Seattle lead",
+          "summary": "Zach Charbonnet has a second touchdown of the night and a second touchdown of the season. The Seahawks lead the Cowboys 21-10.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-lead-cowboys-14-10-015642376.html"
+          "url": "https://sports.yahoo.com/nfl/articles/zach-charbonnet-scores-second-td-021133628.html"
         },
         {
           "headline": "I'm A Celebrity winner crowned in series final featuring Rooney",
@@ -881,10 +881,10 @@
           "url": "https://www.cbssports.com/nba/news/nba-euroleague-negotiations-what-that-means-for-nba-europe/"
         },
         {
-          "headline": "Gretchen Dolan scores season-high 20 and No. 19 Illinois women beat Chicago State 107-34",
-          "summary": "Gretchen Dolan scored a season-high 20 points and made six 3-pointers, Berry Wallace added 18 points, and No. 19 Illinois beat Chicago State 107-34",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/gretchen-dolan-scores-season-high-20-19-illinois-138731797"
+          "headline": "England to host Nations League finals if they beat Norway",
+          "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’",
+          "summary": "Director Adam McKay recently recounted how his Jeffrey Epstein miniseries was passed on by “every single” studio, streamer and network the team pitched, despite having Oscar-winning actress Laura Dern attatched to star. The producer attributed the rejection to there being a “minefield of subjects” creatives must avoid when trying to get things financed…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/"
+        },
+        {
           "headline": "‘The Gilded Age’s Gladys Is “Channeling Her Inner Big Bertha” Says Carrie Coon, & Taissa Farmiga Calls The Comparison “A Compliment”",
           "summary": "Gladys Russell (Taissa Farmiga) has definitely embraced her elevated position in society as well as her place in the Russell family as of the sixth episode of The Gilded Age Season 4, in which she appears more like her mother than she ever has before, much to her brother’s chagrin. Following George Russell’s (Morgan Spector) […]",
           "source": "Deadline",
@@ -945,12 +951,6 @@
           "summary": "Adam Ware has been promoted to executive VP of programming and content strategy for Sinclair Broadcast Group. Ware, who is based in Los Angeles, oversees programming decisions for the Baltimore-based Sinclair station group that encompasses a vast platform of 181 stations serving 79 markets.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/adam-ware-sinclair-promote-executive-vp-content-stategy-1236968355/"
-        },
-        {
-          "headline": "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
-          "summary": "“Culinary Class Wars” will return to Netflix for a third season on Jan. 5, 2027.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/"
         },
         {
           "headline": "Samuel L. Jackson on ‘Frisco King’ Pivoting From ‘NOLA King’ and His Dream Taylor Sheridan Crossovers",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T21:10:21-05:00"
+  "updatedAt": "2026-12-07T21:43:03-05:00"
 }
