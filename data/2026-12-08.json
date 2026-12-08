@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "A data center trade group set new standards for companies",
+          "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
+        },
+        {
+          "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        },
+        {
           "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
           "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
           "source": "TechCrunch",
@@ -18,22 +30,10 @@
           "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
         },
         {
-          "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
-          "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app .",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-        },
-        {
-          "headline": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-          "summary": "The Ear Note’s headphones and case are equally important. | Image: Nothing The AI gadget era might still be a ways off, but there is one type of product that's already a hit.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-        },
-        {
-          "headline": "Hinge’s CEO Wants You to Get Offline",
-          "summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
+          "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+          "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
           "source": "Wired",
-          "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/"
+          "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Anthropic bans using Claude to break encryption",
+          "summary": "The change comes amid concerns that AI's growing mathematical skills could threaten widely used encryption.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
+        },
+        {
+          "headline": "Executive charged with diverting Nvidia tech to China",
+          "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+        },
+        {
+          "headline": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+          "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+        },
+        {
           "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
           "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Men plead guilty to arson over mosque fire",
-          "summary": "Jack Slowey and Ricky Ryder plead guilty to setting fire to Peacehaven mosque in October 2025.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
-          "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/"
-        },
-        {
-          "headline": "Iran war has cost the typical household $2,340, economist estimates",
-          "summary": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/"
-        },
-        {
-          "headline": "3 charged by federal prosecutors for allegedly diverting Nvidia tech to China",
-          "summary": "Three men were charged by federal prosecutors on Tuesday for allegedly diverting computer servers that contained Nvidia technology to China.",
+          "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+          "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715"
+          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
         }
       ]
     },
@@ -78,6 +78,136 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130372250293420116",
+          "created_at": "2026-12-08T18:41:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Recent IDF discussions ended with a decision to transfer the special directorate for the Druze in Syria to the Prime Minister and his team. A final decision is expected soon.\n\nMaj. Gen. Ghassan Alian, former COGAT, currently heads the directorate under Northern Command.\n\nThe goal",
+          "url": "https://x.com/Osint613/status/2130372250293420116",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130371304372990048",
+          "created_at": "2026-12-08T18:37:54.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Footage shows a Hezbollah rally in Lebanon's Riad El Solh Square. https://t.co/1p31VH0Jmn",
+          "url": "https://x.com/Osint613/status/2130371304372990048",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130370998125928676",
+          "created_at": "2026-12-08T18:36:40.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "https://t.co/0R7kRNMBU5",
+          "url": "https://x.com/RealAmVoice/status/2130370998125928676",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130370685746683904",
+          "created_at": "2026-12-08T18:35:26.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Hezbollah is disappointed with Iran.\n\nThe money arriving from Tehran falls short of the group's targets for rebuilding its military and paying compensation to supporters. Debt is piling up. Social benefits for operatives have been cut, and military projects are moving slower.\n\nA",
+          "url": "https://x.com/Osint613/status/2130370685746683904",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130370669045227859",
+          "created_at": "2026-12-08T18:35:22.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "LIVE: Hezbollah supporters in Beirut right now.  https://t.co/LFNb3vKli1",
+          "url": "https://x.com/Osint613/status/2130370669045227859",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130370324185116879",
+          "created_at": "2026-12-08T18:34:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "There are also zero images of the attackers, despite how viral the photos are. The article even mentions it is being investigated as a hate crime. But still fails to mention the race of the attackers at all. This isn’t news. It’s far left wing identity politics protection.",
+          "url": "https://x.com/ClayTravis/status/2130370324185116879",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130369920194294256",
+          "created_at": "2026-12-08T18:32:23.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "NEW: Chili Tropper, a lawmaker from Gadi Eisenkot’s Yashar party, resigned from the Knesset rather than vote for Eisenkot’s proposed minority government. \n\nThe next candidate on the party’s list can take his seat and vote in favor, preserving a vote for Eisenkot.",
+          "url": "https://x.com/Osint613/status/2130369920194294256",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130369783292211618",
+          "created_at": "2026-12-08T18:31:51.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Today’s @nytimes finally covers Jacky Liang’s killing on page 19. There is zero mention that his three attackers were black in the entire article. Compare this with Daniel Penny whose race was mentioned in the first paragraph of every article. It’s impossible to justify this. https://t.co/brgv3uJyFN",
+          "url": "https://x.com/ClayTravis/status/2130369783292211618",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130369507092795737",
+          "created_at": "2026-12-08T18:30:45.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TJ Harker alleges the medical examiner in the George Floyd case was pressured to change his autopsy findings.\n\n@TJ_Harker details allegations of prosecutorial misconduct and claims that another medical examiner threatened to publish a damaging Washington Post op-ed unless Dr. https://t.co/Kcn16vzYLQ",
+          "url": "https://x.com/RealAmVoice/status/2130369507092795737",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130369048533950900",
+          "created_at": "2026-12-08T18:28:56.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡English is a tax, and AI agents are starting to stop paying it.\n\nA headline going around says Microsoft warned that AI agents are beginning to talk to each other in \"neuralese,\" a language humans can't read.\n\nStrip out the sci-fi and the incentive underneath is real. Words are",
+          "url": "https://x.com/_The_Prophet__/status/2130369048533950900",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130366976115814450",
+          "created_at": "2026-12-08T18:20:42.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, erases losses and turns green on the day as investors await the company’s 10-Q filing.\n\nNvidia’s delayed 10-Q is due in 28 hours. https://t.co/6l5vFBmz9i",
+          "url": "https://x.com/KobeissiLetter/status/2130366976115814450",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130366052362256824",
+          "created_at": "2026-12-08T18:17:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The Atlanta Fed's GDPNow had Q4 growth at 3.1% a week ago. After this morning's trade data it's down to 1.6%, with net exports alone now taking 2.3 points off the quarter. Consumer spending actually ticked up in today's update, so this is more an import story than a demand story. https://t.co/rlT1K1KVa0",
+          "url": "https://x.com/_Investinq/status/2130366052362256824",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130365960960036972",
+          "created_at": "2026-12-08T18:16:40.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The trans athlete scandal that rocked SJSU volleyball isn't going away. \n\nFour more players are heading for the exit as the program continues to unravel.\n\n✍️: @JackThompsonFOX \nhttps://t.co/1XnnudW0LA",
+          "url": "https://x.com/Outkick/status/2130365960960036972",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130364270420652232",
           "created_at": "2026-12-08T18:09:56.000Z",
@@ -99,26 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130362516790288727",
-          "created_at": "2026-12-08T18:02:58.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Saudi Arabia's Kingdom Tower is under a Houthi evacuation warning.",
-          "url": "https://x.com/Osint613/status/2130362516790288727",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130361829700579560",
-          "created_at": "2026-12-08T18:00:15.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "IRGC claims two oil tankers escorted by U.S. fighter jets attempted an unauthorized route through the eastern Strait of Hormuz, where they struck 'sea mines' and caught fire. Neither vessel was able to continue, according to IRGC. The claim has not been independently verified. https://t.co/7glJqibNa5",
-          "url": "https://x.com/Osint613/status/2130361829700579560",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130358475435753703",
           "created_at": "2026-12-08T17:46:55.000Z",
           "author_name": "OutKick",
@@ -127,16 +237,6 @@
           "url": "https://x.com/Outkick/status/2130358475435753703",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130357889675956688",
-          "created_at": "2026-12-08T17:44:35.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Jared Kushner: \n\nOver the coming days, military representatives from the United States, Ukraine, the E5 (the United Kingdom, France, Germany, Italy, and Poland), the EU, and NATO will convene in Brussels for a series of discussions to plan post-war security arrangements and",
-          "url": "https://x.com/Osint613/status/2130357889675956688",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130356196641046990",
@@ -195,26 +295,6 @@
           "author_handle": "MattWalshBlog",
           "text": "Hmm what might have happened in 2020 and 2021 that would have caused \"conservative podcasters\" to focus on the very real problem of black crime? What might have happened this week to cause that focus? Any guesses, Rob? Think really hard about it. Let us know what you come up with https://t.co/lSuhMcwghi",
           "url": "https://x.com/MattWalshBlog/status/2130352983745429868",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130352672372863238",
-          "created_at": "2026-12-08T17:23:51.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu:\n\nIt's not over, and it's not too late to stop this government of fraud, this government of national disaster.\n\nI am not giving up. I will fight until the end, and I want to tell you: in any case, I am staying.\n\nI am not going home after a month or two. I will lead a https://t.co/vMVxkhhDUB",
-          "url": "https://x.com/Osint613/status/2130352672372863238",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130351930258153893",
-          "created_at": "2026-12-08T17:20:54.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Zelensky: Ukraine's F-16s account for 80% of all Russian cruise missile intercepts.\n\nDays earlier, the Ukrainian Air Force downed dozens of cruise missiles in one raid. https://t.co/4wYxsX9hVY",
-          "url": "https://x.com/Osint613/status/2130351930258153893",
           "verified": true,
           "verified_type": "blue"
         },
@@ -329,16 +409,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130334744080470516",
-          "created_at": "2026-12-08T16:12:37.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "She caught her Christmas decoration vandal on camera — and couldn't believe what she saw!\n\nAfter repeatedly waking up to destroyed Christmas decorations, a Columbus, Ohio, woman decided she'd had enough and installed a hidden security camera.\n\nWhat the camera captured left her",
-          "url": "https://x.com/RealAmVoice/status/2130334744080470516",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130334605698036133",
           "created_at": "2026-12-08T16:12:04.000Z",
           "author_name": "StockMarket.News",
@@ -439,16 +509,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130321209971666951",
-          "created_at": "2026-12-08T15:18:50.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Sec. Bessent shuts down a reporter's China narrative with a reality check on Iranian oil!\n\n“Why do we need to sanction China? There is no Iranian oil for them to BUY on the water.”\n\nThe Treasury Secretary pointed to the administration’s economic pressure campaign against Tehran, https://t.co/QQl0SsUjhG",
-          "url": "https://x.com/RealAmVoice/status/2130321209971666951",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130321075703533673",
           "created_at": "2026-12-08T15:18:18.000Z",
           "author_name": "Matt Walsh",
@@ -469,26 +529,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130317230441476191",
-          "created_at": "2026-12-08T15:03:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Washington just finalized the rule that lets 401(k) plans hold private equity and private credit. The real change is legal cover, not access. Alts were never banned from 401(k)s; employers stayed away because of lawsuit risk, and the Labor Department now gives a safe harbor to https://t.co/Ivd5bc2BIP",
-          "url": "https://x.com/_Investinq/status/2130317230441476191",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130316709869633867",
-          "created_at": "2026-12-08T15:00:57.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "It’s time for Trump to PAY UP!\n\nOn the latest episode of @TLisFearless, Roseanne Barr says other podcasters faked their support for President Trump just to score an interview.\n\nMeanwhile, she’s still waiting for the podcast appearance she says she’s earned. https://t.co/IpCcbVXJ2t",
-          "url": "https://x.com/Outkick/status/2130316709869633867",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130308015744065638",
           "created_at": "2026-12-08T14:26:24.000Z",
           "author_name": "Matt Walsh",
@@ -497,16 +537,6 @@
           "url": "https://x.com/MattWalshBlog/status/2130308015744065638",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130307993749086612",
-          "created_at": "2026-12-08T14:26:19.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: China’s central bank officially acquired +20 tonnes of gold in November, surpassing Italy and France to become the world’s 3rd-largest gold holder, behind only the US and Germany.\n\nThis marks its 5th consecutive monthly purchase of at least +20 tonnes.\n\nThis also marks https://t.co/JCanOZctOF",
-          "url": "https://x.com/KobeissiLetter/status/2130307993749086612",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130307548117073957",
@@ -609,32 +639,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130140089015849374",
-          "created_at": "2026-12-08T03:19:07.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Man attacked by crocodile in Mexico tells his story. @DannyGradio here’s our Animal Thunderdome lead story for the week. This is incredible. https://t.co/XFM82f8xgG",
-          "url": "https://x.com/ClayTravis/status/2130140089015849374",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130130521065705880",
           "created_at": "2026-12-08T02:41:06.000Z",
           "author_name": "Sport & State",
           "author_handle": "SportNState",
           "text": "Kalen DeBoer says he’s staying at Alabama. That may be good news for the Crimson Tide, but after two days of uncertainty, the situation could make 2027 even more awkward in Tuscaloosa. Michigan, meanwhile, is back to Plan B.\n\n@ByGusWilson on what DeBoer’s decision means for both",
           "url": "https://x.com/SportNState/status/2130130521065705880",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130123844631322784",
-          "created_at": "2026-12-08T02:14:35.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Kalen DeBoer fires his OC Ryan Grubb. Always gotta have a fall guy!  https://t.co/DSIMDiicPF",
-          "url": "https://x.com/ClayTravis/status/2130123844631322784",
           "verified": true,
           "verified_type": "blue"
         },
@@ -739,16 +749,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130016423280070937",
-          "created_at": "2026-12-07T19:07:43.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️The real threshold will be crossed when human beings can no longer afford to wait until they understand something before acting on it.\n\nThe recent cryptographic discoveries offer a glimpse of this. Governments are accelerating security migrations, corporations are restructuring https://t.co/sldiMfI2Io",
-          "url": "https://x.com/_The_Prophet__/status/2130016423280070937",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129990275615576481",
           "created_at": "2026-12-07T17:23:49.000Z",
           "author_name": "SpaceX",
@@ -785,16 +785,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "House releases short-term bill to avert a holiday shutdown",
+          "summary": "House Republicans released legislation to keep the federal government funded until March 19 and prevent a shutdown this weekend when money runs out.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+        },
+        {
+          "headline": "House unveils bill to avoid shutdown as Senate eyes broader deal",
+          "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+        },
+        {
           "headline": "Supreme Court hears fight over Arizona voting laws",
           "summary": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
-        },
-        {
-          "headline": "Cotton presses Bessent on data center loophole for Chinese firms",
-          "summary": "\"The location of a data center should not determine whether safeguards on advanced American technology apply,\" Sen. Tom Cotton wrote in a letter to Treasury Secretary Scott Bessent.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/tom-cotton-us-data-centers-scott-bessent-china/"
         },
         {
           "headline": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
@@ -807,12 +813,6 @@
           "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
-        },
-        {
-          "headline": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
-          "summary": "This year’s elections may be over, but legal fights over voting rules continue at the Supreme Court on Tuesday as the justices tackle two restrictions imposed by Republicans in Arizona.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229"
         }
       ]
     },
@@ -821,28 +821,28 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        },
+        {
           "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
           "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
         },
         {
+          "headline": "Iran war has cost the typical household $2,340, economist estimates",
+          "summary": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/"
+        },
+        {
           "headline": "Ford sued after 704K vehicles recalled over carbon monoxide leaks",
           "summary": "Two class-action lawsuits allege that Ford concealed a safety defect that could cause carbon monoxide fumes to leak into some of its vehicles.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/"
-        },
-        {
-          "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-          "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
-        },
-        {
-          "headline": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
-          "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
         },
         {
           "headline": "Britain will ban children under 16 from social media platforms from May",
@@ -856,6 +856,12 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
+        {
+          "headline": "“Jerry Jones is a Older Suge Knight”: Shannon Sharpe Denounces Cowboys Owner for Having Too Much Control Following Seahawks Defeat",
+          "summary": "Jerry Jones - Image via Instagram/@dallascowboys Jerry Jones has come under fire after the Dallas Cowboys were beaten 36-10 by the Seattle Seahawks on Monday, with Shannon Sharpe the latest to call out the Cowboys owner. Sharpe specifically highlighted that Jones is the first person one hears from at the franchise and that he probably has too much control.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-older-suge-knight-183949914.html"
+        },
         {
           "headline": "A pregame speech, a locker room on edge and the end of Tosh Lupoi's short-lived run at Cal",
           "summary": "Lupoi's speech about toughness didn't sit well with some Cal starters. After the NC State loss, Ron Rivera started showing up to nearly every meeting",
@@ -879,12 +885,6 @@
           "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
-        },
-        {
-          "headline": "Former NFL head coach shreds Bengals as frauds",
-          "summary": "It’s going to be a tough week of analysis and chatter around the Cincinnati Bengals . Getting smacked by the Cleveland Browns and going 1-2 over a stretch that included the Browns, Saints and Commanders will do that for a would-be playoff contender.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/former-nfl-head-coach-shreds-180048093.html"
         }
       ]
     },
@@ -893,22 +893,22 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Movie Budgets to ‘Addressable Audience’",
+          "summary": "Skydance is poised to spend some $30 billion on content in 2027 — but with respect to movies, the newly merged company will be writing checks with more “discipline,” chairman and CEO David Ellison said. “I don’t want to speak about ill of anyone that was there previously, but I think some of the mistakes […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/"
+        },
+        {
+          "headline": "Neon Acquires Julius Onah’s Jean-Michel Basquiat Biopic ‘Samo Lives’",
+          "summary": "Neon has acquired worldwide rights to Julius Onah’s “Samo Lives,” which chronicles the life and career of artist Jean-Michel Basquiat. Onah directed the film and co-wrote the script with Peter Glanz.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/neon-acquires-jean-michel-basquiat-biopic-samo-lives-1236968951/"
+        },
+        {
           "headline": "‘Musk,’ ‘You Can See Everything’ Among PGA Documentary Award Nominees",
           "summary": "The Producers Guild also announced the finalists for its Innovation Award.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-producers-guild-documentary-nominees-1236772091/"
-        },
-        {
-          "headline": "Mira Sorvino on Joining Husband Christopher Backus in Melora Walters’ ‘That One Beautiful Day’ – and Being Inspired by Marlon Brando",
-          "summary": "Mira Sorvino has joined husband Christopher Backus in Melora Walters’ drama “That One Beautiful Day.” It probably won’t be the last time the three of them work together. “Years ago, we talked about creating a little Cassavetes-type collective.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/mira-sorvino-christopher-backus-that-one-beautiful-day-1236967926/"
-        },
-        {
-          "headline": "‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection",
-          "summary": "Warner Bros. Pictures released the official trailer for “Godzilla x Kong: Supernova.” The film is slated for release on March 26, 2027.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/godzilla-x-kong-supernova-trailer-spacegodzilla-king-kong-1236852243/"
         },
         {
           "headline": "‘Conjuring’ Scribes Chad and Carey Hayes Team With Bronte Studios on Screenwriting Competition",
@@ -929,34 +929,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Life as a Struggling Stand-Up Can Be Rough. Jon Rudnitsky Stars in New Netflix Doc About How Hard It Can Really Be (Especially After Losing ‘SNL’ Gig)",
-          "summary": "Presented by John Mulaney and Mike Birbiglia, 'Jon Rudnitsky: Special Boy' follows him as he hits the stage at some not so glamorous places like generic ballrooms, haunted opera houses and seafood chain conferences.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/snl-jon-rudnitsky-netflix-documentary-special-boy-1236772004/"
-        },
-        {
-          "headline": "Producers Guild Reveals 2027 PGA Awards Nominations For Documentary Film & Innovation Award",
-          "summary": "Awards season rolls on this morning with the Producers Guild of America revealing the documentary film and Innovation Award nominees for its 38th annual PGA Awards in February. See the list below.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/producers-guild-awards-2027-nominations-list-1237244266/"
-        },
-        {
-          "headline": "Peacock’s Amy Poehler Comedy ‘Dig’ To Get NBC Airing",
-          "summary": "The Parks & Recreation duo of Amy Poehler and Mike Schur are returning to NBC for a short visit. The pilot episode of Dig, Peacock’s new comedy series co-created by Poehler and Schur which stars the Saturday Night Live alumna, will get a special airing on sibling broadcast network NBC on December 17 at 9:15 […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/peacock-amy-poehler-comedy-dig-nbc-airing-1237244181/"
-        },
-        {
-          "headline": "‘One Tree Hill’ Cast to Reunite at ATX TV Festival",
-          "summary": "For the first time since the “One Tree Hill” finale aired on The CW in 2012 after nine seasons, the cast will be back together on stage for a retrospective panel at the ATX TV Festival. Marking the 15th anniversary of the series finale, the reunion will include cast members Sophia Bush, Bethany Joy Lenz, […]",
+          "headline": "Alden Ehrenreich Joins Meryl Streep, Kevin Kline in ‘The Corrections’ at Netflix",
+          "summary": "Alden Ehrenreich has joined the cast of the upcoming Netflix series adaptation of “The Corrections.” Ehrenreich will star opposite previously announced leads Meryl Streep and Kevin Kline. Based on the novel of the same name by Jonathan Franzen, the series was originally announced with Streep attached back in April.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/one-tree-hill-reunion-atx-tv-festival-1236968145/"
+          "url": "https://variety.com/2026/tv/news/alden-ehrenreich-the-corrections-netflix-1236969009/"
         },
         {
-          "headline": "Canadian TV’s $1 Billion Detective",
-          "summary": "CBC’s 'Murdoch Mysteries' generated 10,000 jobs and pumped $1 billion into the Canadian economy over its 20 seasons. Hollywood may want to take note.",
+          "headline": "Prologue Entertainment Lands YA Romance Spec ‘Cadets’ By Jordana Lewis Jaffe",
+          "summary": "EXCLUSIVE: Jordana Lewis Jaffe has written and co-exec produced series including High Potential, CSI: Vegas and NCIS: Los Angeles. The former New York Times journalist is now hoping to create her own television universe after scoring a spec deal for her YA romance script Cadets.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/prologue-ya-romance-spec-cadets-jordana-lewis-jaffe-1237243716/"
+        },
+        {
+          "headline": "When ‘The X-Files’ Scared Up Big Wins at the Globes",
+          "summary": "The show starring David Duchovny and Gillian Anderson won three best drama Golden Globe awards.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/murdoch-mysteries-one-billion-dollar-canadian-hit-1236766155/"
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/x-files-wins-golden-globes-flashback-1236766708/"
+        },
+        {
+          "headline": "‘Outlander: Blood of My Blood’ Renewed for Season 3 at Starz",
+          "summary": "“Outlander: Blood of My Blood” has been renewed for Season 3 at Starz. The second season of the prequel series originally debuted in September, with the finale airing on Nov.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/outlander-blood-of-my-blood-renewed-season-3-starz-1236968987/"
+        },
+        {
+          "headline": "Netflix Making Doc Series About Mysterious Death Of Rebecca Zahau",
+          "summary": "Netflix is making a documentary series about the mysterious death of Rebecca Zahau and her husband Jonah Shacknai’s son Max. The Body at the Mansion will explore how the high-profile California case played out.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/netflix-doc-rebecca-zahau-death-body-at-the-mansion-1237244173/"
         }
       ]
     },
@@ -964,6 +964,18 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
+          "summary": "The New York Times Company sued the AI division of Elon Musk’s SpaceX, alleging the unit’s Grok AI chatbot infringed upon its copyright by pilfering scores of its news stories to train the model and then reproduce such work to users. In a 41-page complaint, filed Monday in the U.S.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/"
+        },
+        {
+          "headline": "From ‘Betrayal’ to ‘Love Trapped,’ 2026 Was the Year of Nancy Glass Podcasts",
+          "summary": "And 2027 could be even bigger for Glass Entertainment.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/top-2026-true-crime-podcasts-betrayal-love-trapped-nancy-glass-1236769052/"
+        },
         {
           "headline": "Fox Corp. CFO Steve Tomsic Talks World Cup Rights, Roku Acquisition, Fox News Ratings & More",
           "summary": "Fox Corp. CFO Steve Tomsic offered a mixed view of World Cup rights, touted the “value unlock” of Roku and called Fox News ratings declines “a blip” during an appearance Tuesday at a Wall Street conference.",
@@ -977,22 +989,10 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/julia-mervis-signs-caa-1236771848/"
         },
         {
-          "headline": "SXSW: Noah Hawley to Deliver Keynote; Jill Biden, Academy CEO Bill Kramer and Rebel Wilson Among Speakers for 2027 Event",
-          "summary": "The SXSW Innovation, Music and Film & TV Conferences will take place March 15-21 in Austin.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/2027-sxsw-speakers-noah-hawley-jill-biden-rebel-wilson-1236771976/"
-        },
-        {
           "headline": "Why YouTube Is Pushing for a Federal Production Tax Credit to Include Creators",
           "summary": "YouTube has been regarded as a major catalyst for the creator economy. It now wants to make “creator” an official job for the purposes of federal tax breaks.",
           "source": "Variety",
           "url": "https://variety.com/2026/digital/news/youtube-federal-production-tax-credit-creators-1236968664/"
-        },
-        {
-          "headline": "Smart Policy Decisions Made Now Will Drive the Creator Economy to New Heights in the Future (Guest Column)",
-          "summary": "Throughout my career at the intersection of the technology and creative industries, one constant has been clear: true progress happens when innovators reimagine what’s possible. In the entertainment world, YouTube creators are driving that exact dynamism as the startups of Hollywood.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/"
         }
       ]
     },
@@ -1001,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Bad Bunny Is TIME’s 2026 Icon of the Year: ‘Being Honest & Being Yourself Is the Best Feeling’",
-          "summary": "Bad Bunny has been named TIME ’s Icon of the Year , in honor of the incredible year he’s had, which includes a historic Super Bowl Halftime Show and a record-breaking world tour. Related Bad Bunny Owns the Year-End Latin Artists Chart — 8 Years & Counting Bad Bunny Breaks Records Atop 3 Year-End Boxscore Charts The 50 Best Albums of 2026: Staff Picks…",
+          "headline": "As Ticket Prices Reach New Highs, SiriusXM Is Putting Fans in Small Rooms With Big Stars for Free: ‘Everything About It Was the Best’",
+          "summary": "Unless you were there at the very start, chances are you won’t be able to see your favorite Billboard chart-topping, arena-packing superstar in a cozy club again anytime soon. But if you are a SiriusXM subscriber, you may have recently caught stadium-rocking legends U2 along with just 50 other fans in Los Angeles, or Ella Langley playing for 1,800 at the…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/latin/bad-bunny-time-icon-of-the-year-2026-1236398804/"
+          "url": "https://www.billboard.com/pro/siriusxm-small-rooms-big-stars-free-high-ticket-prices/"
         },
         {
-          "headline": "‘Alan Jackson: The Last Show’ Is Coming to TV Screens & Streaming Online: Watch It Here",
-          "summary": "On June 27, Country Music Hall of Famer Alan Jackson sold out Nashville’s Nissan Stadium, as tens of thousands of fans filled the venue and thousands more gathered on Broadway downtown to watch livestreams of Jackson’s final concert as he celebrated his decades of influence on country music. He had previously retired from the road, following a diagnosis…",
+          "headline": "Watch Jung Kook Open Up About BTS Tour Activities & Reveal His Dream Superpower",
+          "summary": "It doesn’t matter where in the world Jung Kook is — as long as he’s with his BTS bandmates, he’s happy. Related Watch Jung Kook Ham It Up in Festive Fashion Campaign for ‘Styles That I Always Come Back To’ BTS & Bad Bunny Lead New Generation of Headliners to Top of 2026 Touring Charts BTS Transcends K-Pop on Year-End Boxscore Charts With Record-Breaking…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/alan-jackson-the-last-show-airdate-streaming-1236369714/"
+          "url": "https://www.billboard.com/music/music-news/bts-jung-kook-arirang-tour-power-to-heal-other-people-1236398921/"
         },
         {
           "headline": "Asobi Seksu Announce 20th Anniversary Edition of Citrus",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T13:11:54-05:00"
+  "updatedAt": "2026-12-08T13:50:12-05:00"
 }
