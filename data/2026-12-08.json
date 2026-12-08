@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        },
+        {
+          "headline": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+          "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+        },
+        {
           "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
           "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
           "source": "The Verge",
@@ -18,22 +30,10 @@
           "url": "https://abcnews.com/Technology/wireStory/chatgpt-helped-canada-school-shooter-avoid-detection-plotted-138762028"
         },
         {
-          "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
-          "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-        },
-        {
           "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
           "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times . The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw,…",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-        },
-        {
-          "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-          "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
         }
       ]
     },
@@ -42,19 +42,19 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Navy tallies suicides in carrier strike groups since Iran war began",
-          "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois.",
+          "headline": "Details on Supreme Court case over Arizona laws aimed at addressing noncitizen voting",
+          "summary": "The Supreme Court on Tuesday heard arguments over two Arizona voter registration laws. CBS News election law contributor David Becker has more.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/"
+          "url": "https://www.cbsnews.com/video/details-on-supreme-court-case-over/"
         },
         {
-          "headline": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
-          "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
+          "headline": "What to know as Rep. Alexandria Ocasio-Cortez announces run for Senate",
+          "summary": "Rep. Alexandria Ocasio-Cortez announced Tuesday morning that she'll run for Senate in a bid to replace retiring Sen.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/"
+          "url": "https://www.cbsnews.com/video/what-to-know-as-rep-alexandria-ocasio-cortez-announces-run-for-senate/"
         },
         {
-          "headline": "Louise Minchin says she had toes removed after Arctic challenge",
+          "headline": "Louise Minchin says she had toe amputations after Arctic challenge",
           "summary": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss"
@@ -66,10 +66,10 @@
           "url": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127"
         },
         {
-          "headline": "Woman dies after brick thrown at bus on Teesside",
-          "summary": "The 69-year-old was struck as the vehicle went by on Saturday night, police say.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss"
+          "headline": "Michigan high school mass shooter's parents ask that their convictions be tossed",
+          "summary": "Attorneys for the parents of Michigan high school mass shooter Ethan Crumbley asked a state appeals court on Tuesday to throw out convictions.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/oxford-high-school-mass-shooter-ethan-crumbleys-parents/story?id=138750299"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130438413841297601",
+          "created_at": "2026-12-08T23:04:34.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Biden-appointed Judge Michael Nachmanoff ruled that the TSA's ban on transgender officers performing pat-downs is sex discrimination under the Civil Rights Act, siding with a trans officer at Dulles who wanted to pat down female passengers. https://t.co/qdz1nXEtKz",
+          "url": "https://x.com/RealAmVoice/status/2130438413841297601",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130438055492292623",
+          "created_at": "2026-12-08T23:03:08.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Global corporate bond issuance is skyrocketing:\n\nGlobal investment-grade corporate bond issuance denominated in US Dollars is up to a record $2.23 trillion year-to-date.\n\nThis marks its 4th consecutive annual increase and has already surpassed the previous 2020 record by $262 https://t.co/198CVf22At",
+          "url": "https://x.com/KobeissiLetter/status/2130438055492292623",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130437902215549013",
+          "created_at": "2026-12-08T23:02:32.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "STATE DEPT EXPOSES BIDEN CENSORSHIP ALARM, HOUSE ADVANCES FUNDING BILL | JUST THE NEWS https://t.co/crN3cf3F5y",
+          "url": "https://x.com/RealAmVoice/status/2130437902215549013",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130437517270794474",
+          "created_at": "2026-12-08T23:01:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The @nytimes covered the Daniel Penny case extensively, emphasizing race throughout its reporting. Compare that to its coverage of Jacky Liang’s fatal subway attack. Why the double standard? https://t.co/ULxlXzG46s",
+          "url": "https://x.com/ClayTravis/status/2130437517270794474",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130436510185054263",
+          "created_at": "2026-12-08T22:57:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FORT HOOD JUSTICE AND A MAJOR NDAA SHAKEUP\n\n“I think that really clears up something that should have been done, you know, 17 years ago.”\n\n@ReporterMcCabe discusses President Trump’s decision to override the Pentagon’s longstanding classification of the Fort Hood massacre as https://t.co/3hCqywz2Xm",
+          "url": "https://x.com/RealAmVoice/status/2130436510185054263",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130435818963550477",
+          "created_at": "2026-12-08T22:54:15.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "If you only read @nytimes to get your news, as millions do, you would have no idea three black teens killed Jacky Liang. But you would have known from the second the first NYT story was published that Daniel Penny was white. This is clearly intentional. And quite racist. https://t.co/2BA59tw1hk",
+          "url": "https://x.com/ClayTravis/status/2130435818963550477",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130435777758925139",
+          "created_at": "2026-12-08T22:54:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "\"For the first time since the country started exporting crude at the beginning of the 20th century, Iran has no oil on the water\"\n\nTreasury Secretary Scott Bessent marked 100 days of Operation Economic Outcast today and promised the next 100 will be \"a reckoning\"\n\nTreasury says https://t.co/2GErlQ4KVM",
+          "url": "https://x.com/_Investinq/status/2130435777758925139",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130434828025905516",
+          "created_at": "2026-12-08T22:50:19.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Hey @grok how many @nytimes articles were written that referred to Daniel Penny as white compared to how many NYT articles written referencing the three killers of Jacky Liang as black? Explain why this editorial decision could be remotely justified.",
+          "url": "https://x.com/ClayTravis/status/2130434828025905516",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130432987070349538",
           "created_at": "2026-12-08T22:43:00.000Z",
@@ -159,16 +239,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130426978314424731",
-          "created_at": "2026-12-08T22:19:07.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "The new female governors (Bottoms, Pingree, Acton, Haaland, Benson) laugh at feeding their kids chicken nuggets so they can focus on their jobs. https://t.co/kGyuZ0WUMF",
-          "url": "https://x.com/RealAmVoice/status/2130426978314424731",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130426700249120780",
           "created_at": "2026-12-08T22:18:01.000Z",
           "author_name": "StockMarket.News",
@@ -209,26 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130422669439074304",
-          "created_at": "2026-12-08T22:02:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HORRIFIC ATTACK: PENNSYLVANIA WOMAN BEATEN ON HER OWN FRONT PORCH\n\nPolice say 35-year-old Shaquana Martin and five juveniles allegedly showed up at a woman’s home in Middlesex Township, Pennsylvania, looking for her son.\n\nDespite pleading with the group to leave, the woman was",
-          "url": "https://x.com/RealAmVoice/status/2130422669439074304",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130422151639695420",
-          "created_at": "2026-12-08T21:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WAR ROOM WITH STEVE BANNON PM EDITION https://t.co/plUbT58AyJ",
-          "url": "https://x.com/RealAmVoice/status/2130422151639695420",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130421410388476194",
           "created_at": "2026-12-08T21:57:00.000Z",
           "author_name": "Clay Travis",
@@ -255,16 +305,6 @@
           "author_handle": "Timcast",
           "text": "\"In 6 Months, EVERYTHING CHANGES\" The Singularity HAS BEGUN https://t.co/I0QeKkncz4",
           "url": "https://x.com/Timcast/status/2130416679834284089",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130414227609333940",
-          "created_at": "2026-12-08T21:28:27.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Kalen DeBoer has lost more games to unranked teams in three years than Nick Saban did in 17. Alabama has gone from a national championship contender to a borderline top-15 team every year. As a Tennessee fan, I'm thrilled he's staying. https://t.co/kQAm9bkmYN",
-          "url": "https://x.com/ClayTravis/status/2130414227609333940",
           "verified": true,
           "verified_type": "blue"
         },
@@ -369,16 +409,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130393984572797069",
-          "created_at": "2026-12-08T20:08:01.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Kalen DeBoer Loves Alabama, CFP Prediction, &amp; NYC Subway Attack https://t.co/546fDwEXkA",
-          "url": "https://x.com/ClayTravis/status/2130393984572797069",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130393816998035646",
           "created_at": "2026-12-08T20:07:21.000Z",
           "author_name": "The Kobeissi Letter",
@@ -435,16 +465,6 @@
           "author_handle": "Timcast",
           "text": "This is evil imo\n\nIts the banality of evil and the beginning of the justification for restriction of learning and advancement\n\n\"You would ban the car to save the buggy\" https://t.co/s9QidYtygh",
           "url": "https://x.com/Timcast/status/2130385539094462677",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130384877094678571",
-          "created_at": "2026-12-08T19:31:49.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Phenomenal run. Thanks for all your work for the country! https://t.co/ZkidCQ70w1",
-          "url": "https://x.com/ClayTravis/status/2130384877094678571",
           "verified": true,
           "verified_type": "blue"
         },
@@ -529,16 +549,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130366976115814450",
-          "created_at": "2026-12-08T18:20:42.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nvidia, $NVDA, erases losses and turns green on the day as investors await the company’s 10-Q filing.\n\nNvidia’s delayed 10-Q is due in 28 hours. https://t.co/6l5vFBmz9i",
-          "url": "https://x.com/KobeissiLetter/status/2130366976115814450",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130366052362256824",
           "created_at": "2026-12-08T18:17:01.000Z",
           "author_name": "StockMarket.News",
@@ -575,16 +585,6 @@
           "author_handle": "LauraLoomer",
           "text": "Well, the reality is, and nobody wants to hear this, but DHS has squandered this by not deporting 100 million people. \n\nThe American Dream existed until it didn’t. It doesn’t exist anymore because we have been replaced by illegal aliens. We had the opportunity of a lifetime to https://t.co/tPRp84c9BO",
           "url": "https://x.com/LauraLoomer/status/2130355907422753129",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130354728320324021",
-          "created_at": "2026-12-08T17:32:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Consumer Staples are beating Tech by a margin only the dot-com bust has topped\n\n$XLP is up 13.2% over the last 2 months while $XLK is down 21.9%\n\nThat's a 35.1 percentage point gap, the 3rd-largest 2-month outperformance for Staples over Tech in data going back to 1999\n\nThe only https://t.co/cdC2RaT7np",
-          "url": "https://x.com/_Investinq/status/2130354728320324021",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,10 +765,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Pentagon signals it's ready to halt aid to Ukraine as government shutdown looms",
-          "summary": "The Trump administration has been saying that if the government shuts down, countries like Ukraine would bear the brunt.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms"
+          "headline": "Navy tallies suicides in carrier strike groups since Iran war began",
+          "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/"
         },
         {
           "headline": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
@@ -789,10 +789,10 @@
           "url": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/"
         },
         {
-          "headline": "House unveils bill to avoid shutdown as Senate eyes broader deal",
-          "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+          "headline": "House releases short-term bill to avert a holiday shutdown",
+          "summary": "House Republicans released legislation to keep the federal government funded until March 19 and prevent a shutdown this weekend when money runs out.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
         }
       ]
     },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+          "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+        },
+        {
           "headline": "Lululemon says it will exit footwear category, reports declining sales",
           "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
-        },
-        {
-          "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-          "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
         },
         {
           "headline": "Only half of U.S. workers can cover their basic needs, study finds",
@@ -837,16 +837,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Slavia Prague end Bayern Munich's 40-match unbeaten Champions League home record with 5-3 victory",
-          "summary": "FBL-EUR-C1-BAYERN MUNICH-PRAGUE - AFP Bayern Munich sit 16th in the Champions League table on eight points after losing 5-3 to Slavia Prague, with nine Wednesday fixtures still remaining. Bayern Munich lost 5-3 to Slavia Prague at the Allianz Arena on Tuesday in Matchday 6 of the UEFA Champions League.",
+          "headline": "Raphinha hands Barcelona Champions League win over Man City",
+          "summary": "Winger Raphinha powered home his fifth Champions League goal in a season in which he has been sensational playing as Barca's centre forward (Manaure QUINTERO) In-form striker Raphinha sent Barcelona provisionally top of the Champions League standings with a 2-1 victory over Manchester City on Tuesday. Erling Haaland pulled the Premier League side level…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/slavia-prague-end-bayern-munichs-223926556.html"
-        },
-        {
-          "headline": "“Cares More About His Ego And Pride More Than His Team”: Fans Frustrated As Jerry Jones Refuses To Change Cowboys’ Coaching Approach Despite 5-8 Record",
-          "summary": "Jerry Jones - Image via Instagram/@dallascowboys Jerry Jones’ Dallas Cowboys suffered another defeat this season, falling 36-10 to the Seattle Seahawks. The loss dropped Dallas to 5-8, leaving its playoff hopes hanging by a thread.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/cares-more-ego-pride-more-223653452.html"
+          "url": "https://sports.yahoo.com/soccer/articles/raphinha-hands-barcelona-champions-league-220341645.html"
         },
         {
           "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
@@ -865,6 +859,12 @@
           "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
+        },
+        {
+          "headline": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
+          "summary": "Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 for their eighth straight win",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-career-best-5-points-devils-rout-138743800"
         }
       ]
     },
@@ -872,6 +872,18 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘The Batman’ Filmmaker Matt Reeves Signs Multi-Year First-Look Deal with Warner Bros. Pictures (Exclusive)",
+          "summary": "It's a return to Warners for 6th & Idaho, which Reeves runs with Lynn Harris, and one of the first deals made by the studio under its new Skydance ownership.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/"
+        },
+        {
+          "headline": "Filmmaker Edward Burns Steers Micro-Budget Indie ‘Beneath the Blue Suburban Skies’ to DIY Platform Release",
+          "summary": "Edward Burns was forged in the fire of New York’s heady independent film scene of the early 1990s. With his latest project, he’s going back to the egg with plans to self-distribute the micro-budget drama “Beneath the Blue Suburban Skies” as a platform release.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/edward-burns-beneath-blue-suburban-skies-christmas-nyc-1236969097/"
+        },
         {
           "headline": "Documentary ‘Sell Your House’ to Release in Theaters in January – Film News in Brief",
           "summary": "“Sell Your House,” a documentary about the making of thriller “The Last Stop In Yuma County,” has been acquired by film distributor Antenna Releasing and will release in theaters January 2027. When up-and-coming filmmaker Francis Galluppi needed funding to execute his first debut feature, “The Last Stop in Yuma County,” his best friend James Claeys […]",
@@ -885,22 +897,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230/"
         },
         {
-          "headline": "‘Never Stop Chasing’ Director and Star on Filming Intense Storm Chasing Doc: It’s the ‘Closest Anyone’s Ever Been’ to a Tornado",
-          "summary": "“Never Stop Chasing” director Ken Cole and the documentary’s subject Reed Timmer joined the Variety Streaming Room, presented by Angry Sky Entertainment, to break down how they captured storm chasing for the film. Cole and Timmer first began collaborating while studying meteorology at the University of Oklahoma in 2003, where they would frequently embark…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/never-stop-chasing-documentary-1236969070/"
-        },
-        {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
           "summary": "NAZA filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/> \"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
-        },
-        {
-          "headline": "Patrick Wilson Joins Denzel Washington in Crime Thriller at Amazon MGM, United Artists (Exclusive)",
-          "summary": "Christopher McQuarrie is directing the feature that will be granted a theatrical release in 2027.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/"
         }
       ]
     },
@@ -981,16 +981,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Rihanna Shares Heart-Melting Video of Baby Rocki’s First Steps: ‘Yes, Baby!’",
-          "summary": "A baby’s first steps are a formative moment of childhood, and Rihanna shared footage of her and A$AP Rocky’s 1-year-old daughter, Rocki Irish Mayers , taking her first strides on Tuesday (Dec. 8).",
+          "headline": "EJAE on What Makes ‘Christmas in New York’ So Special, Her Debut Album Plans & What She Knows About ‘KPop Demon Hunters’ Sequel",
+          "summary": "While many of us met EJAE last year as the singer/songwriter behind the sky-high vocals of KPop Demon Hunters ‘ eight-week Billboard Hot 100 No. 1 hit “Golden,” now she’s taking us on a cozy and jazzy new musical journey with her holiday single “Christmas in New York.” And what is it about that classic jazz sound that we all associate with Christmas?",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/rihanna-rocki-first-steps-video-1236399272/"
+          "url": "https://www.billboard.com/media/podcasts/ejae-christmas-in-new-york-demon-hunters-pop-shop-podcast-1236399167/"
         },
         {
-          "headline": "Billie Eilish Grows Up Right Before Our Eyes in 10th Annual ‘Vanity Fair’ Interview",
-          "summary": "Billie Eilish has officially logged a decade of on-camera interviews with Vanity Fair , which released its 10th annual sit-down with the pop star on Tuesday (Dec. 8).",
+          "headline": "Billboard’s Holiday Song Picks, Festive Traditions & Aperol Spritzes | Billboard News",
+          "summary": "This is sponsored content. Billboard staff swaps favorite Christmas songs, from Justin Bieber and Ariana Grande to EJAE and Hilary Duff, and shares the traditions and treats that make the season special.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/billie-eilish-vanity-fair-annual-interview-2026-grows-up-1236399276/"
+          "url": "https://www.billboard.com/video/billboard-holiday-song-picks-festive-traditions-aperol/"
+        },
+        {
+          "headline": "NewJeans to Return as a Duo With a New Album in 2027",
+          "summary": "The K-pop girl group, which began with five members, now comprises Haerin and Hyein",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/"
         },
         {
           "headline": "Watch Jim James Get Intimate at Tiny New York Show",
@@ -999,19 +1005,13 @@
           "url": "https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/"
         },
         {
-          "headline": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-          "summary": "That's right, on YouTube",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
-        },
-        {
-          "headline": "Asobi Seksu Announce 20th Anniversary Edition of Citrus",
-          "summary": "The band is celebrating with a new cover of the Ramones’ “Merry Christmas (I Don’t Want to Fight Tonight)”",
+          "headline": "Vevo Is Shutting Down After 17 Years",
+          "summary": "The music video company will shutter on March 30",
           "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/asobi-seksu-announces-20th-anniversary-edition-of-citrus/"
+          "url": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-08T17:46:35-05:00"
+  "updatedAt": "2026-12-08T18:13:29-05:00"
 }
