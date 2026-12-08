@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
+          "summary": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is in the country illegally.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/"
+        },
+        {
           "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
           "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
           "source": "BBC News",
@@ -60,12 +66,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Unpacking the Golden Globe nominations as \"The Odyssey\" leads with 9",
-          "summary": "\"The Odyssey\" led this year's Golden Globe nominations with nine nods, including Best Drama. Also up for the award are \"All of a Sudden,\" \"Club Kid,\" \"Fjord,\" \"La Bola Negra\" and \"Possible Love.\" Clayton Davis, the chief awards editor at Variety, joins \"The Daily Report\" to discuss.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/unpacking-golden-globe-nominations-odyssey-leads-nods/"
-        },
-        {
           "headline": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
           "summary": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
           "source": "ABC News",
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130159198042481128",
+          "created_at": "2026-12-08T04:35:03.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Humanity is disappearing https://t.co/IgpPG8VTlr",
+          "url": "https://x.com/elonmusk/status/2130159198042481128",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130156955750502628",
+          "created_at": "2026-12-08T04:26:09.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "New to moomoo? Deposit $100+ to start unlocking rewards: up to $1,000 in NVDA stock, up to 8.1% APY on uninvested cash, and up to $200 in trading coupons. Terms apply: https://t.co/j1Y9S9d9mo\n\nInvesting in specific sectors carries greater risk and may be affected by policy or",
+          "url": "https://x.com/_Investinq/status/2130156955750502628",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130156844945449188",
+          "created_at": "2026-12-08T04:25:42.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Even a strong $NVDA quarter doesn’t settle whether the stock is cheap or expensive.\n\nValuation on @moomoo scores P/E, P/B and P/S against their own historical range and same industry peers.",
+          "url": "https://x.com/_Investinq/status/2130156844945449188",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130155664555323621",
+          "created_at": "2026-12-08T04:21:01.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "We all take note of the fact that you can’t dispute the validity or accuracy of any of the points I make in this “rage storm” https://t.co/eoGF9ej1nz",
+          "url": "https://x.com/MattWalshBlog/status/2130155664555323621",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130152287968584036",
           "created_at": "2026-12-08T04:07:36.000Z",
@@ -419,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130100684318290370",
-          "created_at": "2026-12-08T00:42:33.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Starship launches from Cape Canaveral for the first time next month https://t.co/5vJDsjNMJW",
-          "url": "https://x.com/elonmusk/status/2130100684318290370",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130098376901603814",
           "created_at": "2026-12-08T00:33:23.000Z",
           "author_name": "Open Source Intel",
@@ -509,16 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130065822920093770",
-          "created_at": "2026-12-07T22:24:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "$NVDA has now lost 45% since its Oct 6 high, and today was a reminder of how uneven this selloff is\n\n$TSLA fell 10.4% to $368.12 after Tesla and SpaceX ended their merger talks\n\n$NVDA dropped 5.7% to $130.87 after a WSJ report that it may have to restate past financials over its https://t.co/CDkt4kI0vK",
-          "url": "https://x.com/_Investinq/status/2130065822920093770",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130062563861991644",
           "created_at": "2026-12-07T22:11:04.000Z",
           "author_name": "SpaceX",
@@ -595,16 +615,6 @@
           "author_handle": "SportNState",
           "text": "On Tilt Gets You Ready for Monday Night Football &amp; Eyes the Early Line for the College Football Playoff 👀\nhttps://t.co/G6Oe4xQoUB",
           "url": "https://x.com/SportNState/status/2130045407438815314",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130039157867348075",
-          "created_at": "2026-12-07T20:38:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "The Tesla and SpaceX merger didn't fall apart early. It fell apart at the last inch\n\nCNBC's David Faber says many of the people he spoke to expected an announcement as soon as this week\n\n\"I spoke to one person who had a proposed deck in front of them with an exchange ratio on it\" https://t.co/EKrBZPGqoU",
-          "url": "https://x.com/_Investinq/status/2130039157867348075",
           "verified": true,
           "verified_type": "blue"
         },
@@ -739,16 +749,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130005160923701585",
-          "created_at": "2026-12-07T18:22:58.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "At this point the only potential 2028 candidate that really excites me is Daniel Penny",
-          "url": "https://x.com/MattWalshBlog/status/2130005160923701585",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2129990275615576481",
           "created_at": "2026-12-07T17:23:49.000Z",
           "author_name": "SpaceX",
@@ -785,12 +785,6 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Stadium seating and tallboys: A Kennedy Center Honors unlike any other",
-          "summary": "President Donald Trump and first lady Melania Trump attended the annual event, held for the first time away from the namesake venue as its doors are shuttered for renovations.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/donald-trump/trump-kennedy-center-honors-capital-one-arena-washington-rcna613395"
-        },
-        {
           "headline": "Chuck Schumer lays out legislative agenda for Senate Democrats",
           "summary": "The incoming majority leader cautioned he did not want to “overpromise,” saying he was skeptical Trump would go along with many of Democrats’ proposals.",
           "source": "NBC News",
@@ -809,6 +803,12 @@
           "url": "https://www.cbsnews.com/news/new-mexico-dea-walking-fentanyl-hearings/"
         },
         {
+          "headline": "Mississippi governor asks lawmakers to draw new legislative maps ahead of 2027 elections",
+          "summary": "Mississippi Gov. Tate Reeves has called lawmakers into a special session this week to redraw the state’s legislative maps ahead of the 2027 elections, when every seat in the state House and Senate will be on the ballot.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392"
+        },
+        {
           "headline": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
           "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
           "source": "NPR",
@@ -821,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "China’s November import growth hit five-year high, outpacing exports for second month",
+          "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+        },
+        {
           "headline": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
           "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
-        },
-        {
-          "headline": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-          "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
         },
         {
           "headline": "China’s trade surplus edges closer to last year’s record",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Season over, Cowboys flame-broiled by Seahawks 36-10",
-          "summary": "The season's been over since they collapsed against the Philadelphia Eagles on Thanksgiving, but this loss cemented it. Dallas let a really bad Eagles team storm back for a last-second win in front of a national TV audience 11 days ago, but their encore may have been even more embarrassing.",
+          "headline": "Kai Rogers, Derrion Reid propel Oklahoma to 86-45 victory over Alabama State",
+          "summary": "NORMAN, Okla. (AP) — Kai Rogers had 16 points and Derrion Reid scored 14 to lead Oklahoma to an 86-45 victory over Alabama State on Monday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/season-over-cowboys-flame-broiled-040644587.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kai-rogers-derrion-reid-propel-042357656.html"
         },
         {
-          "headline": "‘No Doubt Who Outplayed Who’ — Dave Portnoy Disses Josh Allen After Tommy DeVito-Led Patriots Beat Bills in Week 13",
-          "summary": "‘No Doubt Who Outplayed Who’ — Dave Portnoy Rips Into Josh Allen After Tommy DeVito-led Patriots Beat Bills in Week 13 The New England Patriots handed the Buffalo Bills a painful 26-24 loss in Week 13, and they did it with backup quarterback Tommy DeVito under center. Patriots superfan Dave Portnoy was thrilled, and he had a message for Josh Allen.",
+          "headline": "Seahawks corral the Cowboys, coast to an easy 36-10 victory",
+          "summary": "The assignment for the Seattle Seahawks was clear: take advantage of the worst defense in football and beat the Dallas Cowboys convincingly. I am extremely pleased to report the Seahawks handled business exactly how they should and cruised to one of their easiest wins all season long.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/no-doubt-outplayed-dave-portnoy-040606682.html"
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-corral-cowboys-coast-easy-042326999.html"
         },
         {
           "headline": "NBA, EuroLeague negotiations are reportedly on a 'knife's edge': Here's what it means for NBA Europe",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T23:17:43-05:00"
+  "updatedAt": "2026-12-07T23:43:34-05:00"
 }
