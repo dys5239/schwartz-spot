@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+        },
+        {
           "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
           "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
           "source": "TechCrunch",
@@ -13,7 +19,7 @@
         },
         {
           "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times . The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\"…",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times . The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw,…",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
         },
@@ -22,12 +28,6 @@
           "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed…",
           "source": "The Verge",
           "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
-        },
-        {
-          "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-          "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
         },
         {
           "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Principal Financial 401(k) plan users locked out of their accounts",
+          "summary": "Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/"
+        },
+        {
+          "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "summary": "NAZA filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/> \"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
+        },
+        {
+          "headline": "What happens when you miss a debt payment — and how to recover fast",
+          "summary": "A missed debt payment can have lasting consequences, but how quickly you respond could make a big difference.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/what-happens-when-you-miss-debt-payment-how-to-recover-fast/"
+        },
+        {
+          "headline": "Prince William serves beers at Christmas market in Birmingham",
+          "summary": "The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Iran live updates: Qatar condemns attack on LNG tanker in Strait of Hormuz",
           "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-        },
-        {
-          "headline": "AOC puts White House ambitions on hold with safer bet on Senate run",
-          "summary": "Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Woman dies after brick thrown at bus on Teesside",
-          "summary": "The 69-year-old was struck as the vehicle went by on Saturday night, police say.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "White House Communications Director Steven Cheung announces departure from admin",
-          "summary": "Cheung said he is leaving the job at the beginning of 2027.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/white-house-communications-director-steven-cheung-announces-departure/story?id=138763686"
-        },
-        {
-          "headline": "Can making two credit card payments a month save you money?",
-          "summary": "Want to get ahead of your expensive credit card debt? Your payment schedule may offer a solution.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/can-making-two-credit-card-payments-month-save-you-money/"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130401442385310099",
+          "created_at": "2026-12-08T20:37:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "NEW: The Knesset will vote Thursday at 2 p.m. on Gadi Eisenkot’s proposed government, lawmakers in his bloc were told Tuesday.\n\nChili Tropper of Eisenkot’s Yashar party resigned to avoid voting for the government. His successor, reserve Col. Nir Hajbi, lost a child on October 7",
+          "url": "https://x.com/Osint613/status/2130401442385310099",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130400848815731145",
+          "created_at": "2026-12-08T20:35:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Justice Neil Gorsuch challenges the argument against removing ineligible voters from voter rolls with a devastatingly simple football analogy.\n\nDuring Supreme Court arguments over Arizona’s proof-of-citizenship law, Gorsuch questioned whether federal voter removal protections https://t.co/XLMmgVgXVB",
+          "url": "https://x.com/RealAmVoice/status/2130400848815731145",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130400723817128434",
+          "created_at": "2026-12-08T20:34:48.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Lebanese soldiers were injured when a vehicle reportedly drove into them on Beirut's Airport Road. The circumstances remain unclear. https://t.co/8uQXHAXpVr",
+          "url": "https://x.com/Osint613/status/2130400723817128434",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130398921273049459",
+          "created_at": "2026-12-08T20:27:38.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Director of National Intelligence Jay Clayton on Iran: \n\n\"You have a regime that has no oil revenues, and it has a choice: it can continue to be a terrorist organization and an extortionist, or it can drop those plans and rejoin the world economy.\" https://t.co/whxrdMa2dC",
+          "url": "https://x.com/Osint613/status/2130398921273049459",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130398880500240814",
+          "created_at": "2026-12-08T20:27:28.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on Dana White's apology to Obama \n https://t.co/1NbD1g7dLq",
+          "url": "https://x.com/Outkick/status/2130398880500240814",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130398872501379105",
+          "created_at": "2026-12-08T20:27:26.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 BREAKING: President Trump officially declares the 2009 Fort Hood attack an Act of Terrorism and recognizes an additional victim — an unborn baby.\n\nTrump announced that the official death toll will now stand at 14, recognizing the unborn child of Army Pfc. Francheska Velez. https://t.co/cWwlX3CHdS",
+          "url": "https://x.com/RealAmVoice/status/2130398872501379105",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130397617238753561",
+          "created_at": "2026-12-08T20:22:27.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Curt Cignetti's X account is doing a lot more than selling State Farm insurance these days.\n\nIndiana is getting some free publicity out of it, too, writes @markjburns88.\nhttps://t.co/U2nEQzRBYx",
+          "url": "https://x.com/SportNState/status/2130397617238753561",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130397314363593174",
+          "created_at": "2026-12-08T20:21:15.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Washington Post Report: Proposals to expand U.S.-Israeli intelligence sharing and integrate the two countries' defense industries are expected to be dropped from the annual Pentagon policy bill. The measures, pushed by congressional Republicans, have met skepticism in Congress.",
+          "url": "https://x.com/Osint613/status/2130397314363593174",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130395831006011559",
+          "created_at": "2026-12-08T20:15:21.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "If you ever come to dinner with me and the crew the rule is\n\nOrder whatever you want https://t.co/1XnEXPzfTx",
+          "url": "https://x.com/Timcast/status/2130395831006011559",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130395223364686063",
+          "created_at": "2026-12-08T20:12:56.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9 will launch @SemperCitiusSDA's SDA-5 mission from Florida, our 36th mission under the NSSL Phase 3 Lane 1 contract https://t.co/qQEgS2O8vt",
+          "url": "https://x.com/SpaceX/status/2130395223364686063",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130394244418543969",
           "created_at": "2026-12-08T20:09:03.000Z",
@@ -119,16 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130392538603561284",
-          "created_at": "2026-12-08T20:02:16.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "White House Communications Director Steven Cheung is leaving the White House at the start of the new year to join the private sector and focus on outside projects.\n\nThe exit closes two years at the White House and 10 years with President Trump. https://t.co/nD6sGTUD3g",
-          "url": "https://x.com/Osint613/status/2130392538603561284",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130392298056003620",
           "created_at": "2026-12-08T20:01:19.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -145,16 +235,6 @@
           "author_handle": "elonmusk",
           "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!\n\nThat’s our goal with Grok and Optimus: making a future that you love.",
           "url": "https://x.com/elonmusk/status/2130391088187982112",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130390302343270497",
-          "created_at": "2026-12-08T19:53:23.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Oil depot in Russia's Krasnodar Krai on fire after a Ukrainian drone attack. https://t.co/VAAdEnmrLD",
-          "url": "https://x.com/Osint613/status/2130390302343270497",
           "verified": true,
           "verified_type": "blue"
         },
@@ -199,32 +279,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2130386331578601523",
-          "created_at": "2026-12-08T19:37:36.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "U.S. Navy munitions stocks never fell to the minimum thresholds that would have required contingency plans or special approvals during Operation Epic Fury. Large numbers of Tomahawk and SM-6 missiles were fired during the campaign, Chief of Naval Operations Adm. Daryl Caudle told",
-          "url": "https://x.com/Osint613/status/2130386331578601523",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130386278852198891",
           "created_at": "2026-12-08T19:37:24.000Z",
           "author_name": "Elon Musk",
           "author_handle": "elonmusk",
           "text": "Register your child to be able to receive SpaceX shares and many other benefits from people like Michael Dell’s generous gift!\n\nOur goal is to give kids a stake in the future. https://t.co/BP0cq6Lix0",
           "url": "https://x.com/elonmusk/status/2130386278852198891",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130385669105316151",
-          "created_at": "2026-12-08T19:34:58.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Another night of Hezbollah supporters protesting the Lebanese government. Beirut, Nabatieh, Tyre and other cities. https://t.co/RvQuSabEd0",
-          "url": "https://x.com/Osint613/status/2130385669105316151",
           "verified": true,
           "verified_type": "blue"
         },
@@ -239,16 +299,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130385326883651849",
-          "created_at": "2026-12-08T19:33:37.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Santa tells @taymitchell_tv she’s been nice this year! https://t.co/0gA8W8kisI",
-          "url": "https://x.com/RealAmVoice/status/2130385326883651849",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130384877094678571",
           "created_at": "2026-12-08T19:31:49.000Z",
           "author_name": "Clay Travis",
@@ -257,16 +307,6 @@
           "url": "https://x.com/ClayTravis/status/2130384877094678571",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130384643686117586",
-          "created_at": "2026-12-08T19:30:54.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "JUST IN: Steven Cheung announces he's leaving the White House after a decade with President Trump. https://t.co/Uliplt02yq",
-          "url": "https://x.com/RealAmVoice/status/2130384643686117586",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130384446675206366",
@@ -499,16 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130350938896683373",
-          "created_at": "2026-12-08T17:16:58.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Meet Dolly Parton, the Cincinnati Zoo’s newest baby giraffe named after the country music legend. 🦒🎶\n\nVia: Cincinnati zoo https://t.co/EYhYrknunL",
-          "url": "https://x.com/Outkick/status/2130350938896683373",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130350877529526586",
           "created_at": "2026-12-08T17:16:43.000Z",
           "author_name": "Sport & State",
@@ -609,16 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130322456460279912",
-          "created_at": "2026-12-08T15:23:47.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "AOC Announces SHES RUNNING, Daniel Penny Calls HER A RAT https://t.co/S297sFGFcu",
-          "url": "https://x.com/Timcast/status/2130322456460279912",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130321075703533673",
           "created_at": "2026-12-08T15:18:18.000Z",
           "author_name": "Matt Walsh",
@@ -655,16 +675,6 @@
           "author_handle": "SportNState",
           "text": "TODAY on Hutton &amp; Withrow:\n\n🏈 DeBoer stays, but Bama fans are OUT\n〽️ Michigan's search continues\n⚔️ Titans fans call out Cam Ward critics\n🍊 Bishop wins Burlsworth Trophy\n👀 Ohio State opts out https://t.co/f2nx7z5mzK",
           "url": "https://x.com/SportNState/status/2130287051245224231",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130130521065705880",
-          "created_at": "2026-12-08T02:41:06.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Kalen DeBoer says he’s staying at Alabama. That may be good news for the Crimson Tide, but after two days of uncertainty, the situation could make 2027 even more awkward in Tuscaloosa. Michigan, meanwhile, is back to Plan B.\n\n@ByGusWilson on what DeBoer’s decision means for both",
-          "url": "https://x.com/SportNState/status/2130130521065705880",
           "verified": true,
           "verified_type": "blue"
         },
@@ -737,46 +747,6 @@
           "url": "https://x.com/SpaceX/status/2130051577142538496",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130033650033152182",
-          "created_at": "2026-12-07T20:16:10.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡The easiest way to predict people is to make them predictable.\n\nA recommendation system shows you something. You click. The click becomes proof it understood you. But it also chose what you were shown. It wrote the test, then graded it.\n\nNobody has to plan this. The incentive",
-          "url": "https://x.com/_The_Prophet__/status/2130033650033152182",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2129990275615576481",
-          "created_at": "2026-12-07T17:23:49.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Deployment of OneWeb satellites complete https://t.co/zRfJFprayV",
-          "url": "https://x.com/SpaceX/status/2129990275615576481",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129981923045101953",
-          "created_at": "2026-12-07T16:50:38.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Deployment of OneWeb satellites has begun https://t.co/k6mXWZgqXY",
-          "url": "https://x.com/SpaceX/status/2129981923045101953",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2129969075548016825",
-          "created_at": "2026-12-07T15:59:35.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Falcon 9’s first stage has landed on Landing Zone 4 https://t.co/73kaRgpTyC",
-          "url": "https://x.com/SpaceX/status/2129969075548016825",
-          "verified": true,
-          "verified_type": "business"
         }
       ]
     },
@@ -785,16 +755,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "House unveils bill to avoid shutdown as Senate eyes broader deal",
+          "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+        },
+        {
           "headline": "Supreme Court to weigh Trump's \"third-country\" deportation policy",
           "summary": "The Supreme Court will hear arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-        },
-        {
-          "headline": "Supreme Court weighs Arizona laws aimed at curbing noncitizen voting",
-          "summary": "The Supreme Court weighed whether Arizona can require proof of citizenship​ to register to vote in federal elections using a state form and purge its voter registration list close to an election.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-arizona-proof-of-citizenship-non-citizens/"
         },
         {
           "headline": "House releases short-term bill to avert a holiday shutdown",
@@ -821,16 +791,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-          "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+          "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+          "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html"
+          "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html"
         },
         {
-          "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
-          "summary": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
+          "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html"
+          "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html"
         },
         {
           "headline": "Berry crunch cereals sold nationwide recalled due to choking risk",
@@ -857,16 +827,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Arsenal to revive interest in World Cup winner in the winter window",
-          "summary": "Arsenal may have been rejected by Julian Alvarez during the summer transfer window, but the Gunners have not given up on their pursuit of the Argentine forward. They remain keen to add him to their squad and could soon make another attempt to secure his signature.",
+          "headline": "Three takeaways from UCLA football going to the Sun Bowl to face SMU",
+          "summary": "The UCLA Bruins will look to defeat the SMU Mustangs in the Sun Bowl to finish off the 2026 season . Entering the final game of the year, here are three takeaways from the matchup.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/arsenal-revive-interest-world-cup-200000965.html"
+          "url": "https://sports.yahoo.com/college-football/articles/three-takeaways-ucla-football-going-203221478.html"
         },
         {
-          "headline": "A pregame speech, a locker room on edge and the end of Tosh Lupoi's short-lived run at Cal",
-          "summary": "Lupoi's speech about toughness didn't sit well with some Cal starters. After the NC State loss, Ron Rivera started showing up to nearly every meeting",
+          "headline": "How edge rusher Tobi Osunsanmi made history for Indiana football",
+          "summary": "BLOOMINGTON — Edge rusher Tobi Osunsanmi became the first Hoosier to win Big Ten defensive player of the year Dec. 8, headlining a clutch of awards for the two-time defending conference champions.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/edge-rusher-tobi-osunsanmi-made-203211328.html"
+        },
+        {
+          "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
+          "summary": "Houston, Illinois, Vanderbilt and the Jayhawks are on the top line and the Wildcats are back in the CBS Sports Bracketology field of 76",
           "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/cal-football-tosh-lupoi-exit-ron-rivera-takeover/"
+          "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-prediction-kansas-texas-kentucky/"
         },
         {
           "headline": "Kent Johnson scores in shootout, Jet Greaves makes 35 saves as Blue Jackets top Lightning 3-2",
@@ -879,12 +855,6 @@
           "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
-        },
-        {
-          "headline": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
-          "summary": "Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 for their eighth straight win",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-career-best-5-points-devils-rout-138743800"
         }
       ]
     },
@@ -893,22 +863,22 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "The Black List 2026: Two Nerds Steal Guy Fieri’s Lamborghini, Three Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netflix",
-          "summary": "The invention of Four Loko. The invention of Netflix.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/the-black-list-2026-guy-fieri-four-loko-netflix-1236968283/"
+          "headline": "Jordan Peele’s Next Film Moving Forward at Universal With Planned Summer 2027 Shoot",
+          "summary": "The filmmaker, whose previous directorial effort was 'Nope,' has been writing his latest feature over the past three years.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230/"
         },
         {
-          "headline": "Patrick Wilson Joins Denzel Washington in Crime Thriller for at Amazon MGM, United Artists (Exclusive)",
+          "headline": "‘Never Stop Chasing’ Director and Star on Filming Intense Storm Chasing Doc: It’s the ‘Closest Anyone’s Ever Been’ to a Tornado",
+          "summary": "“Never Stop Chasing” director Ken Cole and the documentary’s subject Reed Timmer joined the Variety Streaming Room, presented by Angry Sky Entertainment, to break down how they captured storm chasing for the film. Cole and Timmer first began collaborating while studying meteorology at the University of Oklahoma in 2003, where they would frequently embark…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/never-stop-chasing-documentary-1236969070/"
+        },
+        {
+          "headline": "Patrick Wilson Joins Denzel Washington in Crime Thriller at Amazon MGM, United Artists (Exclusive)",
           "summary": "Christopher McQuarrie is directing the feature that will be granted a theatrical release in 2027.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/"
-        },
-        {
-          "headline": "Cameron Diaz on How She’s Approaching Her Hollywood Comeback and the New Look of ‘Shrek 5’",
-          "summary": "Diaz stars in new Netflix comedy 'Bad Day,' followed by returning to the 'Shrek' world next summer.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/cameron-diaz-hollywood-comeback-new-look-shrek-5-1236772125/"
         },
         {
           "headline": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Movie Budgets to ‘Addressable Audience’",
@@ -929,28 +899,28 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Poser’: YA Drama Series Sets Netflix Release Date, Unveils Trailer",
+          "summary": "Netflix has set January 7 for the premiere of Poser, its upcoming YA psychological thriller series starring Sadie Stanley, Daisy Jelley and Annie Murphy. The streamer also released the first trailer, which you can see above.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/poser-ya-drama-series-release-date-netflix-trailer-photos-1237244500/"
+        },
+        {
+          "headline": "How ‘The Gilded Age’ Centers Women and Power",
+          "summary": "The latest episode of season four teased a Bertha transformation many have rooted for, and was quite revealing for several other characters.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-women-power-1236772142/"
+        },
+        {
           "headline": "‘Harry Potter’ TV Series Due To Hit HBO Christmas 2026: Everything We Know About The Cast, Who’s Creating It, What J.K. Rowling Says & More",
           "summary": "There will be another season of HBO Max’s Harry Potter TV series. The new Harry, Ron and Hermione have received their Hogwarts admission letters, as have the newest additions — four out of Ron’s six siblings.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/harry-potter-tv-series-max-release-date-cast-1235323284/"
         },
         {
-          "headline": "The Black List 2026: Ian Shorr’s Vampire Tale ’71 Minutes to Sunrise’ Tops Tinseltown’s Most Popular Unproduced Screenplays",
-          "summary": "A tale of blood suckers and time management that isn’t about Hollywood CEOs has topped this year’s Black List with Ian Shorr’s 71 Minutes to Sunrise. In the WME and Bellevue Productions repped scribe’s sixth entry on The Black List since 2011, 71 Minutes kicks off with its hunted protagonist waking up in a coffin […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/black-list-2026-unproduced-screenplays-1237244319/"
-        },
-        {
           "headline": "The Rebirth of Sofia Wylie: How ‘The Body’ Helped the Actress Leave Child Stardom Behind",
           "summary": "The 22-year-old stars as Grace in Netflix's latest coming-of-age hit, which was just renewed for another season: \"Going into hopeful season two, I'm so ready. I'm so ready to be up and awake for whatever Grace has in store.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/sofia-wylie-feature-interview-the-body-1236771691/"
-        },
-        {
-          "headline": "‘Outlander: Blood of My Blood’ Renewed for Season 3 at Starz",
-          "summary": "The prequel to the wildly popular historical romance series finished its second season at the end of November.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/outlander-blood-of-my-blood-renewed-season-3-starz-1236772151/"
         },
         {
           "headline": "Alden Ehrenreich Joins Meryl Streep, Kevin Kline in ‘The Corrections’ at Netflix",
@@ -1001,6 +971,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Mariah Carey, ‘Grand Theft Auto VI,’ Jimmy Fallon & More: Highlights of This Week’s Billboard Charts",
+          "summary": "Tuesday is new Billboard chart day each week! As all charts update each Tuesday, here’s a look at highlights of the latest rankings, dated Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/mariah-carey-gta-6-jimmy-fallon-chart-highlights-dec-12-2026/"
+        },
+        {
           "headline": "Bad Bunny Blasts Trump’s White House: ‘They Turned the U.S. Government … Into a F–king Comedy Show’",
           "summary": "Bad Bunny is speaking out against the White House after the Trump administration used his music to promote its immigration crackdown earlier this year. In a new interview with TIME — which named the Puerto Rican superstar its 2026 Icon of the Year on Tuesday (Dec.",
           "source": "Billboard",
@@ -1019,12 +995,6 @@
           "url": "https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/"
         },
         {
-          "headline": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers",
-          "summary": "Detroit’s hallowed festival Movement has announced the phase-one lineup for its 2027 event. Related It’s Not Easy Being an Independent Dance Music Festival — This Is How Movement Producer Paxahau Makes It Work New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor Pink Floyd's 'The Dark Side of the Moon'…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/movement-festival-2027-phase-one-lineup-1236398905/"
-        },
-        {
           "headline": "Asobi Seksu Announce 20th Anniversary Edition of Citrus",
           "summary": "The band is celebrating with a new cover of the Ramones’ “Merry Christmas (I Don’t Want to Fight Tonight)”",
           "source": "Pitchfork",
@@ -1033,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T15:12:02-05:00"
+  "updatedAt": "2026-12-08T15:49:08-05:00"
 }
