@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "headline": "ChatGPT helped school shooter avoid detection as she plotted mass killing: Lawsuit",
+          "summary": "Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/chatgpt-helped-canada-school-shooter-avoid-detection-plotted-138762028"
+        },
+        {
           "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
           "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-        },
-        {
-          "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-          "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
         },
         {
           "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
@@ -24,16 +30,10 @@
           "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
         },
         {
-          "headline": "A data center trade group set new standards for companies",
-          "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
-        },
-        {
-          "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-          "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+          "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
         }
       ]
     },
@@ -41,6 +41,18 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "GOP, Dems battle for deep-red Louisiana House seats in final races of midterms",
+          "summary": "Republicans are campaigning heavily in the two final elections of the 2026 midterms as Democrats indicate they feel they have a chance at further upsets in the midterms.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/republicans-democrats-battle-deep-red-louisiana-house-seats/story?id=138756765"
+        },
+        {
+          "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+          "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+        },
         {
           "headline": "Steven Cheung, Trump communications director, to depart White House",
           "summary": "Steven Cheung was hired during President Trump's 2016 campaign and has worked for him since then.",
@@ -58,18 +70,6 @@
           "summary": "A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-          "summary": "NAZA filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/> \"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
-        },
-        {
-          "headline": "Prince William serves beers at Christmas market in Birmingham",
-          "summary": "The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130416679834284089",
+          "created_at": "2026-12-08T21:38:12.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "\"In 6 Months, EVERYTHING CHANGES\" The Singularity HAS BEGUN https://t.co/I0QeKkncz4",
+          "url": "https://x.com/Timcast/status/2130416679834284089",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130416609449894155",
+          "created_at": "2026-12-08T21:37:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Teens were allegedly caught on video threatening an Asian rider on the NYC subway as Hochul expands the National Guard presence to more than 200 stations. https://t.co/fC8kw4RpCW",
+          "url": "https://x.com/RealAmVoice/status/2130416609449894155",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130414615997870423",
+          "created_at": "2026-12-08T21:30:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A Minnesota police chief was shot and k*illed while confronting a suspected car burglar outside his home.\n\nAccording to DHS, one of the suspects was in the country illegally, had 11 prior criminal convictions, and had been repeatedly released without bail.\n\nEleven convictions.",
+          "url": "https://x.com/RealAmVoice/status/2130414615997870423",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130414227609333940",
+          "created_at": "2026-12-08T21:28:27.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kalen DeBoer has lost more games to unranked teams in three years than Nick Saban did in 17. Alabama has gone from a national championship contender to a borderline top-15 team every year. As a Tennessee fan, I'm thrilled he's staying. https://t.co/kQAm9bkmYN",
+          "url": "https://x.com/ClayTravis/status/2130414227609333940",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130413967306592334",
+          "created_at": "2026-12-08T21:27:25.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Thank you @LAGovJeffLandry, we’re honored to see our investment paying immediate dividends for some of the most deserving Louisianans. Together, we’re building something that will open a pathway to the stars for today’s and future generations https://t.co/eyebpdh8Zt",
+          "url": "https://x.com/SpaceX/status/2130413967306592334",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130412419411296437",
+          "created_at": "2026-12-08T21:21:16.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NEW: The mother of the 15-year-old girl accused of attacking Jacky Liang allegedly attempted to punch a Daily Mail photographer outside Brooklyn Family Court.\n\n“Don't take my picture, motherf******,” Mary Ann Gay reportedly shouted.\n\nGay previously insisted that HER DAUGHTER was https://t.co/MwIvR6lwYq",
+          "url": "https://x.com/RealAmVoice/status/2130412419411296437",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130409036264927342",
           "created_at": "2026-12-08T21:07:49.000Z",
@@ -179,16 +239,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130398872501379105",
-          "created_at": "2026-12-08T20:27:26.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "🚨 BREAKING: President Trump officially declares the 2009 Fort Hood attack an Act of Terrorism and recognizes an additional victim — an unborn baby.\n\nTrump announced that the official death toll will now stand at 14, recognizing the unborn child of Army Pfc. Francheska Velez. https://t.co/cWwlX3CHdS",
-          "url": "https://x.com/RealAmVoice/status/2130398872501379105",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130397617238753561",
           "created_at": "2026-12-08T20:22:27.000Z",
           "author_name": "Sport & State",
@@ -259,16 +309,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130392298056003620",
-          "created_at": "2026-12-08T20:01:19.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "GREAT MOMENT! A toddler crawls up to @FLOTUS: \"Hi, sweetheart. Just make yourself comfortable.\" 🥹 \n\nhttps://t.co/pL6kkKgPWL",
-          "url": "https://x.com/RealAmVoice/status/2130392298056003620",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130391088187982112",
           "created_at": "2026-12-08T19:56:30.000Z",
           "author_name": "Elon Musk",
@@ -287,16 +327,6 @@
           "url": "https://x.com/_The_Prophet__/status/2130388835775414435",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130387350224253115",
-          "created_at": "2026-12-08T19:41:39.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Wigs, dresses and half a million fake patients: The staggering scale of alleged Obamacare fraud exposed.\n\n@AAGMcDonald joins Jack Posobiec to break down the $730 million alleged fraud scheme involving 31 foreign nationals — and how shockingly little it took to exploit government https://t.co/WIh8Vk6Ab4",
-          "url": "https://x.com/RealAmVoice/status/2130387350224253115",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130387112579182788",
@@ -425,16 +455,6 @@
           "author_handle": "ClayTravis",
           "text": "There are also zero images of the attackers, despite how viral the photos are. The article even mentions it is being investigated as a hate crime. But still fails to mention the race of the attackers at all. This isn’t news. It’s far left wing identity politics protection.",
           "url": "https://x.com/ClayTravis/status/2130370324185116879",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130369783292211618",
-          "created_at": "2026-12-08T18:31:51.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Today’s @nytimes finally covers Jacky Liang’s killing on page 19. There is zero mention that his three attackers were black in the entire article. Compare this with Daniel Penny whose race was mentioned in the first paragraph of every article. It’s impossible to justify this. https://t.co/brgv3uJyFN",
-          "url": "https://x.com/ClayTravis/status/2130369783292211618",
           "verified": true,
           "verified_type": "blue"
         },
@@ -589,16 +609,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130345734939550061",
-          "created_at": "2026-12-08T16:56:17.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "What is happening to our culture and economy?\n\nmovies bombing left and right, games shutting down over night https://t.co/vZ8cS2OStT",
-          "url": "https://x.com/Timcast/status/2130345734939550061",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130342337079644330",
           "created_at": "2026-12-08T16:42:47.000Z",
           "author_name": "Matt Walsh",
@@ -737,16 +747,6 @@
           "url": "https://x.com/_The_Prophet__/status/2130055741323305349",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130051577142538496",
-          "created_at": "2026-12-07T21:27:25.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://t.co/2ToW7x5kzk https://t.co/R18VrMHbjm",
-          "url": "https://x.com/SpaceX/status/2130051577142538496",
-          "verified": true,
-          "verified_type": "business"
         }
       ]
     },
@@ -791,16 +791,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-          "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+          "headline": "Congress scrambles to avoid government shutdown looming days away",
+          "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html"
+          "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
         },
         {
-          "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+          "headline": "Lululemon says it will exit footwear category, reports declining sales",
+          "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html"
+          "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
         },
         {
           "headline": "Berry crunch cereals sold nationwide recalled due to choking risk",
@@ -827,10 +827,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Cowboys' X-factor revealed by ESPN as 1st-round rookie, but not Caleb Downs",
-          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
+          "headline": "On3 experts predict College Football Playoff National Championship matchup, winner",
+          "summary": "The College Football Playoffs have been set and the road to glory is now known by all. But who will emerge victorious from the next few rounds to take the top crown in the sport?",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-x-factor-revealed-espn-205742450.html"
+          "url": "https://sports.yahoo.com/college-football/articles/on3-experts-predict-college-football-212735336.html"
         },
         {
           "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
@@ -875,6 +875,12 @@
           "url": "https://variety.com/2026/film/news/never-stop-chasing-documentary-1236969070/"
         },
         {
+          "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "summary": "NAZA filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/> \"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
+        },
+        {
           "headline": "The Black List 2026: Two Nerds Steal Guy Fieri’s Lamborghini, Three Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netflix",
           "summary": "The invention of Four Loko. The invention of Netflix.",
           "source": "Variety",
@@ -885,12 +891,6 @@
           "summary": "Christopher McQuarrie is directing the feature that will be granted a theatrical release in 2027.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/"
-        },
-        {
-          "headline": "Jesse Eisenberg is great in a crisis — and 'bad in normal life'",
-          "summary": "The Debut is based on his own experiences in community theater. He's shown above at the 2025 Film Independent Spirit Awards in Santa Monica, Calif.'/> Eisenberg suffered from debilitating anxiety as a kid and still struggles with insecurity.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6063576/jesse-eisenberg-the-debut"
         }
       ]
     },
@@ -899,16 +899,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Trinity’ Opens Strong For Netflix As ‘The Hunting Wives’ Sees Sophomore Growth",
+          "summary": "Jed Mercurio’s latest conspiracy thriller appealed to Netflix viewers as Trinity docks at the top of Netflix’s ratings chart. The drama series, which stars Gugu Mbatha-Raw, Richard Madden and Marcia Gay Harden, scored 13.5M views.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/trinity-the-hunting-wives-ratings-netflix-1237244580/"
+        },
+        {
           "headline": "‘Only Murders In The Building’ Season 6 Release Schedule: When Do New Episodes Arrive?",
           "summary": "Selena Gomez, Martin Short and Steve Martin will be solving crime across the pond in London for Season 6 of Only Murders in the Building. And if viewers found the cast stacked in previous seasons, they should be prepared for many more new additions such as Bridgerton’s Nicola Coughlan, Rivals’ David Tennant, Olivia Colman and […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/only-murders-in-the-building-season-6-release-schedule-1237244531/"
-        },
-        {
-          "headline": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
-          "summary": "Grand Theft Auto VI could point the way for how viewers experience an NBA game on TV, league commissioner Adam Silver believes. The video game’s blockbuster debut last month, which netted $4 billion on opening day alone, disrupted a range of activities and businesses across many parts of society.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/gta-6-nba-adam-silver-lakers-gambling-1237244460/"
         },
         {
           "headline": "How ‘The Gilded Age’ Centers Women and Power",
@@ -941,10 +941,10 @@
           "url": "https://deadline.com/2026/12/russo-brothers-italian-american-filmmaker-winner-agbo-1237244551/"
         },
         {
-          "headline": "New York Times “Uniquely Positioned” To Drive Letterboxd Growth, CEO Says, After $330 Million Acquisition",
-          "summary": "New York Times president and chief executive Meredith Kopit Levien sees the company’s deal for popular cinephile social platform Letterboxd driving subscribers, revenue and profit as its newest “quality” vertical after great success with sports, games, recipes and shopping. “Our essential subscription strategy is about building products that are so good,…",
+          "headline": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
+          "summary": "Grand Theft Auto VI could point the way for how viewers experience an NBA game on TV, league commissioner Adam Silver believes. The video game’s blockbuster debut last month, which netted $4 billion on opening day alone, disrupted a range of activities and businesses across many parts of society.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/new-york-times-letterboxd-growth-1237244187/"
+          "url": "https://deadline.com/2026/12/gta-6-nba-adam-silver-lakers-gambling-1237244460/"
         },
         {
           "headline": "Streaming Users Are Really Settling Into Their Subscription Choices",
@@ -959,10 +959,10 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/ynon-kreiz-skydance-vs-youtube-david-ellison-talks-ai-1236772112/"
         },
         {
-          "headline": "Smart Policy Decisions Made Now Will Drive the Creator Economy to New Heights in the Future (Guest Column)",
-          "summary": "Throughout my career at the intersection of the technology and creative industries, one constant has been clear: true progress happens when innovators reimagine what’s possible. In the entertainment world, YouTube creators are driving that exact dynamism as the startups of Hollywood.",
+          "headline": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
+          "summary": "The New York Times Company sued the AI division of Elon Musk’s SpaceX, alleging the unit’s Grok AI chatbot infringed upon its copyright by pilfering scores of its news stories to train the model and then reproduce such work to users. In a 41-page complaint, filed Monday in the U.S.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/"
+          "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/"
         }
       ]
     },
@@ -971,22 +971,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Miley Cyrus Reacts to ‘Especially Sweet’ Emmy Nod for ‘Hannah Montana’ Special: ‘Dream Big, Follow Your Heart & Stay True’",
-          "summary": "Between the Grammys and now the Emmys, Miley Cyrus is getting her flowers from the best of both worlds. Related Miley Cyrus Scores First Emmy Nod for Song From ‘Hannah Montana’ Special: Children’s & Family Emmy Awards Nominees ‘Hannah Montana’ 20th Anniversary: Inside the Exclusive Taping Dubbed ‘Project Wig’ ‘Hannah Montana’ 20th Anniversary Special Red…",
+          "headline": "What’s Most Surprising About the 2026 Year-End Hot 100?",
+          "summary": "The year-end Billboard Hot 100 for 2026 was revealed last week, and it’s absolutely no surprise who ended up on top: Ella Langley, whose “Choosin’ Texas” spent the entire chart year on the listing, and reigned for nearly half of it. Behind Langley, things (arguably) get a little less predictable, with Olivia Dean landing at both No.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/miley-cyrus-emmy-reaction-hannah-montana-1236398979/"
+          "url": "https://www.billboard.com/music/chart-beat/year-end-hot-100-five-burning-questions-2026-1236399197/"
         },
         {
-          "headline": "Ella Langley, Morgan Wallen Lead Billboard’s Year-End Country Charts",
-          "summary": "Ella Langley and her juggernaut “Choosin’ Texas” came out on top in seven of Billboard ’s year-end country charts , while Morgan Wallen and I’m the Problem led five lists, giving the genre a strong one-two punch in popular music during 2026. That’s not just a one-two punch in country — that’s across the industry in general, as Langley received Top New…",
+          "headline": "First-Ever Music Upfront Connecting the Music Biz, Brands & Agencies Announced for 2027",
+          "summary": "A⁵ Media Group, Luminate and The Clios have jointly announced the first-ever Music Upfront, a new gathering that will bring together players from the music business, brands and the creator economy to discuss partnerships around upcoming artist projects. The full-day, invitation-only event will be held during Grammy Week on Feb.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/country-update-2026-year-end-country-charts-1236398695/"
+          "url": "https://www.billboard.com/pro/music-upfront-event-connecting-artists-brands-2027/"
         },
         {
-          "headline": "Vevo Is Shutting Down After 17 Years",
-          "summary": "The music video company will shutter on March 30",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/"
+          "headline": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+          "summary": "That's right, on YouTube",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
         },
         {
           "headline": "Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T16:12:46-05:00"
+  "updatedAt": "2026-12-08T16:43:30-05:00"
 }
