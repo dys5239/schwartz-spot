@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Exclusive photos show French man charged with murdering Nebraska woman Lauren Becker",
           "summary": "The Department of Homeland Security has exclusively shared with CBS News photos of the French national accused of murdering Nebraska woman Lauren Becker last month. CBS News national correspondent Lana Zak has more details.",
           "source": "CBS News",
@@ -60,16 +66,10 @@
           "url": "https://www.cbsnews.com/video/unpacking-golden-globe-nominations-odyssey-leads-nods/"
         },
         {
-          "headline": "Trump threatens removal of US troops from around the world if government shuts down",
-          "summary": "Congress already kicked the can down the road on funding once this fiscal year.",
+          "headline": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
+          "summary": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
-        },
-        {
-          "headline": "Feeling gloomy? Parts of the UK have gone a week without sunshine",
-          "summary": "The start of December has left many parts of the UK with very little recorded sunshine, if any at all.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss"
+          "url": "https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130152287968584036",
+          "created_at": "2026-12-08T04:07:36.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Trump calling him an animal may force left wing media to cover this story now. Only to call Trump a racist for speaking this way about one of the murderers. He’s kind of checkmated them here.",
+          "url": "https://x.com/ClayTravis/status/2130152287968584036",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130151207817855426",
+          "created_at": "2026-12-08T04:03:18.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Nothing new for the Cowboys  https://t.co/ypv40bhId4",
+          "url": "https://x.com/Outkick/status/2130151207817855426",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130149282707550297",
+          "created_at": "2026-12-08T03:55:39.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "President Trump says the 12 year old — now 13 — who killed Jacky Liang on a New York City subway is an animal who should be in prison much longer than he is going to be. He’s right. https://t.co/bSdwwW3pes",
+          "url": "https://x.com/ClayTravis/status/2130149282707550297",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130144967599235198",
           "created_at": "2026-12-08T03:38:31.000Z",
@@ -165,16 +195,6 @@
           "author_handle": "Outkick",
           "text": "Stephen Curry doing what he does best. https://t.co/3gRGdreD3x",
           "url": "https://x.com/Outkick/status/2130132646063902937",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130131574922551328",
-          "created_at": "2026-12-08T02:45:18.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“Get me the hell out of here already.”\n\nJerry Jones watching the Cowboys implode in real time 😂 https://t.co/2ZchYhhubN",
-          "url": "https://x.com/Outkick/status/2130131574922551328",
           "verified": true,
           "verified_type": "business"
         },
@@ -447,26 +467,6 @@
           "url": "https://x.com/KobeissiLetter/status/2130087013688787040",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130086883854082112",
-          "created_at": "2026-12-07T23:47:42.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "I already have like eight jobs. What additional job do you want me to take? https://t.co/DHNRoyqaHy",
-          "url": "https://x.com/ClayTravis/status/2130086883854082112",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130086399126769869",
-          "created_at": "2026-12-07T23:45:47.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Alabama fans only: do you still want Kalen DeBoer as your coach? Curious to see the responses below.",
-          "url": "https://x.com/ClayTravis/status/2130086399126769869",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130083685676220867",
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Stadium seating and tallboys: A Kennedy Center Honors unlike any other",
+          "summary": "President Donald Trump and first lady Melania Trump attended the annual event, held for the first time away from the namesake venue as its doors are shuttered for renovations.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-kennedy-center-honors-capital-one-arena-washington-rcna613395"
+        },
+        {
           "headline": "Chuck Schumer lays out legislative agenda for Senate Democrats",
           "summary": "The incoming majority leader cautioned he did not want to “overpromise,” saying he was skeptical Trump would go along with many of Democrats’ proposals.",
           "source": "NBC News",
@@ -801,12 +807,6 @@
           "summary": "The entire congressional delegation of New Mexico called for Senate action after a whistleblower claimed the DEA allowed millions of fentanyl pills to remain in circulation.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/new-mexico-dea-walking-fentanyl-hearings/"
-        },
-        {
-          "headline": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
-          "summary": "Mississippi Gov. Tate Reeves has called lawmakers into a special session this week to redraw the state’s legislative maps ahead of the 2027 elections, when every seat in the state House and Senate will be on the ballot.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392"
         },
         {
           "headline": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
@@ -839,10 +839,10 @@
           "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615"
         },
         {
-          "headline": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
-          "summary": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
+          "headline": "US temporarily halts avocado inspections in western Mexico over protests",
+          "summary": "The United States has once again indefinitely suspended avocado inspections in Mexico’s prime avocado-growing region due to security concerns, effectively reducing avocado exports to the U.S. to a trickle, business groups and a government official conf...",
           "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616"
+          "url": "https://abcnews.com/Business/wireStory/us-temporarily-halts-avocado-inspections-western-mexico-protests-138736740"
         },
         {
           "headline": "How 23/5 stock trading could change the markets",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Nets win consecutive games for first time this season with 118-91 victory over Bulls",
-          "summary": "CHICAGO (AP) — Julius Randle scored 24 points and the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls on Monday night, winning consecutive games for the first time this season. Danny Wolf added 22 points on 6-for-8 3-point shooting with 10 rebounds for the Nets, who have won four out of six for the first time in almost a year.",
+          "headline": "Season over, Cowboys flame-broiled by Seahawks 36-10",
+          "summary": "The season's been over since they collapsed against the Philadelphia Eagles on Thanksgiving, but this loss cemented it. Dallas let a really bad Eagles team storm back for a last-second win in front of a national TV audience 11 days ago, but their encore may have been even more embarrassing.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/nets-win-consecutive-games-first-033753181.html"
+          "url": "https://sports.yahoo.com/nfl/articles/season-over-cowboys-flame-broiled-040644587.html"
         },
         {
-          "headline": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
-          "summary": "NEW YORK (AP) — Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 on Monday night for their eighth straight victory. Luke Hughes also scored twice and Connor Hellebuyck made 21 saves for the torrid Devils, who are 19-4-0 since Oct.",
+          "headline": "‘No Doubt Who Outplayed Who’ — Dave Portnoy Disses Josh Allen After Tommy DeVito-Led Patriots Beat Bills in Week 13",
+          "summary": "‘No Doubt Who Outplayed Who’ — Dave Portnoy Rips Into Josh Allen After Tommy DeVito-led Patriots Beat Bills in Week 13 The New England Patriots handed the Buffalo Bills a painful 26-24 loss in Week 13, and they did it with backup quarterback Tommy DeVito under center. Patriots superfan Dave Portnoy was thrilled, and he had a message for Josh Allen.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/nico-hischier-career-best-5-032044206.html"
+          "url": "https://sports.yahoo.com/nfl/articles/no-doubt-outplayed-dave-portnoy-040606682.html"
         },
         {
           "headline": "NBA, EuroLeague negotiations are reportedly on a 'knife's edge': Here's what it means for NBA Europe",
@@ -875,16 +875,16 @@
           "url": "https://www.cbssports.com/nba/news/nba-euroleague-negotiations-what-that-means-for-nba-europe/"
         },
         {
+          "headline": "Gretchen Dolan scores season-high 20 and No. 19 Illinois women beat Chicago State 107-34",
+          "summary": "Gretchen Dolan scored a season-high 20 points and made six 3-pointers, Berry Wallace added 18 points, and No. 19 Illinois beat Chicago State 107-34",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/gretchen-dolan-scores-season-high-20-19-illinois-138731797"
+        },
+        {
           "headline": "England to host Nations League finals if they beat Norway",
           "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Rockets beat Suns to sweep 6-game homestand and improve to an NBA-best 13-1 at home",
-          "summary": "Alperen Sengun scored 35 points and the Houston Rockets beat the Phoenix Suns 121-110 on Sunday to sweep a six-game homestand and improve to an NBA-best 13-1 at home",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/rockets-beat-suns-sweep-6-game-homestand-improve-138710800"
         }
       ]
     },
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Kennedy Center Honors Photo Gallery: Billionaires, Country Stars, A Fox News Host & Melania Trump In A Gold Lamé Suit",
+          "summary": "At the Kennedy Center Honors tonight, President Donald Trump was joined by billionaires, country stars, Fox News personalities, current and former administration officials and the first lady in a gold lamé suit. Among the familiar faces: Bill Maher, Dr.",
+          "source": "Deadline",
+          "url": "https://deadline.com/gallery/kennedy-center-honors-photos-melania-trump-gold-suit/"
+        },
+        {
           "headline": "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
           "summary": "Mariah Carey will perform at Super Bowl LXI on Sunday, February 14, 2027, at SoFi Stadium in Los Angeles. Carey will be singing the National Anthem ahead of the big game, which will air live on ESPN, ABC, Disney+, ESPN Deportes, and Univision.",
           "source": "Deadline",
@@ -939,12 +945,6 @@
           "summary": "Director Adam McKay recently recounted how his Jeffrey Epstein miniseries was passed on by “every single” studio, streamer and network the team pitched, despite having Oscar-winning actress Laura Dern attatched to star. The producer attributed the rejection to there being a “minefield of subjects” creatives must avoid when trying to get things financed…",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/"
-        },
-        {
-          "headline": "‘The Gilded Age’s Gladys Is “Channeling Her Inner Big Bertha” Says Carrie Coon, & Taissa Farmiga Calls The Comparison “A Compliment”",
-          "summary": "Gladys Russell (Taissa Farmiga) has definitely embraced her elevated position in society as well as her place in the Russell family as of the sixth episode of The Gilded Age Season 4, in which she appears more like her mother than she ever has before, much to her brother’s chagrin. Following George Russell’s (Morgan Spector) […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/the-gilded-age-taissa-farmiga-mini-bertha-season-4-1237242898/"
         },
         {
           "headline": "Sinclair Promotes Adam Ware to Executive VP of Programming and Content Strategy",
@@ -983,16 +983,16 @@
           "url": "https://deadline.com/2026/12/lionsagate-board-very-focused-shareholder-value-ma-1237243601/"
         },
         {
-          "headline": "Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players",
-          "summary": "Netflix co-CEO Ted Sarandos called new content chief Peter Rice and former Warner Bros. Motion Picture co-chairs Pam Abdy and Michael De Luca, who recently entered the Netflix fold, “like-minded” and just what the giant streamer needs.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/netflix-ted-sarandos-praises-peter-rice-pam-abdy-mike-deluca-1237243295/"
-        },
-        {
           "headline": "Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards",
           "summary": "Variety landed 13 first-place wins at the 19th annual National Arts and Entertainment Journalism Awards, handed out by the Los Angeles Press Club on Sunday night in downtown Los Angeles. Reporter Ethan Shanfeld earned no less than five trophies in top categories for his signature feature writing built around sharp observations, intrepid reporting and the […]",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/"
+        },
+        {
+          "headline": "Hollywood Heavyweights to Testify Before Congress About Federal Film and TV Credit",
+          "summary": "Taylor Sheridan, Jeremy Renner, Ron Howard and Sean Astin are expected to appear before the House Ways & Means Committee on Thursday in support of the incentive legislation.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-jeremy-renner-to-speak-with-congress-push-for-federal-film-and-tax-credit-1236771114/"
         }
       ]
     },
@@ -1001,16 +1001,22 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Mike Love’s Cause of Death Revealed",
+          "summary": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/"
+        },
+        {
+          "headline": "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
+          "summary": "The 2026 Billboard China Global No.1s, jointly presented by Billboard China and TME Chart, has named Zhang Hanrui, a fourth-generation TF Family trainee, its winner, with his original single “Baby’s Horizon” earning him the top spot. Released on Oct.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/"
+        },
+        {
           "headline": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
           "summary": "In an era defined by dating apps, algorithms and digital connection, new research suggests the dance floor remains one of the most powerful social networks around. A study commissioned by AlphaTheta, the company behind Pioneer DJ, found that 52% of people aged 18-45 in the UK and Europe have met their partner or best friend through their local music scene.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/"
-        },
-        {
-          "headline": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
-          "summary": "Pink Floyd ’s The Dark Side of the Moon – which continues to be the record-holder as the album with the most weeks on the Billboard 200 chart – reaches a milestone 1,000th week on the tally this week. On the chart dated Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/"
         },
         {
           "headline": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
@@ -1023,15 +1029,9 @@
           "summary": "Also catch Heavensouls, Helen, Klein, Merzbow, and Vashti Bunyan at venues across the city in April",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/"
-        },
-        {
-          "headline": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
-          "summary": "It’s been nearly two years since they backed the Piano Man himself, but Joel’s longtime band is staying busy by booking gigs with longtime tribute band singer Mike DelGuidice on lead vocals",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-07T22:45:57-05:00"
+  "updatedAt": "2026-12-07T23:17:43-05:00"
 }
