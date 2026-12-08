@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+          "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        },
+        {
+          "headline": "Roblox’s AI game-making tool is rolling out in the US",
+          "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today . Players aged nine or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+        },
+        {
           "headline": "The Verge’s 2026 in review",
           "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
-        },
-        {
-          "headline": "New York Times sues SpaceX over Grok copyright infringement",
-          "summary": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
         },
         {
           "headline": "Hinge’s CEO Wants You to Get Offline",
@@ -28,12 +34,6 @@
           "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
-        },
-        {
-          "headline": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-          "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Boy charged in subway attack \"wasn't being loved enough,\" neighbor says",
-          "summary": "The then-12-year-old, who has since turned 13, is now being charged with second-degree murder in family court.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough/"
-        },
-        {
-          "headline": "Ocasio-Cortez announces Senate bid to replace Schumer",
-          "summary": "Alexandria Ocasio-Cortez announced Tuesday that she will run for Senate Minority Leader Chuck Schumer​'s seat.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/"
-        },
-        {
-          "headline": "Microsoft president warns AI is 'slipping beyond our control'",
-          "summary": "The Microsoft president warns that AI companies cannot be left to regulate themselves.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253"
-        },
-        {
-          "headline": "Far right takes power in German state for first time since World War Two",
-          "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "headline": "TRNSMT organisers axe Scotland's biggest music festival",
+          "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "'Knock louder, wait longer': Parcel delivery firms may face stricter rules",
-          "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+          "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Have an iPhone 15 or 16? File a claim by December 21 for up to $95.",
+          "summary": "Apple agreed to pay $250 million to settle claims that it misled customers about Siri's Apple Intelligence features.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/"
+        },
+        {
+          "headline": "Trump scrutinized for putting $300 million in TikTok settlement money towards D.C. projects",
+          "summary": "President Trump is facing criticism for his plan to use $300 million from a TikTok settlement to pay for his construction projects in Washington, D.C. CBS News' Weijia Jiang has more on this.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/trump-scrutinized-for-putting-300-million-in-tiktok-settlement-money-towards-dc-projects/"
+        },
+        {
+          "headline": "Chinese chef's US death sparks outrage in China as Asian stars pay tribute",
+          "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130304261418299817",
+          "created_at": "2026-12-08T14:11:29.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "OpenAI's Intelligence and Investigations team flagged Tumbler Ridge shooter Jesse Van Rootselaar's ChatGPT messages in June 2025 and urged leadership to alert Canadian police.\n\nExecutives, including company lawyers, rejected the push. They cited user privacy and argued she was https://t.co/cX3l1X2hJX",
+          "url": "https://x.com/Osint613/status/2130304261418299817",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130302725866815573",
+          "created_at": "2026-12-08T14:05:23.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Now that AOC is not running for President in 2028, get ready for the radical left to run a jihadist Muslim. \n\nWouldn’t be shocked if they ran Abdul El-Sayed. Mamdani was born in Africa, so he can’t run. \n\nThe death of America is near. Hope everyone is preparing.",
+          "url": "https://x.com/LauraLoomer/status/2130302725866815573",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130301959772971367",
+          "created_at": "2026-12-08T14:02:20.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Why is Meta so bad at this\n\nThis is just metaverse in a keychain https://t.co/Myx7q3C2YY",
+          "url": "https://x.com/Timcast/status/2130301959772971367",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130301461242212654",
+          "created_at": "2026-12-08T14:00:22.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Lebanese President Joseph Aoun signed a decree moving the case of the Hezbollah explosives truck to the Supreme Judicial Council.\n\nAoun: \"We have no problem with Hezbollah as a party, nor with the Shiites, but we have a problem with Hezbollah's weapons. Many Shiites today support",
+          "url": "https://x.com/Osint613/status/2130301461242212654",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130300853219459263",
+          "created_at": "2026-12-08T13:57:57.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/8/26 https://t.co/0ypBFvhsQ0",
+          "url": "https://x.com/glennbeck/status/2130300853219459263",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130300528663937487",
+          "created_at": "2026-12-08T13:56:39.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WATCH: Massive four-alarm fire engulfs another historic church overnight.\n\nDramatic footage shows flames tearing through Faith United Church in Fitchburg as firefighters battle the devastating blaze.\n\nThe cause of the fire remains \"unknown.\" 🙏 \n\nhttps://t.co/ncwN7ob6qb",
+          "url": "https://x.com/RealAmVoice/status/2130300528663937487",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130300008968995077",
+          "created_at": "2026-12-08T13:54:35.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "AOC rules out a presidential run. She's going for Schumer's Senate seat in 2028. https://t.co/4ZGknv6x2F https://t.co/BvzKk8C1pv",
+          "url": "https://x.com/Osint613/status/2130300008968995077",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130299900625596754",
+          "created_at": "2026-12-08T13:54:10.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Pahlavi to Iranians: Help Me Take Down the Islamic Republic\n\nReza Pahlavi renewed his call for supporters to join the effort to bring down Iran’s Islamic regime.\n\n“Contact my team on Telegram at @BarkhiziranBot and take an active part in the struggle to bring down the Islamic https://t.co/paIieKMXKJ",
+          "url": "https://x.com/Osint613/status/2130299900625596754",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130298924405555369",
+          "created_at": "2026-12-08T13:50:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@POTUS presses Senate to act now to get judges confirmed. https://t.co/ARZ4cbHXbh",
+          "url": "https://x.com/RealAmVoice/status/2130298924405555369",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130297943487902126",
           "created_at": "2026-12-08T13:46:23.000Z",
@@ -189,42 +279,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2130285385624310112",
-          "created_at": "2026-12-08T12:56:29.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Only a handful of Hezbollah supporters showed up today for protests at the Grand Serail in Beirut. https://t.co/zzczBmC7fi",
-          "url": "https://x.com/Osint613/status/2130285385624310112",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130284708177039675",
-          "created_at": "2026-12-08T12:53:47.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Imam Hammad El-Ameen, delivering a Friday sermon in Tennessee:\n\n\"Americans are upset about Muslims gaining political influence. The angrier they get, the more Allah opens their hearts to accept Islam.\"\n\n\"Over 20,000 Americans convert every year.\"\n\n\"Islam will dominate all aspects",
-          "url": "https://x.com/Osint613/status/2130284708177039675",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130284509061145011",
           "created_at": "2026-12-08T12:53:00.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
           "text": "The $1.43 a share of deal dilution is the easy excuse for the J&amp;J miss, but the release cuts the other way too. Strip those transactions out of both years and EPS growth is 5.9% at the midpoint, below the 7.8% headline, with another $0.25 lost to the dollar's run since October. https://t.co/lWImBZolbS",
           "url": "https://x.com/_Investinq/status/2130284509061145011",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130275262151508238",
-          "created_at": "2026-12-08T12:16:15.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "An Iranian student interrupted a speech by the spokesperson for Pezeshkian's government at Amirkabir University, blaming the U.S. and Israel for the leader's death and accusing officials of doing nothing in response.\n\n\"They martyred our leader. What did you do about it? You just",
-          "url": "https://x.com/Osint613/status/2130275262151508238",
           "verified": true,
           "verified_type": "blue"
         },
@@ -249,32 +309,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130270186020233639",
-          "created_at": "2026-12-08T11:56:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "In a historic vote, the AfD now leads a German state government for the first time.\n\nUlrich Sigmund was elected prime minister of Saxony-Anhalt after the vote went to a second round. He is the first prime minister from the AfD anywhere in Germany.\n\nNo leader from the extreme https://t.co/ssM96fcYUb",
-          "url": "https://x.com/Osint613/status/2130270186020233639",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130268570776985847",
           "created_at": "2026-12-08T11:49:40.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "One way or another, we are going to force anyone running in 2028 to address the threat of Islam and the Muslim Brotherhood.\n\n I’m very much becoming a single issue voter now.",
           "url": "https://x.com/LauraLoomer/status/2130268570776985847",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130268197517508785",
-          "created_at": "2026-12-08T11:48:11.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Holy ratio.\n\nPosted from Qatar of course. https://t.co/kPZxiaunFZ",
-          "url": "https://x.com/LauraLoomer/status/2130268197517508785",
           "verified": true,
           "verified_type": "blue"
         },
@@ -479,26 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130118828650610794",
-          "created_at": "2026-12-08T01:54:39.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MLB PITCH-RIGGING SCANDAL: EMMANUEL CLASE FOUND GUILTY ON ALL COUNTS\n\n@slickricksports reports on the conviction of former Cleveland Guardians pitcher Emmanuel Clase in a shocking sports betting scandal.\n\nClase was found guilty on all counts, while teammate Luis Ortiz was https://t.co/2NJhhYoTcu",
-          "url": "https://x.com/RealAmVoice/status/2130118828650610794",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130115287311618487",
-          "created_at": "2026-12-08T01:40:34.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "The California Assembly will open each floor session with a land acknowledgment, becoming the first chamber in the U.S. to make that woke virtue signal mandatory. https://t.co/z8tAFrmadS",
-          "url": "https://x.com/RealAmVoice/status/2130115287311618487",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130113404316909803",
           "created_at": "2026-12-08T01:33:05.000Z",
           "author_name": "Sport & State",
@@ -599,16 +619,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130061448621793341",
-          "created_at": "2026-12-07T22:06:38.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "@RaymondIbrahim5 Check out our full conversation here.\nhttps://t.co/RPoYHRR581",
-          "url": "https://x.com/glennbeck/status/2130061448621793341",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130055741323305349",
           "created_at": "2026-12-07T21:43:57.000Z",
           "author_name": "SightBringer",
@@ -699,16 +709,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130019918569435553",
-          "created_at": "2026-12-07T19:21:37.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Elon Musk Says MONARCHY Could Be AWESOME https://t.co/HqN83uyR2Z",
-          "url": "https://x.com/Timcast/status/2130019918569435553",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130017173741392290",
           "created_at": "2026-12-07T19:10:42.000Z",
           "author_name": "Matt Walsh",
@@ -785,22 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
-          "summary": "Rep. Alexandria Ocasio-Cortez, D-N.Y., announced Tuesday she will run for Senate in 2028 to succeed Sen.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297"
+          "headline": "Ocasio-Cortez announces Senate bid to replace Schumer",
+          "summary": "Alexandria Ocasio-Cortez announced Tuesday that she will run for Senate Minority Leader Chuck Schumer​'s seat.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/"
         },
         {
           "headline": "Nancy Pelosi to give farewell address tonight from House floor",
           "summary": "House Speaker emerita Nancy Pelosi will deliver her final speech on the House floor on Tuesday night as she prepares to retire after nearly 40 years in Congress.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
-        },
-        {
-          "headline": "Supreme Court to hear fight over Arizona voting laws",
-          "summary": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
         },
         {
           "headline": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
@@ -813,6 +807,12 @@
           "summary": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+        },
+        {
+          "headline": "Supreme Court weighs proof of citizenship to register to vote in Arizona",
+          "summary": "This year’s elections may be over, but legal fights over voting rules continue at the Supreme Court on Tuesday as the justices tackle two restrictions imposed by Republicans in Arizona.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229"
         }
       ]
     },
@@ -821,34 +821,34 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-          "summary": "The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/fed-interest-rate-hike-anticipated-inflation-remaining-stubbornly-138745697"
-        },
-        {
-          "headline": "Britain will ban children under 16 from social media platforms from May",
-          "summary": "Children will be banned from holding accounts on social media platforms, such as Instagram, Snapchat and TikTok, under plans being introduced by the U.K. government from next May",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/britain-ban-children-16-social-media-platforms-138745886"
-        },
-        {
-          "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-          "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+          "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
         },
         {
-          "headline": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-          "summary": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+          "headline": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
+          "summary": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
+          "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html"
         },
         {
-          "headline": "ACA sign-ups expected to decline again with enrollment hurdles",
-          "summary": "Enrollment challenges, combined with another year of premium hikes, have led to projections that the number of people who opt for Affordable Care Act coverage is likely to be smaller this season.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/aca-open-enrollment-expected-decline-anti-fraud-hurdles/"
+          "headline": "A far-right party will lead a German state for the first time since the Nazi era",
+          "summary": "A far-right government will lead a German state for the first time since World War II",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/party-govern-german-state-time-nazi-era-138746871"
+        },
+        {
+          "headline": "The merger between Tesla and SpaceX has been called off",
+          "summary": "A merger between the two tech giants would have consolidated enormous power with Elon Musk, the CEO of both.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off"
+        },
+        {
+          "headline": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access",
+          "summary": "Water",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/water-unveil-blue-access-coalition-world-bank-raise-138745793"
         }
       ]
     },
@@ -856,6 +856,12 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
+        {
+          "headline": "Coastal Carolina HC Ryan Beard makes offensive coordinator change after 4-8 debut season",
+          "summary": "Coastal Carolina Chanticleers head coach Ryan Beard announced Monday morning that the program and offensive coordinator Nick Petrino had mutually agreed to part ways after one season, and less than half an hour later Petrino’s next stop was being reported, one that would put him back on his father’s staff. The UTEP Miners are expected to hire Petrino as…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/coastal-carolina-hc-ryan-beard-140323600.html"
+        },
         {
           "headline": "Seahawks' outlook after rout of Cowboys | Michigan's pivot after DeBoer spurn",
           "summary": "Plus, we rank all 42 college bowl games",
@@ -879,12 +885,6 @@
           "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
-        },
-        {
-          "headline": "James Dolan's clear message to New York Knicks players with Donald Trump Championship ring",
-          "summary": "Photo by Al Bello/Getty Images New York Knicks owner James Dolan presenting US President Donald Trump with an NBA Championship gets a new perspective. The New York Knicks winning the 2026 NBA Championship put an end to a title drought of 53 years, as the city celebrated the achievement.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/james-dolans-clear-message-york-133823474.html"
         }
       ]
     },
@@ -893,10 +893,22 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Sofia Franklyn’s ‘Daddy Issues’ to Become Netflix Movie in Michael De Luca and Pam Abdy’s First Deal at Streamer",
-          "summary": "Sofia Franklyn’s bestselling memoir, “Daddy Issues,” is being turned into a movie at Netflix in former Warner Bros. film chiefs Michael De Luca and Pam Abdy’s first deal at the streamer.",
+          "headline": "Misan Harriman to Be Honored With Lucie Award (EXCLUSIVE)",
+          "summary": "Misan Harriman has been unveiled one of the winners of next year’s Lucie Awards, one of the photography world’s most prestigious international honors. The Oscar-nominated filmmaker, photographer and activist — who was the subject of last year’s doc feature “Shoot the People” — is set to receive the achievement in documentary award.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627/"
+          "url": "https://variety.com/2026/film/global/misan-harriman-to-be-honored-with-lucie-award-1236968591/"
+        },
+        {
+          "headline": "Andrew Garfield and Jesse Eisenberg Reunite 16 Years After ‘The Social Network’ to Discuss Sam Altman, ‘The Debut’ and Why David Fincher Did So Many Takes",
+          "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/features/andrew-garfield-jesse-eisenberg-socal-network-ai-sam-altman-1236966509/"
+        },
+        {
+          "headline": "International Literary Properties Acquires Interest in Literary Works of August Wilson",
+          "summary": "Under the pact, ILP will work with the estate and Wilson's widow Constanza Romero Wilson to take an active role in shepherding his works across stage productions, publishing, film, TV, audio and more.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/august-wilson-adaptations-international-literary-properties-1236770047/"
         },
         {
           "headline": "‘Avengers: Doomsday’ Stars Channing Tatum, Simu Liu Tease Gambit, Shang-Chi Fight Scene: “I Got to Dance With Magic Mike”",
@@ -905,22 +917,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-stars-channing-tatum-simu-liu-tease-scene-1236771786/"
         },
         {
-          "headline": "Annecy Winner ‘The Violinist’ Heads to China as Director Ervin Han Readies ‘Wula’",
-          "summary": "“The Violinist,” the animated feature that took the top prize at Annecy in June, opens in Chinese cinemas on Dec. 12 as its North American awards-season campaign continues.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/annecy-winner-violinist-china-director-wula-1236968583/"
-        },
-        {
-          "headline": "How ‘Animol’ Found a Prison to Film Despite Flooding and “Marvel Money” Hurdles",
-          "summary": "The feature directorial debut of 'Adolescence' actor Ashley Walters was in the spotlight at Focus 2026 in London.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/animol-found-prison-to-film-despite-flooding-marvel-money-1236771757/"
-        },
-        {
-          "headline": "Jesse Eisenberg is great in a crisis — and 'bad in normal life'",
-          "summary": "The Debut is based on his own experiences in community theater. He's shown above at the 2025 Film Independent Spirit Awards in Santa Monica, Calif.'/> Eisenberg suffered from debilitating anxiety as a kid and still struggles with insecurity.",
+          "headline": "2027 Golden Globe nominations: The full list",
+          "summary": "Lots of love for The Odyssey, La Bola Negra and The Invite in the Golden Globes nominations, announced Monday morning.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6063576/jesse-eisenberg-the-debut"
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6058163/2027-golden-globe-nominations-list"
         }
       ]
     },
@@ -929,28 +929,28 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Prime Video Lines Up Multi-Year Children & Family Programming Deal With Andy Heyward’s Kartoon Studios",
+          "summary": "EXCLUSIVE: Prime Video has struck a wide-ranging children’s and family entertainment deal with Andy Heyward’s Kartoon Studios. The multi-year agreement is one of the most significant Amazon’s streamer has entered into in some time, with a commitment for Kartoon to produce at least five animated series each year for five years.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/prime-video-andy-heyward-kartoon-studios-1237244015/"
+        },
+        {
+          "headline": "Fox’s Microdrama Gamble: Analyzing Holywater Deal One Year On",
+          "summary": "EXCLUSIVE: Just over a year ago, Fox entered the microdrama arena with a splashy investment and content pact with Ukrainian vertical video powerhouse Holywater Tech. One year on, Holywater’s co-founder told Deadline the duo are burrowing through the Fox back catalogue to discover the next big vertical IP and are pondering a feature film version […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/"
+        },
+        {
+          "headline": "Andrew Tate’s Ties to Trump Sons Exposed in ‘Andrew Tate: Toxic Empire’",
+          "summary": "In previous episodes of “Andrew Tate: Toxic Empire,” a four-part Investigation Discovery/HBO Max docuseries, we hear from the manosphere figure’s rape accusers and former minions, all of whom share horror stories about being exploited by the follicly challenged, women-despising provocateur. The finale of “Toxic Empire,” airing Dec.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/andrew-tate-barron-trump-donald-trump-jr-toxic-empire-hbo-1236968004/"
+        },
+        {
           "headline": "TKO Group Sets Multi-Year Event Commitment in Florida, WWE to Build New Performance Center in Orlando",
           "summary": "TKO Group has signed a multi-year pact with the state of Florida to bring multiple events to the U.S. state over the next several years.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/tko-group-florida-deal-wwe-new-performance-center-orlando-1236967930/"
-        },
-        {
-          "headline": "‘Harry Potter’ Director Mark Mylod Says “Not One Gigabyte” Of AI Has Been Used In HBO Series",
-          "summary": "Hogwarts students may be taught the complex magic of conjuration, but Harry Potter‘s creative team has not used AI to create something from nothing on the HBO series. During an interview with Deadline, Harry Potter‘s lead director Mark Mylod said the show has eschewed artificial intelligence in adapting J.K.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/"
-        },
-        {
-          "headline": "BBC Boss Matt Brittin To Address Staff Amid Anxiety Over Funding “Horror Show”",
-          "summary": "EXCLUSIVE: Matt Brittin, the BBC’s director general, will attempt to calm internal jitters about the broadcaster’s future during an all-staff address this week. At a perilous moment for the BBC, Brittin will field questions from employees during his monthly town hall meeting on Wednesday.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/bbc-matt-brittin-address-staff-anxiety-over-funding-1237244024/"
-        },
-        {
-          "headline": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ but We ‘Have Quarterly Earnings Reports to Think About’",
-          "summary": "On Monday night’s episode of “The Daily Show,” Jon Stewart once again took aim at Nvidia CEO Jensen Huang, this time focusing on the ousted-then-reinstated exec’s recent congressional hearing. “The country still finds itself immersed in the scandal of one video founder Jensen Huang, who runs a trillion-dollar tech company while dressing like his own […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/jon-stewart-daily-show-jensen-huang-nvidia-oppenheimer-1236968472/"
         },
         {
           "headline": "Samuel L. Jackson on ‘Frisco King’ Pivoting From ‘NOLA King’ and His Dream Taylor Sheridan Crossovers",
@@ -965,16 +965,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Amazon Inks Major Creator Deal With Kai Cenat, Including TV, Movie Options",
+          "summary": "The influencer, the top streamer on Twitch, also signed an exclusive first-look and development deal with Amazon MGM Studios.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/digital/amazon-kai-cenat-tv-movie-deal-creators-1236770832/"
+        },
+        {
           "headline": "Formula 1 Wants to Be a Hollywood Lifestyle Brand",
           "summary": "At the Las Vegas Grand Prix, stars were everywhere as the racing circuit inks live music and experiences partnerships across the industry: \"It is the greatest unscripted thing that anybody can be around.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/inside-f1-las-vegas-stars-music-culture-relevance-1236767679/"
-        },
-        {
-          "headline": "Wrestlemania Coming to Orlando as TKO Inks Financial Incentive Deal With Florida",
-          "summary": "WWE will also build a new performance center in Orlando, with UFC bringing events to cities across Florida.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/wwe-tko-florida-orlando-events-deal-1236771250/"
         },
         {
           "headline": "Lionsgate Board “Very Focused On Shareholder Value” Says Vice Chair Amid M&A Speculation",
@@ -983,16 +983,16 @@
           "url": "https://deadline.com/2026/12/lionsagate-board-very-focused-shareholder-value-ma-1237243601/"
         },
         {
-          "headline": "Who’s to Blame for Los Angeles’ Production Crisis?",
-          "summary": "Permit office FilmLA took the brunt of criticism at a city council meeting on Monday as local officials and activists have debated how to cut red tape and costs.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/los-angeles-production-crisis-1236771492/"
+          "headline": "Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards",
+          "summary": "Variety landed 13 first-place wins at the 19th annual National Arts and Entertainment Journalism Awards, handed out by the Los Angeles Press Club on Sunday night in downtown Los Angeles. Reporter Ethan Shanfeld earned no less than five trophies in top categories for his signature feature writing built around sharp observations, intrepid reporting and the […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/"
         },
         {
-          "headline": "Production Assistants United Unionizes Its First Amazon MGM Studios Production",
-          "summary": "Support staffers on 'Fallout’ on Monday elected to join the labor organization, which is affiliated with LiUNA Local 724.",
+          "headline": "Wrestlemania Coming to Orlando as TKO Inks Financial Incentive Deal With Florida",
+          "summary": "WWE will also build a new performance center in Orlando, with UFC bringing events to cities across Florida.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/fallout-production-assistants-unionize-1236771465/"
+          "url": "https://www.hollywoodreporter.com/business/business-news/wwe-tko-florida-orlando-events-deal-1236771250/"
         }
       ]
     },
@@ -1001,10 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "EDM Musical ‘The Heart’ Is Coming to Broadway, With a New Song: ‘Inspired by Oklou, Fred Again.., Avicii, Charlotte de Witte & So Many Others’",
-          "summary": "Acclaimed musical The Heart , which features a score made of dance/electronic music, is getting a Broadway run. A production from Roundabout Theatre Company, the show will move to Broadway’s Gerald Schoenfeld Theatre this spring, officially opening on March 21.",
+          "headline": "New Study Values Global Music Copyrights at $51.1 Billion — But Fears ‘Bubble Trouble’ for Music Catalogs",
+          "summary": "Former chief economist of Spotify and PRS and author of Pivot, Will Page has released his latest annual global value of music copyright report, noting that growth accelerated in 2025 to 7.6%, reaching $51.1 billion. In total, this means the value of copyright music — including master recordings and publishing — has nearly doubled in the last decade, up…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/the-heart-edm-musical-moving-broadway-eisendrath-interview-1236398262/"
+          "url": "https://www.billboard.com/pro/will-page-study-values-global-music-copyright-51-billion/"
+        },
+        {
+          "headline": "NewJeans to Return in 2027 as Duo With New Album",
+          "summary": "K-pop girl group NewJeans will return in 2027 after a two-year hiatus with a radically different look. According to a statement from the group’s label, the act that once boasted five members will move forward as a duo, with a new album slated for release next year.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/newjeans-return-2027-duo-new-album-haerin-hyein-1236398563/"
         },
         {
           "headline": "Ron Wood Announces First North American Solo Tour in 34 Years",
@@ -1014,15 +1020,9 @@
         },
         {
           "headline": "Mike Love’s Cause of Death Revealed",
-          "summary": "Two weeks after the passing of the Beach Boys ‘ Mike Love , the singer’s cause of death has been revealed. According to TMZ , Love, 85, was fighting cancer and heart disease in the months leading up to his death on Nov.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-cause-of-death-1236398536/"
-        },
-        {
-          "headline": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
-          "summary": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z's headlining halftime gig",
+          "summary": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/"
+          "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/"
         },
         {
           "headline": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T08:49:31-05:00"
+  "updatedAt": "2026-12-08T09:14:01-05:00"
 }
