@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Steven Cheung, Trump communications director, to depart White House",
+          "summary": "Steven Cheung was hired during President Trump's 2016 campaign and has worked for him since then.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/"
+        },
+        {
           "headline": "Principal Financial 401(k) plan users locked out of their accounts",
           "summary": "Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/"
+        },
+        {
+          "headline": "MPs approve initial £3bn to begin revamp of Parliament",
+          "summary": "A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -54,22 +66,10 @@
           "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
         },
         {
-          "headline": "What happens when you miss a debt payment — and how to recover fast",
-          "summary": "A missed debt payment can have lasting consequences, but how quickly you respond could make a big difference.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/what-happens-when-you-miss-debt-payment-how-to-recover-fast/"
-        },
-        {
           "headline": "Prince William serves beers at Christmas market in Birmingham",
           "summary": "The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Iran live updates: Qatar condemns attack on LNG tanker in Strait of Hormuz",
-          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130409036264927342",
+          "created_at": "2026-12-08T21:07:49.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "On Tilt is LIVE: NFL Week 14 Line Moves &amp; CFP Early Lookaheads + NBA Cup Semifinal Picks 🔥\nhttps://t.co/Y9QdCCfwqI",
+          "url": "https://x.com/SportNState/status/2130409036264927342",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130407269695185143",
+          "created_at": "2026-12-08T21:00:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WAPO GLORIFIES AFGHAN BOY DEVIANCE, SEAL WARNS DITCH AI | BOLLING SHOW https://t.co/cBhz8LYPVZ",
+          "url": "https://x.com/RealAmVoice/status/2130407269695185143",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130406912579743943",
+          "created_at": "2026-12-08T20:59:23.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "U.S. President Donald Trump: \n\n\"I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will https://t.co/GzCQ6b4KBu",
+          "url": "https://x.com/Osint613/status/2130406912579743943",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130405183138238676",
+          "created_at": "2026-12-08T20:52:31.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Historian and author @RaymondIbrahim5 sets the record straight on the Crusades, shattering the mainstream narrative most people have been taught:\n\n“Imagine a caliphate, an entire empire. And keep in mind, during these years, Europe is the underdog, okay? These caliphates were the https://t.co/VZNbHU6fsG",
+          "url": "https://x.com/glennbeck/status/2130405183138238676",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130404366637010952",
+          "created_at": "2026-12-08T20:49:16.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Americans are increasingly concerned about their jobs:\n\nThe perceived probability among US consumers of losing a job within the next 12 months increased +1.5 percentage points in November, to 15.4%, its highest since March 2025.\n\nThis also marks the largest monthly increase in 20 https://t.co/8n1iON9rXa",
+          "url": "https://x.com/KobeissiLetter/status/2130404366637010952",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130401442385310099",
           "created_at": "2026-12-08T20:37:39.000Z",
@@ -209,16 +259,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130393577591038186",
-          "created_at": "2026-12-08T20:06:24.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "United Arab List head: Replacing the Netanyahu government is a major achievement.\n\nThe party will back an Eisenkot government and is in contact with his camp.\n\nAl-Hadath",
-          "url": "https://x.com/Osint613/status/2130393577591038186",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130392298056003620",
           "created_at": "2026-12-08T20:01:19.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -267,16 +307,6 @@
           "url": "https://x.com/elonmusk/status/2130387112579182788",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130386703362007503",
-          "created_at": "2026-12-08T19:39:05.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Billions in alleged AI technology smuggling, a Supreme Court showdown over deportations and a behind-the-scenes look at Christmas inside the White House!\n\nRAV White House Correspondent @taymitchell_tv breaks down the day’s biggest stories, including the DOJ’s expanding https://t.co/wbFIHfiyci",
-          "url": "https://x.com/RealAmVoice/status/2130386703362007503",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130386278852198891",
@@ -479,16 +509,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130356196641046990",
-          "created_at": "2026-12-08T17:37:52.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US-based employers announced plans to hire 22,884 workers in November, up +152% YoY, marking the largest November total since 2022.\n\nTransportation led the surge with 17,000 announced positions, followed by Automotive at 2,390, and Industrial Goods at 1,085. https://t.co/va6qfAEapA",
-          "url": "https://x.com/KobeissiLetter/status/2130356196641046990",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130355907422753129",
           "created_at": "2026-12-08T17:36:43.000Z",
           "author_name": "Laura Loomer",
@@ -669,16 +689,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130287051245224231",
-          "created_at": "2026-12-08T13:03:06.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "TODAY on Hutton &amp; Withrow:\n\n🏈 DeBoer stays, but Bama fans are OUT\n〽️ Michigan's search continues\n⚔️ Titans fans call out Cam Ward critics\n🍊 Bishop wins Burlsworth Trophy\n👀 Ohio State opts out https://t.co/f2nx7z5mzK",
-          "url": "https://x.com/SportNState/status/2130287051245224231",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130109405941096715",
           "created_at": "2026-12-08T01:17:12.000Z",
           "author_name": "Glenn Beck",
@@ -705,16 +715,6 @@
           "author_handle": "glennbeck",
           "text": "If you want a real white pill about where America is headed, look at what a manufacturing tech company called Dirac just mapped: 965 major factory projects announced across the U.S. since 2021. This is a massive step towards once again making computer chips, medicine, steel, https://t.co/PunsXVbYl9",
           "url": "https://x.com/glennbeck/status/2130083685676220867",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130071103577927909",
-          "created_at": "2026-12-07T22:45:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "This is the mom of one of the teens involved in that brutal Brooklyn subway attack.\n\nWatch her swear up and down that her daughter has never been in trouble, right before admitting her daughter wore an ankle bracelet for six months for “finding” and “using” someone else’s credit https://t.co/OXPwTlLCkK",
-          "url": "https://x.com/glennbeck/status/2130071103577927909",
           "verified": true,
           "verified_type": "blue"
         },
@@ -755,6 +755,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "How AOC 'exploded the possibility' of who can be in politics",
+          "summary": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
+        },
+        {
           "headline": "House unveils bill to avoid shutdown as Senate eyes broader deal",
           "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
           "source": "CBS News",
@@ -777,12 +783,6 @@
           "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
-        },
-        {
-          "headline": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-          "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028. (Image credit: Aaron Schwartz)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
         }
       ]
     },
@@ -827,16 +827,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Three takeaways from UCLA football going to the Sun Bowl to face SMU",
-          "summary": "The UCLA Bruins will look to defeat the SMU Mustangs in the Sun Bowl to finish off the 2026 season . Entering the final game of the year, here are three takeaways from the matchup.",
+          "headline": "Cowboys' X-factor revealed by ESPN as 1st-round rookie, but not Caleb Downs",
+          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/three-takeaways-ucla-football-going-203221478.html"
-        },
-        {
-          "headline": "How edge rusher Tobi Osunsanmi made history for Indiana football",
-          "summary": "BLOOMINGTON — Edge rusher Tobi Osunsanmi became the first Hoosier to win Big Ten defensive player of the year Dec. 8, headlining a clutch of awards for the two-time defending conference champions.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/edge-rusher-tobi-osunsanmi-made-203211328.html"
+          "url": "https://sports.yahoo.com/nfl/articles/cowboys-x-factor-revealed-espn-205742450.html"
         },
         {
           "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
@@ -855,6 +849,12 @@
           "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
+        },
+        {
+          "headline": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
+          "summary": "Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 for their eighth straight win",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-career-best-5-points-devils-rout-138743800"
         }
       ]
     },
@@ -875,16 +875,16 @@
           "url": "https://variety.com/2026/film/news/never-stop-chasing-documentary-1236969070/"
         },
         {
+          "headline": "The Black List 2026: Two Nerds Steal Guy Fieri’s Lamborghini, Three Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netflix",
+          "summary": "The invention of Four Loko. The invention of Netflix.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/the-black-list-2026-guy-fieri-four-loko-netflix-1236968283/"
+        },
+        {
           "headline": "Patrick Wilson Joins Denzel Washington in Crime Thriller at Amazon MGM, United Artists (Exclusive)",
           "summary": "Christopher McQuarrie is directing the feature that will be granted a theatrical release in 2027.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/"
-        },
-        {
-          "headline": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Movie Budgets to ‘Addressable Audience’",
-          "summary": "Skydance is poised to spend some $30 billion on content in 2027 — but with respect to movies, the newly merged company will be writing checks with more “discipline,” chairman and CEO David Ellison said. “I don’t want to speak about ill of anyone that was there previously, but I think some of the mistakes […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/"
         },
         {
           "headline": "Jesse Eisenberg is great in a crisis — and 'bad in normal life'",
@@ -899,22 +899,22 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Poser’: YA Drama Series Sets Netflix Release Date, Unveils Trailer",
-          "summary": "Netflix has set January 7 for the premiere of Poser, its upcoming YA psychological thriller series starring Sadie Stanley, Daisy Jelley and Annie Murphy. The streamer also released the first trailer, which you can see above.",
+          "headline": "‘Only Murders In The Building’ Season 6 Release Schedule: When Do New Episodes Arrive?",
+          "summary": "Selena Gomez, Martin Short and Steve Martin will be solving crime across the pond in London for Season 6 of Only Murders in the Building. And if viewers found the cast stacked in previous seasons, they should be prepared for many more new additions such as Bridgerton’s Nicola Coughlan, Rivals’ David Tennant, Olivia Colman and […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/poser-ya-drama-series-release-date-netflix-trailer-photos-1237244500/"
+          "url": "https://deadline.com/2026/12/only-murders-in-the-building-season-6-release-schedule-1237244531/"
+        },
+        {
+          "headline": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
+          "summary": "Grand Theft Auto VI could point the way for how viewers experience an NBA game on TV, league commissioner Adam Silver believes. The video game’s blockbuster debut last month, which netted $4 billion on opening day alone, disrupted a range of activities and businesses across many parts of society.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/gta-6-nba-adam-silver-lakers-gambling-1237244460/"
         },
         {
           "headline": "How ‘The Gilded Age’ Centers Women and Power",
           "summary": "The latest episode of season four teased a Bertha transformation many have rooted for, and was quite revealing for several other characters.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-women-power-1236772142/"
-        },
-        {
-          "headline": "‘Harry Potter’ TV Series Due To Hit HBO Christmas 2026: Everything We Know About The Cast, Who’s Creating It, What J.K. Rowling Says & More",
-          "summary": "There will be another season of HBO Max’s Harry Potter TV series. The new Harry, Ron and Hermione have received their Hogwarts admission letters, as have the newest additions — four out of Ron’s six siblings.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-tv-series-max-release-date-cast-1235323284/"
         },
         {
           "headline": "The Rebirth of Sofia Wylie: How ‘The Body’ Helped the Actress Leave Child Stardom Behind",
@@ -935,16 +935,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "AGBO Unveils Winner Of The Russo Brothers’ Italian American Filmmaker Forum",
+          "summary": "EXCLUSIVE: AGBO and the Italian Sons and Daughters of America (ISDA) have announced that Leather Flowers, directed by Lucie Reese, is the winner of the 2026 Russo Brothers Italian American Filmmaker Forum (RBIAFF). Earlier this year, five filmmakers each received a $10,000 production grant to create a short film exploring the Italian American experience.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/russo-brothers-italian-american-filmmaker-winner-agbo-1237244551/"
+        },
+        {
           "headline": "New York Times “Uniquely Positioned” To Drive Letterboxd Growth, CEO Says, After $330 Million Acquisition",
           "summary": "New York Times president and chief executive Meredith Kopit Levien sees the company’s deal for popular cinephile social platform Letterboxd driving subscribers, revenue and profit as its newest “quality” vertical after great success with sports, games, recipes and shopping. “Our essential subscription strategy is about building products that are so good,…",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/new-york-times-letterboxd-growth-1237244187/"
-        },
-        {
-          "headline": "Skydance’s Ynon Kreiz Says Despite All The Cost Cutting Talk, “Ultimately This Is A Growth Story” As Co-CEOs Outline Strategy",
-          "summary": "Skydance brass wasn’t asked and didn’t comment on looming layoffs during a media conference Q&A Tuesday but said they’re on track for $6 billion of cost savings in three years. “With so much conversation about integration and cost cutting, which is an important part of the strategy, ultimately this is a growth story,” said co-CEO […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/skydance-david-ellison-ynon-kreiz-cost-cutting-growth-1237244203/"
         },
         {
           "headline": "Streaming Users Are Really Settling Into Their Subscription Choices",
@@ -953,16 +953,16 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/streaming-subscription-signups-churn-fall-2026-data-update-1236771905/"
         },
         {
-          "headline": "From ‘Betrayal’ to ‘Love Trapped,’ 2026 Was the Year of Nancy Glass Podcasts",
-          "summary": "And 2027 could be even bigger for Glass Entertainment.",
+          "headline": "Ynon Kreiz Says Skydance “Can Compete With YouTube” in Viewers",
+          "summary": "And David Ellison declares: \"AI enhances the value of IP.\"",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/top-2026-true-crime-podcasts-betrayal-love-trapped-nancy-glass-1236769052/"
+          "url": "https://www.hollywoodreporter.com/business/business-news/ynon-kreiz-skydance-vs-youtube-david-ellison-talks-ai-1236772112/"
         },
         {
-          "headline": "Why YouTube Is Pushing for a Federal Production Tax Credit to Include Creators",
-          "summary": "YouTube has been regarded as a major catalyst for the creator economy. It now wants to make “creator” an official job for the purposes of federal tax breaks.",
+          "headline": "Smart Policy Decisions Made Now Will Drive the Creator Economy to New Heights in the Future (Guest Column)",
+          "summary": "Throughout my career at the intersection of the technology and creative industries, one constant has been clear: true progress happens when innovators reimagine what’s possible. In the entertainment world, YouTube creators are driving that exact dynamism as the startups of Hollywood.",
           "source": "Variety",
-          "url": "https://variety.com/2026/digital/news/youtube-federal-production-tax-credit-creators-1236968664/"
+          "url": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/"
         }
       ]
     },
@@ -971,16 +971,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Mariah Carey, ‘Grand Theft Auto VI,’ Jimmy Fallon & More: Highlights of This Week’s Billboard Charts",
-          "summary": "Tuesday is new Billboard chart day each week! As all charts update each Tuesday, here’s a look at highlights of the latest rankings, dated Dec.",
+          "headline": "Miley Cyrus Reacts to ‘Especially Sweet’ Emmy Nod for ‘Hannah Montana’ Special: ‘Dream Big, Follow Your Heart & Stay True’",
+          "summary": "Between the Grammys and now the Emmys, Miley Cyrus is getting her flowers from the best of both worlds. Related Miley Cyrus Scores First Emmy Nod for Song From ‘Hannah Montana’ Special: Children’s & Family Emmy Awards Nominees ‘Hannah Montana’ 20th Anniversary: Inside the Exclusive Taping Dubbed ‘Project Wig’ ‘Hannah Montana’ 20th Anniversary Special Red…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/mariah-carey-gta-6-jimmy-fallon-chart-highlights-dec-12-2026/"
+          "url": "https://www.billboard.com/music/awards/miley-cyrus-emmy-reaction-hannah-montana-1236398979/"
         },
         {
-          "headline": "Bad Bunny Blasts Trump’s White House: ‘They Turned the U.S. Government … Into a F–king Comedy Show’",
-          "summary": "Bad Bunny is speaking out against the White House after the Trump administration used his music to promote its immigration crackdown earlier this year. In a new interview with TIME — which named the Puerto Rican superstar its 2026 Icon of the Year on Tuesday (Dec.",
+          "headline": "Ella Langley, Morgan Wallen Lead Billboard’s Year-End Country Charts",
+          "summary": "Ella Langley and her juggernaut “Choosin’ Texas” came out on top in seven of Billboard ’s year-end country charts , while Morgan Wallen and I’m the Problem led five lists, giving the genre a strong one-two punch in popular music during 2026. That’s not just a one-two punch in country — that’s across the industry in general, as Langley received Top New…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/latin/bad-bunny-slams-trump-white-house-government-comedy-show-1236398987/"
+          "url": "https://www.billboard.com/music/country/country-update-2026-year-end-country-charts-1236398695/"
         },
         {
           "headline": "Vevo Is Shutting Down After 17 Years",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T15:49:08-05:00"
+  "updatedAt": "2026-12-08T16:12:46-05:00"
 }
