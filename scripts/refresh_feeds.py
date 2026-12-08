@@ -113,7 +113,10 @@ FEEDS: list[dict] = [
     {"url": "https://abcnews.go.com/abcnews/sportsheadlines", "source": "ABC News", "section": "sports"},
     {"url": "https://feeds.npr.org/1008/rss.xml", "source": "NPR", "section": "sports"},
     {"url": "https://www.cbsnews.com/latest/rss/sports", "source": "CBS News", "section": "sports"},
-    {"url": "https://feeds.bbci.co.uk/sport/rss.xml", "source": "BBC Sport", "section": "sports"},
+    # Editor (Dec 7): BBC Sport's feed also carries a few bbc.co.uk/news/ and iPlayer
+    # items ("I'm A Celebrity winner crowned ... featuring Rooney" held Sports 6 runs).
+    # Prefer /sport/ articles (falls back to all items only if fewer than 2 match).
+    {"url": "https://feeds.bbci.co.uk/sport/rss.xml", "source": "BBC Sport", "section": "sports", "prefer": ["/sport/"]},
     # Movies
     {"url": "https://feeds.npr.org/1045/rss.xml", "source": "NPR", "section": "movies"},
     {
@@ -300,6 +303,11 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Dec 4): fan-blog community posts syndicated by Yahoo ("Bernie's Dugout Open
     # Thread: 12/4-12/10", "Game Thread: TCU Football vs. No. 2 Utah Utes"); 5 since Nov 15.
     r"\b(open|game) thread\b|"
+    # Editor (Dec 7): plural AP template "Olsen and King score 18 as Auburn defeats Eastern
+    # Kentucky 95-60, ..." (17 runs) / "Ndjonga, Daughtry both score 15 to lead Stony Brook
+    # to 74-69 victory over Delaware". Ranked and pro-team recaps ("Allen and Mitchell each
+    # score 22 as the Cavaliers beat the Bulls ...") still pass.
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b).+ score \d+ (points )?(as|to (help|lead|lift|power|carry|guide|propel)) [^,]+ \d+-\d+|"
     r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
     re.I,
 )
@@ -341,7 +349,14 @@ LOCAL_SPORTS_RE = re.compile(r"\b(high[- ]school|state playoffs?|prep (football|
 # while News already carried the quake. Disaster news is News, not TV/Media.
 ENT_NEWS_OFF_RE = re.compile(r"\b(earthquakes?|aftershocks?)\b", re.I)
 # Editor (Nov 30): sponsored / partner bylines in <dc:creator> (Variety "Partner Content").
-SPONSORED_CATEGORY_RE = re.compile(r"\S Partner$")
+# Editor (Dec 7): THR tags affiliate/commerce pieces with the category "shopping"
+# ("DIRECTV Genre Packs Compared: MyEntertainment vs. MyKids" in TV on Dec 7).
+SPONSORED_CATEGORY_RE = re.compile(r"\S Partner$|^(?i:shopping)$")
+# Editor (Dec 7): "Where to Watch / How to Stream ..." viewing guides in TV/Movies/Media
+# (12 since Nov 15, mostly THR affiliate pieces; "'A Paw Patrol Christmas': When and Where
+# to Stream ..." held TV 22 runs, "Where to Watch Texas vs. Georgia SEC Championship Game
+# Online" 4). They are service listings, not news.
+WATCH_GUIDE_RE = re.compile(r"\b(where|how) to (watch|stream)\b", re.I)
 # Editor (Dec 6): Deadline's business feed carries straight politics tagged "Politics"
 # (Schumer retirement 9 runs, Waltz press secretary 24 runs on Dec 6; John Wayne forest
 # 22 runs Dec 5). In Media such items rank after media-business stories (demoted, not dropped).
@@ -673,6 +688,8 @@ def off_rules(story: dict, section: str) -> bool:
     if section == "movies" and MOVIES_OFF_RE.search(story.get("url") or ""):
         return True
     if section in ("tv", "media") and ENT_NEWS_OFF_RE.search(head):
+        return True
+    if section in ("tv", "movies", "media") and WATCH_GUIDE_RE.search(head):
         return True
     return False
 
