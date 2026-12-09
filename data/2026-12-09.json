@@ -6,6 +6,24 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "AI agents could soon work, earn money and operate without a boss",
+          "summary": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/"
+        },
+        {
+          "headline": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+          "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        },
+        {
+          "headline": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "summary": "Anthropic is also releasing a curated page of public artifacts",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        },
+        {
           "headline": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
           "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
           "source": "CBS News",
@@ -16,24 +34,6 @@
           "summary": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages , cyberattacks , and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a…",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"
-        },
-        {
-          "headline": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-          "summary": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's Claude - into its Rivian Intelligence software platform.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
-        },
-        {
-          "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-          "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-        },
-        {
-          "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-          "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Kash Patel traveled to Russia on unannounced trip",
-          "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
-        },
-        {
-          "headline": "House passes narrow short-term funding bill to avoid shutdown",
-          "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-        },
-        {
           "headline": "12, 14-year-old suspects detained in alleged car theft ring in New Mexico",
           "summary": "Police in Santa Fe, New Mexico, said they broke up a car theft operation that was allegedly being run by a group of boys whose ages ranged from 12 to 14.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385"
         },
         {
-          "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-          "summary": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+          "headline": "Fed raises rates despite Trump's push for cuts",
+          "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
         },
         {
-          "headline": "Boy, 4, found dead in pond named by police",
-          "summary": "A man and a woman arrested on suspicion of neglect are to be held for longer by police.",
+          "headline": "Man arrested after MP's office attacked with hammer",
+          "summary": "Police were called to Christian Wakeford's office in Radcliffe, Greater Manchester, at 15:00 GMT.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Federal Reserve raises interest rates",
+          "summary": "The Federal Reserve hiked interest rates on Wednesday in an effort to beat back a monthslong surge of inflation.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
+        },
+        {
+          "headline": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,156 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130742487040053253",
+          "created_at": "2026-12-09T19:12:50.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A WHITE CHRISTMAS FROM THE SBA: ELIMINATING RACE BASED CONTRACTING\n\n\"Yes, that is right, a white owned firm for the very first time is eligible for this loan. Any US citizen including white citizens can qualify. Verifiable fact-based evidence that they suffered from...DEI https://t.co/FjjAQR7ExH",
+          "url": "https://x.com/RealAmVoice/status/2130742487040053253",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130741417173721393",
+          "created_at": "2026-12-09T19:08:35.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Well said https://t.co/iKykQrPXJw",
+          "url": "https://x.com/elonmusk/status/2130741417173721393",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130741353604624883",
+          "created_at": "2026-12-09T19:08:20.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "You aren’t really addressing any of my points. I’m not saying that Nala Ray or anyone else can’t or shouldn’t repent and come to Christ. I’m saying that someone should not become a public, well compensated spokesperson for a worldview they just adopted 10 seconds ago. A woman https://t.co/5fwIp6yi7Z",
+          "url": "https://x.com/MattWalshBlog/status/2130741353604624883",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130741123576381807",
+          "created_at": "2026-12-09T19:07:25.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The S&amp;P 500 falls below 7,200 after the Fed hikes interest rates by 25 basis points and signals 2 more rate hikes in 2027. https://t.co/dSiSEVjopk",
+          "url": "https://x.com/KobeissiLetter/status/2130741123576381807",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130740250460700683",
+          "created_at": "2026-12-09T19:03:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Here’s your Daily dose of Human Events with @JackPosobiec. Tune in every M-F at 2PM ET. @HumanEventsLive https://t.co/X2a4p9VkUR",
+          "url": "https://x.com/RealAmVoice/status/2130740250460700683",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130740113613193720",
+          "created_at": "2026-12-09T19:03:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Any major decision in Iran requires the supreme leader's approval, and there is no reason to believe Mojtaba Khamenei is not functioning or involved in decision making, Marco Rubio said.",
+          "url": "https://x.com/Osint613/status/2130740113613193720",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130740020189282698",
+          "created_at": "2026-12-09T19:03:02.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "SUMMARY OF FED DECISION (12/9/2026):\n\n1. Fed hikes rates by 25 basis points in second hike of 2026\n\n2. Fed is projecting 2 more 25 basis point rate hikes in 2027\n\n3. Decision to raise interest rates was a unanimous 12-0 vote\n\n4. Fed says economic activity is \"expanding at a",
+          "url": "https://x.com/KobeissiLetter/status/2130740020189282698",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130739632409337982",
+          "created_at": "2026-12-09T19:01:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Yashar MK Elisaf Peretz told party leader Gadi Eisenkot he will vote against swearing in the new government tomorrow.\n\nPeretz opposes the emerging minority/emergency coalition due to its potential reliance on Arab parties' support and has demanded a commitment to immediate new",
+          "url": "https://x.com/Osint613/status/2130739632409337982",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130739295627706543",
+          "created_at": "2026-12-09T19:00:09.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The Federal Reserve officially raises interest rates by 25 basis points, their second rate hike of 2026.\n\nThis comes despite several public and private statements from President Trump calling for a \"giant\" rate cut today.",
+          "url": "https://x.com/KobeissiLetter/status/2130739295627706543",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130738972381077755",
+          "created_at": "2026-12-09T18:58:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Marco Rubio: \"Hezbollah is a creature of the Iranian regime. All Hezbollah has done is bring suffering to the people of Lebanon, who deserve better.\" https://t.co/VqBORCp2uv",
+          "url": "https://x.com/Osint613/status/2130738972381077755",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130738454560670131",
+          "created_at": "2026-12-09T18:56:49.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Secretary Rubio: There would be no Hezbollah, no Hamas, no Shia militias threatening the sovereignty of Iraq, and no Houthis, if it weren't for Iran and how they use their money. https://t.co/p3PnB0C9nB",
+          "url": "https://x.com/Osint613/status/2130738454560670131",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130738209919214014",
+          "created_at": "2026-12-09T18:55:51.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Marco Rubio on Cuba:\n\nThe people who are imposing an economic blockade on Cuba are not the U.S. government; it's the Cuban government.",
+          "url": "https://x.com/Osint613/status/2130738209919214014",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130737321138131056",
+          "created_at": "2026-12-09T18:52:19.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "RAV ASKS SECRETARY RUBIO ABOUT HIM HAVING TWO JOBS \"TENSIONS\"\n\nCombining Secretary of State and National Security Advisor: \"It is a decent question. They are combined and they are not...\"\n\n@reportermccabe @secrubio https://t.co/rly531RBnL",
+          "url": "https://x.com/RealAmVoice/status/2130737321138131056",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130736996750659853",
+          "created_at": "2026-12-09T18:51:01.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: The US House PASSES a stopgap funding bill, averting a government shutdown, temporarily\n\nFunding the government through March 19, 2027, and gives the VA and military construction FULL funding. This now moves to the Senate. \n\n https://t.co/4ip5AXYkNO",
+          "url": "https://x.com/RealAmVoice/status/2130736996750659853",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130736384004563118",
+          "created_at": "2026-12-09T18:48:35.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Warnings after warnings\n\nGird your loins\n\nIts happening https://t.co/QbaRkbaRhR",
+          "url": "https://x.com/Timcast/status/2130736384004563118",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130735128343384220",
           "created_at": "2026-12-09T18:43:36.000Z",
@@ -89,26 +239,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130734679057948716",
-          "created_at": "2026-12-09T18:41:49.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "RAV ASKS SECRETARY RUBIO ABOUT NVIDIA AND \"TENSIONS\" WITHIN AGENCIES\n\nCombining Secretary of State and National Security Advisor: \"It is a decent question. They are combined and they are not...\"\n\n@reportermccabe @secrubio https://t.co/pY4aSC3WUX",
-          "url": "https://x.com/RealAmVoice/status/2130734679057948716",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130734227264241717",
-          "created_at": "2026-12-09T18:40:01.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Hezbollah supporters are burning tires on the Beirut airport road and elsewhere in Lebanon tonight. Protests against the government are ongoing. https://t.co/qir8oLfamr",
-          "url": "https://x.com/Osint613/status/2130734227264241717",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130733739064033700",
           "created_at": "2026-12-09T18:38:05.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -117,16 +247,6 @@
           "url": "https://x.com/RealAmVoice/status/2130733739064033700",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130733726233403802",
-          "created_at": "2026-12-09T18:38:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Rubio on Iran: \"We are undertaking actions that, in many cases, are as or more impactful than military action has been -- directly on Iran's economy and, in particular, on the ability of this regime to finance its [terrorism].\" https://t.co/fktbQt3SXe",
-          "url": "https://x.com/Osint613/status/2130733726233403802",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130730552328077392",
@@ -147,66 +267,6 @@
           "url": "https://x.com/_Investinq/status/2130730195892273177",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130729065724162363",
-          "created_at": "2026-12-09T18:19:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "US Secretary of State Rubio: \n\nThere's been some cooperation between Israel and Syria.",
-          "url": "https://x.com/Osint613/status/2130729065724162363",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130728936820646136",
-          "created_at": "2026-12-09T18:19:00.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Rubio on Israel: \"No matter who the next Israeli government is, we intend to quickly reengage them on Syria.\"",
-          "url": "https://x.com/Osint613/status/2130728936820646136",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130728004565524784",
-          "created_at": "2026-12-09T18:15:17.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MUST WATCH: FIERY STATEMENT FROM RUBIO ON MARXISM &amp; SOCIALISM 🔥\n\n\"Completely incompatible with Americans. Because in America we argue that America is NOT A GOVERNMENT. America is a COUNTRY. Find a Marxist single country in the world that has WORKED.\" @SecRubio https://t.co/dKTgxB5xod",
-          "url": "https://x.com/RealAmVoice/status/2130728004565524784",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130727487629873297",
-          "created_at": "2026-12-09T18:13:14.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WATCH: Senator Mitch McConnell “addressed” the Senate floor this morning. \n\nhttps://t.co/Y7I9KmW1cV",
-          "url": "https://x.com/RealAmVoice/status/2130727487629873297",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130726325929324796",
-          "created_at": "2026-12-09T18:08:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "SECRETARY RUBIO: Some people in Congress are basically saying: \"We refuse to provide more money for the American military, but we demand you spend more money on the military of another country.\" That's absurd. https://t.co/LGjiStd7ML",
-          "url": "https://x.com/Osint613/status/2130726325929324796",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130726261127512214",
-          "created_at": "2026-12-09T18:08:22.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A Supreme Court showdown, a major White House departure and a battle over interest rates dominate Washington today.\n\n@taymitchell_tv breaks down the latest developments:\n\n▪️ SCOTUS hears arguments over President Trump’s third-country deportation policy.\n▪️ White House https://t.co/u8GR1Hvicy",
-          "url": "https://x.com/RealAmVoice/status/2130726261127512214",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130725075632419251",
@@ -419,26 +479,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130694711728116152",
-          "created_at": "2026-12-09T16:03:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nvidia's finance team has been \"working through the night\" and is on track to file its 10-Q by today's 5:30 PM ET deadline, per Semafor.\n\nNvidia's stock, $NVDA, is now up +3% on the day in anticipation of the 10-Q filing.",
-          "url": "https://x.com/KobeissiLetter/status/2130694711728116152",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130691615077323126",
-          "created_at": "2026-12-09T15:50:42.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Bitcoin rises above $50,000 and officially reclaims the $1 trillion market cap threshold.\n\nETH is back above $1,500. https://t.co/2fCWFPupRj",
-          "url": "https://x.com/KobeissiLetter/status/2130691615077323126",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130690118310875311",
           "created_at": "2026-12-09T15:44:45.000Z",
           "author_name": "Sport & State",
@@ -487,16 +527,6 @@
           "url": "https://x.com/LauraLoomer/status/2130680386376126562",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130679005669933158",
-          "created_at": "2026-12-09T15:00:35.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Institutional investors are very bullish of the US Dollar heading into the Fed meeting:\n\nAsset manager net long positioning in the US Dollar Index futures rose +$1.2 billion in the week ending December 1st, to $19.6 billion, its highest since July 2026.\n\nSince May, this figure https://t.co/XJ7rz1kBO3",
-          "url": "https://x.com/KobeissiLetter/status/2130679005669933158",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130674609909616844",
@@ -599,32 +629,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130517494641360924",
-          "created_at": "2026-12-09T04:18:48.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "True https://t.co/a0t43qD96k",
-          "url": "https://x.com/elonmusk/status/2130517494641360924",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130485740719034455",
           "created_at": "2026-12-09T02:12:37.000Z",
           "author_name": "Tim Pool",
           "author_handle": "Timcast",
           "text": "Democrats NUKING THEIR OWN CITY, Taxes BACKFIRE https://t.co/XHfCR69H72",
           "url": "https://x.com/Timcast/status/2130485740719034455",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130469607248978136",
-          "created_at": "2026-12-09T01:08:31.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Wow that’s crazy. Sounds like the white households are doing all the productive labor and single-handedly keeping the whole system afloat by taking on the entire tax burden while the black households contribute basically nothing. Thanks for pointing this out. https://t.co/Sh5ho3uie3",
-          "url": "https://x.com/MattWalshBlog/status/2130469607248978136",
           "verified": true,
           "verified_type": "blue"
         },
@@ -685,16 +695,6 @@
           "author_handle": "SportNState",
           "text": "Dana White revealed that he personally called Barack Obama after UFC Freedom 250 to apologize for Josh Hokit’s comments about Michelle Obama. White says the former president “gave it to me a little bit,” before the two ultimately had a candid conversation.\n\n@ByGusWilson on the",
           "url": "https://x.com/SportNState/status/2130423270868402595",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130416679834284089",
-          "created_at": "2026-12-08T21:38:12.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "\"In 6 Months, EVERYTHING CHANGES\" The Singularity HAS BEGUN https://t.co/I0QeKkncz4",
-          "url": "https://x.com/Timcast/status/2130416679834284089",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,22 +775,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "House passes narrow short-term funding bill to avoid shutdown",
+          "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+        },
+        {
+          "headline": "Kash Patel traveled to Russia on unannounced trip",
+          "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
+        },
+        {
           "headline": "Republicans are on divergent paths as they try to avoid another government shutdown",
           "summary": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government. (Image credit: Brendan Smialowski)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
-        },
-        {
-          "headline": "Supreme Court grapples with Trump's third-country deportation policy",
-          "summary": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-        },
-        {
-          "headline": "Nvidia \"core strategic partner\" has links to Chinese military",
-          "summary": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/"
         },
         {
           "headline": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Costco has it mojo back. These two metrics will be key to the stock's next move",
+          "summary": "The Club name has gotten its mojo back after previous highs in May gave way to a tough slide into mid-September.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html"
+        },
+        {
           "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
           "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
-        },
-        {
-          "headline": "House advances government shutdown patch, as Senate mulls dueling proposal",
-          "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
         },
         {
           "headline": "System failures delay or cancel more than 100 domestic flights across Japan",
@@ -847,6 +847,12 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Kate Koval scores career-high 26, No. 24 Baylor women beat Texas Southern 115-51",
+          "summary": "WACO, Texas (AP) — Kate Koval had a career-high 26 points on 11-of-13 shooting to go with 10 rebounds, Taliah Scott also had a double-double and No. 24 Baylor beat Texas Southern 115-51 on Wednesday to extend its win streak to six games.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/kate-koval-scores-career-high-185847892.html"
+        },
+        {
           "headline": "Chris Weinke expected to return to Florida State: Former Heisman winner set to become Seminoles' new QB coach",
           "summary": "The former Heisman Trophy winner and national champion will return to Tallahassee",
           "source": "CBS Sports",
@@ -869,12 +875,6 @@
           "summary": "Paulius Murauskas scored 27 points and grabbed nine rebounds, Joel Foxwell had 16 points, seven assists and five steals, and Arizona State rolled past Mercer 88-63 on Tuesday night",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/murauskas-stretches-20-point-streak-10-games-arizona-138777162"
-        },
-        {
-          "headline": "What's been wrong with Derek Stingley Jr. in 2026? DeMeco Ryans weighs in on Pro Bowl CB",
-          "summary": "After being named to the Pro Bowl and being selected as an All-Pro in 2024 and 2025, cornerback Derek Stingley is having a rough season in 2026 and it showed in the Houston Texans ’ 13-10 loss to the Pittsburgh Steelers. Against Pittsburgh, Stingley allowed five completions on eight targets for 74 yards and the Steelers’ only touchdown with five seconds…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/whats-wrong-derek-stingley-jr-184027474.html"
         }
       ]
     },
@@ -883,28 +883,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Leonardo DiCaprio-Produced Documentary ‘Nine Little Indians’ Lands 2027 Release (Exclusive)",
+          "summary": "Abramorama is set to distribute filmmaker Shannon Kring's feature that won best documentary at the Red Nation Film Festival and counts DiCaprio and Tony Robbins as executive producers.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/nine-little-indians-documentary-release-kring-dicaprio-1236772592/"
+        },
+        {
+          "headline": "The Queer Epic Sparking “Dinner Conversations About Fascism”: ‘THR Presents’ Q&A With ‘La Bola Negra’ DP Gris Jordana",
+          "summary": "In an interview from Camerimage, the cinematographer discusses bringing three distinct timelines to visual life for Netflix's awards contender.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/la-bola-negra-dp-gris-jordana-interview-thr-presents-1236771901/"
+        },
+        {
+          "headline": "Theja Rio and Nancy Beso Built a Village Just to Burn It Down for Their Devastating Indie Drama ‘Angh’: ‘It’s Crazy, and We Were Crazy to Do It’",
+          "summary": "Director Theja Rio and producer Nancy Beso recently joined the Variety Screening Series, presented by Laika’s “Wildwood,” to discuss “Angh,” their drama about a Konyak chief whose family and tribe are ripped apart by the arrival of Baptist missionaries in the ’60s. Rio, who is from Nagaland, a region of northeastern India where the film […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/theja-rio-nancy-beso-angh-1236969682/"
+        },
+        {
           "headline": "‘Spaceballs: The New One’ Trailer Parodies ‘Dune 3,’ ‘Star Wars’ and ‘Avatar’ With a Peeing Na’vi in Sci-Fi Spoof",
           "summary": "“‘Spaceballs’ the T-shirt, ‘Spaceballs’ the coloring book, ‘Spaceballs’ the lunch box, ‘Spaceballs’ the breakfast cereal, ‘Spaceballs’ the flame thrower,” Mel Brooks’ original 1987 comedy famously teased about its merchandise possibilities. And now, “Spaceballs” the sequel is finally getting its first trailer.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/spaceballs-2-trailer-dune-3-star-wars-avatar-1236799582/"
-        },
-        {
-          "headline": "Pawel Pawlikowski’s ‘Fatherland’ Takes Aim at a Divided Germany",
-          "summary": "The Polish filmmaker’s 2027 Oscar entry follows Thomas Mann’s return to a country split between East and West and a writer pressed to choose sides.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/pawel-pawlikowski-fatherland-divided-germany-1236769983/"
-        },
-        {
-          "headline": "Shudder Acquires Boy Harsher’s Directorial Debut ‘The Lonely Woman’ Starring Chloë Sevigny and FKA Twigs (EXCLUSIVE)",
-          "summary": "Shudder has acquired U.S. rights to “The Lonely Woman,” the directorial debut of music duo Jae Matthews and Augustus Muller, better known as Boy Harsher.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/shudder-acquires-the-lonely-woman-chloe-sevigny-boy-harsher-1236970153/"
-        },
-        {
-          "headline": "‘Spider-Man: Brand New Day’ Team Spent a Year Figuring Out How to Beat the Hulk",
-          "summary": "Marvel VFX supervisor Jerome Chen on how the ‘Brand New Day’ team cracked the film’s biggest challenges.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/spider-man-loki-spear-fight-hulk-brand-new-day-1236772260/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -919,6 +919,18 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Stick’ Season 2 Stars Owen Wilson And Rhea Seehorn Break Down Pryce’s “Monkey Wrench” Moment In Episode 7",
+          "summary": "SPOILER ALERT: This post spoils Episode 7 of Stick Season 2, titled “Bogey Nights.” The boog has arrived in the Stick Season 2 Episode 7, specifically coming for Pryce (Owen Wilson) and Amanda’s (Rhea Seehorn) relationship. At Pryce’s ex-wife Amber-Linn’s (Judy Greer) wedding to Ben (Donavon Stinson), Amanda tells Pryce she loves him, but Pryce […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/stick-season-2-amanda-pryce-break-up-owen-wilson-interview-1237245009/"
+        },
+        {
+          "headline": "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
+          "summary": "Scott Clifton is returning to “General Hospital,” reprising the role of Dillon Quartermaine nearly two decades after he last played it. Dillon became Clifton’s breakout role when he joined the cast of “General Hospital” in 2003.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/general-hospital-scott-clifton-returns-leaving-bold-and-beautiful-1236970289/"
+        },
+        {
           "headline": "Lena Dunham To Be A 2027 Booker Prize Judge",
           "summary": "Lena Dunham will be one of the judges for next year’s Booker Prize. It means Dunham will have a lengthy reading list in 2027 as well as making time for the revival of her iconic HBO series Girls, which heads into production next year.",
           "source": "Deadline",
@@ -931,22 +943,10 @@
           "url": "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005/"
         },
         {
-          "headline": "Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
-          "summary": "EXCLUSIVE: Coming off his Emmy-winning run on FX’s The Bear, Ebon Moss-Bachrach has found his next series, Netflix’s The Corrections. On the limited drama from Paramount Television Studios, he joins Meryl Streep, Kevin Kline and Alden Ehrenreich.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/"
-        },
-        {
           "headline": "Amazon TV Boss Peter Friedlander Reveals His Plans: More Shows, Quicker Decisions and How a James Bond Series Is ‘Not Out of the Question’ (EXCLUSIVE)",
           "summary": "Pablo the pit bull jumps up on Peter Friedlander’s office couch and starts to snooze. Amazon has a liberal bring-your-pets-to-work policy, so Pablo is here at Amazon’s Culver Studios building a lot — and he’s probably heard his owner’s pitch plenty of times before.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/amazon-tv-peter-friedlander-more-shows-quick-decisions-1236970126/"
-        },
-        {
-          "headline": "‘Maxton Hall’ Stars Harriet Herbig-Matten, Damian Hardung Unpack That Painful Season 3 Premiere",
-          "summary": "After James hit rock bottom last season, the tables turn as Ruby loses everything. The stars discuss the final season's opening crisis, James' break from his father and why the couple's biggest obstacles now come from the outside world.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/maxton-hall-season-3-harriet-herbig-matten-interview-1236772017/"
         }
       ]
     },
@@ -991,16 +991,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Dominic Fike Signs Publishing Admin Deal With Warner Chappell Music",
-          "summary": "Dominic Fike has signed a worldwide administration deal with Warner Chappell Music, the publisher announced on Wednesday (Dec. 9).",
+          "headline": "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
+          "summary": "What’s left to say about Paul McCartney ? As it turns out, plenty – at least in the hands of the right storyteller.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/dominic-fike-publishing-admin-deal-warner-chappell-music/"
+          "url": "https://www.billboard.com/music/rock/man-on-the-run-director-morgan-neville-paul-mccartney-2-1236399602/"
         },
         {
-          "headline": "Jennifer Lopez Recalls How Family ‘Exploded’ Amid Ben Affleck Divorce: ‘It Was So Disappointing for All of Us’",
-          "summary": "Jennifer Lopez just got real about the effects her divorce from Ben Affleck had on her family — specifically her children. Related Jennifer Lopez Says She’s ‘Done’ With Marriage After Ben Affleck Split: ‘I’ve Tried That a Few Times’ A Timeline of Jennifer Lopez & Ben Affleck’s Relationship Jennifer Lopez Breaks Down Her Biggest Hits | Billboard Chart…",
+          "headline": "They Bought Fyre Fest as a Joke. Now It’s a Real Festival Again",
+          "summary": "Two Austrian tech entrepreneurs, a concert promoter from New Zealand, and original Fyre legend Andy King believe they can do a luxe island getaway right — will bands, brands, and fans trust them?",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/fyre-festival-returns-new-owners-fiji-2027-1235672773/"
+        },
+        {
+          "headline": "Olivia Rodrigo’s Unraveled Tour Melting Dress Trick Malfunctions (in the Most Ironic City)",
+          "summary": "Olivia Rodrigo might be in the rare company of people who visit Seattle and don’t get enough rain. While performing at the Climate Pledge Arena on Monday (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/jennifer-lopez-ben-affleck-divorce-disappointing-her-kids-1236400246/"
+          "url": "https://www.billboard.com/music/music-news/olivia-rodrigo-melting-dress-trick-malfunction-seattle-show-1236400374/"
         },
         {
           "headline": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
@@ -1013,15 +1019,9 @@
           "summary": "The beloved Philadelphia emo band has tacked on unreleased rarities, demos, and live tracks",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/"
-        },
-        {
-          "headline": "Celeste Rivas Hernandez’s Parents Dismiss Lawsuit Against D4vd to ‘Focus Solely’ on Criminal Trial",
-          "summary": "But they left the door open to refile",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/d4vd-celeste-rivas-hernandez-parents-dismiss-lawsuit-murder-1235672738/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-09T13:45:20-05:00"
+  "updatedAt": "2026-12-09T14:16:41-05:00"
 }
