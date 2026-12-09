@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+        },
+        {
+          "headline": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+          "summary": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+        },
+        {
           "headline": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
           "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
           "source": "CBS News",
@@ -22,18 +34,6 @@
           "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-        },
-        {
-          "headline": "Oof, tech really got expensive this year",
-          "summary": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes"
-        },
-        {
-          "headline": "New York governor says she made ‘over 500’ reforms with the help of AI",
-          "summary": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
-          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
-        },
-        {
-          "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Republican pushes to ban lawmakers, presidents from buying stocks",
-          "summary": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
+          "headline": "Executive charged with diverting Nvidia tech to China",
+          "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/"
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
         },
         {
-          "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
-          "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
-        },
-        {
-          "headline": "Two charged after girl, 11, dies crossing Channel",
-          "summary": "The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.",
+          "headline": "Watch: Engineers blow up 300-tonne boulder above Rest and Be Thankful route",
+          "summary": "Bear Scotland carried out the controlled blast after the rock was left in a \"perilous position\" following landslides.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+          "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
+        },
+        {
+          "headline": "ABC News investigation shows potential dangers of wellness peptides",
+          "summary": "ABC News' Investigative and Medical units purchased and tested several unapproved wellness peptides, and found that many did not meet safety, purity or dosing standards.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/unknown-abc-news-investigation-shows-potential-dangers-wellness/story?id=138761762"
         }
       ]
     },
@@ -78,6 +78,136 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130666552076681286",
+          "created_at": "2026-12-09T14:11:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "In a joint statement, the Israel Police and the Military Police announced the arrest of a reservist suspected of smuggling thousands of Captagon pills into the Gaza Strip. The suspect lives in a Bedouin hamlet in the Negev Desert and was serving active reserve duty. He was https://t.co/jnMbWikWrR",
+          "url": "https://x.com/Osint613/status/2130666552076681286",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130665942967554057",
+          "created_at": "2026-12-09T14:08:41.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Iran's Ebrahim Azizi to Eisenkot: \n\nAs the new guy on the scene, you’d be wise to learn from the failures of Netanyahu and Trump, before you make another move you’ll regret.",
+          "url": "https://x.com/Osint613/status/2130665942967554057",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130664980261593220",
+          "created_at": "2026-12-09T14:04:51.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Lebanese President: Today's events in Beirut and several regions are unacceptable and serve no demand.\n\nBlocking roads and shutting facilities hurts Lebanon and its people. The state will firmly protect citizens' right to move and work.\n\nAl Hadath",
+          "url": "https://x.com/Osint613/status/2130664980261593220",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130663239793123357",
+          "created_at": "2026-12-09T13:57:56.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/9/26 https://t.co/gQfiD0bV86",
+          "url": "https://x.com/glennbeck/status/2130663239793123357",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130657219545063847",
+          "created_at": "2026-12-09T13:34:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "$GME is officially out of Bitcoin\n\nIts 10-Q, filed last night, shows the company sold about 3,858 BTC during its fiscal third quarter for $328.7 million, roughly $85,200 a coin\n\nThat stack cost $500 million when $GME bought 4,710 BTC in 2025, about $106,000 each, so the sale https://t.co/qXxUYyJNPu",
+          "url": "https://x.com/_Investinq/status/2130657219545063847",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130657170572161271",
+          "created_at": "2026-12-09T13:33:49.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "It’s a basic rule — the more you take of something, in this case pay for labor — the less you incentivize it to be done. At some point I’ll just stop working if my tax rates keep going up. And that should be the last thing we should be encouraging. The government should want me",
+          "url": "https://x.com/ClayTravis/status/2130657170572161271",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130657114888810616",
+          "created_at": "2026-12-09T13:33:36.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "“Brood cow.” \n\nWe need to get these feminists out of the movement. They have nothing to offer. Just girlboss platitudes and open disdain for anything resembling “traditional gender roles.” We already get all of that from the Left. We don’t need it from the Right. https://t.co/woBvrqaSAQ",
+          "url": "https://x.com/MattWalshBlog/status/2130657114888810616",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130656937335529607",
+          "created_at": "2026-12-09T13:32:54.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Lebanon Report:\nNabatieh al-Fawqa, southern Lebanon: An Israeli explosive drone detonated near Al-Maasouma Park. https://t.co/IYq0xcJvEc",
+          "url": "https://x.com/Osint613/status/2130656937335529607",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130656524167188496",
+          "created_at": "2026-12-09T13:31:15.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Has any Democrat ever said, “No, that would be too much?” Most rich people I know work their asses off. I don’t know any trust fund people who live off generational wealth. I know they exist. But they aren’t in my worlds. I do know a ton of people who work 16+ hour days.",
+          "url": "https://x.com/ClayTravis/status/2130656524167188496",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130655702800642307",
+          "created_at": "2026-12-09T13:27:59.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Keep in mind that at some point, work isn’t worth it for rich people. I don’t have to work now. The more you take from anyone’s labor, the less you incentivize them to work. I know communists don’t understand this, but I don’t work to give the government my money to waste.",
+          "url": "https://x.com/ClayTravis/status/2130655702800642307",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130655183587717148",
+          "created_at": "2026-12-09T13:25:56.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I’m rich. The government takes roughly half of every dollar I make. That means on the seven days I work, I don’t make money until Wednesday afternoon. If I lived in New York or California, I would only keep 40%. How much more should I be taxed to pay my “fair share?”",
+          "url": "https://x.com/ClayTravis/status/2130655183587717148",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130653771126440141",
+          "created_at": "2026-12-09T13:20:19.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Democrats disapprove of Elon Musk voluntarily giving SpaceX shares to children. But simultaneously want a massive tax increase to take away Elon’s wealth. So if he makes a donation, it’s bad, but if they take it, it’s good. These are not serious people. https://t.co/E6psvdIGgA",
+          "url": "https://x.com/ClayTravis/status/2130653771126440141",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130653462664708415",
+          "created_at": "2026-12-09T13:19:05.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "It's a big day:\n\nToday, at 2 PM ET, the Fed is set to announce its final interest rate decision of 2026, followed by Fed Chair Warsh's press conference at 2:30 PM ET.\n\nPresident Trump has called on the Fed to cut rates, with his aide even sending an email directly to Fed board",
+          "url": "https://x.com/KobeissiLetter/status/2130653462664708415",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130653107684245685",
           "created_at": "2026-12-09T13:17:41.000Z",
@@ -159,16 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130645084391821813",
-          "created_at": "2026-12-09T12:45:48.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: Yashar, the party headed by Eisenkot, and United Torah Judaism have signed a coalition agreement, the two parties announced.",
-          "url": "https://x.com/Osint613/status/2130645084391821813",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130641233848479754",
           "created_at": "2026-12-09T12:30:30.000Z",
           "author_name": "Matt Walsh",
@@ -179,42 +299,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130639396730998983",
-          "created_at": "2026-12-09T12:23:12.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Al Jazeera footage shows the aftermath of Houthi strike on the Kingdom Tower in Riyadh. At least 13 injured were injured. https://t.co/FUWmk4HXEV",
-          "url": "https://x.com/Osint613/status/2130639396730998983",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130634422688878946",
           "created_at": "2026-12-09T12:03:26.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "Why did you blur out Usha Vance’s photos and post them on your account? \n\nDo you not have any self awareness about how your behavior is damaging? \n\nYou should apologize to Usha Vance. \n\nWe don’t do that here in America. We don’t blur women out of photos in America. \n\n@SLOTUS https://t.co/rRRp0kKibL",
           "url": "https://x.com/LauraLoomer/status/2130634422688878946",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130628807711166723",
-          "created_at": "2026-12-09T11:41:07.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Treasury Secretary Scott Bessent on Iran:\n\n\"I woke up this morning to find out the Iranians are shutting down the country tomorrow to save on energy.\n\nWe have squeezed them like they have never been squeezed before.\" https://t.co/fSk1bDdMlW",
-          "url": "https://x.com/Osint613/status/2130628807711166723",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130628524373578108",
-          "created_at": "2026-12-09T11:40:00.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Bessent on Iran:\n\n\"The Iranians mixed the export of crude and terrorism.\n\nThey have no more oil on the water for the first time since 1912, and we will continue squeezing them.\"",
-          "url": "https://x.com/Osint613/status/2130628524373578108",
           "verified": true,
           "verified_type": "blue"
         },
@@ -295,36 +385,6 @@
           "author_handle": "elonmusk",
           "text": "Beautiful https://t.co/I4QfwSKo8p",
           "url": "https://x.com/elonmusk/status/2130516082637299916",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130514153974755416",
-          "created_at": "2026-12-09T04:05:32.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "I can’t believe these people are real. I’m in favor of cops killing people who are killing innocent people. How about y’all? https://t.co/XF0unwm746",
-          "url": "https://x.com/ClayTravis/status/2130514153974755416",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130512882110480630",
-          "created_at": "2026-12-09T04:00:28.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Did @nytimes also attribute Daniel Penny’s race to what some New Yorkers wrote on social media? This is all so ridiculous. If three white teens had done to a black guy what these black teens did to Liang all of New York would be burning and it would have been only story covered.",
-          "url": "https://x.com/ClayTravis/status/2130512882110480630",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130512032818737532",
-          "created_at": "2026-12-09T03:57:06.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "The @nytimes has mentioned race for the first time in the Jacky Liang case, writing “on social media, some New Yorkers and others have described them as Black or Hispanic, based on photos and videos.” I can’t believe this is real. All the news that’s fit to print, guys! https://t.co/Av1RHiaBKs",
-          "url": "https://x.com/ClayTravis/status/2130512032818737532",
           "verified": true,
           "verified_type": "blue"
         },
@@ -429,16 +489,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130478439367066010",
-          "created_at": "2026-12-09T01:43:36.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Kamala Harris will be the 2028 Democrat nominee. The new Bernie, the bland whites, the gay dude, the black guys, the Jews, all the identity politics groups will crumble at her feet! Save this clip. In July of 2028 you’ll see how correct I was with it all! https://t.co/NOd0CKYYFO",
-          "url": "https://x.com/ClayTravis/status/2130478439367066010",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130476004443369618",
           "created_at": "2026-12-09T01:33:56.000Z",
           "author_name": "The Kobeissi Letter",
@@ -469,32 +519,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130468562242531445",
-          "created_at": "2026-12-09T01:04:22.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Mamdani’s tax the rich rally is charging $9 for a cookie. https://t.co/hHs2GQOv3k",
-          "url": "https://x.com/ClayTravis/status/2130468562242531445",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130467408879956146",
           "created_at": "2026-12-09T00:59:47.000Z",
           "author_name": "Tim Pool",
           "author_handle": "Timcast",
           "text": "UK Troops DEPLOYED To Estonia, EXPLOSION at Russian Nuclear Site https://t.co/jnmwd6PPvq",
           "url": "https://x.com/Timcast/status/2130467408879956146",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130464460657889421",
-          "created_at": "2026-12-09T00:48:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Dan Ives just cut his odds that Jensen Huang stays Nvidia CEO from 95 to 98% last week to 75%\n\n\"We're talking about an unprecedented situation with so much scrutiny from DC to Silicon Valley to obviously Wall Street\"\n\nHis read on the delayed 10-Q is that a material weakness is https://t.co/oQPoBa8Oj9",
-          "url": "https://x.com/_Investinq/status/2130464460657889421",
           "verified": true,
           "verified_type": "blue"
         },
@@ -577,16 +607,6 @@
           "url": "https://x.com/SportNState/status/2130423270868402595",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130418390858871180",
-          "created_at": "2026-12-08T21:45:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Lululemon stock, $LULU, falls over -6% after reporting a -13% decline in same store sales and announcing plans to exit its footwear business.\n\nThe stock is now down -83% from its record high. https://t.co/0mtueT62zW",
-          "url": "https://x.com/KobeissiLetter/status/2130418390858871180",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130416679834284089",
@@ -709,26 +729,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130342337079644330",
-          "created_at": "2026-12-08T16:42:47.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "You just proved my point. Asians faced \"systemic discrimination\" in America, as you point out, and yet they are now succeeding enormously. So what's the excuse for the other minority groups? If the Japanese were in internment camps much more recently than any black American was https://t.co/mTXzD88aQ4",
-          "url": "https://x.com/MattWalshBlog/status/2130342337079644330",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130300853219459263",
-          "created_at": "2026-12-08T13:57:57.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/8/26 https://t.co/0ypBFvhsQ0",
-          "url": "https://x.com/glennbeck/status/2130300853219459263",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130062563861991644",
           "created_at": "2026-12-07T22:11:04.000Z",
           "author_name": "SpaceX",
@@ -765,34 +765,34 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
+          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
+        },
+        {
+          "headline": "Republican pushes to ban lawmakers, presidents from buying stocks",
+          "summary": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/"
+        },
+        {
+          "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
+          "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+        },
+        {
           "headline": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
           "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777348"
         },
         {
-          "headline": "Supreme Court weighing Trump's \"third-country\" deportation policy",
-          "summary": "The Supreme Court is hearing arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-        },
-        {
-          "headline": "Legal and media coalition urges courts for access to denaturalization records",
-          "summary": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help. (Image credit: Samuel Corum)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj"
-        },
-        {
-          "headline": "As women like AOC pass on presidential runs, 2028 field may be overwhelmingly male",
-          "summary": "New York Rep. Alexandria Ocasio-Cortez’s decision to forgo a presidential campaign and instead run for Senate not only leaves the Democratic Party’s nominating contest with a wide-open progressive lane",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776788"
-        },
-        {
-          "headline": "Vietnam unveils plans for Trump Tower after new tariffs announced",
-          "summary": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/"
+          "headline": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+          "summary": "The Supreme Court on Wednesday considers the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” they have little or no connection to.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
         }
       ]
     },
@@ -801,34 +801,34 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
-          "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+          "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+          "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
         },
         {
-          "headline": "Why this investment could be a 'safe harbor'",
-          "summary": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
+          "headline": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+          "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html"
+          "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
         },
         {
-          "headline": "Trump reportedly emails Federal Reserve governors directly",
-          "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
+          "headline": "Russian military claims troops are closing in on a major Ukrainian city",
+          "summary": "Russia's top military commander says Moscow's forces are closing in on the southern Ukrainian city of Zaporizhzhia",
           "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777349"
+          "url": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378"
+        },
+        {
+          "headline": "Berry crunch cereals sold nationwide recalled due to choking risk",
+          "summary": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/"
         },
         {
           "headline": "Thousands 'sleep out' in solidarity with homeless this year",
           "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to criminalize homelessness.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year"
-        },
-        {
-          "headline": "Executive charged with diverting Nvidia tech to China",
-          "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
         }
       ]
     },
@@ -837,10 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Five-star edge rusher Landen Wade commits to Oklahoma over UW, others",
-          "summary": "On Monday afternoon, five-star edge rusher Landen Wade announced his commitment to Oklahoma. The Arizona native had narrowed down his final decision to five schools: Washington, Oregon, Miami, and Texas A&M, alongside the Sooners.",
+          "headline": "“Standard is the Standard No Matter the Opponent”: Marcus Spears Reacts to Son Marcus Spears Jr’s Criticism About Texas’ Win Over Jackson State",
+          "summary": "Marcus Spears. © Imagn The Texas Longhorns were victorious against Jackson State with a scoreline of 83-41.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/five-star-edge-rusher-landen-130115719.html"
+          "url": "https://sports.yahoo.com/college-football/articles/standard-standard-no-matter-opponent-141153565.html"
+        },
+        {
+          "headline": "Former Celtic midfielder Arne Engels booed by West Ham supporters during Middlesbrough defeat",
+          "summary": "Former Celtic midfielder Arne Engels endured a difficult evening for West Ham United on Tuesday night after being booed by sections of the London Stadium crowd during their 2-0 defeat to Middlesbrough. The Belgian was replaced by Joshua Ajala in the 72nd minute, with sections of the home support reportedly greeting his withdrawal with jeers and sarcastic…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/former-celtic-midfielder-arne-engels-140700281.html"
         },
         {
           "headline": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
@@ -859,12 +865,6 @@
           "summary": "Bayern's injury crisis contributed to a dismal home showing and one of the Champions League's biggest upsets of the season",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
-        },
-        {
-          "headline": "Nets win consecutive games for first time this season with 118-91 victory over Bulls",
-          "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
         }
       ]
     },
@@ -873,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
-          "summary": "“Avengers: Doomsday” directors Joe and Anthony Russo have penned a letter asking fans not to spoil the Marvel movie. The brothers posted a photo of a signed letter on their Instagram account on Wednesday morning, addressed “to the greatest fans in the world.” “Seven years ago, we asked you to keep a secret and not […]",
+          "headline": "‘Sonic the Hedgehog 4’ Trailer: Amy Rose Joins the Team as They Travel Through Time and Fight Metal Sonic",
+          "summary": "Sonic the Hedgehog is speeding back into the theaters with the first trailer for the video game franchise’s fourth movie, which introduces a key character from the games. Kristen Bell joins “Sonic the Hedgehog 4” as Amy Rose, a pink hedgehog who becomes Sonic’s girlfriend in the video games.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/"
+          "url": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/"
         },
         {
-          "headline": "Dubai Launches 40% Film and TV Rebate Amid Push to Boost Role as an Entertainment Industry Hub",
-          "summary": "The Dubai Film and Games Commission has announced its first rebate for production of film and TV series, offering up to 40% on below-the-line expenditure and 20% on above-the-line costs with a $10 million cap. The new rebate, made under the banner of the Film in Dubai campaign, comes amid ongoing efforts to boost Dubai’s […]",
+          "headline": "Hal Barwood, ‘Sugarland Express,’ ‘Bingo Long’ and ‘MacArthur’ Screenwriter, Dies at 86",
+          "summary": "He also teamed with Matthew Robbins on ‘Corvette Summer,’ ‘Dragonslayer’ and ‘Warning Sign’ before entering the video game arena for George Lucas.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/hal-barwood-dead-sugarland-express-bingo-long-macarthur-1236772838/"
+        },
+        {
+          "headline": "‘Tenzing,’ ‘My Brilliant Career’ Lead 2027 AACTA Awards Nominations",
+          "summary": "Jennifer Peedom’s Everest drama “Tenzing” and Netflix series “My Brilliant Career” lead the 2027 AACTA Awards nominations with 16 apiece. The nominations arrive days after George Miller quit as patron of the Australian Film Institute, the parent body of the Australian Academy of Cinema and Television Arts (AACTA), and set out plans for a rival […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/dubai-film-tv-rebate-1236969823/"
+          "url": "https://variety.com/2026/film/awards/tenzing-my-brilliant-career-2027-aacta-awards-nominations-1236969797/"
         },
         {
-          "headline": "Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive)",
-          "summary": "Written by Adam Hampton and selected by the online community of Kinolime, the feature just started shooting in Budapest and is being directed by Stephen Fingleton.",
+          "headline": "Dubai Launches 40 Percent Film and TV Rebate to Draw Back International Shoots",
+          "summary": "The emirate will also refund 20 percent of eligible cast and director fees as it competes with Abu Dhabi, Saudi Arabia and Qatar for overseas productions amid the disruptions of the war on Iran.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/"
-        },
-        {
-          "headline": "Jeremy Leven, ‘The Notebook’ Screenwriter and ‘Don Juan DeMarco’ Writer-Director, Dies at 85",
-          "summary": "His writing credits also included ‘The Legend of Bagger Vance,’ ‘My Sister’s Keeper,’ ‘Alex and Emma’ and ‘Real Steel.’",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dubai-sets-40-percent-film-tv-rebate-international-shoots-1236772783/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -909,34 +909,34 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Colin From Accounts’ & ‘The Fox’ Among TV & Film Nominees For 2027 AACTA Awards",
+          "summary": "The likes of Colin From Accounts, The Artful Dodger and The Fox have been nominated in multiple categories at the Australian Academy of Cinema and Television Arts (AACTA) Awards. In the film categories sees Dario Russo’s black comedy The Fox up for eight gongs.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/aacta-awards-2027-nominees-announced-1237245337/"
+        },
+        {
+          "headline": "‘The Westies’ Renewed by MGM+ for Season 2",
+          "summary": "The 1980s-set crime drama comes from Chris Brancato and Michael Panes.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-westies-renewed-season-2-mgm-1236772842/"
+        },
+        {
+          "headline": "Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series",
+          "summary": "Hugh Laurie is The Wanted Man. Apple TV has dropped trailer for the highly-anticipated UK series from proflic creative George Kay, which drops January 6.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/the-wanted-man-trailer-apple-hugh-laurie-thandiwe-newton-1237245391/"
+        },
+        {
           "headline": "‘RRR,’ ‘Sam Bahadur’ and ‘Jana Nayagan’ on the Slate as India’s ZEE5 Strikes First European Pay-TV Platform Deal With Sky (EXCLUSIVE)",
           "summary": "Indian streamer ZEE5 has gone live on Sky in the U.K., its first partnership with a pay-TV platform in Europe. From Wednesday, Sky customers can access a library of more than 125,000 hours of film, TV and series content, among them upward of 300 ZEE5 originals.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/rrr-sam-bahadur-jana-nayagan-sky-zee5-deal-1236969886/"
         },
         {
-          "headline": "CNBC Retools Subscription Tiers With New, Expanded Features",
-          "summary": "CNBC is expanding, renaming and relaunching its two digital subscription offerings on Jan. 11 with two tiers offering personalization features, expert insights, exclusive stock picks, AI-powered research tools and new ways to engage with CNBC journalists.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/cnbc-retooling-two-subscription-tiers-1237244479/"
-        },
-        {
           "headline": "CNBC Readies Launch of ‘Alpha’ Subscription Service for Everyday Investors",
           "summary": "CNBC wants to help retail investors — the everyday stock traders who try to manage their own accounts — get more professional. The Versant business-news outlet intends to upgrade its current subscription service, offering market aficionados the chance to access to stock recommendations, instant transcripts of newsy moments and interviews on the company’s…",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/cnbc-alpha-launch-subscription-service-streaming-investors-1236969837/"
-        },
-        {
-          "headline": "Radial Entertainment Set To Strike ‘Wildwood’ Home Ent And Streaming Deal With Laika",
-          "summary": "EXCLUSIVE: Radial Entertainment is set to close a deal with long-term partner Laika for select streaming and U.S. home entertainment rights to stop-motion animation pic Wildwood.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/radial-entertainment-laika-wildwood-deal-1237245394/"
-        },
-        {
-          "headline": "How ‘The Gilded Age’ Centers Women and Power",
-          "summary": "The latest episode of season four teased a Bertha transformation many have rooted for, and was quite revealing for several other characters.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-women-power-1236772142/"
         }
       ]
     },
@@ -945,28 +945,28 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Spotify Laying Off 5% Of Workforce, Saying Marketplace “Demands A Higher Bar”",
+          "summary": "Spotify is laying off 400 employees, or about 5% of its total workforce, in a restructuring aimed at helping it meet the challenges of the current streaming marketplace. Co-CEOs Alex Norström and Gustav Söderström announced the moves Wednesday in a memo posted to the company’s website.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/spotify-layoffs-1237245421/"
+        },
+        {
           "headline": "CNBC Doubles Down on Direct-to-Consumer With Two New Products Next Month",
           "summary": "CNBC and CNBC Alpha will pair a live stream of the channel with proprietary tech, targeting retail investors.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/digital/new-cnbc-subscription-offering-alpha-paywall-livestream-1236772192/"
         },
         {
-          "headline": "Spotify Cuts 400 Staffers In Restructuring Move",
-          "summary": "The audio giant says it is facing \"its biggest shift since piracy and the move to mobile.\"",
+          "headline": "CNBC Retools Subscription Tiers With New, Expanded Features",
+          "summary": "CNBC is expanding, renaming and relaunching its two digital subscription offerings on Jan. 11 with two tiers offering personalization features, expert insights, exclusive stock picks, AI-powered research tools and new ways to engage with CNBC journalists.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/cnbc-retooling-two-subscription-tiers-1237244479/"
+        },
+        {
+          "headline": "Golden Globes Legal Battle Escalates the Day After Nominations",
+          "summary": "Penske Media moved to dismiss the HFPA's lawsuit on Tuesday, arguing that studios, networks and publicists, among other groups, independently decided to no longer associate with the awards show.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/spotify-layoffs-400-employees-1236772810/"
-        },
-        {
-          "headline": "Warner Bros Inks Multi-Year First-Look Deal With ‘The Batman’ Director Matt Reeves And 6th & Idaho",
-          "summary": "Warner Bros is keeping their Batman franchise filmmaker Matt Reeves in the family as he and his studio 6th & Idaho ink a multi-year first-look deal with the studio. The three-year deal commences on Jan.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/"
-        },
-        {
-          "headline": "AGBO Unveils Winner Of The Russo Brothers’ Italian American Filmmaker Forum",
-          "summary": "EXCLUSIVE: AGBO and the Italian Sons and Daughters of America (ISDA) have announced that Leather Flowers, directed by Lucie Reese, is the winner of the 2026 Russo Brothers Italian American Filmmaker Forum (RBIAFF). Earlier this year, five filmmakers each received a $10,000 production grant to create a short film exploring the Italian American experience.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/russo-brothers-italian-american-filmmaker-winner-agbo-1237244551/"
+          "url": "https://www.hollywoodreporter.com/business/business-news/golden-globes-legal-battle-escalates-the-day-after-nominations-1236772321/"
         },
         {
           "headline": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
@@ -981,22 +981,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Fleetwood Mac Can’t Believe They’re All Back in Their Studio Together in First Look at ‘The Chain’ Documentary: Watch",
-          "summary": "The impossible is possible in the first trailer for the upcoming documentary, Fleetwood Mac : The Chain . Three of the living members of the Rock & Roll Hall of Fame band whose famously fractious nature was part of their creative DNA bring it all back to the start in the initial glimpse of the authorized Apple TV doc slated to debut on Jan.",
+          "headline": "Noah Kahan Gives Away the TV He Bought to Play ‘GTA VI’ on the Road to a Lucky Fan in Paris: ‘It’s Like a Very Okay TV’",
+          "summary": "Noah Kahan is just like millions of other gamers around the world who’ve spent the past few weeks obsessed with Grand Theft Auto VI . Except he’s also been winding down the European leg of his global The Great Divide tour, which he wrapped on Monday night (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/rock/fleetwood-mac-reunite-studio-the-chain-documentary-watch-1236399983/"
+          "url": "https://www.billboard.com/music/pop/noah-kahan-gives-away-tv-gta-vi-fan-paris-1236400016/"
+        },
+        {
+          "headline": "JADE on Going Solo After Little Mix & ‘Angel of My Dreams’ Going Viral | On The Record",
+          "summary": "JADE opens up about going solo after Little Mix and how “Angel of My Dreams” exploded with a major second life after Kylie Jenner’s Victoria’s Secret Fashion Show moment. On this episode of Billboard’s On the Record, JADE gets real about building a solo identity, taking creative risks, and why artists have to “lose the element of shame” when it comes to…",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/jade-solo-after-little-mix-angel-my-dreams-on-the-record/"
         },
         {
           "headline": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
           "summary": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/"
-        },
-        {
-          "headline": "Australians Searched For a Taylor Swift Song More Than Any Other In 2026",
-          "summary": "Taylor Swift was front and center in Australian minds this year, new data from Google suggests. The U.S.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975/"
         },
         {
           "headline": "Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T08:19:09-05:00"
+  "updatedAt": "2026-12-09T09:19:07-05:00"
 }
