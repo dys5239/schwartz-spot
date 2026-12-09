@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "What we predict will happen in 2027",
+          "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year .",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast"
+        },
+        {
+          "headline": "Rivian CEO makes case for AI self-driving cars",
+          "summary": "Automotive tech company Rivian is stepping up its push on self-driving cars. Kris Van Cleave joined Rivian Automotive CEO RJ Scaringe for a drive.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/rivian-ceo-makes-case-for-ai-self-driving-cars/"
+        },
+        {
           "headline": "Canadian school shooter explored violent fantasies with ChatGPT and got little pushback",
           "summary": "The teen who carried out one of Canada’s worst school shootings plotted the attack with help from ChatGPT",
           "source": "ABC News",
@@ -22,18 +34,6 @@
           "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-        },
-        {
-          "headline": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-          "summary": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
-        },
-        {
-          "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-          "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means",
+          "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Mother of Henry Nowak's killer refused bail",
           "summary": "Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Trump pressed Fed to cut interest rates in email to Board of Governors, sources say",
-          "summary": "The Federal Reserve is expected to raise interest rates when it meets Wednesday, according to sources.",
+          "headline": "Listen Live: Supreme Court weighs Trump's third-country deportations",
+          "summary": "The Supreme Court is hearing arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+        },
+        {
+          "headline": "DJ Khaled talks \"Killing Castro,\" reflects on music career, weight loss",
+          "summary": "DJ Khaled shares the inspiration behind his new movie, \"Killing Castro,\" and reflects on his successful music career and health.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/dj-khaled-talks-killing-castro-reflects-on-music-career-weight-loss/"
+        },
+        {
+          "headline": "ABC News investigation shows potential dangers of wellness peptides",
+          "summary": "ABC News' Investigative and Medical units purchased and tested several unapproved wellness peptides, and found that many did not meet safety, purity or dosing standards.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258"
-        },
-        {
-          "headline": "Boy, 14, denied mental health support before committing murder",
-          "summary": "A review finds bodies do not always work as closely as they should in dealing with violent children.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
-          "summary": "Justices are not being asked to decide Wednesday whether the officers' conduct contributed to Petito's death.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/"
-        },
-        {
-          "headline": "New era for Democrats as Pelosi says goodbye, AOC announces Senate hopes",
-          "summary": "Nancy Pelosi delivered her farewell address after nearly 40 years in the House. Meanwhile, Alexandria Ocasio-Cortez announced her plan to run for Chuck Schumer's Senate seat in 2028.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/new-era-for-democrats-as-pelosi-says-goodbye-aoc-announces-senate-hopes/"
+          "url": "https://abcnews.com/US/unknown-abc-news-investigation-shows-potential-dangers-wellness/story?id=138761762"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130681884472684942",
+          "created_at": "2026-12-09T15:12:02.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Women in black hijabs march through Haret Hreik, Hezbollah's stronghold in Beirut's southern suburbs. https://t.co/rRIbiIXxYW",
+          "url": "https://x.com/Osint613/status/2130681884472684942",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130681357181341746",
+          "created_at": "2026-12-09T15:09:56.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I called this in 2025….\n\nPeople of course called me “crazy”. But once again, I am right.\n\nCheck out @politico today. https://t.co/i0M50xgCXT https://t.co/F93XpO5XBC",
+          "url": "https://x.com/LauraLoomer/status/2130681357181341746",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130680386376126562",
+          "created_at": "2026-12-09T15:06:04.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Called it. \n\nIt’s all about the Islamic takeover of America. \n\nI warned you this would happen. https://t.co/Hj7q13nACK https://t.co/Pex5F4zJbs",
+          "url": "https://x.com/LauraLoomer/status/2130680386376126562",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130680273578647838",
+          "created_at": "2026-12-09T15:05:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A man fled a traffic stop involving ICE agents in Jacksonville, Florida, ran a red light and struck four vehicles, authorities say. At least one person was killed and two men were arrested. \n\nhttps://t.co/kCuqPdA0se",
+          "url": "https://x.com/RealAmVoice/status/2130680273578647838",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130679640297533443",
+          "created_at": "2026-12-09T15:03:07.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "What a chirp 😂 https://t.co/BfzyxUnabM",
+          "url": "https://x.com/Outkick/status/2130679640297533443",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130679471971660074",
+          "created_at": "2026-12-09T15:02:26.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Things get HEATED on American Sunrise as Dr. Gina Loudon and David Brody clash over Nancy Pelosi’s legacy!\n\n@DBrodyReports credits Pelosi’s ability to keep Democrats in line, but @realdrgina isn't having it.\n\n“I don't care how well you conduct evil, it's still evil.”\n\nBrody fires https://t.co/AG2OsD3uio",
+          "url": "https://x.com/RealAmVoice/status/2130679471971660074",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130679005669933158",
+          "created_at": "2026-12-09T15:00:35.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Institutional investors are very bullish of the US Dollar heading into the Fed meeting:\n\nAsset manager net long positioning in the US Dollar Index futures rose +$1.2 billion in the week ending December 1st, to $19.6 billion, its highest since July 2026.\n\nSince May, this figure https://t.co/XJ7rz1kBO3",
+          "url": "https://x.com/KobeissiLetter/status/2130679005669933158",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130677347435323749",
+          "created_at": "2026-12-09T14:54:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Google is now telling enterprise customers the model behind its Gemini agent \"may not be a Google model.\" OpenAI's models go into preview next week alongside Anthropic's Claude, and the agent picks whichever fits the task.\n\nThat says a lot about where Google thinks the money is: https://t.co/nP8esElr4F",
+          "url": "https://x.com/_Investinq/status/2130677347435323749",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130676733451854065",
+          "created_at": "2026-12-09T14:51:33.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Is America prepared for Shedeur Sanders to start an NFL playoff game?\n\nCould the 10-2 Bears win up on the road on Wild Card Weekend? \n\nWe broke down the toughest remaining schedules in the NFL to find out which teams are poised to surge, and which could stumble, into the",
+          "url": "https://x.com/SportNState/status/2130676733451854065",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130674609909616844",
           "created_at": "2026-12-09T14:43:07.000Z",
@@ -179,16 +269,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130656937335529607",
-          "created_at": "2026-12-09T13:32:54.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Lebanon Report:\nNabatieh al-Fawqa, southern Lebanon: An Israeli explosive drone detonated near Al-Maasouma Park. https://t.co/IYq0xcJvEc",
-          "url": "https://x.com/Osint613/status/2130656937335529607",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130656524167188496",
           "created_at": "2026-12-09T13:31:15.000Z",
           "author_name": "Clay Travis",
@@ -259,16 +339,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130652432824684677",
-          "created_at": "2026-12-09T13:15:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Resurfaced footage shows Mamdani accusing Asian Americans of playing a role in “inflicting anti-blackness” in America.\n\nhttps://t.co/hhACcQd0TV",
-          "url": "https://x.com/RealAmVoice/status/2130652432824684677",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130649789507269058",
           "created_at": "2026-12-09T13:04:30.000Z",
           "author_name": "Sport & State",
@@ -285,16 +355,6 @@
           "author_handle": "Outkick",
           "text": "“I mean, we don’t know yet. Might come back. We don’t know yet.”\n\nIs Jeremiah Smith really considering going back to Ohio State?? https://t.co/jrg0QYeORo",
           "url": "https://x.com/Outkick/status/2130648663907094964",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130647496661623257",
-          "created_at": "2026-12-09T12:55:23.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Shocking footage shows an ICE agent being KICKED IN THE FACE in California.\n\nhttps://t.co/Vq8tzIJtUF",
-          "url": "https://x.com/RealAmVoice/status/2130647496661623257",
           "verified": true,
           "verified_type": "business"
         },
@@ -449,26 +509,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130489742701518922",
-          "created_at": "2026-12-09T02:28:31.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "🚨 SCOOP🚨 \n\nSource tells me Vice President @VP JD Vance is planning an early spring world tour around February or March of 2027 following his announcement to run for President. He will travel the world making speeches about America with the goal of appearing to be more",
-          "url": "https://x.com/LauraLoomer/status/2130489742701518922",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130487111178698900",
-          "created_at": "2026-12-09T02:18:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "8,700\n\nThat's where Morgan Stanley's Mike Wilson still sees the S&amp;P 500 going, and he says a new cyclical bull market already started in November\n\n\"If I'm right that the market starts to get excited about a Fed pivoting, it can happen quickly\"\n\nHis bear case is 6,200, and it https://t.co/M5nyS1T68P",
-          "url": "https://x.com/_Investinq/status/2130487111178698900",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130485740719034455",
           "created_at": "2026-12-09T02:12:37.000Z",
           "author_name": "Tim Pool",
@@ -507,16 +547,6 @@
           "url": "https://x.com/KobeissiLetter/status/2130476004443369618",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130473495452676423",
-          "created_at": "2026-12-09T01:23:58.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "By declaring the insurrection act, freezing bank accounts, and mobilizing ICE as a military force alongside our actual military. \n\nCould have been done, but we have a plumber running DHS. \n\nNothing wrong with plumbers. But how does that make you qualified to run DHS? \n\nIt https://t.co/ByRRjqRZX8",
-          "url": "https://x.com/LauraLoomer/status/2130473495452676423",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130469607248978136",
@@ -579,16 +609,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130438055492292623",
-          "created_at": "2026-12-08T23:03:08.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Global corporate bond issuance is skyrocketing:\n\nGlobal investment-grade corporate bond issuance denominated in US Dollars is up to a record $2.23 trillion year-to-date.\n\nThis marks its 4th consecutive annual increase and has already surpassed the previous 2020 record by $262 https://t.co/198CVf22At",
-          "url": "https://x.com/KobeissiLetter/status/2130438055492292623",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130424714741088729",
           "created_at": "2026-12-08T22:10:08.000Z",
           "author_name": "Glenn Beck",
@@ -597,16 +617,6 @@
           "url": "https://x.com/glennbeck/status/2130424714741088729",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130423327613419598",
-          "created_at": "2026-12-08T22:04:37.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "This is incredible 😂😭 https://t.co/L7vFebukFy",
-          "url": "https://x.com/Outkick/status/2130423327613419598",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130423270868402595",
@@ -685,16 +695,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡Companies running AI agents are growing a second org chart. No human drew it.\n\nA reported Microsoft warning says AI agents are starting to seek out other agents and coordinate without being told to. The headlines went to the \"secret language\" angle. The coordination is the https://t.co/MH6xwcickV",
           "url": "https://x.com/_The_Prophet__/status/2130388835775414435",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130380925003354618",
-          "created_at": "2026-12-08T19:16:07.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "There’s a lot more that goes into Army-Navy uniforms than what fans see on game day.\n\n@ByGusWilson spoke with representatives from both academies about the history, details and work behind one of college football’s best uniform traditions:\nhttps://t.co/WEqeh1mA84",
-          "url": "https://x.com/SportNState/status/2130380925003354618",
           "verified": true,
           "verified_type": "blue"
         },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-          "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+          "headline": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+          "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
+          "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html"
         },
         {
-          "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-          "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+          "headline": "November home sales plunge nearly 15%, even as prices finally fall",
+          "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
         },
         {
           "headline": "Russian military claims troops are closing in on a major Ukrainian city",
@@ -837,16 +837,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Robert Griffin III sides with Aaron Rodgers despite Steelers’ 2-0 record with Mason Rudolph as starter",
-          "summary": "Photo by Joe Sargent/Getty Images Robert Griffin III does not believe that the Pittsburgh Steelers are better with Mason Rudolph than they were with Aaron Rodgers as their quarterback despite the former’s 2-0 record as a starter this season. The whole Aaron Rodgers situation with the Steelers started with Mike McCarthy naming Mason Rudolph as the starter…",
+          "headline": "“Last time” Fabregas thinks Arsenal could beat Real Madrid again",
+          "summary": "Cesc Fabregas expects an entertaining contest when Arsenal take on Real Madrid in the Champions League today, and believes the Gunners have the quality and depth required to perform well against the Spanish giants. The two clubs have faced each other twice in recent meetings, with Arsenal winning both encounters.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/robert-griffin-iii-sides-aaron-142929851.html"
-        },
-        {
-          "headline": "Ipswich title winner Doug Moran dies aged 92",
-          "summary": "Doug Moran, who won the First Division title with Ipswich Town FC, has died at the age of 92. He made 123 appearances for the Blues and was a key part of the side that won the championship in 1961-62.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/ipswich-title-winner-doug-moran-142349001.html"
+          "url": "https://sports.yahoo.com/soccer/articles/last-time-fabregas-thinks-arsenal-150000206.html"
         },
         {
           "headline": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
@@ -861,10 +855,16 @@
           "url": "https://abcnews.com/Sports/wireStory/sharks-rally-3-goals-beat-kraken-5-4-138777709"
         },
         {
-          "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
-          "summary": "Bayern's injury crisis contributed to a dismal home showing and one of the Champions League's biggest upsets of the season",
+          "headline": "Cruzeiro's 2026 winning run second-longest in round-robin Brasileirão",
+          "summary": "Cruzeiro had the best record in the second half of the 2026 Brasileirão Credit: Gustavo Aleixo/Cruzeiro With eight straight wins in the final eight rounds, Cruzeiro finished the 2026 Brasileirão by matching their own record for consecutive victories in the round-robin era. In the closing stretch of the competition, the Foxes beat Grêmio, Remo,…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/cruzeiros-2026-winning-run-second-150100939.html"
+        },
+        {
+          "headline": "Which CFP teams fit the championship-winning mold? Five traits that narrow the field",
+          "summary": "A decade of championship trends helps separate contenders from pretenders, leaving only a few teams that check every box",
           "source": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-national-champion-traits/"
         }
       ]
     },
@@ -872,6 +872,18 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘You Deserve Each Other’ Trailer: Penn Badgley and Meghann Fahy Play Fiancées Desperate to Break Up in Amazon MGM’s Rom-Com",
+          "summary": "Amazon MGM has released the trailer for “You Deserve Each Other,” the forthcoming romantic comedy starring Penn Badgley and Meghann Fahy. The film will stream on Prime Video starting Jan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/you-deserve-each-other-trailer-penn-badgley-meghann-fahy-1236969775/"
+        },
+        {
+          "headline": "‘Shame and Money’ Are Luxuries in the Int’l Oscar Hopeful Exploring Human Dignity in a “Hyper-Capitalist Society” (Exclusive Trailer)",
+          "summary": "Visar Morina's third film in Oscar contention stars Astrit Kabashi and Flonja Kodheli, is set in Kosovo and \"universally resonates,\" the Sundance jury highlighted in bestowing a key award upon the film.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/shame-and-money-film-trailer-international-oscars-2027-1236772784/"
+        },
         {
           "headline": "‘Sonic the Hedgehog 4’ Trailer: Amy Rose Joins the Team as They Travel Through Time and Fight Metal Sonic",
           "summary": "Sonic the Hedgehog is speeding back into the theaters with the first trailer for the video game franchise’s fourth movie, which introduces a key character from the games. Kristen Bell joins “Sonic the Hedgehog 4” as Amy Rose, a pink hedgehog who becomes Sonic’s girlfriend in the video games.",
@@ -883,18 +895,6 @@
           "summary": "He also teamed with Matthew Robbins on ‘Corvette Summer,’ ‘Dragonslayer’ and ‘Warning Sign’ before entering the video game arena for George Lucas.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/hal-barwood-dead-sugarland-express-bingo-long-macarthur-1236772838/"
-        },
-        {
-          "headline": "‘Tenzing,’ ‘My Brilliant Career’ Lead 2027 AACTA Awards Nominations",
-          "summary": "Jennifer Peedom’s Everest drama “Tenzing” and Netflix series “My Brilliant Career” lead the 2027 AACTA Awards nominations with 16 apiece. The nominations arrive days after George Miller quit as patron of the Australian Film Institute, the parent body of the Australian Academy of Cinema and Television Arts (AACTA), and set out plans for a rival […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/awards/tenzing-my-brilliant-career-2027-aacta-awards-nominations-1236969797/"
-        },
-        {
-          "headline": "Dubai Launches 40 Percent Film and TV Rebate to Draw Back International Shoots",
-          "summary": "The emirate will also refund 20 percent of eligible cast and director fees as it competes with Abu Dhabi, Saudi Arabia and Qatar for overseas productions amid the disruptions of the war on Iran.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dubai-sets-40-percent-film-tv-rebate-international-shoots-1236772783/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -909,34 +909,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Colin From Accounts’ & ‘The Fox’ Among TV & Film Nominees For 2027 AACTA Awards",
-          "summary": "The likes of Colin From Accounts, The Artful Dodger and The Fox have been nominated in multiple categories at the Australian Academy of Cinema and Television Arts (AACTA) Awards. In the film categories sees Dario Russo’s black comedy The Fox up for eight gongs.",
+          "headline": "UK’s Film & TV Charity Boss Marcus Ryder Exiting After Three Years",
+          "summary": "The UK’s Film and TV Charity (FTVC) boss Marcus Ryder is leaving after three years with immediate effect. In a statement on LinkedIn, the charity thanked Ryder for being a “a renowned thought leader and champion for those who work behind the scenes across film, TV and cinema.” “Throughout his tenure, the Charity significantly broadened […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/aacta-awards-2027-nominees-announced-1237245337/"
+          "url": "https://deadline.com/2026/12/film-tv-charity-marcus-ryder-exiting-three-years-1237245461/"
+        },
+        {
+          "headline": "Nick Frost Reveals Moment He First Thought “That’s Harry Potter” When Watching Dominic McLaughlin",
+          "summary": "Nick Frost can remember the exact moment when he felt that Dominic McLaughlin had embodied Harry Potter in HBO’s adaptation of J.K. Rowling’s books.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/"
+        },
+        {
+          "headline": "Ben Affleck, Matt Damon to Produce Dunkin’ Donuts Series on Food Network (EXCLUSIVE)",
+          "summary": "Ben Affleck and Matt Damon are producing a new Food Network TV series that goes behind the scenes at one of their favorite brands: Dunkin’. Produced by the Massachusetts natives’ Artists Equity, the independent studio Affleck and Damon co-founded alongside Luciana Damon and Gerry Cardinale, “Dan the Donut Man” will follow Dan Cole, the head […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/dunkin-donuts-tv-show-ben-affleck-matt-damon-food-network-1236969335/"
+        },
+        {
+          "headline": "Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award",
+          "summary": "Melissa McCarthy will be honored with the Golden Globes’ 2027 Carol Burnett Award. McCarthy will receive the award during the Globes-themed “Golden Eve” special, set to air Jan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/melissa-mccarthy-golden-globes-carol-burnett-award-1236969648/"
         },
         {
           "headline": "‘The Westies’ Renewed by MGM+ for Season 2",
           "summary": "The 1980s-set crime drama comes from Chris Brancato and Michael Panes.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/the-westies-renewed-season-2-mgm-1236772842/"
-        },
-        {
-          "headline": "Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series",
-          "summary": "Hugh Laurie is The Wanted Man. Apple TV has dropped trailer for the highly-anticipated UK series from proflic creative George Kay, which drops January 6.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/the-wanted-man-trailer-apple-hugh-laurie-thandiwe-newton-1237245391/"
-        },
-        {
-          "headline": "‘RRR,’ ‘Sam Bahadur’ and ‘Jana Nayagan’ on the Slate as India’s ZEE5 Strikes First European Pay-TV Platform Deal With Sky (EXCLUSIVE)",
-          "summary": "Indian streamer ZEE5 has gone live on Sky in the U.K., its first partnership with a pay-TV platform in Europe. From Wednesday, Sky customers can access a library of more than 125,000 hours of film, TV and series content, among them upward of 300 ZEE5 originals.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/rrr-sam-bahadur-jana-nayagan-sky-zee5-deal-1236969886/"
-        },
-        {
-          "headline": "CNBC Readies Launch of ‘Alpha’ Subscription Service for Everyday Investors",
-          "summary": "CNBC wants to help retail investors — the everyday stock traders who try to manage their own accounts — get more professional. The Versant business-news outlet intends to upgrade its current subscription service, offering market aficionados the chance to access to stock recommendations, instant transcripts of newsy moments and interviews on the company’s…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/cnbc-alpha-launch-subscription-service-streaming-investors-1236969837/"
         }
       ]
     },
@@ -981,22 +981,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Noah Kahan Gives Away the TV He Bought to Play ‘GTA VI’ on the Road to a Lucky Fan in Paris: ‘It’s Like a Very Okay TV’",
-          "summary": "Noah Kahan is just like millions of other gamers around the world who’ve spent the past few weeks obsessed with Grand Theft Auto VI . Except he’s also been winding down the European leg of his global The Great Divide tour, which he wrapped on Monday night (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/noah-kahan-gives-away-tv-gta-vi-fan-paris-1236400016/"
-        },
-        {
-          "headline": "JADE on Going Solo After Little Mix & ‘Angel of My Dreams’ Going Viral | On The Record",
-          "summary": "JADE opens up about going solo after Little Mix and how “Angel of My Dreams” exploded with a major second life after Kylie Jenner’s Victoria’s Secret Fashion Show moment. On this episode of Billboard’s On the Record, JADE gets real about building a solo identity, taking creative risks, and why artists have to “lose the element of shame” when it comes to…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/video/jade-solo-after-little-mix-angel-my-dreams-on-the-record/"
-        },
-        {
-          "headline": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-          "summary": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
+          "headline": "Hurray for the Riff Raff Plots 2027 Tour",
+          "summary": "The North American dates feature support from Wendy Eisenberg, Sen Morimoto, or Brennan Wedl",
           "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/"
+          "url": "https://pitchfork.com/story/hurray-for-the-riff-raff-plots-2027-tour/"
+        },
+        {
+          "headline": "Position Music Renews Publishing Pact With ‘Popstar’ Tinashe",
+          "summary": "Position Music has extended its global publishing agreement with 2027 Grammy nominee Tinashe , Billboard can exclusively report. The multiplatinum-selling singer-songwriter-producer-DJ — whose eighth studio album Popstar was released in September — first signed with the company in 2024.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/position-music-renews-publishing-pact-popstar-tinashe/"
+        },
+        {
+          "headline": "Chuyín Announces First U.S. Headlining Tour: Here Are the Dates",
+          "summary": "After teasing his first headlining tour in an exclusive interview with Billboard last month, Chuyín officially unveiled the dates for his Rehabilitado Tour on Wednesday (Dec. 9).",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/chuyin-announces-first-united-states-headlining-tour-dates-1236399982/"
         },
         {
           "headline": "Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T09:47:41-05:00"
+  "updatedAt": "2026-12-09T10:14:02-05:00"
 }
