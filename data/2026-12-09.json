@@ -6,10 +6,22 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "I dread the word ‘optimize’",
-          "summary": "I understand the intent, but adding up all the hours spent training AI, parsing its insights in the pursuit of being better has… been SUBoptimal. This is Optimizer , a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life.",
+          "headline": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
+          "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/"
+        },
+        {
+          "headline": "Kodak brings back microfilm as a backup against digital data loss",
+          "summary": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages , cyberattacks , and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a…",
           "source": "The Verge",
-          "url": "https://www.theverge.com/column/1053000/optimizer-health-tech-optimazation"
+          "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"
+        },
+        {
+          "headline": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+          "summary": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's Claude - into its Rivian Intelligence software platform.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
         },
         {
           "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -18,22 +30,10 @@
           "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
         },
         {
-          "headline": "The transition to post-quantum cryptography is urgent but confusing",
-          "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-        },
-        {
           "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
           "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-        },
-        {
-          "headline": "AI agents could soon work, earn money and operate without a boss",
-          "summary": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "GOP, Dems battle for deep-red Louisiana House seats in final races of midterms",
-          "summary": "Republicans are campaigning heavily in the two final elections of the 2026 midterms as Democrats indicate they feel they have a chance at further upsets in the midterms.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/republicans-democrats-battle-deep-red-louisiana-house-seats/story?id=138756765"
-        },
-        {
-          "headline": "Supreme Court grapples with Trump's third-country deportation policy",
-          "summary": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+          "headline": "Kash Patel traveled to Russia on unannounced trip",
+          "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+          "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
         },
         {
-          "headline": "Princess Diana's iconic \"revenge dress\" sold for nearly $7.2 million",
-          "summary": "Video shared​ by Sotheby's New York shows the auction audience bursting into applause as Princess Diana's \"revenge dress\" was sold.",
+          "headline": "House passes narrow short-term funding bill to avoid shutdown",
+          "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/"
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
         },
         {
-          "headline": "McConnell speaks on the Senate floor for first time since June hospitalization",
-          "summary": "McConnell, who is retiring, was responding to Sen. John Barrasso's tribute.",
+          "headline": "12, 14-year-old suspects detained in alleged car theft ring in New Mexico",
+          "summary": "Police in Santa Fe, New Mexico, said they broke up a car theft operation that was allegedly being run by a group of boys whose ages ranged from 12 to 14.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/mcconnell-speaks-senate-floor-time-june-hospitalization/story?id=138790766"
+          "url": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385"
         },
         {
-          "headline": "Businesses told to patch systems over vulnerability in Microsoft software",
-          "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+          "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "summary": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Boy, 4, found dead in pond named by police",
+          "summary": "A man and a woman arrested on suspicion of neglect are to be held for longer by police.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130735128343384220",
+          "created_at": "2026-12-09T18:43:36.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Eileen Gu is weighing in after the horrific killing of Jacky Liang. \n\nThe Team China skier is also putting her money where her mouth is with a $111,111 donation.\nhttps://t.co/Pwq1aC6ik9",
+          "url": "https://x.com/Outkick/status/2130735128343384220",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130734679057948716",
+          "created_at": "2026-12-09T18:41:49.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "RAV ASKS SECRETARY RUBIO ABOUT NVIDIA AND \"TENSIONS\" WITHIN AGENCIES\n\nCombining Secretary of State and National Security Advisor: \"It is a decent question. They are combined and they are not...\"\n\n@reportermccabe @secrubio https://t.co/pY4aSC3WUX",
+          "url": "https://x.com/RealAmVoice/status/2130734679057948716",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130734227264241717",
+          "created_at": "2026-12-09T18:40:01.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Hezbollah supporters are burning tires on the Beirut airport road and elsewhere in Lebanon tonight. Protests against the government are ongoing. https://t.co/qir8oLfamr",
+          "url": "https://x.com/Osint613/status/2130734227264241717",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130733739064033700",
+          "created_at": "2026-12-09T18:38:05.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"It is irresponsible and RECKLESS for the leaders of the two most powerful militaries in the world to not have direct engagement with one another.\"\n\n@SecRubio puts those in line complaining about @POTUS meeting allies and enemies... https://t.co/4CSbUEcwL1",
+          "url": "https://x.com/RealAmVoice/status/2130733739064033700",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130733726233403802",
+          "created_at": "2026-12-09T18:38:02.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Rubio on Iran: \"We are undertaking actions that, in many cases, are as or more impactful than military action has been -- directly on Iran's economy and, in particular, on the ability of this regime to finance its [terrorism].\" https://t.co/fktbQt3SXe",
+          "url": "https://x.com/Osint613/status/2130733726233403802",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130730552328077392",
+          "created_at": "2026-12-09T18:25:25.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "You may recall that in the story of the Prodigal Son, he returns and throws himself at the mercy of his father in humility. He does not immediately parlay his past sinful behavior into a lucrative speaking career. He does not show up and attempt to dispense advice. https://t.co/R14xM8kYRr",
+          "url": "https://x.com/MattWalshBlog/status/2130730552328077392",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130730195892273177",
+          "created_at": "2026-12-09T18:24:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Wall Street isn't pricing this in as a real threat yet. $VRT is still up about 2% today, and $CEG and Vistra barely moved on the headline. The detail that matters is the condition: no new AI data centers until Congress can promise no electricity rate increases. Once a Republican https://t.co/SbO7iOLUsk",
+          "url": "https://x.com/_Investinq/status/2130730195892273177",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130729065724162363",
+          "created_at": "2026-12-09T18:19:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "US Secretary of State Rubio: \n\nThere's been some cooperation between Israel and Syria.",
+          "url": "https://x.com/Osint613/status/2130729065724162363",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130728936820646136",
+          "created_at": "2026-12-09T18:19:00.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Rubio on Israel: \"No matter who the next Israeli government is, we intend to quickly reengage them on Syria.\"",
+          "url": "https://x.com/Osint613/status/2130728936820646136",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130728004565524784",
           "created_at": "2026-12-09T18:15:17.000Z",
@@ -119,36 +209,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130725992960319786",
-          "created_at": "2026-12-09T18:07:18.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "SECRETARY RUBIO: I want Cuba to be free as soon as possible. That's what I hope. And by free I mean on a path toward freedom and prosperity. https://t.co/GHm1v9cfJ0",
-          "url": "https://x.com/Osint613/status/2130725992960319786",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130725770901479503",
-          "created_at": "2026-12-09T18:06:25.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "SECRETARY RUBIO: I'm very hopeful that we'll have a better day for Cuba and the Cuban people. We're going to do everything we can to bring that about, but I'm not going to get into deep details as to what more we're doing in that regard. https://t.co/sX9J7mQOew",
-          "url": "https://x.com/Osint613/status/2130725770901479503",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130725754044621027",
-          "created_at": "2026-12-09T18:06:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "PRESS GETS CREATIVE IN ASKING RUBIO ABOUT 2028 RUN\n\n\"That's a very creative way to ask me questions about 2028. I love the job. I enjoy what I'm doing. It gives purpose to my public service, and I have no plan to do anything other than that.\" @SecRubio https://t.co/7HmCKQA6Hs",
-          "url": "https://x.com/RealAmVoice/status/2130725754044621027",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130725075632419251",
           "created_at": "2026-12-09T18:03:39.000Z",
           "author_name": "Clay Travis",
@@ -159,16 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130724442695414026",
-          "created_at": "2026-12-09T18:01:08.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"I think it is an ungrateful statement!\" \n\n@SecRubio comes down on Zelenskyy: \"The United States has provided more assistance to Ukraine than any country in the world.\" https://t.co/HUMxfnfpX9",
-          "url": "https://x.com/RealAmVoice/status/2130724442695414026",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130724407366787492",
           "created_at": "2026-12-09T18:01:00.000Z",
           "author_name": "The Kobeissi Letter",
@@ -177,26 +227,6 @@
           "url": "https://x.com/KobeissiLetter/status/2130724407366787492",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130724098548683250",
-          "created_at": "2026-12-09T17:59:46.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Marco Rubio on Cuba:\n\nCuba's economic model is so bad that even communists won't take credit for it. https://t.co/BzW8IOoz76",
-          "url": "https://x.com/Osint613/status/2130724098548683250",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130723808608711055",
-          "created_at": "2026-12-09T17:58:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Axios Report: FBI Director Kash Patel met with FSB Director Alexander Bortnikov during an unannounced visit to Moscow, the first by an FBI director since Robert Mueller in 2013. Patel was in the Russian capital from Sunday to Tuesday. The White House and the Justice Department https://t.co/yUU42WCM0h",
-          "url": "https://x.com/Osint613/status/2130723808608711055",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130721123205869989",
@@ -409,16 +439,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130690354823459136",
-          "created_at": "2026-12-09T15:45:41.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Someone explain why Messi is doing Harry Potter commercials?? 😂😭 Money talks.  https://t.co/I6FkE3tjUs",
-          "url": "https://x.com/Outkick/status/2130690354823459136",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130690118310875311",
           "created_at": "2026-12-09T15:44:45.000Z",
           "author_name": "Sport & State",
@@ -477,16 +497,6 @@
           "url": "https://x.com/KobeissiLetter/status/2130679005669933158",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130677347435323749",
-          "created_at": "2026-12-09T14:54:00.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Google is now telling enterprise customers the model behind its Gemini agent \"may not be a Google model.\" OpenAI's models go into preview next week alongside Anthropic's Claude, and the agent picks whichever fits the task.\n\nThat says a lot about where Google thinks the money is: https://t.co/nP8esElr4F",
-          "url": "https://x.com/_Investinq/status/2130677347435323749",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130674609909616844",
@@ -765,16 +775,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "summary": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government. (Image credit: Brendan Smialowski)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+        },
+        {
+          "headline": "Supreme Court grapples with Trump's third-country deportation policy",
+          "summary": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+        },
+        {
           "headline": "Nvidia \"core strategic partner\" has links to Chinese military",
           "summary": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/"
-        },
-        {
-          "headline": "DOJ drops subpoenas against officials involved in Mar-a-Lago search",
-          "summary": "The Trump administration has accused Obama and Biden-era intelligence officials of conspiracy to keep President Trump out of office.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/mar-a-lago-search-2022-trump-investigation-subpoenas-dropped/"
         },
         {
           "headline": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
@@ -787,12 +803,6 @@
           "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
-        },
-        {
-          "headline": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
-          "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777348"
         }
       ]
     },
@@ -801,16 +811,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-          "summary": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
+          "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+          "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html"
+          "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
         },
         {
-          "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-          "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+          "headline": "House advances government shutdown patch, as Senate mulls dueling proposal",
+          "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+        },
+        {
+          "headline": "System failures delay or cancel more than 100 domestic flights across Japan",
+          "summary": "System failures caused more than 100 domestic flight cancellations or delays across Japan",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138786011"
         },
         {
           "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
@@ -823,12 +839,6 @@
           "summary": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/"
-        },
-        {
-          "headline": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-          "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news cycle.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia"
         }
       ]
     },
@@ -837,22 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Texans tackle Trent Brown claims 'I own buddy' in shot at T.J. Watt despite Pittsburgh's 13-10 win",
-          "summary": "Winning the individual battle on a handful of pass-rush reps rarely matters when your team walks off the field with a loss—especially when the guy across from you still makes the game-changing play in the fourth quarter. Apparently, Houston Texans offensive tackle Trent Brown didn't get the memo.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/texans-tackle-trent-brown-claims-180600569.html"
-        },
-        {
           "headline": "Chris Weinke expected to return to Florida State: Former Heisman winner set to become Seminoles' new QB coach",
           "summary": "The former Heisman Trophy winner and national champion will return to Tallahassee",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-football/news/chris-weinke-florida-state-heisman-qb-coach-return/"
-        },
-        {
-          "headline": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
-          "summary": "Breaking down five potential NFL Week 14 upsets, including the Patriots against the Vikings and the Packers against the Bills",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026/"
         },
         {
           "headline": "Edmonds has 19 points, 8 rebounds to lead TCU to 88-51 win over Alabama State",
@@ -865,6 +863,18 @@
           "summary": "Brock Vice scored 22 points and grabbed 10 rebounds, and Kansas State pulled away in the second half to beat IU Indianapolis 81-66 on Tuesday night",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/vices-double-double-lifts-kansas-state-iu-indianapolis-138775391"
+        },
+        {
+          "headline": "Murauskas stretches 20-plus point streak to 10 games, Arizona State beats Mercer 88-63",
+          "summary": "Paulius Murauskas scored 27 points and grabbed nine rebounds, Joel Foxwell had 16 points, seven assists and five steals, and Arizona State rolled past Mercer 88-63 on Tuesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/murauskas-stretches-20-point-streak-10-games-arizona-138777162"
+        },
+        {
+          "headline": "What's been wrong with Derek Stingley Jr. in 2026? DeMeco Ryans weighs in on Pro Bowl CB",
+          "summary": "After being named to the Pro Bowl and being selected as an All-Pro in 2024 and 2025, cornerback Derek Stingley is having a rough season in 2026 and it showed in the Houston Texans ’ 13-10 loss to the Pittsburgh Steelers. Against Pittsburgh, Stingley allowed five completions on eight targets for 74 yards and the Steelers’ only touchdown with five seconds…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/whats-wrong-derek-stingley-jr-184027474.html"
         }
       ]
     },
@@ -873,10 +883,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "‘70 Up’ Gets U.S. Theatrical Release From Neon as Final Installment of Beloved Brit Documentary Series Lands Sundance Slot (EXCLUSIVE)",
-          "summary": "“70 Up,” the final and deeply moving installment of the groundbreaking U.K. documentary film series that has been running for more than six decades, has already reduced British TV audiences to tears.",
+          "headline": "‘Spaceballs: The New One’ Trailer Parodies ‘Dune 3,’ ‘Star Wars’ and ‘Avatar’ With a Peeing Na’vi in Sci-Fi Spoof",
+          "summary": "“‘Spaceballs’ the T-shirt, ‘Spaceballs’ the coloring book, ‘Spaceballs’ the lunch box, ‘Spaceballs’ the breakfast cereal, ‘Spaceballs’ the flame thrower,” Mel Brooks’ original 1987 comedy famously teased about its merchandise possibilities. And now, “Spaceballs” the sequel is finally getting its first trailer.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/70-up-gets-us-release-from-neon-and-sundance-premiere-1236969832/"
+          "url": "https://variety.com/2026/film/news/spaceballs-2-trailer-dune-3-star-wars-avatar-1236799582/"
+        },
+        {
+          "headline": "Pawel Pawlikowski’s ‘Fatherland’ Takes Aim at a Divided Germany",
+          "summary": "The Polish filmmaker’s 2027 Oscar entry follows Thomas Mann’s return to a country split between East and West and a writer pressed to choose sides.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/pawel-pawlikowski-fatherland-divided-germany-1236769983/"
         },
         {
           "headline": "Shudder Acquires Boy Harsher’s Directorial Debut ‘The Lonely Woman’ Starring Chloë Sevigny and FKA Twigs (EXCLUSIVE)",
@@ -891,12 +907,6 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-features/spider-man-loki-spear-fight-hulk-brand-new-day-1236772260/"
         },
         {
-          "headline": "Russo Brothers Urge Fans Not to Spoil ‘Avengers: Doomsday’: “Doom Demands Your Silence”",
-          "summary": "In a letter shared on Instagram, the directors referenced their 'Avengers: Endgame' anti-spoiler campaign seven years ago as they asked audiences to keep the new film's secrets.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-movie-1236772876/"
-        },
-        {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
           "summary": "NAZA filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/> \"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
           "source": "NPR",
@@ -909,34 +919,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "TV Ratings: ‘Marshals’ Rides to No. 1 in Early Season Cross-Platform Numbers",
-          "summary": "CBS has 11 of the 20 most watched shows in the first set of publicly released long-tail data.",
+          "headline": "Lena Dunham To Be A 2027 Booker Prize Judge",
+          "summary": "Lena Dunham will be one of the judges for next year’s Booker Prize. It means Dunham will have a lengthy reading list in 2027 as well as making time for the revival of her iconic HBO series Girls, which heads into production next year.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/lena-dunham-a-2027-booker-prize-judge-1237245830/"
+        },
+        {
+          "headline": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy",
+          "summary": "The A24 project from writer Karrie Crouse received a straight-to-series order.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/marshals-cross-platform-ratings-early-2026-27-season-1236772889/"
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005/"
         },
         {
-          "headline": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role as Dillon Quartermaine",
-          "summary": "EXCLUSIVE: Scott Clifton is going home. The Emmy-winning soap star — who has spent the last 17 years playing Liam on CBS’ The Bold & the Beautiful — is set to reprise his role as Dillon Quartermaine on ABC’s General Hospital, a role he first originated in 2003.",
+          "headline": "Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
+          "summary": "EXCLUSIVE: Coming off his Emmy-winning run on FX’s The Bear, Ebon Moss-Bachrach has found his next series, Netflix’s The Corrections. On the limited drama from Paramount Television Studios, he joins Meryl Streep, Kevin Kline and Alden Ehrenreich.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/"
+          "url": "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/"
         },
         {
-          "headline": "CBS’ Amy Reisenbach On Pilots & Development Slate, ‘Matlock’ Reset, Supersizing ‘Survivor’ & Being Part Of Skydance, Late-Night & ‘Culinary Cup’",
-          "summary": "CBS kicked off pickups for the 2027-28 broadcast season this weeks with series orders for Fire Country/Sheriff Country offshoot Edgewater Medical, starring Noah Reid, and Strike Force, headlined by Jesse Lee Soffer. As part of CBS’ longterm development strategy, the network has several other projects in advanced stages, led by off-cycle comedy pilot Hilda!",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/cbs-amy-reisenbach-pilots-development-matlock-interview-1237245163/"
-        },
-        {
-          "headline": "Fox Comedy Series ‘Mammoth’ Casts Tony Kleckner in Lead Role",
-          "summary": "Chris Kleckner is set to play the title role in the upcoming Fox comedy series “Mammoth,” Variety has confirmed. The series was greenlit at the broadcaster back in September.",
+          "headline": "Amazon TV Boss Peter Friedlander Reveals His Plans: More Shows, Quicker Decisions and How a James Bond Series Is ‘Not Out of the Question’ (EXCLUSIVE)",
+          "summary": "Pablo the pit bull jumps up on Peter Friedlander’s office couch and starts to snooze. Amazon has a liberal bring-your-pets-to-work policy, so Pablo is here at Amazon’s Culver Studios building a lot — and he’s probably heard his owner’s pitch plenty of times before.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/fox-comedy-series-mammoth-cast-tony-kleckner-1236970162/"
+          "url": "https://variety.com/2026/tv/news/amazon-tv-peter-friedlander-more-shows-quick-decisions-1236970126/"
         },
         {
-          "headline": "‘Tell Me Lies’ Creator Meaghan Oppenheimer Lands Hulu Drama Series Order, LuckyChap to Produce",
-          "summary": "Hulu has officially greenlit a new drama series from Meaghan Oppenheimer, Variety has learned. The untitled series, formerly known as “Bastards,” was first reported to be in the works at the streamer in April.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/tell-me-lies-meaghan-oppenheimer-hulu-series-order-1236970080/"
+          "headline": "‘Maxton Hall’ Stars Harriet Herbig-Matten, Damian Hardung Unpack That Painful Season 3 Premiere",
+          "summary": "After James hit rock bottom last season, the tables turn as Ruby loses everything. The stars discuss the final season's opening crisis, James' break from his father and why the couple's biggest obstacles now come from the outside world.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/maxton-hall-season-3-harriet-herbig-matten-interview-1236772017/"
         }
       ]
     },
@@ -945,16 +955,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Jeff Barry & Mahmoud Youssef Promoted To Managing Partners At Range",
+          "summary": "EXCLUSIVE: Range Media Partners has promoted Jeff Barry (Head of International Television) and Mahmoud Youssef (Head of Corporate Development & Ventures) to Managing Partner. Peter Micell, Jack Whigham and Rich Cook, three of Range’s founding partners, commented: “On behalf of all the founding partners, we are beyond thrilled to recognize the tremendous…",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/range-media-partners-promotions-jeff-barry-mahmoud-youssef-1237244628/"
+        },
+        {
           "headline": "CAA Signs ‘Buddy’ Filmmaker Casper Kelly",
           "summary": "EXCLUSIVE: CAA has signed Casper Kelly, the writer, director and showrunner behind the recent sleeper hit horror film Buddy. Kelly co-wrote and directed Buddy, which premiered at the 2026 Sundance Film Festival and was released theatrically by Roadside Attractions and Saban Films in August.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/casper-kelly-signs-caa-1237245771/"
-        },
-        {
-          "headline": "Parul Agrawal Exits As Warner Bros. TV Head Of Drama Ahead Of Merger With Paramount TV Studios",
-          "summary": "EXCLUSIVE: As Skydance’s Warner Bros. Television Group and Paramount Television Studios are preparing to become one, we have the first senior executive departure stemming from the pending consolidation, and it’s on the Warner Bros.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/parul-agrawal-exits-warner-bros-tv-head-of-drama-1237245073/"
         },
         {
           "headline": "Disney+ to Stream Telenovela ‘Family Secrets’ Episodes Early in Portugal Under Deal With TVI",
@@ -981,16 +991,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Dominic Fike Signs Publishing Admin Deal With Warner Chappell Music",
+          "summary": "Dominic Fike has signed a worldwide administration deal with Warner Chappell Music, the publisher announced on Wednesday (Dec. 9).",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/dominic-fike-publishing-admin-deal-warner-chappell-music/"
+        },
+        {
           "headline": "Jennifer Lopez Recalls How Family ‘Exploded’ Amid Ben Affleck Divorce: ‘It Was So Disappointing for All of Us’",
           "summary": "Jennifer Lopez just got real about the effects her divorce from Ben Affleck had on her family — specifically her children. Related Jennifer Lopez Says She’s ‘Done’ With Marriage After Ben Affleck Split: ‘I’ve Tried That a Few Times’ A Timeline of Jennifer Lopez & Ben Affleck’s Relationship Jennifer Lopez Breaks Down Her Biggest Hits | Billboard Chart…",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/music-news/jennifer-lopez-ben-affleck-divorce-disappointing-her-kids-1236400246/"
-        },
-        {
-          "headline": "Teksupport Founder Rob Toma Announces New Live Events Company",
-          "summary": "New York nightlife promoter Rob Toma is launching a new dance event company and show series that will start on New Year’s Day with a four-hour set from Innervisions co-founder Dixon. Called No Idea, the party was co-founded by Toma and party promoter Uriel Marrache and will happen across various spaces in New York, beginning with the 1,000-capacity Sony…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/pro/rob-toma-new-venture-workshop-live-teksupport-tce-presents/"
         },
         {
           "headline": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T13:19:02-05:00"
+  "updatedAt": "2026-12-09T13:45:20-05:00"
 }
