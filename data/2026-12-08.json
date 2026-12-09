@@ -79,6 +79,46 @@
       "stories": [],
       "posts": [
         {
+          "id": "2130516082637299916",
+          "created_at": "2026-12-09T04:13:11.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Beautiful https://t.co/I4QfwSKo8p",
+          "url": "https://x.com/elonmusk/status/2130516082637299916",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130514153974755416",
+          "created_at": "2026-12-09T04:05:32.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I can’t believe these people are real. I’m in favor of cops killing people who are killing innocent people. How about y’all? https://t.co/XF0unwm746",
+          "url": "https://x.com/ClayTravis/status/2130514153974755416",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130512882110480630",
+          "created_at": "2026-12-09T04:00:28.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Did @nytimes also attribute Daniel Penny’s race to what some New Yorkers wrote on social media? This is all so ridiculous. If three white teens had done to a black guy what these black teens did to Liang all of New York would be burning and it would have been only story covered.",
+          "url": "https://x.com/ClayTravis/status/2130512882110480630",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130512032818737532",
+          "created_at": "2026-12-09T03:57:06.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The @nytimes has mentioned race for the first time in the Jacky Liang case, writing “on social media, some New Yorkers and others have described them as Black or Hispanic, based on photos and videos.” I can’t believe this is real. All the news that’s fit to print, guys! https://t.co/Av1RHiaBKs",
+          "url": "https://x.com/ClayTravis/status/2130512032818737532",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2130507184538591385",
           "created_at": "2026-12-09T03:37:50.000Z",
           "author_name": "OutKick",
@@ -389,16 +429,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130449596144857453",
-          "created_at": "2026-12-08T23:49:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Jacky Liang was a 41-year-old father simply trying to get home from work. Random acts of violence against innocent people are what make Americans feel unsafe. We can't solve our crime problem without having an honest conversation about it. https://t.co/vER0L7Cb39",
-          "url": "https://x.com/ClayTravis/status/2130449596144857453",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130441100137750931",
           "created_at": "2026-12-08T23:15:14.000Z",
           "author_name": "Tim Pool",
@@ -417,26 +447,6 @@
           "url": "https://x.com/KobeissiLetter/status/2130438055492292623",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130437517270794474",
-          "created_at": "2026-12-08T23:01:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "The @nytimes covered the Daniel Penny case extensively, emphasizing race throughout its reporting. Compare that to its coverage of Jacky Liang’s fatal subway attack. Why the double standard? https://t.co/ULxlXzG46s",
-          "url": "https://x.com/ClayTravis/status/2130437517270794474",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130435818963550477",
-          "created_at": "2026-12-08T22:54:15.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "If you only read @nytimes to get your news, as millions do, you would have no idea three black teens killed Jacky Liang. But you would have known from the second the first NYT story was published that Daniel Penny was white. This is clearly intentional. And quite racist. https://t.co/2BA59tw1hk",
-          "url": "https://x.com/ClayTravis/status/2130435818963550477",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130435777758925139",
@@ -689,16 +699,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130335523961233497",
-          "created_at": "2026-12-08T16:15:43.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Grok Imagine gains traction https://t.co/rYKYWJ03a3",
-          "url": "https://x.com/elonmusk/status/2130335523961233497",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130321075703533673",
           "created_at": "2026-12-08T15:18:18.000Z",
           "author_name": "Matt Walsh",
@@ -755,6 +755,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "DOJ drops grand jury subpoenas for FBI employees involved in Mar-a-Lago search",
+          "summary": "The subpoenas were part of a “grand conspiracy” investigation into whether federal officials conspired against Trump in the 2022 search for classified documents.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/justice-department/doj-drops-grand-jury-subpoenas-fbi-employees-trump-mar-lago-search-rcna613626"
+        },
+        {
           "headline": "Pelosi calls for \"transformational\" action in farewell speech",
           "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
           "source": "CBS News",
@@ -777,12 +783,6 @@
           "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents"
-        },
-        {
-          "headline": "AOC decides to play the long game: From the Politics Desk",
-          "summary": "In today’s edition, Ben Kamisar provides some historical context to Alexandria Ocasio-Cortez’s decision to run for a Senate seat over the White House.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/politics-news/aoc-decides-play-long-game-politics-desk-rcna613577"
         }
       ]
     },
@@ -791,16 +791,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+          "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+        },
+        {
           "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
           "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
-        },
-        {
-          "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-          "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
         },
         {
           "headline": "Only half of U.S. workers can cover their basic needs, study finds",
@@ -827,16 +827,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Rookie Kirsten Simms breaks PWHL record with hat trick, 2 assists as Sceptres drub Havoc 10-2",
-          "summary": "TORONTO (AP) — Rookie Kirsten Simms had a hat trick and two assists to break the PWHL record for points in a game in her second career contest, and the Toronto Sceptres set a league record for goals in a 10-2 drubbing of the expansion Hamilton Havoc on Tuesday night. Natalie Spooner, Kali Flanagan and Jamie Nelson each had two goals, and Kiara Zanon also…",
+          "headline": "2026 Heisman Trophy Prediction: Can Anyone Beat Jeremiah Smith?",
+          "summary": "It hasn’t been the greatest of Heisman Trophy races, but it’s slightly more interesting than last year’s version, when it was the Fernando Mendoza Invitational. We know who the four finalists are: Devon Dampier, QB Utah; Gio Lopez, QB Wake Forest; Darian Mensah, QB Miami, and Jeremiah Smith, WR Ohio State.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/rookie-kirsten-simms-breaks-pwhl-033419854.html"
+          "url": "https://sports.yahoo.com/college-football/articles/2026-heisman-trophy-prediction-anyone-034858615.html"
         },
         {
-          "headline": "Edmonds has 19 points, 8 rebounds to lead TCU to 88-51 win over Alabama State",
-          "summary": "FORT WORTH, Texas (AP) — Xavier Edmonds had 19 points and eight rebounds, Gavin Sykes added 12 points, and TCU cruised by Alabama State 88-51 on Tuesday night. Edmonds also had four assists, including a highlight-reel-worthy behind-the-back dish to Robbie Avila in the second half.",
+          "headline": "Tide Battles, Falls,84-78 To Houston",
+          "summary": "NEW YORK, NEW YORK - DECEMBER 08: Aden Holloway #2 of the Alabama Crimson Tide dribbles during the first half against the Houston Cougars in the 2026 Jimmy V Classic at Madison Square Garden on December 08, 2026 in New York City. (Photo by Sarah Stier/Getty Images) | Getty Images Alabama traveled to the Mecca of basketball, Madison Square Garden, to take…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/edmonds-19-points-8-rebounds-033329144.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/tide-battles-falls-84-78-034831419.html"
         },
         {
           "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
@@ -899,6 +899,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Coté De Pablo Returning As Ziva To Close Out ‘NCIS: Origins’ Third Season",
+          "summary": "CBS’ NCIS: Origins has brought back many familiar faces for its third season, but at least one prominent person has been missing—until now. Coté de Pablo will reprise the role of Ziva, reuniting with Mark Harmon in the final two episodes of the season airing Tuesday, Jan.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/cote-de-pablo-ziva-ncis-origins-cast-season-3-1237245135/"
+        },
+        {
           "headline": "‘Ghost of Tsushima Legends’ Anime Drops Action-Packed Trailer, Adds Kappei Yamaguchi to Cast (TV News Roundup)",
           "summary": "The anime “Ghost of Tsushima Legends” released its first trailer, giving audiences the first look at the fight against the Mongol Empire. Based on the action-adventure PlayStation video game of the same name, the series has also added Kappei Yamaguchi to its voice cast.",
           "source": "Variety",
@@ -915,12 +921,6 @@
           "summary": "Raven-Symoné, who broke out as a child star on “The Cosby Show” before starring in the hit Disney sitcom “That’s So Raven,” recently discussed representation in media and how she feels some LGBTQ+ characters have become too “overtly gay.” Symoné appeared on the “We Need to Talk” podcast on Tuesday and began by discussing the […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/raven-symone-gay-representation-irritating-stereotypical-1236969661/"
-        },
-        {
-          "headline": "‘Emily In Paris’ Season 6 Premiere Red Carpet Photos: Lily Collins, Lucien Laviscount, Lucas Bravo, Ashley Park & More",
-          "summary": "The cast of Emily in Paris reunited in New York City to celebrate the premiere of the sixth and final season of the series. Netflix will premiere the sixth and final season globally on December 24.",
-          "source": "Deadline",
-          "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
         },
         {
           "headline": "How ‘The Gilded Age’ Centers Women and Power",
@@ -971,6 +971,18 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement",
+          "summary": "A judge previously slashed a jury's award of $12.9 million for her injuries",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/chris-brown-housekeeper-dog-attack-settlement-1235672637/"
+        },
+        {
+          "headline": "Harry Styles’ Stadium Tour of Australia Sparks Surges on ARIA Charts",
+          "summary": "Harry Styles fever is real and measurable on Australia’s charts, as the British pop star’s tour of these parts sends his records flying. Styles’ former leader Kiss All The Time.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/harry-styles-stadium-tour-australia-surges-aria-charts-1236399652/"
+        },
+        {
           "headline": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
           "summary": "The former president also featured Alabama Shakes, Swapmeet, Noah Kahan, Luke Combs, and more in his annual roundup of favorite songs",
           "source": "Rolling Stone",
@@ -983,18 +995,6 @@
           "url": "https://www.billboard.com/video/kylie-cantrall-day-in-the-life-jingle-ball-fort-worth-texas/"
         },
         {
-          "headline": "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
-          "summary": "A$AP Rocky is now a member of the diamond club. The Recording Industry Association of America (RIAA) announced Monday that Rocky’s 2012 single “F**kin’ Problems,” featuring Drake, 2 Chainz and Kendrick Lamar , is now certified diamond.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rb-hip-hop/asap-rocky-fkin-problems-diamond-drake-2-chainz-kendrick-1236399489/"
-        },
-        {
-          "headline": "NewJeans to Return as a Duo With a New Album in 2027",
-          "summary": "The K-pop girl group, which began with five members, now comprises Haerin and Hyein",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/"
-        },
-        {
           "headline": "Vevo Is Shutting Down After 17 Years",
           "summary": "The music video company will shutter on March 30",
           "source": "Pitchfork",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T22:40:07-05:00"
+  "updatedAt": "2026-12-08T23:14:50-05:00"
 }
