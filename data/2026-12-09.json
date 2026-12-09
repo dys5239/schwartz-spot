@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Canadian school shooter explored violent fantasies with ChatGPT and got little pushback",
+          "summary": "The teen who carried out one of Canada’s worst school shootings plotted the attack with help from ChatGPT",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/canadian-school-shooter-explored-violent-fantasies-chatgpt-pushback-138773578"
+        },
+        {
+          "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "summary": "Google has launched its own breed of cute little AI helpers.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+        },
+        {
           "headline": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
           "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
           "source": "TechCrunch",
@@ -18,22 +30,10 @@
           "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
         },
         {
-          "headline": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
-          "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/"
-        },
-        {
           "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
           "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
           "source": "Wired",
           "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
-        },
-        {
-          "headline": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-          "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+          "headline": "Mother of Henry Nowak's killer refused bail",
+          "summary": "Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Executive charged with diverting Nvidia tech to China",
-          "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-        },
-        {
-          "headline": "Watch: Engineers blow up 300-tonne boulder above Rest and Be Thankful route",
-          "summary": "Bear Scotland carried out the controlled blast after the rock was left in a \"perilous position\" following landslides.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
-          "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
-        },
-        {
-          "headline": "ABC News investigation shows potential dangers of wellness peptides",
-          "summary": "ABC News' Investigative and Medical units purchased and tested several unapproved wellness peptides, and found that many did not meet safety, purity or dosing standards.",
+          "headline": "Trump pressed Fed to cut interest rates in email to Board of Governors, sources say",
+          "summary": "The Federal Reserve is expected to raise interest rates when it meets Wednesday, according to sources.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/unknown-abc-news-investigation-shows-potential-dangers-wellness/story?id=138761762"
+          "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258"
+        },
+        {
+          "headline": "Boy, 14, denied mental health support before committing murder",
+          "summary": "A review finds bodies do not always work as closely as they should in dealing with violent children.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
+          "summary": "Justices are not being asked to decide Wednesday whether the officers' conduct contributed to Petito's death.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/"
+        },
+        {
+          "headline": "New era for Democrats as Pelosi says goodbye, AOC announces Senate hopes",
+          "summary": "Nancy Pelosi delivered her farewell address after nearly 40 years in the House. Meanwhile, Alexandria Ocasio-Cortez announced her plan to run for Chuck Schumer's Senate seat in 2028.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/new-era-for-democrats-as-pelosi-says-goodbye-aoc-announces-senate-hopes/"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130674609909616844",
+          "created_at": "2026-12-09T14:43:07.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "“The rich” are not the ones stomping your head into the pavement https://t.co/vGvnLz3SS9",
+          "url": "https://x.com/MattWalshBlog/status/2130674609909616844",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130671690128507052",
+          "created_at": "2026-12-09T14:31:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Trump’s deportation agenda faces a major Supreme Court showdown TODAY.\n\nThe nation's highest court will hear arguments over the Trump administration’s authority to deport immigrants to countries other than their own.\n\nThe administration argues the policy is a critical tool for https://t.co/mXeQhkfdVF",
+          "url": "https://x.com/RealAmVoice/status/2130671690128507052",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130668300661297657",
+          "created_at": "2026-12-09T14:18:03.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Iran's Foreign Minister Abbas Araghchi held a meeting with the Prime Minister of Iraq. https://t.co/9Zodb96Txm",
+          "url": "https://x.com/Osint613/status/2130668300661297657",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130666552076681286",
           "created_at": "2026-12-09T14:11:06.000Z",
@@ -245,16 +275,6 @@
           "author_handle": "SportNState",
           "text": "TODAY on Hutton &amp; Withrow:\n\n💰 Raise season for Will Stein\n😂 Brian Kelly embraces the memes\n⚖️ Michael Lombardi lawsuit\n🍿 Desmond Howard vs. Jeremiah Smith\n〽️ Michigan coaching search\n😤 Primary Complaint https://t.co/nMbbjuomKk",
           "url": "https://x.com/SportNState/status/2130649789507269058",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130648929796804774",
-          "created_at": "2026-12-09T13:01:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A draft of Japan's revised National Security Strategy would let nuclear-armed ships make temporary port calls or transit Japan during an emergency. The provision would permit nuclear weapons to enter the country in emergencies, according to Kyodo News.",
-          "url": "https://x.com/Osint613/status/2130648929796804774",
           "verified": true,
           "verified_type": "blue"
         },
@@ -447,16 +467,6 @@
           "url": "https://x.com/_Investinq/status/2130487111178698900",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130486338449481782",
-          "created_at": "2026-12-09T02:15:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Four geniuses in Chandler, Arizona, were arrested after police say they posed for photos pointing guns at each other in a busy parking lot. \n\nEach now faces a felony disorderly conduct charge. https://t.co/oLEiEwTmwo",
-          "url": "https://x.com/RealAmVoice/status/2130486338449481782",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130485740719034455",
@@ -719,16 +729,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130352983745429868",
-          "created_at": "2026-12-08T17:25:06.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Hmm what might have happened in 2020 and 2021 that would have caused \"conservative podcasters\" to focus on the very real problem of black crime? What might have happened this week to cause that focus? Any guesses, Rob? Think really hard about it. Let us know what you come up with https://t.co/lSuhMcwghi",
-          "url": "https://x.com/MattWalshBlog/status/2130352983745429868",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130062563861991644",
           "created_at": "2026-12-07T22:11:04.000Z",
           "author_name": "SpaceX",
@@ -765,16 +765,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
-          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
+          "headline": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
+          "summary": "New York congresswoman Alexandria Ocasio-Cortez’s decision to run for the Senate leaves a gaping void in the Democratic Party’s 2028 presidential nomination contest, with no clear prospect in position to command the party’s energized far-left flank",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/aoc-running-president-bernie-sanders-loyalists-stepping-void-138758911"
         },
         {
-          "headline": "Republican pushes to ban lawmakers, presidents from buying stocks",
-          "summary": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
+          "headline": "Executive charged with diverting Nvidia tech to China",
+          "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/"
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+        },
+        {
+          "headline": "House and Senate push ahead with different plans to avoid shutdown",
+          "summary": "The House and Senate are expected to move forward with different plans to keep the government funded past Friday night's deadline.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-senate-bills/"
         },
         {
           "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
@@ -787,12 +793,6 @@
           "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777348"
-        },
-        {
-          "headline": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-          "summary": "The Supreme Court on Wednesday considers the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” they have little or no connection to.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
         }
       ]
     },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-          "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+          "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+          "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+          "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
         },
         {
-          "headline": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-          "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
+          "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+          "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
         },
         {
           "headline": "Russian military claims troops are closing in on a major Ukrainian city",
@@ -837,28 +837,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "“Standard is the Standard No Matter the Opponent”: Marcus Spears Reacts to Son Marcus Spears Jr’s Criticism About Texas’ Win Over Jackson State",
-          "summary": "Marcus Spears. © Imagn The Texas Longhorns were victorious against Jackson State with a scoreline of 83-41.",
+          "headline": "Robert Griffin III sides with Aaron Rodgers despite Steelers’ 2-0 record with Mason Rudolph as starter",
+          "summary": "Photo by Joe Sargent/Getty Images Robert Griffin III does not believe that the Pittsburgh Steelers are better with Mason Rudolph than they were with Aaron Rodgers as their quarterback despite the former’s 2-0 record as a starter this season. The whole Aaron Rodgers situation with the Steelers started with Mike McCarthy naming Mason Rudolph as the starter…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/standard-standard-no-matter-opponent-141153565.html"
+          "url": "https://sports.yahoo.com/nfl/articles/robert-griffin-iii-sides-aaron-142929851.html"
         },
         {
-          "headline": "Former Celtic midfielder Arne Engels booed by West Ham supporters during Middlesbrough defeat",
-          "summary": "Former Celtic midfielder Arne Engels endured a difficult evening for West Ham United on Tuesday night after being booed by sections of the London Stadium crowd during their 2-0 defeat to Middlesbrough. The Belgian was replaced by Joshua Ajala in the 72nd minute, with sections of the home support reportedly greeting his withdrawal with jeers and sarcastic…",
+          "headline": "Ipswich title winner Doug Moran dies aged 92",
+          "summary": "Doug Moran, who won the First Division title with Ipswich Town FC, has died at the age of 92. He made 123 appearances for the Blues and was a key part of the side that won the championship in 1961-62.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/former-celtic-midfielder-arne-engels-140700281.html"
+          "url": "https://sports.yahoo.com/soccer/articles/ipswich-title-winner-doug-moran-142349001.html"
         },
         {
-          "headline": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
-          "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+          "headline": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
+          "summary": "Breaking down five potential NFL Week 14 upsets, including the Patriots against the Vikings and the Packers against the Bills",
           "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/"
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026/"
         },
         {
-          "headline": "Murauskas stretches 20-plus point streak to 10 games, Arizona State beats Mercer 88-63",
-          "summary": "Paulius Murauskas scored 27 points and grabbed nine rebounds, Joel Foxwell had 16 points, seven assists and five steals, and Arizona State rolled past Mercer 88-63 on Tuesday night",
+          "headline": "The Sharks rally from 3 goals down to beat the Kraken 5-4 in OT",
+          "summary": "Will Smith scored with 1:07 remaining in overtime and the San Jose Sharks rallied from three goals down to beat the Seattle Kraken 5-4",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/murauskas-stretches-20-point-streak-10-games-arizona-138777162"
+          "url": "https://abcnews.com/Sports/wireStory/sharks-rally-3-goals-beat-kraken-5-4-138777709"
         },
         {
           "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T09:19:07-05:00"
+  "updatedAt": "2026-12-09T09:47:41-05:00"
 }
