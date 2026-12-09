@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
+          "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/"
+        },
+        {
+          "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+          "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+        },
+        {
           "headline": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
           "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks.",
           "source": "TechCrunch",
@@ -22,18 +34,6 @@
           "summary": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
-        },
-        {
-          "headline": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-          "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/"
-        },
-        {
-          "headline": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
-          "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "More universities at risk of going bust, report says",
-          "summary": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
-          "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
-        },
-        {
-          "headline": "What to know about potential government shutdown as funding deadline approaches",
-          "summary": "Republican leaders in the House and Senate see different paths forward.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556"
-        },
-        {
-          "headline": "Iran implements shutdown to save energy, curb flu amid economic pressure",
-          "summary": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter.",
+          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
+          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
+          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
+        },
+        {
+          "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Republican pushes to ban lawmakers, presidents from buying stocks",
+          "summary": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/"
+        },
+        {
+          "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
+          "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+        },
+        {
+          "headline": "Two charged after girl, 11, dies crossing Channel",
+          "summary": "The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130653107684245685",
+          "created_at": "2026-12-09T13:17:41.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Get your copy of \"Trump’s Power of Positive Thinking\" at https://t.co/BQmsYJGVot",
+          "url": "https://x.com/RealAmVoice/status/2130653107684245685",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130652639431975158",
+          "created_at": "2026-12-09T13:15:49.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Before the presidency, before the skyscrapers, there was a preacher whose message would help shape Donald Trump’s philosophy on life.\n\nDiscover the influence of Dr. Norman Vincent Peale and the teachings of faith, perseverance and positive thinking that offer insight into Trump's https://t.co/IWlTV6FaTr",
+          "url": "https://x.com/RealAmVoice/status/2130652639431975158",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130652432824684677",
+          "created_at": "2026-12-09T13:15:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Resurfaced footage shows Mamdani accusing Asian Americans of playing a role in “inflicting anti-blackness” in America.\n\nhttps://t.co/hhACcQd0TV",
+          "url": "https://x.com/RealAmVoice/status/2130652432824684677",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130649789507269058",
+          "created_at": "2026-12-09T13:04:30.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "TODAY on Hutton &amp; Withrow:\n\n💰 Raise season for Will Stein\n😂 Brian Kelly embraces the memes\n⚖️ Michael Lombardi lawsuit\n🍿 Desmond Howard vs. Jeremiah Smith\n〽️ Michigan coaching search\n😤 Primary Complaint https://t.co/nMbbjuomKk",
+          "url": "https://x.com/SportNState/status/2130649789507269058",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130648929796804774",
+          "created_at": "2026-12-09T13:01:05.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A draft of Japan's revised National Security Strategy would let nuclear-armed ships make temporary port calls or transit Japan during an emergency. The provision would permit nuclear weapons to enter the country in emergencies, according to Kyodo News.",
+          "url": "https://x.com/Osint613/status/2130648929796804774",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130648663907094964",
+          "created_at": "2026-12-09T13:00:01.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "“I mean, we don’t know yet. Might come back. We don’t know yet.”\n\nIs Jeremiah Smith really considering going back to Ohio State?? https://t.co/jrg0QYeORo",
+          "url": "https://x.com/Outkick/status/2130648663907094964",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130647496661623257",
+          "created_at": "2026-12-09T12:55:23.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Shocking footage shows an ICE agent being KICKED IN THE FACE in California.\n\nhttps://t.co/Vq8tzIJtUF",
+          "url": "https://x.com/RealAmVoice/status/2130647496661623257",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130646901158793312",
+          "created_at": "2026-12-09T12:53:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "As of Sunday, Politico had the chip-tool export bill possibly slipping to next year. Instead the MATCH Act got folded into the NDAA deal released last night, which is about as close to must-pass as Washington gets.\n\nTokyo Electron closed down 8.0%, $ASML is off 3.1% in Amsterdam, https://t.co/m3Vl9wLe5M",
+          "url": "https://x.com/_Investinq/status/2130646901158793312",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130645084391821813",
+          "created_at": "2026-12-09T12:45:48.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "NEW: Yashar, the party headed by Eisenkot, and United Torah Judaism have signed a coalition agreement, the two parties announced.",
+          "url": "https://x.com/Osint613/status/2130645084391821813",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2130641233848479754",
           "created_at": "2026-12-09T12:30:30.000Z",
@@ -127,36 +217,6 @@
           "url": "https://x.com/Osint613/status/2130628524373578108",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130626156424561009",
-          "created_at": "2026-12-09T11:30:35.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Russian President Vladimir Putin on Donetsk:\n\n\"One of the highest-priority tasks is, of course, the complete 'liberation' of the Donetsk People's Republic from the enemy.\n\nEight percent of the territory remains under enemy control, but we know very well that this is a fortified https://t.co/3SWs6MFr9v",
-          "url": "https://x.com/Osint613/status/2130626156424561009",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130623243333599373",
-          "created_at": "2026-12-09T11:19:00.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Russian President Vladimir Putin:\n\n\"It is necessary to continue attacks on Ukraine's military-industrial complex and logistics facilities.\"",
-          "url": "https://x.com/Osint613/status/2130623243333599373",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130603345081765911",
-          "created_at": "2026-12-09T09:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "THE EARLY BIRD WITH ED MARTIN https://t.co/p3q6yiCWZN",
-          "url": "https://x.com/RealAmVoice/status/2130603345081765911",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130589922134544720",
@@ -217,16 +277,6 @@
           "url": "https://x.com/_Investinq/status/2130548304022753666",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130527847597199601",
-          "created_at": "2026-12-09T04:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT https://t.co/ogSElWslzK",
-          "url": "https://x.com/RealAmVoice/status/2130527847597199601",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130517494641360924",
@@ -357,26 +407,6 @@
           "url": "https://x.com/Timcast/status/2130485740719034455",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130483282584199393",
-          "created_at": "2026-12-09T02:02:51.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "🚨 President Trump puts the Federal Reserve on notice: America should have the LOWEST interest rates in the world.\n\nIn a direct message to the Fed Board, Trump argues that high interest rates are punishing America's economic success, stifling growth and making it harder to pay https://t.co/YQdy8BA64A",
-          "url": "https://x.com/RealAmVoice/status/2130483282584199393",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130482725975117922",
-          "created_at": "2026-12-09T02:00:38.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NY Commie attack creator @ElonMusk\n\n“If Elon is worried that people are taking too much from America without giving enough back, he's right. The only issue is he's talking about himself.”\n\nHow much is Mamdani putting into Trump Accounts for children?\n\nhttps://t.co/8mk4xNKAOX",
-          "url": "https://x.com/RealAmVoice/status/2130482725975117922",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130481311639015433",
@@ -519,16 +549,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130435777758925139",
-          "created_at": "2026-12-08T22:54:05.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "\"For the first time since the country started exporting crude at the beginning of the 20th century, Iran has no oil on the water\"\n\nTreasury Secretary Scott Bessent marked 100 days of Operation Economic Outcast today and promised the next 100 will be \"a reckoning\"\n\nTreasury says https://t.co/2GErlQ4KVM",
-          "url": "https://x.com/_Investinq/status/2130435777758925139",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130424714741088729",
           "created_at": "2026-12-08T22:10:08.000Z",
           "author_name": "Glenn Beck",
@@ -609,16 +629,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130398880500240814",
-          "created_at": "2026-12-08T20:27:28.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "More on Dana White's apology to Obama \n https://t.co/1NbD1g7dLq",
-          "url": "https://x.com/Outkick/status/2130398880500240814",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130397617238753561",
           "created_at": "2026-12-08T20:22:27.000Z",
           "author_name": "Sport & State",
@@ -695,16 +705,6 @@
           "author_handle": "MattWalshBlog",
           "text": "Hmm what might have happened in 2020 and 2021 that would have caused \"conservative podcasters\" to focus on the very real problem of black crime? What might have happened this week to cause that focus? Any guesses, Rob? Think really hard about it. Let us know what you come up with https://t.co/lSuhMcwghi",
           "url": "https://x.com/MattWalshBlog/status/2130352983745429868",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130350877529526586",
-          "created_at": "2026-12-08T17:16:43.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Trade chatter around Cowboys’ QB Dak Prescott is starting to build after last night’s 36-10 beatdown against the Seahawks.\n\nHere are the 5 teams @mattyfoles says should be trying to acquire Dak right now.\nhttps://t.co/ikL6oPlX4E",
-          "url": "https://x.com/SportNState/status/2130350877529526586",
           "verified": true,
           "verified_type": "blue"
         },
@@ -801,22 +801,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "headline": "'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
+          "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
         },
         {
-          "headline": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-          "summary": "",
+          "headline": "Why this investment could be a 'safe harbor'",
+          "summary": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html"
+          "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html"
         },
         {
-          "headline": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
-          "summary": "World shares are mixed ahead of a decision on interest rates by the Federal Reserve",
+          "headline": "Trump reportedly emails Federal Reserve governors directly",
+          "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
           "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/world-stocks-mixed-after-rebound-wall-st-ahead-138775673"
+          "url": "https://abcnews.com/Business/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777349"
         },
         {
           "headline": "Thousands 'sleep out' in solidarity with homeless this year",
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Teammates frustrated with Michael Olise after Bayern Munich’s 5-3 loss to Slavia Prague",
-          "summary": "(Photo by Sebastian Widmann/Getty Images) | Getty Images According to a report from Bild (as captured by @iMiaSanMia ), some Bayern Munich players are getting annoyed with Michael Olise and his demonstrative gestures aimed at teammates. In the team’s 5-3 loss to Slavia Prague in the Champions League, Olise was reportedly doing a lot of gesturing, which…",
+          "headline": "Five-star edge rusher Landen Wade commits to Oklahoma over UW, others",
+          "summary": "On Monday afternoon, five-star edge rusher Landen Wade announced his commitment to Oklahoma. The Arizona native had narrowed down his final decision to five schools: Washington, Oregon, Miami, and Texas A&M, alongside the Sooners.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/teammates-frustrated-michael-olise-bayern-123000530.html"
+          "url": "https://sports.yahoo.com/college-football/articles/five-star-edge-rusher-landen-130115719.html"
         },
         {
-          "headline": "NC State’s win over Tennessee unlikely in more ways than one",
-          "summary": "NASHVILLE, TN - DECEMBER 06: NC State Wolfpack guard Paul McNeil Jr. (2) leaps and NC State Wolfpack forward Ven-Allen Lubin (22) yells as they celebrate a 79-78 win in a Bad Boy Mower Series game between the Tennessee Volunteers and NC State Wolfpack, December 6, 2026 at Bridgestone Arena in Nashville, Tennessee.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/nc-state-win-over-tennessee-122700390.html"
+          "headline": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
+          "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/"
         },
         {
           "headline": "Murauskas stretches 20-plus point streak to 10 games, Arizona State beats Mercer 88-63",
@@ -855,16 +855,16 @@
           "url": "https://abcnews.com/Sports/wireStory/murauskas-stretches-20-point-streak-10-games-arizona-138777162"
         },
         {
-          "headline": "The Sharks rally from 3 goals down to beat the Kraken 5-4 in OT",
-          "summary": "Will Smith scored with 1:07 remaining in overtime and the San Jose Sharks rallied from three goals down to beat the Seattle Kraken 5-4",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sharks-rally-3-goals-beat-kraken-5-4-138777709"
+          "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
+          "summary": "Bayern's injury crisis contributed to a dismal home showing and one of the Champions League's biggest upsets of the season",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
         },
         {
-          "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
-          "summary": "Houston, Illinois, Vanderbilt and the Jayhawks are on the top line and the Wildcats are back in the CBS Sports Bracketology field of 76",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-prediction-kansas-texas-kentucky/"
+          "headline": "Nets win consecutive games for first time this season with 118-91 victory over Bulls",
+          "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
         }
       ]
     },
@@ -873,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
+          "summary": "“Avengers: Doomsday” directors Joe and Anthony Russo have penned a letter asking fans not to spoil the Marvel movie. The brothers posted a photo of a signed letter on their Instagram account on Wednesday morning, addressed “to the greatest fans in the world.” “Seven years ago, we asked you to keep a secret and not […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/"
+        },
+        {
           "headline": "Dubai Launches 40% Film and TV Rebate Amid Push to Boost Role as an Entertainment Industry Hub",
           "summary": "The Dubai Film and Games Commission has announced its first rebate for production of film and TV series, offering up to 40% on below-the-line expenditure and 20% on above-the-line costs with a $10 million cap. The new rebate, made under the banner of the Film in Dubai campaign, comes amid ongoing efforts to boost Dubai’s […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/global/dubai-film-tv-rebate-1236969823/"
         },
         {
-          "headline": "Judi Dench, Emerald Fennell, Jordan Firstman and More Honored at New London Awards as Host Charles Finch Urges People to ‘Take to the Streets’ in Fight Against AI",
-          "summary": "Some of the biggest names from the U.K.’s film industry — and further afield — gathered in London earlier this week for the inaugural performance awards from Charles Finch’s A Rabbit’s Foot publication. Held on Monday night at London’s Waddington Custot Gallery and hosted by “SNL U.K.” star Jack Shep, the event honored British acting icon Judi […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/judi-dench-emerald-fennell-jordan-firstman-london-awards-1236968826/"
-        },
-        {
-          "headline": "‘There Will Be Blood,’ ‘Stand by Me,’ ‘Rain Man,’ ‘The Blair Witch Project,’ ‘The Avengers’ Enter National Film Registry",
-          "summary": "Also picked for preservation: Tim Burton’s ‘Batman’ and ‘Edward Scissorhands,’ ‘Arsenic and Old Lace,’ Our Gang comedies, ‘9 to 5,’ ‘Coming to America,’ ‘Election’ and ‘When We Were Kings.’",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625/"
-        },
-        {
           "headline": "Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive)",
           "summary": "Written by Adam Hampton and selected by the online community of Kinolime, the feature just started shooting in Budapest and is being directed by Stephen Fingleton.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/"
+        },
+        {
+          "headline": "Jeremy Leven, ‘The Notebook’ Screenwriter and ‘Don Juan DeMarco’ Writer-Director, Dies at 85",
+          "summary": "His writing credits also included ‘The Legend of Bagger Vance,’ ‘My Sister’s Keeper,’ ‘Alex and Emma’ and ‘Real Steel.’",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -909,28 +909,28 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘RRR,’ ‘Sam Bahadur’ and ‘Jana Nayagan’ on the Slate as India’s ZEE5 Strikes First European Pay-TV Platform Deal With Sky (EXCLUSIVE)",
+          "summary": "Indian streamer ZEE5 has gone live on Sky in the U.K., its first partnership with a pay-TV platform in Europe. From Wednesday, Sky customers can access a library of more than 125,000 hours of film, TV and series content, among them upward of 300 ZEE5 originals.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/rrr-sam-bahadur-jana-nayagan-sky-zee5-deal-1236969886/"
+        },
+        {
+          "headline": "CNBC Retools Subscription Tiers With New, Expanded Features",
+          "summary": "CNBC is expanding, renaming and relaunching its two digital subscription offerings on Jan. 11 with two tiers offering personalization features, expert insights, exclusive stock picks, AI-powered research tools and new ways to engage with CNBC journalists.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/cnbc-retooling-two-subscription-tiers-1237244479/"
+        },
+        {
+          "headline": "CNBC Readies Launch of ‘Alpha’ Subscription Service for Everyday Investors",
+          "summary": "CNBC wants to help retail investors — the everyday stock traders who try to manage their own accounts — get more professional. The Versant business-news outlet intends to upgrade its current subscription service, offering market aficionados the chance to access to stock recommendations, instant transcripts of newsy moments and interviews on the company’s…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/cnbc-alpha-launch-subscription-service-streaming-investors-1236969837/"
+        },
+        {
           "headline": "Radial Entertainment Set To Strike ‘Wildwood’ Home Ent And Streaming Deal With Laika",
           "summary": "EXCLUSIVE: Radial Entertainment is set to close a deal with long-term partner Laika for select streaming and U.S. home entertainment rights to stop-motion animation pic Wildwood.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/radial-entertainment-laika-wildwood-deal-1237245394/"
-        },
-        {
-          "headline": "‘Andor’ & ‘Narnia’ Star Denise Gough Signs With Hamilton Hodell",
-          "summary": "EXCLUSIVE: Andor and Narnia star Denise Gough has signed with Hamilton Hodell. The two-time Olivier Award-winning Irish actress has signed for representation with the British agency and can soon be seen in as-yet-unannounced role in Greta Gerwig’s Narnia: The Magician’s Nephew for Netflix.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/denise-gough-signs-hamilton-hodell-narnia-andor-1237245345/"
-        },
-        {
-          "headline": "AI Microdrama ‘My Boyfriend Is a Black Cat’ Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia (EXCLUSIVE)",
-          "summary": "“My Boyfriend Is a Black Cat,” a Korean-language romantic fantasy comedy conceived in Singapore and made with generative AI, will launch worldwide on microdrama platform NetShort in January 2027. The series was unveiled at AIGCXCHANGE @ ATF, the AI content zone at Singapore’s Asia TV Forum & Market.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/"
-        },
-        {
-          "headline": "Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: ‘I Think She’s Worried’",
-          "summary": "After mocking Trump minion and certified hater Steven Cheung, the outgoing White House communications director who harbors a distinct hatred for him, Jimmy Kimmel welcomed Jesse Eisenberg to “Jimmy Kimmel Live” Tuesday night. The filmmaker is behind awards darling “The Debut,” a screwball comedy about a lonely housewife (Julianne Moore) who joins her…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/jesse-eisenberg-taylor-swift-golden-globes-best-original-song-1236969752/"
         },
         {
           "headline": "How ‘The Gilded Age’ Centers Women and Power",
@@ -945,28 +945,28 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "CNBC Doubles Down on Direct-to-Consumer With Two New Products Next Month",
+          "summary": "CNBC and CNBC Alpha will pair a live stream of the channel with proprietary tech, targeting retail investors.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/digital/new-cnbc-subscription-offering-alpha-paywall-livestream-1236772192/"
+        },
+        {
+          "headline": "Spotify Cuts 400 Staffers In Restructuring Move",
+          "summary": "The audio giant says it is facing \"its biggest shift since piracy and the move to mobile.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/spotify-layoffs-400-employees-1236772810/"
+        },
+        {
           "headline": "Warner Bros Inks Multi-Year First-Look Deal With ‘The Batman’ Director Matt Reeves And 6th & Idaho",
           "summary": "Warner Bros is keeping their Batman franchise filmmaker Matt Reeves in the family as he and his studio 6th & Idaho ink a multi-year first-look deal with the studio. The three-year deal commences on Jan.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/"
         },
         {
-          "headline": "Golden Globes Legal Battle Escalates the Day After Nominations",
-          "summary": "Penske Media moved to dismiss the HFPA's lawsuit on Tuesday, arguing that studios, networks and publicists, among other groups, independently decided to no longer associate with the awards show.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/golden-globes-legal-battle-escalates-the-day-after-nominations-1236772321/"
-        },
-        {
           "headline": "AGBO Unveils Winner Of The Russo Brothers’ Italian American Filmmaker Forum",
           "summary": "EXCLUSIVE: AGBO and the Italian Sons and Daughters of America (ISDA) have announced that Leather Flowers, directed by Lucie Reese, is the winner of the 2026 Russo Brothers Italian American Filmmaker Forum (RBIAFF). Earlier this year, five filmmakers each received a $10,000 production grant to create a short film exploring the Italian American experience.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/russo-brothers-italian-american-filmmaker-winner-agbo-1237244551/"
-        },
-        {
-          "headline": "Streaming Users Are Really Settling Into Their Subscription Choices",
-          "summary": "New data from Antenna finds that premium-streaming signups are down 9 percent this fall, when churn has hit a three-year low.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/streaming-subscription-signups-churn-fall-2026-data-update-1236771905/"
         },
         {
           "headline": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
@@ -981,6 +981,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Fleetwood Mac Can’t Believe They’re All Back in Their Studio Together in First Look at ‘The Chain’ Documentary: Watch",
+          "summary": "The impossible is possible in the first trailer for the upcoming documentary, Fleetwood Mac : The Chain . Three of the living members of the Rock & Roll Hall of Fame band whose famously fractious nature was part of their creative DNA bring it all back to the start in the initial glimpse of the authorized Apple TV doc slated to debut on Jan.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/fleetwood-mac-reunite-studio-the-chain-documentary-watch-1236399983/"
+        },
+        {
           "headline": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
           "summary": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
           "source": "Pitchfork",
@@ -991,12 +997,6 @@
           "summary": "Taylor Swift was front and center in Australian minds this year, new data from Google suggests. The U.S.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975/"
-        },
-        {
-          "headline": "‘9 to 5,’ ‘Aladdin,’ ‘Moulin Rouge!’ & More Films Selected for the National Film Registry: Full List of 2026 Additions",
-          "summary": "Music is well-represented on the roster of 25 films selected for the National Film Registry. Four of the 25 films selected spawned No.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/national-film-registry-2026-additions-full-list/"
         },
         {
           "headline": "Chris Brown and Housekeeper Mauled in Dog Attack Settle After $9.5 Million Judgement",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T07:40:39-05:00"
+  "updatedAt": "2026-12-09T08:19:09-05:00"
 }
