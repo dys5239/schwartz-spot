@@ -308,6 +308,12 @@ SPORTS_TEMPLATE_RE = re.compile(
     # to 74-69 victory over Delaware". Ranked and pro-team recaps ("Allen and Mitchell each
     # score 22 as the Cavaliers beat the Bulls ...") still pass.
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b).+ score \d+ (points )?(as|to (help|lead|lift|power|carry|guide|propel)) [^,]+ \d+-\d+|"
+    # Editor (Dec 8): AP possessive template ending in overtime: "Lemelman's 30 lead Mercyhurst
+    # past Coppin State 89-87 in OT" (13 runs Dec 8), "Moss' 36 lead Appalachian State past
+    # Dartmouth 85-84 in OT", "Vanderhorst's 28 lead Iona over Quinnipiac 86-82 in OT" (3 seen
+    # since Nov 15, all small-college). Ranked and pro-team games still pass.
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? \d+ (points )?(help|helps|lead|leads|lift|lifts|power|powers|carry|carries) "
+    r"[^,]+ \d+-\d+ in (OT|overtime|2OT|3OT|double overtime|triple overtime)$|"
     r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
     re.I,
 )

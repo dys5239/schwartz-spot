@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+          "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
+        },
+        {
           "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
           "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
           "source": "ABC News",
@@ -64,12 +70,6 @@
           "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-        },
-        {
-          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
-          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
         }
       ]
     },
@@ -755,16 +755,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
+          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
+        },
+        {
           "headline": "Lawmakers allege feds downplayed \"Havana Syndrome\" symptoms",
           "summary": "A House committee on Tuesday accused U.S. intelligence agencies of engaging in a yearslong effort to downplay cases of \"Havana Syndrome,\" the mysterious symptoms reported by more than 1,400 federal officials.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/"
-        },
-        {
-          "headline": "House unveils bill to avoid shutdown as Senate eyes broader deal",
-          "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
         },
         {
           "headline": "Supreme Court heads toward possibly dismantling another federal voting law",
@@ -791,16 +791,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+          "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+        },
+        {
           "headline": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
           "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
-        },
-        {
-          "headline": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-          "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
         },
         {
           "headline": "Only half of U.S. workers can cover their basic needs, study finds",
@@ -827,16 +827,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Kaylene Smikle scores 32 points in win over North Carolina Central",
-          "summary": "Tennessee (10-2) defeated North Carolia Central (3-11), 131-41, Tuesday at Food City Center. The Lady Vols led, 59-17, at halftime.",
+          "headline": "Nebraska WBB Rolls Over North Dakota 81-37: Recap",
+          "summary": "This was not a particularly pretty game by either team but it was effective for Nebraska as they ‘got right’ after the drubbing by Iowa with a big win over the Fighting Hawks. The Huskers shot 42% from the field (28-67) compared to 26% for North Dakota (12-46).",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/kaylene-smikle-scores-32-points-023211603.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/nebraska-wbb-rolls-over-north-030223201.html"
         },
         {
-          "headline": "Celtics advance to NBA Cup Finals with big win over Hawks",
-          "summary": "The Boston Celtics advanced to the NBA Cup Finals on Tuesday night after defeating the Atlanta Hawks 111-97, getting revenge from their Black Friday matchup back in November. Boston now awaits the winner of the San Antonio Spurs vs.",
+          "headline": "Jonah Coleman Caps Broncos' Blowout Win Over Dolphins With 7th TD",
+          "summary": "Jonah Coleman honored the late Denver Broncos assistant coach Jamar Cain with another strong, consistent effort Sunday, adding his seventh rushing touchdown of the season to cap off a dominant 41-10 win over the Miami Dolphins. The 5-foot-9, 220-pound rookie set the tone early with a handful of carries on the Broncos' first two possessions, just a…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/celtics-advance-nba-cup-finals-023118646.html"
+          "url": "https://sports.yahoo.com/nfl/articles/jonah-coleman-caps-broncos-blowout-030018798.html"
         },
         {
           "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
@@ -851,10 +851,10 @@
           "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-prediction-kansas-texas-kentucky/"
         },
         {
-          "headline": "Lemelman's 30 lead Mercyhurst past Coppin State 89-87 in OT",
-          "summary": "The Mercyhurst Lakers defeated the Coppin State Eagles 89-87 in overtime on Monday led by Jake Lemelman's 30 points",
+          "headline": "Kent Johnson scores in shootout, Jet Greaves makes 35 saves as Blue Jackets top Lightning 3-2",
+          "summary": "Kent Johnson scored the only goal in a shootout, Jet Greaves stopped 35 shots and the Columbus Blue Jackets won their fourth consecutive game, 3-2 over the Tampa Bay Lightning",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/lemelmans-30-lead-mercyhurst-past-coppin-state-89-138743610"
+          "url": "https://abcnews.com/Sports/wireStory/kent-johnson-scores-shootout-jet-greaves-makes-35-138743801"
         }
       ]
     },
@@ -862,6 +862,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Jeremy Leven, ‘The Notebook’ and ‘My Sister’s Keeper’ Screenwriter, Dies at 85",
+          "summary": "Jeremy Leven, the screenwriter behind Hollywood hits like “The Notebook” and the director of “Don Juan DeMarco,” died of prostate cancer on Tuesday in New York City. He was 85.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/"
+        },
         {
           "headline": "Maggie Gyllenhaal Breaks Silence on ‘The Bride’ Box Office Bomb: “A Spectacular Financial Failure”",
           "summary": "The Oscar-nominated auteur delivered a keynote address at the Academy Women's Luncheon presented by Chanel and opened up on lessons learned from failure and how she's moving on.",
@@ -873,12 +879,6 @@
           "summary": "Spyglasses's most recent entry grossed $207 million globally.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/scream-8-moving-forward-with-star-isabel-may-1236772490/"
-        },
-        {
-          "headline": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
-          "summary": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -899,16 +899,22 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Kaitlan Collins Says ‘The Real Housewives’ Help To Not Take Donald Trump’s Insults Personally",
+          "summary": "Kaitlan Collins is CNN’s Chief White House Correspondent and is frequently in Donald Trump’s presence. The President of the United States doesn’t take kindly to Collins’ pressing questions and has launched a variety of insults her way over the years.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/kaitlan-collins-the-real-housewives-donald-trump-insults-1237245085/"
+        },
+        {
+          "headline": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’",
+          "summary": "Raven-Symoné, who broke out as a child star on “The Cosby Show” before starring in the hit Disney sitcom “That’s So Raven,” recently discussed representation in media and how she feels some LGBTQ+ characters have become too “overtly gay.” Symoné appeared on the “We Need to Talk” podcast on Tuesday and began by discussing the […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/raven-symone-gay-representation-irritating-stereotypical-1236969661/"
+        },
+        {
           "headline": "‘Emily In Paris’ Season 6 Premiere Red Carpet Photos: Lily Collins, Lucien Laviscount, Lucas Bravo, Ashley Park & More",
           "summary": "The cast of Emily in Paris reunited in New York City to celebrate the premiere of the sixth and final season of the series. Netflix will premiere the sixth and final season globally on December 24.",
           "source": "Deadline",
           "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
-        },
-        {
-          "headline": "‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial Goes To Jury; Faces Life Behind Bars If Found Guilty",
-          "summary": "Four and a half years after Eric Weinberg was arrested on multiple rape and sex crimes claims, the Scrubs producer’s sordid case has finally gone to the jury. With defense attorney Philip Cohen just wrapping up his closing argument today for his self-described “creep” client, the fate of the much accused Weinberg is now in […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/"
         },
         {
           "headline": "‘Hacks’ Creators Paul W. Downs, Lucia Aniello Back Federal Tax Incentive and Demand L.A. ‘Fix Our Local Permitting’ While Accepting Hollywood Chamber of Commerce Honor",
@@ -921,12 +927,6 @@
           "summary": "The latest episode of season four teased a Bertha transformation many have rooted for, and was quite revealing for several other characters.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-women-power-1236772142/"
-        },
-        {
-          "headline": "The Rebirth of Sofia Wylie: How ‘The Body’ Helped the Actress Leave Child Stardom Behind",
-          "summary": "The 22-year-old stars as Grace in Netflix's latest coming-of-age hit, which was just renewed for another season: \"Going into hopeful season two, I'm so ready. I'm so ready to be up and awake for whatever Grace has in store.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/sofia-wylie-feature-interview-the-body-1236771691/"
         }
       ]
     },
@@ -934,6 +934,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "Warner Bros Inks Multi-Year First-Look Deal With ‘The Batman’ Director Matt Reeves And 6th & Idaho",
+          "summary": "Warner Bros is keeping their Batman franchise filmmaker Matt Reeves in the family as he and his studio 6th & Idaho ink a multi-year first-look deal with the studio. The three-year deal commences on Jan.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/"
+        },
         {
           "headline": "Golden Globes Legal Battle Escalates the Day After Nominations",
           "summary": "Penske Media moved to dismiss the HFPA's lawsuit on Tuesday, arguing that studios, networks and publicists, among other groups, independently decided to no longer associate with the awards show.",
@@ -945,12 +951,6 @@
           "summary": "EXCLUSIVE: AGBO and the Italian Sons and Daughters of America (ISDA) have announced that Leather Flowers, directed by Lucie Reese, is the winner of the 2026 Russo Brothers Italian American Filmmaker Forum (RBIAFF). Earlier this year, five filmmakers each received a $10,000 production grant to create a short film exploring the Italian American experience.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/russo-brothers-italian-american-filmmaker-winner-agbo-1237244551/"
-        },
-        {
-          "headline": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
-          "summary": "Grand Theft Auto VI could point the way for how viewers experience an NBA game on TV, league commissioner Adam Silver believes. The video game’s blockbuster debut last month, which netted $4 billion on opening day alone, disrupted a range of activities and businesses across many parts of society.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/gta-6-nba-adam-silver-lakers-gambling-1237244460/"
         },
         {
           "headline": "Streaming Users Are Really Settling Into Their Subscription Choices",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T21:42:32-05:00"
+  "updatedAt": "2026-12-08T22:10:13-05:00"
 }
