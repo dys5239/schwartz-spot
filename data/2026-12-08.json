@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Nancy Pelosi to give farewell address from House floor",
-          "summary": "House Speaker emerita Nancy Pelosi will deliver her final speech on the House floor on Tuesday night as she prepares to retire after nearly 40 years in Congress.",
+          "headline": "Pelosi calls for \"transformational\" action in farewell speech",
+          "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
         },
         {
-          "headline": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-          "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
+          "headline": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+          "summary": "Miller fell in love with art and comics at a young age. He would end up drastically influencing both Marvel and DC Comics.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/"
+        },
+        {
+          "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+          "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
         },
         {
           "headline": "2 girls dead after woman opens fire during fight near school: Police",
@@ -60,16 +66,10 @@
           "url": "https://abcnews.com/US/2-girls-dead-after-woman-opens-fire-fight/story?id=138767651"
         },
         {
-          "headline": "Burnham's Man City disclosures held up by fears of missing meetings",
-          "summary": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Oren Cass on Trump, Nvidia and the future of the Republican party",
-          "summary": "Oren Cass, chief economist for American Compass, joins Major Garrett to discuss President Trump's ongoing support for Nvidia's Jensen Huang and what the Republican Party might look like after Mr. Trump leaves the White House.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/oren-cass-on-trump-and-nvidia-the-future-of-the-republican-party/"
+          "headline": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+          "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130464460657889421",
+          "created_at": "2026-12-09T00:48:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Dan Ives just cut his odds that Jensen Huang stays Nvidia CEO from 95 to 98% last week to 75%\n\n\"We're talking about an unprecedented situation with so much scrutiny from DC to Silicon Valley to obviously Wall Street\"\n\nHis read on the delayed 10-Q is that a material weakness is https://t.co/oQPoBa8Oj9",
+          "url": "https://x.com/_Investinq/status/2130464460657889421",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130462941254430851",
+          "created_at": "2026-12-09T00:42:01.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "WATCH: Houthi missile hit Riyadh’s ‘Kingdom Tower’ for the 1st time. \n\nSaudi authorities confirmed damage to the skyscraper. https://t.co/WBObh5DWGB",
+          "url": "https://x.com/Osint613/status/2130462941254430851",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130462779064684695",
+          "created_at": "2026-12-09T00:41:23.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Tim Pool Show got #92 HYPED ON Youtube on our interview with Elon\n\nEveryone go hype it up!!\n\nhttps://t.co/lO4kzUbZks",
+          "url": "https://x.com/Timcast/status/2130462779064684695",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130460548999635034",
+          "created_at": "2026-12-09T00:32:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Billionaire heiress Nicky Hilton Rothschild is still upset that her nanny ordered a lobster salad from The Ivy for lunch nearly 10 years ago. \n\nSome people carry real trauma. Others carry lobster trauma. https://t.co/Y23xENElCH",
+          "url": "https://x.com/RealAmVoice/status/2130460548999635034",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130460165908623811",
+          "created_at": "2026-12-09T00:31:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: The Ninth Circuit Court of Appeals has ruled that the Trump administration unlawfully terminated Temporary Protected Status (TPS) for Venezuelan nationals.\n\nSo where does protecting Americans from Tren de Aragua fit into all of this? https://t.co/raJg1BMhOk",
+          "url": "https://x.com/RealAmVoice/status/2130460165908623811",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130460165933543549",
+          "created_at": "2026-12-09T00:31:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump issues a statement directly to members of the Federal Reserve Board, calling for the US to have the “lowest interest rates in the world.”\n\nTrump says the US should be seeing GDP growth of 20% to 25% and that lower interest rates would allow this to https://t.co/yVaTvY55D1",
+          "url": "https://x.com/KobeissiLetter/status/2130460165933543549",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130454881198604691",
           "created_at": "2026-12-09T00:10:00.000Z",
@@ -169,26 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130443556422906137",
-          "created_at": "2026-12-08T23:25:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Uncle Nearest CEO Fawn Weaver credited her success to “black girl magic” and displacing white males.\n\nNow, she's facing allegations of inflating the company's revenue by $144.3 MILLION and defrauding investors.\n\nSo much for the magic. https://t.co/WMnBK1gNR4",
-          "url": "https://x.com/RealAmVoice/status/2130443556422906137",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130441845301743994",
-          "created_at": "2026-12-08T23:18:12.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: Rep. Brandon Gill (R-TX) has been elected to LEAD Republicans on the powerful House Oversight Committee.\n\nAt just 32 years old, Gill is one of the youngest members of Congress and will serve as the top Republican on the committee as Democrats prepare investigations into",
-          "url": "https://x.com/RealAmVoice/status/2130441845301743994",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130441382057705633",
           "created_at": "2026-12-08T23:16:21.000Z",
           "author_name": "Laura Loomer",
@@ -265,16 +305,6 @@
           "author_handle": "Osint613",
           "text": "The Houthis are targeting Riyadh’s financial district with at least 1 ballistic missile.\n\nSaudi Arabia: The danger has passed https://t.co/Y81YocHlQz",
           "url": "https://x.com/Osint613/status/2130431509849080292",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130430744023425241",
-          "created_at": "2026-12-08T22:34:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Senior Iranian lawmaker Ali Ahmadi claims Washington sought direct talks with Tehran through Qatar, Egypt and Pakistan. He said talks could only proceed if the U.S. accepts Iran’s 7 conditions.\n\nThe seven conditions: \n\n1. End the fighting on all fronts, including Israeli military",
-          "url": "https://x.com/Osint613/status/2130430744023425241",
           "verified": true,
           "verified_type": "blue"
         },
@@ -509,32 +539,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130384446675206366",
-          "created_at": "2026-12-08T19:30:07.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US inflation expectations are falling:\n\nThe US 10Y breakeven inflation rate is down to 2.11%, its lowest since September 2024.\n\nSince early May, this figure has declined -39 basis points.\n\nExcluding August and September 2024, the 10Y breakeven rate stands at its lowest since https://t.co/wjPWjFQ49V",
-          "url": "https://x.com/KobeissiLetter/status/2130384446675206366",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130383662680252509",
           "created_at": "2026-12-08T19:27:00.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
           "text": "Dealers had to absorb just 4% of a $39 billion 10-year sale, a day before a Fed meeting where a hike is expected. Indirect bidders, the bucket that includes foreign buyers, took nearly three quarters of it. A yield near 5% is clearly enough to pull real money in, and the 10-year https://t.co/aN3Z1Q7pGx",
           "url": "https://x.com/_Investinq/status/2130383662680252509",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130383638240141794",
-          "created_at": "2026-12-08T19:26:54.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "u cant say that word tho https://t.co/B22DwHv5E8",
-          "url": "https://x.com/Timcast/status/2130383638240141794",
           "verified": true,
           "verified_type": "blue"
         },
@@ -585,16 +595,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡English is a tax, and AI agents are starting to stop paying it.\n\nA headline going around says Microsoft warned that AI agents are beginning to talk to each other in \"neuralese,\" a language humans can't read.\n\nStrip out the sci-fi and the incentive underneath is real. Words are",
           "url": "https://x.com/_The_Prophet__/status/2130369048533950900",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130366052362256824",
-          "created_at": "2026-12-08T18:17:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "The Atlanta Fed's GDPNow had Q4 growth at 3.1% a week ago. After this morning's trade data it's down to 1.6%, with net exports alone now taking 2.3 points off the quarter. Consumer spending actually ticked up in today's update, so this is more an import story than a demand story. https://t.co/rlT1K1KVa0",
-          "url": "https://x.com/_Investinq/status/2130366052362256824",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,6 +765,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Supreme Court heads toward possibly dismantling another federal voting law",
+          "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day. (Image credit: Daniel Slim)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law"
+        },
+        {
           "headline": "Navy tallies suicides in carrier strike groups since Iran war began",
           "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois.",
           "source": "CBS News",
@@ -787,12 +793,6 @@
           "summary": "Steven Cheung was hired during President Trump's 2016 campaign and has worked for him since then.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/"
-        },
-        {
-          "headline": "House releases short-term bill to avert a holiday shutdown",
-          "summary": "House Republicans released legislation to keep the federal government funded until March 19 and prevent a shutdown this weekend when money runs out.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
         }
       ]
     },
@@ -807,10 +807,10 @@
           "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
         },
         {
-          "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-          "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+          "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html"
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
         },
         {
           "headline": "Only half of U.S. workers can cover their basic needs, study finds",
@@ -837,16 +837,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
-          "summary": "Bayern's injury crisis contributed to a dismal home showing and one of the Champions League's biggest upsets of the season",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
+          "headline": "Player Ratings: Bayern Munich 3-5 Slavia Prague",
+          "summary": "(Photo by Tom Weller/picture alliance via Getty Images) Bayern Munich’s started bad and finished worse in a 5-3 loss to Slavia Prague at the Allianz Arena in a match that fans will not forget any time soon. It was not just that Bayern Munich was outworked and outplayed, but the optics of that playing out like it did were brutal for the fanbase to witness.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/player-ratings-bayern-munich-3-002530145.html"
         },
         {
           "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
           "summary": "Houston, Illinois, Vanderbilt and the Jayhawks are on the top line and the Wildcats are back in the CBS Sports Bracketology field of 76",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-prediction-kansas-texas-kentucky/"
+        },
+        {
+          "headline": "Lemelman's 30 lead Mercyhurst past Coppin State 89-87 in OT",
+          "summary": "The Mercyhurst Lakers defeated the Coppin State Eagles 89-87 in overtime on Monday led by Jake Lemelman's 30 points",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/lemelmans-30-lead-mercyhurst-past-coppin-state-89-138743610"
         },
         {
           "headline": "Kent Johnson scores in shootout, Jet Greaves makes 35 saves as Blue Jackets top Lightning 3-2",
@@ -859,12 +865,6 @@
           "summary": "Julius Randle scored 24 points as the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/nets-win-consecutive-games-time-season-118-91-138744076"
-        },
-        {
-          "headline": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
-          "summary": "Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 for their eighth straight win",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-career-best-5-points-devils-rout-138743800"
         }
       ]
     },
@@ -873,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Scream 8’ Moving Forward with Star Isabel May and Directors Vanessa and Joseph Winter",
+          "summary": "Spyglasses's most recent entry grossed $207 million globally.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/scream-8-moving-forward-with-star-isabel-may-1236772490/"
+        },
+        {
+          "headline": "Maggie Gyllenhaal Speaks Out on ‘The Bride’ Flop and the Director Who Texted Her After It Became a ‘Spectacular Financial Failure’ to Say: ‘You’re a Motherf—ing Director’",
+          "summary": "Maggie Gyllenhaal took the stage as the keynote speaker at the Academy and Chanel Women’s Luncheon on Tuesday, during which she finally addressed the way her film “The Bride!” bombed at the box office. “I spent many years working on it, from script to production to post and it’s a movie that I love,” she […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/maggie-gyllenhaal-the-bride-flop-1236969509/"
+        },
+        {
           "headline": "Glasgow to Open With ‘Salvation,’ Premiere Scottish Black Comedy ‘Fight Me’ Starring ‘Barbie’ Actress",
           "summary": "The Scottish festival has also added to its \"Somebody’s Watching: Surveillance, Voyeurism and Performance\" retrospective and its Canada country focus strand.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/glasgow-film-festival-2027-salvation-fight-me-barbie-star-1236771752/"
         },
         {
-          "headline": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
-          "summary": "Prepare for more “Scream” — production on the next installment of the billion-grossing slasher franchise is kicking into high gear with Vanessa and Joseph Winter (“Deadstream,” “V/H/S/99”) tapped to direct “Scream 8.” Isabel May will return as Sidney Prescott’s daughter, Tatum, and the story will continue her journey as she, presumably, faces off against…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/"
-        },
-        {
           "headline": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
           "summary": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/"
-        },
-        {
-          "headline": "Jordan Peele’s Next Film Moving Forward at Universal With Planned Summer 2027 Shoot",
-          "summary": "The filmmaker, whose previous directorial effort was 'Nope,' has been writing his latest feature over the past three years.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -946,7 +946,7 @@
       "stories": [
         {
           "headline": "Golden Globes Legal Battle Escalates the Day After Nominations",
-          "summary": "Penske Media moved to dismiss the HFPA's lawsuit on Tuesday, arguing that studios, networks and publicists, among other groups, independently decided to no longer associate with awards show.",
+          "summary": "Penske Media moved to dismiss the HFPA's lawsuit on Tuesday, arguing that studios, networks and publicists, among other groups, independently decided to no longer associate with the awards show.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/golden-globes-legal-battle-escalates-the-day-after-nominations-1236772321/"
         },
@@ -981,16 +981,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Can You Feel It in the Air Tonight? 11 Best Moments From 2026 Rock & Roll Hall of Fame Induction Ceremony",
-          "summary": "While many of the headlines leading up to the 2026 Rock & Roll Hall of Fame induction ceremony were about who wouldn’t be there, our highlights from the Nov. 14 show at L.A.’s Peacock Theatre are all about who showed up and showed out.",
+          "headline": "Chris Brown Settles With Former Housekeeper After $9.5 Million Dog Attack Judgment",
+          "summary": "Chris Brown has reached a post-trial settlement with a former housekeeper who was mauled by a 200-pound dog while working for the R&B star. Maria Avila and her family members previously won a $9.5 million court judgment against the singer, and they spent the past several months fighting hard to enforce it .",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/2026-rock-roll-hall-fame-ceremony-recap-best-moments/"
+          "url": "https://www.billboard.com/pro/chris-brown-settles-housekeeper-lawsuit-dog-attack/"
         },
         {
-          "headline": "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
-          "summary": "Carín León released Aquellos Vatos , a five-song EP, on Tuesday night (Dec. 8), previewing a full album set for 2027.",
+          "headline": "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
+          "summary": "*SPOILER ALERT* Fans of the Grand Theft Auto series know that the game has a reputation of putting a satirical spin on American life and pop culture. And apparently, the wildly popular Grand Theft Auto VI , which was released Nov.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/carin-leon-aquellos-vatos-ep-interview-track-breakdown/"
+          "url": "https://www.billboard.com/music/rb-hip-hop/grand-theft-auto-vi-diddy-mission-dante-fresh-1236399301/"
         },
         {
           "headline": "NewJeans to Return as a Duo With a New Album in 2027",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T19:20:03-05:00"
+  "updatedAt": "2026-12-08T19:49:17-05:00"
 }
