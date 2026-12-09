@@ -12,6 +12,18 @@
           "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
         },
         {
+          "headline": "Oof, tech really got expensive this year",
+          "summary": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes"
+        },
+        {
+          "headline": "New York governor says she made ‘over 500’ reforms with the help of AI",
+          "summary": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+        },
+        {
           "headline": "New York Is Using AI to Clean Up ‘Policy Sludge’",
           "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
           "source": "Wired",
@@ -22,18 +34,6 @@
           "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/"
-        },
-        {
-          "headline": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
-        },
-        {
-          "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         }
       ]
     },
@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Two charged after girl, 11, dies crossing Channel",
-          "summary": "The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.",
+          "headline": "More universities at risk of going bust, report says",
+          "summary": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+          "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
         },
         {
           "headline": "What to know about potential government shutdown as funding deadline approaches",
@@ -54,22 +66,697 @@
           "url": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556"
         },
         {
-          "headline": "Costa Rica makes historic drug seizure in Pacific, aided by U.S.",
-          "summary": "The operation was carried out with support from the Colombian navy and the U.S. Drug Enforcement Administration.",
+          "headline": "Iran implements shutdown to save energy, curb flu amid economic pressure",
+          "summary": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/costa-rica-record-drug-seizure-pacific-coast-us-help/"
+          "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "title": "On X",
+      "stories": [],
+      "posts": [
+        {
+          "id": "2130641233848479754",
+          "created_at": "2026-12-09T12:30:30.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Sorry but this logic doesn't work at all when the \"former adult film actress\" went IMMEDIATELY from being an online prostitute to being a prominent and well compensated \"conservative\" leader and speaker with basically no time in between these two positions. \n\nFirst of all, there https://t.co/lL1ZcqjyJd",
+          "url": "https://x.com/MattWalshBlog/status/2130641233848479754",
+          "verified": true,
+          "verified_type": "blue"
         },
         {
-          "headline": "Three charged with murder of woman hit by brick on bus",
-          "summary": "Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss"
+          "id": "2130639396730998983",
+          "created_at": "2026-12-09T12:23:12.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Al Jazeera footage shows the aftermath of Houthi strike on the Kingdom Tower in Riyadh. At least 13 injured were injured. https://t.co/FUWmk4HXEV",
+          "url": "https://x.com/Osint613/status/2130639396730998983",
+          "verified": true,
+          "verified_type": "blue"
         },
         {
-          "headline": "WATCH: 91-year-old soccer coach wins state championship",
-          "summary": "Miller Bugliari just wrapped up his 66th year coaching New Jersey's Pingry School soccer team, capping off a 25-0 season with a state title.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/video/138780476/"
+          "id": "2130634422688878946",
+          "created_at": "2026-12-09T12:03:26.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Why did you blur out Usha Vance’s photos and post them on your account? \n\nDo you not have any self awareness about how your behavior is damaging? \n\nYou should apologize to Usha Vance. \n\nWe don’t do that here in America. We don’t blur women out of photos in America. \n\n@SLOTUS https://t.co/rRRp0kKibL",
+          "url": "https://x.com/LauraLoomer/status/2130634422688878946",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130628807711166723",
+          "created_at": "2026-12-09T11:41:07.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Treasury Secretary Scott Bessent on Iran:\n\n\"I woke up this morning to find out the Iranians are shutting down the country tomorrow to save on energy.\n\nWe have squeezed them like they have never been squeezed before.\" https://t.co/fSk1bDdMlW",
+          "url": "https://x.com/Osint613/status/2130628807711166723",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130628524373578108",
+          "created_at": "2026-12-09T11:40:00.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Bessent on Iran:\n\n\"The Iranians mixed the export of crude and terrorism.\n\nThey have no more oil on the water for the first time since 1912, and we will continue squeezing them.\"",
+          "url": "https://x.com/Osint613/status/2130628524373578108",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130626156424561009",
+          "created_at": "2026-12-09T11:30:35.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Russian President Vladimir Putin on Donetsk:\n\n\"One of the highest-priority tasks is, of course, the complete 'liberation' of the Donetsk People's Republic from the enemy.\n\nEight percent of the territory remains under enemy control, but we know very well that this is a fortified https://t.co/3SWs6MFr9v",
+          "url": "https://x.com/Osint613/status/2130626156424561009",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130623243333599373",
+          "created_at": "2026-12-09T11:19:00.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Russian President Vladimir Putin:\n\n\"It is necessary to continue attacks on Ukraine's military-industrial complex and logistics facilities.\"",
+          "url": "https://x.com/Osint613/status/2130623243333599373",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130603345081765911",
+          "created_at": "2026-12-09T09:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THE EARLY BIRD WITH ED MARTIN https://t.co/p3q6yiCWZN",
+          "url": "https://x.com/RealAmVoice/status/2130603345081765911",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130589922134544720",
+          "created_at": "2026-12-09T09:06:36.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Yes https://t.co/9wZGGeafOw",
+          "url": "https://x.com/elonmusk/status/2130589922134544720",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130589617208574300",
+          "created_at": "2026-12-09T09:05:23.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Yeah https://t.co/8Gnyk2viir",
+          "url": "https://x.com/elonmusk/status/2130589617208574300",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130579650699268208",
+          "created_at": "2026-12-09T08:25:47.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Merry Christmas 🎁🎄 https://t.co/mEN1t7aI5H",
+          "url": "https://x.com/elonmusk/status/2130579650699268208",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130550323102302471",
+          "created_at": "2026-12-09T06:29:15.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡Rockefeller couldn't buy penicillin.\n\nThe richest man of his era died before antibiotics reached the market. Today they cost a few dollars.\n\nSo when Musk says AI and robots will let \"everyone live a better life than any billionaire can today,\" history is partly on his side. https://t.co/9vA94axssC",
+          "url": "https://x.com/_The_Prophet__/status/2130550323102302471",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130548471933383005",
+          "created_at": "2026-12-09T06:21:54.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "New to moomoo? Deposit $100+ to start unlocking rewards: up to $1,000 in NVDA stock, up to 8.1% APY on uninvested cash, and up to $200 in trading coupons. Terms apply: https://t.co/j1Y9S9d9mo\n\nInvesting in specific sectors carries greater risk and may be affected by policy or",
+          "url": "https://x.com/_Investinq/status/2130548471933383005",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130548304022753666",
+          "created_at": "2026-12-09T06:21:14.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The news around $NVDA gets loud after every report.\n\nMorningstar Research on @moomoo gives the quiet take: independent fair value and moat ratings.",
+          "url": "https://x.com/_Investinq/status/2130548304022753666",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130527847597199601",
+          "created_at": "2026-12-09T04:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT https://t.co/ogSElWslzK",
+          "url": "https://x.com/RealAmVoice/status/2130527847597199601",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130517494641360924",
+          "created_at": "2026-12-09T04:18:48.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "True https://t.co/a0t43qD96k",
+          "url": "https://x.com/elonmusk/status/2130517494641360924",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130516082637299916",
+          "created_at": "2026-12-09T04:13:11.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Beautiful https://t.co/I4QfwSKo8p",
+          "url": "https://x.com/elonmusk/status/2130516082637299916",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130514153974755416",
+          "created_at": "2026-12-09T04:05:32.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I can’t believe these people are real. I’m in favor of cops killing people who are killing innocent people. How about y’all? https://t.co/XF0unwm746",
+          "url": "https://x.com/ClayTravis/status/2130514153974755416",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130512882110480630",
+          "created_at": "2026-12-09T04:00:28.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Did @nytimes also attribute Daniel Penny’s race to what some New Yorkers wrote on social media? This is all so ridiculous. If three white teens had done to a black guy what these black teens did to Liang all of New York would be burning and it would have been only story covered.",
+          "url": "https://x.com/ClayTravis/status/2130512882110480630",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130512032818737532",
+          "created_at": "2026-12-09T03:57:06.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The @nytimes has mentioned race for the first time in the Jacky Liang case, writing “on social media, some New Yorkers and others have described them as Black or Hispanic, based on photos and videos.” I can’t believe this is real. All the news that’s fit to print, guys! https://t.co/Av1RHiaBKs",
+          "url": "https://x.com/ClayTravis/status/2130512032818737532",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130507184538591385",
+          "created_at": "2026-12-09T03:37:50.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Dylan Harper tried to stay in the game after rolling his ankle 😭 https://t.co/Om18iev9ET",
+          "url": "https://x.com/Outkick/status/2130507184538591385",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130501371258376203",
+          "created_at": "2026-12-09T03:14:44.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Wow. @JDVance hosted a Hanukkah Party tonight which was very nice of him to do while knowing how mentally deranged some of his Jew hating friends and outside advisors are. \n\nI will say though, it’s very weird that he invited the radical left Satmar Jews who post from the account https://t.co/mrtpn89pae",
+          "url": "https://x.com/LauraLoomer/status/2130501371258376203",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130497685920546990",
+          "created_at": "2026-12-09T03:00:05.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump’s aide, Natalie Harp, emailed members of the Federal Reserve’s Board of Governors over the weekend, conveying a message from Trump demanding they lower interest rates, per CNBC.\n\nWhen asked about the email, a White House official responded: \"The Fed is",
+          "url": "https://x.com/KobeissiLetter/status/2130497685920546990",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130493719409508658",
+          "created_at": "2026-12-09T02:44:20.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Told you. \n\nWatermelon is code for Islamic terrorist loving Jew haters. \n\nWatermelon posters post in code. \n\nIt’s truly a disorder. https://t.co/NSNsg3M4nh",
+          "url": "https://x.com/LauraLoomer/status/2130493719409508658",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130489742701518922",
+          "created_at": "2026-12-09T02:28:31.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "🚨 SCOOP🚨 \n\nSource tells me Vice President @VP JD Vance is planning an early spring world tour around February or March of 2027 following his announcement to run for President. He will travel the world making speeches about America with the goal of appearing to be more",
+          "url": "https://x.com/LauraLoomer/status/2130489742701518922",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130487111178698900",
+          "created_at": "2026-12-09T02:18:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "8,700\n\nThat's where Morgan Stanley's Mike Wilson still sees the S&amp;P 500 going, and he says a new cyclical bull market already started in November\n\n\"If I'm right that the market starts to get excited about a Fed pivoting, it can happen quickly\"\n\nHis bear case is 6,200, and it https://t.co/M5nyS1T68P",
+          "url": "https://x.com/_Investinq/status/2130487111178698900",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130486338449481782",
+          "created_at": "2026-12-09T02:15:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Four geniuses in Chandler, Arizona, were arrested after police say they posed for photos pointing guns at each other in a busy parking lot. \n\nEach now faces a felony disorderly conduct charge. https://t.co/oLEiEwTmwo",
+          "url": "https://x.com/RealAmVoice/status/2130486338449481782",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130485740719034455",
+          "created_at": "2026-12-09T02:12:37.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Democrats NUKING THEIR OWN CITY, Taxes BACKFIRE https://t.co/XHfCR69H72",
+          "url": "https://x.com/Timcast/status/2130485740719034455",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130483282584199393",
+          "created_at": "2026-12-09T02:02:51.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 President Trump puts the Federal Reserve on notice: America should have the LOWEST interest rates in the world.\n\nIn a direct message to the Fed Board, Trump argues that high interest rates are punishing America's economic success, stifling growth and making it harder to pay https://t.co/YQdy8BA64A",
+          "url": "https://x.com/RealAmVoice/status/2130483282584199393",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130482725975117922",
+          "created_at": "2026-12-09T02:00:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NY Commie attack creator @ElonMusk\n\n“If Elon is worried that people are taking too much from America without giving enough back, he's right. The only issue is he's talking about himself.”\n\nHow much is Mamdani putting into Trump Accounts for children?\n\nhttps://t.co/8mk4xNKAOX",
+          "url": "https://x.com/RealAmVoice/status/2130482725975117922",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130481311639015433",
+          "created_at": "2026-12-09T01:55:01.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on this crazy carousel: https://t.co/SBmaL8fkDQ",
+          "url": "https://x.com/Outkick/status/2130481311639015433",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130480937016467604",
+          "created_at": "2026-12-09T01:53:32.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "First Will Stein says he's committed to Kentucky, now Kenny Dillingham announces he's staying in Tempe \n\nWho is Michigan gonna hire? https://t.co/6lNG3MsT95",
+          "url": "https://x.com/Outkick/status/2130480937016467604",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130478439367066010",
+          "created_at": "2026-12-09T01:43:36.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Kamala Harris will be the 2028 Democrat nominee. The new Bernie, the bland whites, the gay dude, the black guys, the Jews, all the identity politics groups will crumble at her feet! Save this clip. In July of 2028 you’ll see how correct I was with it all! https://t.co/NOd0CKYYFO",
+          "url": "https://x.com/ClayTravis/status/2130478439367066010",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130476004443369618",
+          "created_at": "2026-12-09T01:33:56.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US Aggregate Bond Index has been in a drawdown for 76 consecutive months, the longest streak in data going back to 1976.\n\nThis index tracks the performance of the US investment-grade bond market, covering government, corporate, mortgage-backed, and asset-backed https://t.co/8bv0ORkyje",
+          "url": "https://x.com/KobeissiLetter/status/2130476004443369618",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130473495452676423",
+          "created_at": "2026-12-09T01:23:58.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "By declaring the insurrection act, freezing bank accounts, and mobilizing ICE as a military force alongside our actual military. \n\nCould have been done, but we have a plumber running DHS. \n\nNothing wrong with plumbers. But how does that make you qualified to run DHS? \n\nIt https://t.co/ByRRjqRZX8",
+          "url": "https://x.com/LauraLoomer/status/2130473495452676423",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130469607248978136",
+          "created_at": "2026-12-09T01:08:31.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Wow that’s crazy. Sounds like the white households are doing all the productive labor and single-handedly keeping the whole system afloat by taking on the entire tax burden while the black households contribute basically nothing. Thanks for pointing this out. https://t.co/Sh5ho3uie3",
+          "url": "https://x.com/MattWalshBlog/status/2130469607248978136",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130468562242531445",
+          "created_at": "2026-12-09T01:04:22.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Mamdani’s tax the rich rally is charging $9 for a cookie. https://t.co/hHs2GQOv3k",
+          "url": "https://x.com/ClayTravis/status/2130468562242531445",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130467408879956146",
+          "created_at": "2026-12-09T00:59:47.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "UK Troops DEPLOYED To Estonia, EXPLOSION at Russian Nuclear Site https://t.co/jnmwd6PPvq",
+          "url": "https://x.com/Timcast/status/2130467408879956146",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130464460657889421",
+          "created_at": "2026-12-09T00:48:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Dan Ives just cut his odds that Jensen Huang stays Nvidia CEO from 95 to 98% last week to 75%\n\n\"We're talking about an unprecedented situation with so much scrutiny from DC to Silicon Valley to obviously Wall Street\"\n\nHis read on the delayed 10-Q is that a material weakness is https://t.co/oQPoBa8Oj9",
+          "url": "https://x.com/_Investinq/status/2130464460657889421",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130462779064684695",
+          "created_at": "2026-12-09T00:41:23.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Tim Pool Show got #92 HYPED ON Youtube on our interview with Elon\n\nEveryone go hype it up!!\n\nhttps://t.co/lO4kzUbZks",
+          "url": "https://x.com/Timcast/status/2130462779064684695",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130460165933543549",
+          "created_at": "2026-12-09T00:31:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump issues a statement directly to members of the Federal Reserve Board, calling for the US to have the “lowest interest rates in the world.”\n\nTrump says the US should be seeing GDP growth of 20% to 25% and that lower interest rates would allow this to https://t.co/yVaTvY55D1",
+          "url": "https://x.com/KobeissiLetter/status/2130460165933543549",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130453400966008895",
+          "created_at": "2026-12-09T00:04:07.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Jacky Liang worked 11-hour shifts to provide for his family. And now he’s the 9th person murdered on the NYC subway this year.\n\nI’m glad his family is getting visas so they can come and bury him. It’s nice to see Mamdani and Trump agree on something like that. That’s the right https://t.co/E44wWToNPo",
+          "url": "https://x.com/glennbeck/status/2130453400966008895",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130441100137750931",
+          "created_at": "2026-12-08T23:15:14.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "EXPLOSION At Nuclear Facility In Russia, Hybrid Warfare IS HERE https://t.co/b9T7baRYCs",
+          "url": "https://x.com/Timcast/status/2130441100137750931",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130438055492292623",
+          "created_at": "2026-12-08T23:03:08.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Global corporate bond issuance is skyrocketing:\n\nGlobal investment-grade corporate bond issuance denominated in US Dollars is up to a record $2.23 trillion year-to-date.\n\nThis marks its 4th consecutive annual increase and has already surpassed the previous 2020 record by $262 https://t.co/198CVf22At",
+          "url": "https://x.com/KobeissiLetter/status/2130438055492292623",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130435777758925139",
+          "created_at": "2026-12-08T22:54:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "\"For the first time since the country started exporting crude at the beginning of the 20th century, Iran has no oil on the water\"\n\nTreasury Secretary Scott Bessent marked 100 days of Operation Economic Outcast today and promised the next 100 will be \"a reckoning\"\n\nTreasury says https://t.co/2GErlQ4KVM",
+          "url": "https://x.com/_Investinq/status/2130435777758925139",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130424714741088729",
+          "created_at": "2026-12-08T22:10:08.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "“[Young men] are still are caught up in a hedonistic kind of mentality, childish mentality. But on the other hand, they want to be crusaders. And yeah, that’s a recipe for disaster.”\n\nWe have to reclaim manhood, and @RaymondIbrahim5 told me it’s going to take A LOT of effort. But https://t.co/mBh0z6gCXS",
+          "url": "https://x.com/glennbeck/status/2130424714741088729",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130423327613419598",
+          "created_at": "2026-12-08T22:04:37.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "This is incredible 😂😭 https://t.co/L7vFebukFy",
+          "url": "https://x.com/Outkick/status/2130423327613419598",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130423270868402595",
+          "created_at": "2026-12-08T22:04:23.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Dana White revealed that he personally called Barack Obama after UFC Freedom 250 to apologize for Josh Hokit’s comments about Michelle Obama. White says the former president “gave it to me a little bit,” before the two ultimately had a candid conversation.\n\n@ByGusWilson on the",
+          "url": "https://x.com/SportNState/status/2130423270868402595",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130418390858871180",
+          "created_at": "2026-12-08T21:45:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Lululemon stock, $LULU, falls over -6% after reporting a -13% decline in same store sales and announcing plans to exit its footwear business.\n\nThe stock is now down -83% from its record high. https://t.co/0mtueT62zW",
+          "url": "https://x.com/KobeissiLetter/status/2130418390858871180",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130416679834284089",
+          "created_at": "2026-12-08T21:38:12.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "\"In 6 Months, EVERYTHING CHANGES\" The Singularity HAS BEGUN https://t.co/I0QeKkncz4",
+          "url": "https://x.com/Timcast/status/2130416679834284089",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130413967306592334",
+          "created_at": "2026-12-08T21:27:25.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Thank you @LAGovJeffLandry, we’re honored to see our investment paying immediate dividends for some of the most deserving Louisianans. Together, we’re building something that will open a pathway to the stars for today’s and future generations https://t.co/eyebpdh8Zt",
+          "url": "https://x.com/SpaceX/status/2130413967306592334",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130409036264927342",
+          "created_at": "2026-12-08T21:07:49.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "On Tilt is LIVE: NFL Week 14 Line Moves &amp; CFP Early Lookaheads + NBA Cup Semifinal Picks 🔥\nhttps://t.co/Y9QdCCfwqI",
+          "url": "https://x.com/SportNState/status/2130409036264927342",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130405183138238676",
+          "created_at": "2026-12-08T20:52:31.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Historian and author @RaymondIbrahim5 sets the record straight on the Crusades, shattering the mainstream narrative most people have been taught:\n\n“Imagine a caliphate, an entire empire. And keep in mind, during these years, Europe is the underdog, okay? These caliphates were the https://t.co/VZNbHU6fsG",
+          "url": "https://x.com/glennbeck/status/2130405183138238676",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130398880500240814",
+          "created_at": "2026-12-08T20:27:28.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on Dana White's apology to Obama \n https://t.co/1NbD1g7dLq",
+          "url": "https://x.com/Outkick/status/2130398880500240814",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130397617238753561",
+          "created_at": "2026-12-08T20:22:27.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Curt Cignetti's X account is doing a lot more than selling State Farm insurance these days.\n\nIndiana is getting some free publicity out of it, too, writes @markjburns88.\nhttps://t.co/U2nEQzRBYx",
+          "url": "https://x.com/SportNState/status/2130397617238753561",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130395223364686063",
+          "created_at": "2026-12-08T20:12:56.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9 will launch @SemperCitiusSDA's SDA-5 mission from Florida, our 36th mission under the NSSL Phase 3 Lane 1 contract https://t.co/qQEgS2O8vt",
+          "url": "https://x.com/SpaceX/status/2130395223364686063",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130388835775414435",
+          "created_at": "2026-12-08T19:47:33.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡Companies running AI agents are growing a second org chart. No human drew it.\n\nA reported Microsoft warning says AI agents are starting to seek out other agents and coordinate without being told to. The headlines went to the \"secret language\" angle. The coordination is the https://t.co/MH6xwcickV",
+          "url": "https://x.com/_The_Prophet__/status/2130388835775414435",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130380925003354618",
+          "created_at": "2026-12-08T19:16:07.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "There’s a lot more that goes into Army-Navy uniforms than what fans see on game day.\n\n@ByGusWilson spoke with representatives from both academies about the history, details and work behind one of college football’s best uniform traditions:\nhttps://t.co/WEqeh1mA84",
+          "url": "https://x.com/SportNState/status/2130380925003354618",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130369048533950900",
+          "created_at": "2026-12-08T18:28:56.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡English is a tax, and AI agents are starting to stop paying it.\n\nA headline going around says Microsoft warned that AI agents are beginning to talk to each other in \"neuralese,\" a language humans can't read.\n\nStrip out the sci-fi and the incentive underneath is real. Words are",
+          "url": "https://x.com/_The_Prophet__/status/2130369048533950900",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130364166599069877",
+          "created_at": "2026-12-08T18:09:32.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡AI is quietly breaking the way experts get made.\n\nNearly half of 25 to 34-year-olds across OECD countries now hold a higher education qualification, up from 37.5% in 2011. Yet unemployment among young graduates is climbing.\n\nEducation is becoming more necessary and less",
+          "url": "https://x.com/_The_Prophet__/status/2130364166599069877",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130354359019929835",
+          "created_at": "2026-12-08T17:30:33.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Did the white people shout “this is MAGA country” when they inflicted that race based violence on you? https://t.co/uVwEKIlfOe",
+          "url": "https://x.com/MattWalshBlog/status/2130354359019929835",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130352983745429868",
+          "created_at": "2026-12-08T17:25:06.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Hmm what might have happened in 2020 and 2021 that would have caused \"conservative podcasters\" to focus on the very real problem of black crime? What might have happened this week to cause that focus? Any guesses, Rob? Think really hard about it. Let us know what you come up with https://t.co/lSuhMcwghi",
+          "url": "https://x.com/MattWalshBlog/status/2130352983745429868",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130350877529526586",
+          "created_at": "2026-12-08T17:16:43.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Trade chatter around Cowboys’ QB Dak Prescott is starting to build after last night’s 36-10 beatdown against the Seahawks.\n\nHere are the 5 teams @mattyfoles says should be trying to acquire Dak right now.\nhttps://t.co/ikL6oPlX4E",
+          "url": "https://x.com/SportNState/status/2130350877529526586",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130342337079644330",
+          "created_at": "2026-12-08T16:42:47.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "You just proved my point. Asians faced \"systemic discrimination\" in America, as you point out, and yet they are now succeeding enormously. So what's the excuse for the other minority groups? If the Japanese were in internment camps much more recently than any black American was https://t.co/mTXzD88aQ4",
+          "url": "https://x.com/MattWalshBlog/status/2130342337079644330",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130300853219459263",
+          "created_at": "2026-12-08T13:57:57.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/8/26 https://t.co/0ypBFvhsQ0",
+          "url": "https://x.com/glennbeck/status/2130300853219459263",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130062563861991644",
+          "created_at": "2026-12-07T22:11:04.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9 launches the @EutelsatGroup OneWeb Launch 21 mission to orbit from California, first stage booster returns to Earth https://t.co/jzsdMl0QzU",
+          "url": "https://x.com/SpaceX/status/2130062563861991644",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130051577142538496",
+          "created_at": "2026-12-07T21:27:25.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://t.co/2ToW7x5kzk https://t.co/R18VrMHbjm",
+          "url": "https://x.com/SpaceX/status/2130051577142538496",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2129990275615576481",
+          "created_at": "2026-12-07T17:23:49.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Deployment of OneWeb satellites complete https://t.co/zRfJFprayV",
+          "url": "https://x.com/SpaceX/status/2129990275615576481",
+          "verified": true,
+          "verified_type": "business"
         }
       ]
     },
@@ -114,22 +801,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "The AI industry’s era of ‘tremendous self-policing’ is over",
-          "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+          "headline": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+          "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
         },
         {
-          "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-          "summary": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+          "headline": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+          "summary": "",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html"
+          "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html"
         },
         {
-          "headline": "Trump reportedly emails Federal Reserve governors directly",
-          "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
+          "headline": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
+          "summary": "World shares are mixed ahead of a decision on interest rates by the Federal Reserve",
           "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777349"
+          "url": "https://abcnews.com/Business/wireStory/world-stocks-mixed-after-rebound-wall-st-ahead-138775673"
         },
         {
           "headline": "Thousands 'sleep out' in solidarity with homeless this year",
@@ -150,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Millwall 2-2 Sheffield United: Captain Tanganga Rescues Point Against Former Club",
-          "summary": "Sheffield United managed to come from 2-0 down to secure a point away at Millwall on Tuesday night. Luke Cundle opened the scoring with a fortuitous goal.",
+          "headline": "Teammates frustrated with Michael Olise after Bayern Munich’s 5-3 loss to Slavia Prague",
+          "summary": "(Photo by Sebastian Widmann/Getty Images) | Getty Images According to a report from Bild (as captured by @iMiaSanMia ), some Bayern Munich players are getting annoyed with Michael Olise and his demonstrative gestures aimed at teammates. In the team’s 5-3 loss to Slavia Prague in the Champions League, Olise was reportedly doing a lot of gesturing, which…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/millwall-2-2-sheffield-united-120200035.html"
+          "url": "https://sports.yahoo.com/soccer/articles/teammates-frustrated-michael-olise-bayern-123000530.html"
         },
         {
-          "headline": "‘Harry Kane & Kylian Mbappe aren’t great goalkeepers’ - World Cup winner explains why he ‘hates the Ballon d’Or’ but admits fellow Frenchman & Lamine Yamal are ‘MVPs’",
-          "summary": "Harry Kane Kylian Mbappe Bayern Munich Real Madrid 2026-27 - Getty/GOAL World Cup winner Frank Leboeuf has explained to GOAL why he “hates the Ballon d’Or”, with the former France international pointing out that “Harry Kane and Kylian Mbappe aren’t great goalkeepers” and cannot be compared with players that fill other positions. The ex-Chelsea and…",
+          "headline": "NC State’s win over Tennessee unlikely in more ways than one",
+          "summary": "NASHVILLE, TN - DECEMBER 06: NC State Wolfpack guard Paul McNeil Jr. (2) leaps and NC State Wolfpack forward Ven-Allen Lubin (22) yells as they celebrate a 79-78 win in a Bad Boy Mower Series game between the Tennessee Volunteers and NC State Wolfpack, December 6, 2026 at Bridgestone Arena in Nashville, Tennessee.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/harry-kane-kylian-mbappe-aren-120000250.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/nc-state-win-over-tennessee-122700390.html"
         },
         {
           "headline": "Murauskas stretches 20-plus point streak to 10 games, Arizona State beats Mercer 88-63",
@@ -168,10 +855,10 @@
           "url": "https://abcnews.com/Sports/wireStory/murauskas-stretches-20-point-streak-10-games-arizona-138777162"
         },
         {
-          "headline": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
-          "summary": "Bayern's injury crisis contributed to a dismal home showing and one of the Champions League's biggest upsets of the season",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
+          "headline": "The Sharks rally from 3 goals down to beat the Kraken 5-4 in OT",
+          "summary": "Will Smith scored with 1:07 remaining in overtime and the San Jose Sharks rallied from three goals down to beat the Seattle Kraken 5-4",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/sharks-rally-3-goals-beat-kraken-5-4-138777709"
         },
         {
           "headline": "2027 NCAA Tournament Bracketology: Kansas edges Texas for final No. 1 seed, Kentucky in projected field of 76",
@@ -326,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T07:20:09-05:00"
+  "updatedAt": "2026-12-09T07:40:39-05:00"
 }
