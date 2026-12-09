@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+          "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+        },
+        {
+          "headline": "The transition to post-quantum cryptography is urgent but confusing",
+          "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+        },
+        {
           "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
           "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-        },
-        {
-          "headline": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-          "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
         },
         {
           "headline": "AI agents could soon work, earn money and operate without a boss",
@@ -28,12 +34,6 @@
           "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year .",
           "source": "The Verge",
           "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast"
-        },
-        {
-          "headline": "Rivian CEO makes case for AI self-driving cars",
-          "summary": "Automotive tech company Rivian is stepping up its push on self-driving cars. Kris Van Cleave joined Rivian Automotive CEO RJ Scaringe for a drive.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/rivian-ceo-makes-case-for-ai-self-driving-cars/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "PM to hold cross-party talks on social care ahead of review",
-          "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+          "headline": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
-          "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
+          "headline": "Supreme Court grapples with Trump's third-country deportation policy",
+          "summary": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+        },
+        {
+          "headline": "Nvidia \"core strategic partner\" has links to Chinese military",
+          "summary": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/"
+        },
+        {
+          "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "summary": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Police break up alleged juvenile car theft ring in New Mexico",
+          "summary": "Police in Santa Fe, New Mexico, said they broke up a car theft operation that was allegedly being run by a group of boys whose ages ranged from 12 to 14.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
-        },
-        {
-          "headline": "Woman fatally shoots 2 girls outside Ohio elementary school, police say",
-          "summary": "A woman shot and killed two girls outside an elementary school in Columbus, Ohio, on Tuesday, according to police and local media reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/woman-fatally-shoots-girls-columbus-ohio-elementary-school-police/"
-        },
-        {
-          "headline": "Andrew Tate charged with sexual activity with 15-year-old girl",
-          "summary": "British police charged Andrew Tate with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and sex trafficking charges he already faces.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/"
-        },
-        {
-          "headline": "National Insurance numbers stolen in Hargreaves Lansdown cyber attack",
-          "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385"
         }
       ]
     },
@@ -78,6 +78,126 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2130721123205869989",
+          "created_at": "2026-12-09T17:47:57.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡Your whole education trained you for the one thing machines now do for free.  \n\nCompleting assignments someone else wrote. That's what school graded, what junior jobs paid for, and what AI now does in seconds.\n\nThat's why career advice feels broken. All advice is a guess about https://t.co/v99KoOz4KY",
+          "url": "https://x.com/_The_Prophet__/status/2130721123205869989",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130721008621670568",
+          "created_at": "2026-12-09T17:47:29.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Rubio: \"The only expressions towards the United States that I recommend President Zelenskyy make are ones of appreciation and gratitude https://t.co/ZZCPpQpuTw",
+          "url": "https://x.com/Osint613/status/2130721008621670568",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130720849627849109",
+          "created_at": "2026-12-09T17:46:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Senator McConnell speaks at the Senate.  https://t.co/JuYSmxJ0ZU",
+          "url": "https://x.com/Osint613/status/2130720849627849109",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130720542886121589",
+          "created_at": "2026-12-09T17:45:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "END OF YEAR REPORT FROM STATE DEPT: WHAT A REPORT CARD!\n\n-NO FOREIGN AID: $27B in health deals across 36 countries\n\n-$3.5B cartel and criminal proceeds seized \n\n-$271M SAVED as 659 contracts cut back and 533 have ended\n\n-Shield of the Americas is up to 15 countries\n\n@SecRubio https://t.co/Ibn1XH8sYd",
+          "url": "https://x.com/RealAmVoice/status/2130720542886121589",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130719281985855610",
+          "created_at": "2026-12-09T17:40:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Obama calls on Senate Democrats to ABOLISH the filibuster as they prepare to reclaim the Senate majority.\n\nThe former president argues that the longstanding 60-vote threshold has prevented Congress from addressing major issues.\n\n“It has hamstrung America from being able to solve https://t.co/B8QGzdIA6z",
+          "url": "https://x.com/RealAmVoice/status/2130719281985855610",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130719106475364552",
+          "created_at": "2026-12-09T17:39:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "GOV'T SHUTDOWN LOOMS &amp; SEC. RUBIO DROPS THIS NUKE: \"We refuse to provide more money for the American military but we DEMAND you spend more money on the military of another country. That is ABSURD.\"\n\n@secrubio @statedept https://t.co/edd104FMmv",
+          "url": "https://x.com/RealAmVoice/status/2130719106475364552",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130718460024090822",
+          "created_at": "2026-12-09T17:37:22.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡The degree stopped working as unemployment insurance. \n\nAmericans aged 23 to 29 with college degrees now have a higher jobless rate than the workforce as a whole. A decade ago they were about 1.4 points below it. And the extra pay a degree earns has barely moved since 2010.",
+          "url": "https://x.com/_The_Prophet__/status/2130718460024090822",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130718187788644400",
+          "created_at": "2026-12-09T17:36:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JUST IN: STATE DEPT STREAMLINING TO GETTING PASSPORTS ALL ONLINE\n\n\"That process we can do entirely ONLINE. We think that is an incredible improvement.\" @statedept @secrubio https://t.co/FQlNqMAXny",
+          "url": "https://x.com/RealAmVoice/status/2130718187788644400",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130717599704961319",
+          "created_at": "2026-12-09T17:33:57.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "4 of the 5 men detained near RAF Fairford in September will face no further action.\n\nUK counter-terrorism police concluded some were tricked into helping. Investigators couldn't prove they should reasonably have known Iranian intelligence was behind it.\n\nThe fifth man faces",
+          "url": "https://x.com/Osint613/status/2130717599704961319",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130716611829235969",
+          "created_at": "2026-12-09T17:30:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "$MU just jumped more than 10% to about $736 on the day its two-year CHIPS Act buyback restriction ran out\n\nBack in October the board approved a $35.16B repurchase authorization, set to switch on starting today under the Idaho and New York funding deals signed Dec 9, 2024\n\nAt https://t.co/vMv0rykU1n",
+          "url": "https://x.com/_Investinq/status/2130716611829235969",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130716491146506713",
+          "created_at": "2026-12-09T17:29:32.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡Workers got scarcer and still lost ground.\n\nWorkers' share of US output just fell to the lowest level since records began in 1947. Over roughly the same stretch, the foreign-born workforce shrank by more than a million.\n\nIn a normal market, that combination doesn't happen. When https://t.co/d3JMB45vTF https://t.co/H9R3GnKLyl",
+          "url": "https://x.com/_The_Prophet__/status/2130716491146506713",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130715627283202182",
+          "created_at": "2026-12-09T17:26:06.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on how close Brees came to reuniting with Sean Payton in Denver\nhttps://t.co/Vw3tfHh2Om",
+          "url": "https://x.com/Outkick/status/2130715627283202182",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2130713560770592774",
           "created_at": "2026-12-09T17:17:54.000Z",
@@ -95,16 +215,6 @@
           "author_handle": "RealAmVoice",
           "text": "ANOTHER FRAUD INVESTIGATION: A California woman billed Medicaid $12 million for autism services\n\n\"She bought four houses, ten jet skis, a Rolls-Royce Ghost, and a yacht. But when we investigated, we found no office. No medical credentials. And experts told us it had all the red",
           "url": "https://x.com/RealAmVoice/status/2130711966490742839",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130710236059369746",
-          "created_at": "2026-12-09T17:04:41.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Interesting, the \"Tax the Rich\" Rally has rich people as speakers! 😂",
-          "url": "https://x.com/RealAmVoice/status/2130710236059369746",
           "verified": true,
           "verified_type": "business"
         },
@@ -129,16 +239,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130709041689272652",
-          "created_at": "2026-12-09T16:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "THE CHARLIE KIRK SHOW https://t.co/4jCPYvVSSx",
-          "url": "https://x.com/RealAmVoice/status/2130709041689272652",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130708978682220573",
           "created_at": "2026-12-09T16:59:41.000Z",
           "author_name": "Open Source Intel",
@@ -147,16 +247,6 @@
           "url": "https://x.com/Osint613/status/2130708978682220573",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130708804048453834",
-          "created_at": "2026-12-09T16:59:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WELCOME AI IN: \"If you can get rid of the need for cheap immigrant labor being brought into the country...then you are actually negating the need for mass migration\" @raheemkassam\n\nWhat are your thoughts? https://t.co/mVUPApLXVu",
-          "url": "https://x.com/RealAmVoice/status/2130708804048453834",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130708175686979689",
@@ -217,16 +307,6 @@
           "url": "https://x.com/elonmusk/status/2130705554733682972",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130705172611617170",
-          "created_at": "2026-12-09T16:44:34.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HOLLYWOOD HYPOCRITE: Actress Amita Rao screaming \"TAX THE RICH!\" at Mamdani's NYC rally.\n\n\"Tonight is about making those with the most pay their fair share!”\n\nNo reports if she paid her fair share last night to the cause...😒\n\n https://t.co/znp2kCOpG4",
-          "url": "https://x.com/RealAmVoice/status/2130705172611617170",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130705049731092714",
@@ -329,32 +409,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2130690298317525423",
-          "created_at": "2026-12-09T15:45:28.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Andrew Tate now faces 46 UK counts after prosecutors added four charges of sexual activity with a 15-year-old girl, allegedly in 2012.\n\nHis existing 42 counts include rape and human trafficking. Tate and his brother Tristan are held in Miami, with extradition hearings set for https://t.co/4b5H2NYmNY",
-          "url": "https://x.com/Osint613/status/2130690298317525423",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130690118310875311",
           "created_at": "2026-12-09T15:44:45.000Z",
           "author_name": "Sport & State",
           "author_handle": "SportNState",
           "text": "89 points. Zero passing yards. Three first-quarter onside kick recoveries.\n\n@MunfordCougarFB HC @CoachSlade_Cal joined @Hutton_Withrow after winning a state title with one of the most unique offensive and special teams philosophies you’ll ever see:\nhttps://t.co/LTgVMsNwJH",
           "url": "https://x.com/SportNState/status/2130690118310875311",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130689779297636693",
-          "created_at": "2026-12-09T15:43:24.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The IRGC Navy just announced that two oil tankers reportedly caught fire while engaged in a STS Transfer in the Strait of Hormuz.\n\nAccording to the release, the two tankers were allegedly navigating with AIS (Automatic Identification System) disabled, and were reportedly https://t.co/VGnBwirXgE",
-          "url": "https://x.com/Osint613/status/2130689779297636693",
           "verified": true,
           "verified_type": "blue"
         },
@@ -369,32 +429,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130686743120609344",
-          "created_at": "2026-12-09T15:31:20.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Jalen Brunson just added TIME's Athlete of the Year to the résumé.\n\nWho had a better year than the Knicks?  https://t.co/tBPXWOnFhc",
-          "url": "https://x.com/Outkick/status/2130686743120609344",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130683695229006256",
           "created_at": "2026-12-09T15:19:13.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "Oh my God. \n\nWe have reached the “the Jews are using space lasers to cause Havana Syndrome on Joe Kent’s @joekent16jan19 second wife because he’s critical of the jooooos” phase of Israel derangement syndrome. \n\nYou can’t make this up. \n\nThe reality is, Joe Kent’s wife Heather https://t.co/RE2SWClGjQ",
           "url": "https://x.com/LauraLoomer/status/2130683695229006256",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130682634061648013",
-          "created_at": "2026-12-09T15:15:00.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Beirut roads were blocked by Hezbollah supporters for a ninth day. \n\nIran's security council secretary Mohsen Rezaei: \"The resistance is alive and strong.\" He called the plan to disarm Hezbollah \"doomed to failure.\"\n\nIran's ambassador Mohammad Reza Raouf Sheibani urged President",
-          "url": "https://x.com/Osint613/status/2130682634061648013",
           "verified": true,
           "verified_type": "blue"
         },
@@ -455,16 +495,6 @@
           "author_handle": "glennbeck",
           "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/9/26 https://t.co/gQfiD0bV86",
           "url": "https://x.com/glennbeck/status/2130663239793123357",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130657219545063847",
-          "created_at": "2026-12-09T13:34:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "$GME is officially out of Bitcoin\n\nIts 10-Q, filed last night, shows the company sold about 3,858 BTC during its fiscal third quarter for $328.7 million, roughly $85,200 a coin\n\nThat stack cost $500 million when $GME bought 4,710 BTC in 2025, about $106,000 each, so the sale https://t.co/qXxUYyJNPu",
-          "url": "https://x.com/_Investinq/status/2130657219545063847",
           "verified": true,
           "verified_type": "blue"
         },
@@ -699,36 +729,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130369048533950900",
-          "created_at": "2026-12-08T18:28:56.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡English is a tax, and AI agents are starting to stop paying it.\n\nA headline going around says Microsoft warned that AI agents are beginning to talk to each other in \"neuralese,\" a language humans can't read.\n\nStrip out the sci-fi and the incentive underneath is real. Words are",
-          "url": "https://x.com/_The_Prophet__/status/2130369048533950900",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130364166599069877",
-          "created_at": "2026-12-08T18:09:32.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡AI is quietly breaking the way experts get made.\n\nNearly half of 25 to 34-year-olds across OECD countries now hold a higher education qualification, up from 37.5% in 2011. Yet unemployment among young graduates is climbing.\n\nEducation is becoming more necessary and less",
-          "url": "https://x.com/_The_Prophet__/status/2130364166599069877",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130354359019929835",
-          "created_at": "2026-12-08T17:30:33.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Did the white people shout “this is MAGA country” when they inflicted that race based violence on you? https://t.co/uVwEKIlfOe",
-          "url": "https://x.com/MattWalshBlog/status/2130354359019929835",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130062563861991644",
           "created_at": "2026-12-07T22:11:04.000Z",
           "author_name": "SpaceX",
@@ -765,16 +765,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Supreme Court hears case over Trump's third-country deportations",
-          "summary": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+          "headline": "McConnell speaks on Senate floor for first time since hospitalization",
+          "summary": "GOP Sen. Mitch McConnell of Kentucky delivered remarks on the Senate floor on Wednesday for the first time since he was hospitalized over the summer.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+          "url": "https://www.cbsnews.com/news/mitch-mcconnell-senate-floor-speech/"
         },
         {
-          "headline": "Trump urges Fed to cut borrowing costs as rate hike looms",
-          "summary": "President Trump is pressing the Federal Reserve to lower borrowing costs as policymakers are widely expected to hike their benchmark interest rate on Wednesday.",
+          "headline": "DOJ drops subpoenas against officials involved in Mar-a-Lago search",
+          "summary": "The Trump administration has accused Obama and Biden-era intelligence officials of conspiracy to keep President Trump out of office.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/"
+          "url": "https://www.cbsnews.com/news/mar-a-lago-search-2022-trump-investigation-subpoenas-dropped/"
         },
         {
           "headline": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
@@ -789,10 +789,10 @@
           "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
         },
         {
-          "headline": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-          "summary": "The Supreme Court on Wednesday considers the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” they have little or no connection to.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
+          "headline": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+          "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777348"
         }
       ]
     },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-          "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+          "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+          "summary": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+          "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html"
         },
         {
-          "headline": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-          "summary": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
+          "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+          "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+          "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
         },
         {
           "headline": "Berry crunch cereals sold nationwide recalled due to choking risk",
@@ -837,10 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Michael Penix Jr. injury update: Falcons QB’s status confirmed for Weeks 14-17",
-          "summary": "The Atlanta Falcons might be without their starting quarterback for the rest of the 2026 NFL season. According to Jonathan Jones of The Athletic , the Falcons are placing quarterback Michael Penix Jr.",
+          "headline": "Duke downs Georgia at MSG behind 21 points from Boumtje-Boumtje",
+          "summary": "After beginning the season with a 3-2 record, it's safe to say that the Duke Blue Devils are on a roll. Jon Scheyer's squad was able to take down Georgia (74-63) Tuesday in the Jimmy V Classic at Madison Square Garden to earn their fifth consecutive victory.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/michael-penix-jr-injury-falcons-170649285.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/duke-downs-georgia-msg-behind-173630798.html"
+        },
+        {
+          "headline": "Chris Weinke expected to return to Florida State: Former Heisman winner set to become Seminoles' new QB coach",
+          "summary": "The former Heisman Trophy winner and national champion will return to Tallahassee",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/chris-weinke-florida-state-heisman-qb-coach-return/"
         },
         {
           "headline": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
@@ -855,16 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/sharks-rally-3-goals-beat-kraken-5-4-138777709"
         },
         {
-          "headline": "How to watch the 2026 NBA Cup finals: Where to stream, schedule and more",
-          "summary": "The teams are set for the 2026 Emirates NBA Cup final. After six weeks of games, the San Antonio Spurs and the Boston Celtics have found their way to the championship game of the annual in-season tournament.",
+          "headline": "Click here to watch Chivas vs Cruz Azul live in the final's first leg!",
+          "summary": "The long-awaited moment is here, Chivas family! The work put in under Gabriel Milito is just two matches away from earning its ultimate reward.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/article/how-to-watch-the-2026-nba-cup-finals-where-to-stream-schedule-and-more-170645123.html"
-        },
-        {
-          "headline": "Alabama not investing in its roster and why that could be costly for Crimson Tide coach Nate Oats",
-          "summary": "Nate Oats has done more with less for long periods of time at Alabama, but a rough 6-4 start begs the question: how much longer will he wait for top-shelf resources?",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/alabama-houston-crimson-tide-slow-start-nate-oats-jimmy-v-classic/"
+          "url": "https://sports.yahoo.com/soccer/articles/click-watch-chivas-vs-cruz-174200503.html"
         }
       ]
     },
@@ -873,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Spider-Man: Brand New Day’ Team Spent a Year Figuring Out How to Beat the Hulk",
+          "summary": "Marvel VFX supervisor Jerome Chen on how the ‘Brand New Day’ team cracked the film’s biggest challenges.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/spider-man-loki-spear-fight-hulk-brand-new-day-1236772260/"
+        },
+        {
+          "headline": "Leonardo DiCaprio’s Appian Way Signs Expansive First-Look Film and TV Deal at Paramount",
+          "summary": "Appian Way, the premium film and TV production company founded by Oscar winner Leonardo DiCaprio, is moving to the Paramount Pictures lot. Specifically, to the former offices of Hollywood kingpin Robert Evans – as DiCaprio and Appian Way leader Jennifer Davisson have inked an expansive first-look deal with the studio for film and TV projects.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/leonardo-dicaprio-appian-way-paramount-deal-film-tv-1236970123/"
+        },
+        {
+          "headline": "Rome’s Cinema America Kids Launch Fundraising Effort to Reopen Shuttered Movie Theater With Support From Renzo Piano",
+          "summary": "In 2012, a collective of young activists and film buffs known as the Cinema America kids occupied the Cinema America movie theater in Rome’s trendy Trastevere hood, which developers wanted to demolish and turn into a parking lot and an apartment block. They were evicted by police in 2014.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/rome-cinema-america-kids-fundraise-reopen-theater-1236969934/"
+        },
+        {
           "headline": "Russo Brothers Urge Fans Not to Spoil ‘Avengers: Doomsday’: “Doom Demands Your Silence”",
           "summary": "In a letter shared on Instagram, the directors referenced their 'Avengers: Endgame' anti-spoiler campaign seven years ago as they asked audiences to keep the new film's secrets.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-movie-1236772876/"
-        },
-        {
-          "headline": "Zohran Mamdani Documentary About His Bid to Become Mayor of New York Selected for Sundance",
-          "summary": "'Ground Game: The Election of Zohran Mamdani,' a feature documentary from Brazilian filmmaker Julia Bacha will have its world premiere in Boulder, Colorado.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/zohran-mamdani-documentary-new-york-mayor-sundance-1236772711/"
-        },
-        {
-          "headline": "Teri Hatcher ‘Can’t Support’ Her ‘Lois & Clark’ Co-Star Dean Cain’s Conservative Politics: ‘Surprising and Disappointing to Me’",
-          "summary": "Teri Hatcher is taking a stand against her “Lois & Clark: The New Adventures of Superman” co-star Dean Cain. The duo played the title characters on all four seasons of the ABC superhero series between 1993 and 1997.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/teri-hatcher-dean-cain-politics-disappointing-1236969927/"
-        },
-        {
-          "headline": "Julianne Moore Won’t Perform Her ‘Debut’ Song at Oscars if It’s Nominated: ‘I Cannot Imagine Singing Live Ever’",
-          "summary": "Julianne Moore may sing “This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)” in “The Debut,” but that doesn’t mean she’s jumping at the chance to perform the song at the Oscars if it gets nominated. “I cannot imagine singing live ever.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/awards/julianne-moore-wont-perform-debut-song-oscars-1236969746/"
         },
         {
           "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -909,28 +909,28 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘P-Valley’ Star Nicco Annan and Costume Designer Fern Legadoé Tease a ‘Gritty, Glamorous’ Uncle Clifford for Season 3",
-          "summary": "Fern Legadoé was a fan of Starz’s “P-Valley” long before he signed on as the costume designer for the show’s third and final season. Nicco Annan, in contrast, has been on the show since the beginning as Uncle Clifford, the flamboyant ringleader of the Mississippi strip club, The Pynk.",
+          "headline": "Fox Comedy Series ‘Mammoth’ Casts Tony Kleckner in Lead Role",
+          "summary": "Chris Kleckner is set to play the title role in the upcoming Fox comedy series “Mammoth,” Variety has confirmed. The series was greenlit at the broadcaster back in September.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/p-valley-fern-legadoe-nicco-annan-styling-uncle-clifford-1236968310/"
+          "url": "https://variety.com/2026/tv/news/fox-comedy-series-mammoth-cast-tony-kleckner-1236970162/"
         },
         {
-          "headline": "‘Taskmaster’ Tour Sets Madison Square Garden Date, Adds Third Hollywood Bowl Show",
-          "summary": "Taskmaster Live On Stage, the arena version of the popular British game show, will play New York’s Madison Square Garden this summer and has added a third Hollywood Bowl performance after the first two sold out. Taskmaster Greg Davies and sidekick Alex Horne will bring the stage show to Madison Square Garden on June 17, […]",
+          "headline": "HBO Developing Hasidic Family Drama ‘Loupe’ From Liba Vaynberg, Berlanti Productions",
+          "summary": "EXCLUSIVE: In a competitive situation, HBO has landed Loupe, a drama spec pilot from Liba Vaynberg, who will write and exec produce. Sources said Netflix and Amazon also bid on the spec.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/taskmaster-tour-madison-square-garden-hollywood-bowl-1237245601/"
+          "url": "https://deadline.com/2026/12/greg-berlanti-to-produce-loupe-hbo-liba-vaynberg-1237245710/"
         },
         {
-          "headline": "Parul Agrawal Exits As Warner Bros. TV Head Of Drama Ahead Of Merger With Paramount TV Studios",
-          "summary": "EXCLUSIVE: As Skydance’s Warner Bros. Television Group and Paramount Television Studios are preparing to become one, we have the first senior executive departure stemming from the pending consolidation, and it’s on the Warner Bros.",
+          "headline": "Prime Video Cooks Up Bangkok-Set Food Competition Series ’30 Dishes’ From Creator-Led Tentpole Studios",
+          "summary": "EXCLUSIVE: Here’s one to tantalize the tastebuds. Prime Video has licensed 30 Dishes, a Bangkok-set food competition series featuring creators Mark Wiens, Nigel Ng (Uncle Roger) and Trevor James (The Food Ranger).",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/parul-agrawal-exits-warner-bros-tv-head-of-drama-1237245073/"
+          "url": "https://deadline.com/2026/12/prime-video-30-dishes-mark-wiens-nigel-ng-trevor-james-1237245373/"
         },
         {
-          "headline": "Jimmy Kimmel Was ‘Going to Retire’ Seven Years Ago but Stayed Partly Due to Donald Trump: ‘I Love Sticking It Up His Ass Every Night’",
-          "summary": "Donald Trump has called Jimmy Kimmel a “loser,” “low life,” “horrible,” “terrible” and “one of the dumbest human beings ever.” He also may be keeping the late-night host on air. Kimmel told David Letterman on an upcoming episode of “My Next Guest Needs No Introduction” that he doesn’t know how much longer he will host […]",
+          "headline": "‘Tell Me Lies’ Creator Meaghan Oppenheimer Lands Hulu Drama Series Order, LuckyChap to Produce",
+          "summary": "Hulu has officially greenlit a new drama series from Meaghan Oppenheimer, Variety has learned. The untitled series, formerly known as “Bastards,” was first reported to be in the works at the streamer in April.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/jimmy-kimmel-retire-donald-trump-1236968920/"
+          "url": "https://variety.com/2026/tv/news/tell-me-lies-meaghan-oppenheimer-hulu-series-order-1236970080/"
         },
         {
           "headline": "‘Survivor 51’ Star Cristian Chavez on Cursed Idols, Trust and How His Pursuit of Advantages Backfired",
@@ -945,6 +945,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Parul Agrawal Exits As Warner Bros. TV Head Of Drama Ahead Of Merger With Paramount TV Studios",
+          "summary": "EXCLUSIVE: As Skydance’s Warner Bros. Television Group and Paramount Television Studios are preparing to become one, we have the first senior executive departure stemming from the pending consolidation, and it’s on the Warner Bros.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/parul-agrawal-exits-warner-bros-tv-head-of-drama-1237245073/"
+        },
+        {
           "headline": "Comedian Tom Segura Launches Production Company Casa Tres Entertainment",
           "summary": "EXCLUSIVE: Emmy-nominated comedian Tom Segura has announced the launch of Casa Tres Entertainment, a new production company focused on producing comedy programming for television and film. Casa Tres is described as an independent entertainment operation with established production infrastructure and the creative ambition of a traditional studio.",
           "source": "Deadline",
@@ -955,12 +961,6 @@
           "summary": "“With several generations of women at the heart of the story, ‘Segredos de Família’ explores money, family, pride and love,” Disney says, adding to its local content.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/disney-plus-stream-portugal-telenovela-family-secrets-tvi-1236772870/"
-        },
-        {
-          "headline": "How SheMD Amplified The Women’s Healthcare Conversation With Help From Hailey Bieber, Kim Kardashian & More",
-          "summary": "Dr. Thaïs Aliabadi is on a mission to completely transform women’s healthcare in the United States.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/shemd-podcast-womens-health-hailey-bieber-kim-kardashian-1237245399/"
         },
         {
           "headline": "CNBC Doubles Down on Direct-to-Consumer With Two New Products Next Month",
@@ -981,6 +981,18 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
+          "summary": "The drummer recently had to abandon two concerts for unexplained medical emergencies",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824/"
+        },
+        {
+          "headline": "Jules Belkin, Veteran Midwest Concert Promoter for Acts Including Elton John & David Bowie, Dies at 95",
+          "summary": "Preeminent Midwest concert promoter Jules Belkin , who during nearly four decades of work helped break artists such as Elton John , Bruce Springsteen , Journey , Trans-Siberian Orchestra and dozens more, passed away on Monday (Dec. 7) at age 95.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/jules-belkin-death-concert-promoter-elton-john-doors-dead/"
+        },
+        {
           "headline": "Sienna Spiro Is First Performer Confirmed for 2027 Brit Awards: ‘I’m Absolutely Thrilled!’",
           "summary": "Sienna Spiro is the first confirmed performer for the 2027 BRIT Awards , the BRITs announced Wednesday (Dec. 9).",
           "source": "Billboard",
@@ -993,25 +1005,13 @@
           "url": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/"
         },
         {
-          "headline": "Travis Kelce Says Taylor Swift Yells at Refs During Chiefs Games: ‘She’s Like, ‘That Wasn’t a F–king Hold!”",
-          "summary": "Travis Kelce knows that Taylor Swift is firmly on his side, even at times when the refs at his games aren’t. Related Travis Kelce Celebrates 100th Game at Arrowhead Stadium With Taylor Swift-Coded Comment: ‘It’s Pretty Awesome’ Taylor Swift & Travis Kelce Sang a Duet at Their Wedding, According to This Guest: ‘I Was So Impressed’ Could Jason & Travis…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-yells-refs-chiefs-games-1236400151/"
-        },
-        {
           "headline": "Celeste Rivas Hernandez’s Parents Dismiss Lawsuit Against D4vd to ‘Focus Solely’ on Criminal Trial",
           "summary": "But they left the door open to refile",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/d4vd-celeste-rivas-hernandez-parents-dismiss-lawsuit-murder-1235672738/"
-        },
-        {
-          "headline": "Remember Beatle Boots? Paul McCartney Toasts the Footwear Phenomenon in ‘Chelsea Boots’ Video",
-          "summary": "Song features on special edition of Fab One's recent The Boys of Dungeon Lane album",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/paul-mccartney-chelsea-boots-music-video-1235672716/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-09T12:19:50-05:00"
+  "updatedAt": "2026-12-09T12:49:58-05:00"
 }
