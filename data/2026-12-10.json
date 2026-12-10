@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        },
+        {
           "headline": "You can now ask Gemini for Home to remember things you might forget",
           "summary": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by voice, as spotted by…",
           "source": "The Verge",
@@ -28,12 +34,6 @@
           "summary": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
-        },
-        {
-          "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
         }
       ]
     },
@@ -48,28 +48,28 @@
           "url": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/"
         },
         {
-          "headline": "Rubio calls Ukraine's Zelenskyy \"ungrateful\"; Putin boasts about Russia's nuclear arsenal",
-          "summary": "U.S.-Ukrainian relations appear strained as Secretary of State Marco Rubio urged Ukrainian President Volodymyr Zelenskyy to show his gratitude for U.S. funding.",
+          "headline": "Inflation stays elevated in November as holiday shopping ramps up",
+          "summary": "An inflation report on Thursday provided a key gauge of prices, just a day after the Federal Reserve hiked interest rates in an effort to tackle cost woes.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+        },
+        {
+          "headline": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "summary": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
+        },
+        {
+          "headline": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions",
+          "summary": "President Trump spoke to the press before heading to a graduation event at the FBI Academy in Virginia. Mr.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/rubio-calls-ukraines-zelenskyy-ungrateful/"
+          "url": "https://www.cbsnews.com/video/trump-says-fed-hurt-the-country-by-increasing-interest-rate/"
         },
         {
           "headline": "Flu cases in hospital hit record high as NHS warns of tough winter",
           "summary": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
-          "summary": "Several state unemployment websites are down or under maintenance amid cybersecurity incidents, according to the Department of Labor Inspector General.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
-        },
-        {
-          "headline": "How Nvidia has tried to influence congressional regulation",
-          "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee. (Image credit: JOSE LUIS MAGANA)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131043338203582734",
+          "created_at": "2026-12-10T15:08:19.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Full interview out now!\n\nhttps://t.co/pKmNkgyv7J",
+          "url": "https://x.com/Outkick/status/2131043338203582734",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131042334712209630",
+          "created_at": "2026-12-10T15:04:20.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A suspicious aerial target over southern Syria drew an interceptor launch. No alerts activated, per policy.\n\nIDF",
+          "url": "https://x.com/Osint613/status/2131042334712209630",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131041255744274748",
+          "created_at": "2026-12-10T15:00:02.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Scott Boras believes MLB’s next media rights deal could TRIPLE or even QUADRUPLE media revenues.\n\nHe tells @TomiLahren why owners want a salary cap in place before that happens. 💰 https://t.co/d1FBBO70dN",
+          "url": "https://x.com/Outkick/status/2131041255744274748",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131041146704892242",
+          "created_at": "2026-12-10T14:59:36.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Trump: \"I think the possible new Israeli PM will do a great job.\"",
+          "url": "https://x.com/Osint613/status/2131041146704892242",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131040950877069544",
+          "created_at": "2026-12-10T14:58:50.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Trump:\n\n\"We're polling at 99% in Israel.\n\nSo I think what I'll do is we'll finish up strong. I'll take about a half a week off.\n\nThen I'll journey with Fine and some of my friends, and we're going to go to Israel, and I'll run.\"",
+          "url": "https://x.com/Osint613/status/2131040950877069544",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131040377432100920",
+          "created_at": "2026-12-10T14:56:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "U.S. President Donald Trump on Iran:\n\n\"We did a job that nobody can believe on Iran, and they're in a very weakened state now.\n\nThey're in deep trouble, and we're going to keep it that way.\"",
+          "url": "https://x.com/Osint613/status/2131040377432100920",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131040267738505727",
+          "created_at": "2026-12-10T14:56:07.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Looks like the communist and jihadist needs to stop getting invited to the White House for a compliment session.\n\nOh well! https://t.co/imJw4ruQn9",
+          "url": "https://x.com/LauraLoomer/status/2131040267738505727",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131040221848592846",
+          "created_at": "2026-12-10T14:55:56.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Here are seven NFL winners with @HardRockBet and @SportNState starting tonight. Get rich, kids: https://t.co/SaxBuRdi2h",
+          "url": "https://x.com/ClayTravis/status/2131040221848592846",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131038728843927724",
+          "created_at": "2026-12-10T14:50:00.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "It’s all a big joke https://t.co/kTEJA1HuE1",
+          "url": "https://x.com/Osint613/status/2131038728843927724",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131038044878725370",
+          "created_at": "2026-12-10T14:47:17.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The Nasdaq 100 erases all losses and turns green on the day as investors buy the dip in technology stocks. https://t.co/HzZMhZmrVi",
+          "url": "https://x.com/KobeissiLetter/status/2131038044878725370",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131033158527123812",
           "created_at": "2026-12-10T14:27:52.000Z",
@@ -219,16 +319,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131020446862565879",
-          "created_at": "2026-12-10T13:37:21.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A Houthi missile hit the Al-Mamlaka skyscraper in Riyadh, a tower owned by Saudi Prince Alwaleed bin Talal. The billionaire mocked the group: \"We cleared away your missile and got back to work.\"",
-          "url": "https://x.com/Osint613/status/2131020446862565879",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131019534345937254",
           "created_at": "2026-12-10T13:33:44.000Z",
           "author_name": "SpaceX",
@@ -259,16 +349,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131017849971802224",
-          "created_at": "2026-12-10T13:27:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Riyadh's Kingdom Tower after the Houthi attack.\n\nNew footage shows extensive damage. https://t.co/SA0oPXDGUb",
-          "url": "https://x.com/Osint613/status/2131017849971802224",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131017437088977223",
           "created_at": "2026-12-10T13:25:24.000Z",
           "author_name": "SpaceX",
@@ -289,16 +369,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131016223110336950",
-          "created_at": "2026-12-10T13:20:34.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Something to watch. The Arab parties are willing to help Eisenkot replace Netanyahu. What happens the next time he needs their votes?\n\nThey’ve seen what the ultra Orthodox parties got for their support. Arab factions currently do not have a coalition agreement with Eisenkot, so",
-          "url": "https://x.com/Osint613/status/2131016223110336950",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131014976940765486",
           "created_at": "2026-12-10T13:15:37.000Z",
           "author_name": "Tim Pool",
@@ -309,32 +379,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131013561224994919",
-          "created_at": "2026-12-10T13:09:59.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year. https://t.co/9KpyKaglKj",
-          "url": "https://x.com/Osint613/status/2131013561224994919",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131013065445380200",
           "created_at": "2026-12-10T13:08:01.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "No we aren’t. \n\nThe administration takes more meetings with jihadists like Mamdani, El-Sayed, and Jolani than the amount of jihadists they have deported. \n\nYou can’t say you want to deport every jihadist and then praise jihadists as “handsome” and “a very nice guy”.\n\nIf you want https://t.co/6A7S7aUD8y",
           "url": "https://x.com/LauraLoomer/status/2131013065445380200",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131012130904187320",
-          "created_at": "2026-12-10T13:04:18.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Putin:\n\nCitizens of the United Kingdom should know that Russia is not threatening them. https://t.co/4mcl5LPWTy",
-          "url": "https://x.com/Osint613/status/2131012130904187320",
           "verified": true,
           "verified_type": "blue"
         },
@@ -365,16 +415,6 @@
           "author_handle": "Outkick",
           "text": "From fourth-string QB under Kevin Stefanski to facing him with Cleveland's playoff hopes on the line.\n\nShedeur Sanders has quite the opportunity this Sunday. 🍿\n\nREAD 👇\nhttps://t.co/RAKVDaGAe8",
           "url": "https://x.com/Outkick/status/2131011058139566489",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131009276743188762",
-          "created_at": "2026-12-10T12:52:58.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Elon Musk warns that there is \"little hope\" for non-investment grade AI companies without other major sources of income to raise debt.\n\nThis comes after Nscale announced it is pausing construction of a major data center for Anthropic, $ANT, in West Virginia due to",
-          "url": "https://x.com/KobeissiLetter/status/2131009276743188762",
           "verified": true,
           "verified_type": "business"
         },
@@ -579,26 +619,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130829479916216758",
-          "created_at": "2026-12-10T00:58:31.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "As a journalist you should have prefaced your question with the fact that you work for the Daily Caller, which was founded by Tucker Carlson. \n\nYou are not a journalist. You’re a mouthpiece to protect Tucker from accountability after the report showed he has likely made $40 https://t.co/bAWgbodhq2",
-          "url": "https://x.com/LauraLoomer/status/2130829479916216758",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130827298525864263",
-          "created_at": "2026-12-10T00:49:51.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Elon Musk and Jeff Bezos didn't take slices of the economic pie from you. They built a bigger pie. That's the fundamental difference between capitalism and socialism. We should be encouraging people to create wealth, not punishing them for it. https://t.co/oCUwsUJB55",
-          "url": "https://x.com/ClayTravis/status/2130827298525864263",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130822638427869680",
           "created_at": "2026-12-10T00:31:20.000Z",
           "author_name": "Sport & State",
@@ -729,26 +749,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130749330575495607",
-          "created_at": "2026-12-09T19:40:02.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“If you got a question, you call Uncle Ray.” \n\nRay Lewis promises to always be there for Haloti Ngata’s sons. 🙏 https://t.co/TjP2kasC3k",
-          "url": "https://x.com/Outkick/status/2130749330575495607",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130746807755866532",
-          "created_at": "2026-12-09T19:30:00.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Why should Desmond Howard have to cater to Ohio State fans?!\n\n@dandakich agrees with Howard, just because Jeremiah Smith is an elite NFL prospect doesn't mean he's owed the Heisman. https://t.co/euNnJbdp7c",
-          "url": "https://x.com/Outkick/status/2130746807755866532",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130721123205869989",
           "created_at": "2026-12-09T17:47:57.000Z",
           "author_name": "SightBringer",
@@ -797,6 +797,12 @@
           "url": "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/"
         },
         {
+          "headline": "How Nvidia has tried to influence congressional regulation",
+          "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee. (Image credit: JOSE LUIS MAGANA)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+        },
+        {
           "headline": "Trump administration strips American Bar Association's authority to accredit law schools",
           "summary": "The U.S. Department of Education has stripped the American Bar Association’s authority to accredit law schools, claiming the organization lacked independence and failed to comply with federal law",
           "source": "ABC News",
@@ -807,12 +813,6 @@
           "summary": "President Donald Trump hosted two Democratic lawmakers who he's tried to convince to join the GOP at the White House on Wednesday",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/trump-invites-democrats-bucked-party-israel-white-house-138806003"
-        },
-        {
-          "headline": "House passes bill that would ban lawmakers from buying stocks",
-          "summary": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court. (Image credit: Julia Demaree Nikhinson)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
         }
       ]
     },
@@ -821,14 +821,14 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-          "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+          "headline": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+          "summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy “ungrateful” for questioning the Trump administration’s support for Kyiv.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+          "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
         },
         {
           "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-          "summary": "",
+          "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
         },
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jose Mourinho to Accept Bernardo Silva's Man City 2017-18 Premier League Winner's Medal on One Condition",
-          "summary": "Real Madrid boss Jose Mourinho has joked that if Manchester City lose the appeal against their financial breaches, Los Blancos star Bernardo Silva can hand the former Manchester United manager his 2017-18 Premier League winners' medal. On Sunday, the Premier League published the independent commission’s full, unredacted ruling, detailing why City were…",
+          "headline": "Who has the edge between the Patriots and Vikings?",
+          "summary": "Playing in front of a national audience has not been the New England Patriots’ strong suit so far this season. The team 0f head coach Mike Vrabel lost all three of its standalone games this year, coming up short against the Seahawks, Bears and Lions.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-accept-bernardo-silvas-143000653.html"
+          "url": "https://sports.yahoo.com/nfl/articles/edge-between-patriots-vikings-150233395.html"
+        },
+        {
+          "headline": "Josh Downs building chemistry with Patrick Mahomes through game action",
+          "summary": "(Photo by Kevin C. Cox/Getty Images) | Getty Images Wide receiver Josh Downs joined the Kansas City Chiefs last month via trade from the Indianapolis Colts .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/josh-downs-building-chemistry-patrick-150000912.html"
         },
         {
           "headline": "Bristol City sack Skubala after Derby defeat",
@@ -879,12 +885,6 @@
           "summary": "Armoni Zeigler finished with a season-high 28 points and Brandon Benjamin scored 18 off the bench to lead Boston College to an 80-58 victory over Northeastern",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/armoni-zeigler-brandon-benjamin-propel-boston-college-80-138806502"
-        },
-        {
-          "headline": "Cal Baptist never trailed and beat Utah 80-77",
-          "summary": "Ethan Duncan leads California Baptist to an 80-77 victory over Utah with five 3-pointers and 17 points",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cal-baptist-trailed-beat-utah-80-77-138806598"
         }
       ]
     },
@@ -893,34 +893,34 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
-          "summary": "Young Avengers, assemble! “Avengers: Doomsday” has added another hero to its already sprawling cast.",
+          "headline": "Animated Sci-Fi Movie ‘Moonfish’ Acquired in North America by Dekanalog (EXCLUSIVE)",
+          "summary": "New York-based distributor Dekanalog has acquired North American rights to Daniel Zvereff’s animated sci-fi feature “Moonfish,” which had its world premiere at the 83rd Venice Film Festival in the Biennale College section. Dekanalog is planning a theatrical release next summer, followed by bows on video-on-demand and physical media.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/"
+          "url": "https://variety.com/2026/film/global/moonfish-dekanalog-1236971240/"
         },
         {
-          "headline": "Rotterdam Film Festival to Open With ‘Candy Kings’ and Close With ‘Rita and Wil’",
-          "summary": "International Film Festival Rotterdam will open on Jan. 28 with “Candy Kings” from Danish director Ulaa Salim, and will close on Feb.",
+          "headline": "Fathom Entertainment’s 2027 Big Screen Classics Releases Will Include ‘The Godfather,’ ‘Poltergeist,’ ‘Star Trek II: The Wrath of Khan’ (EXCLUSIVE)",
+          "summary": "Classic film fans will get a chance to see “The Godfather,” “Poltergeist” and “Star Trek II: The Wrath of Khan” and more in theaters next year as Fathom Entertainment has announced the first phase of its Big Screen Classics for 2027. Tickets go on sale Jan.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/rotterdam-film-festival-candy-kings-rita-and-wil-1236971217/"
+          "url": "https://variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701/"
         },
         {
-          "headline": "Berlin Sets First World Premieres for 2027 Fest",
-          "summary": "Highlights include Richard Eyre's 'The Housekeeper,' starring Anthony Hopkins and Helena Bonham Carter; 'The Return of Stanley Atwell' with Nicholas Galitzine and Ella Purnell, and a new doc on Randy Newman.",
+          "headline": "Lance Oppenheim, Alex Gibney and More Doc Filmmakers on Seeking the Truth in the Age of AI: “The Issue Is When You Are Manipulating Reality”",
+          "summary": "For the first time ever, a documentary is dominating the awards race. Its co-director joins his fellow top doc contenders, including Ron Howard, Ava DuVernay, David Greaves and Liz Garbus, on THR's Documentary Roundtable for a spirited debate about the nature of nonfiction today.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/berlinale-name-first-2027-world-premieres-1236772795/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/"
         },
         {
-          "headline": "Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya",
-          "summary": "Fans are predicting Zendaya and Law Roach are going to lean into \"swamp-core\" for her red carpet looks, as she's voicing Felicia in the fifth installment.",
+          "headline": "‘Avengers’ VFX Boss Explains Why CGI Often Looks Worse Now: “I Have Theories About This”",
+          "summary": "The 'Doomsday' effects supervisor breaks down exactly why some shots in movies don't look as good as films made decades ago: \"It's almost inevitable that they ran out of time.\"",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/cameron-diaz-fashion-pressure-zendaya-shrek-5-press-tour-1236773350/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/why-cgi-looks-worse-avengers-doomsday-vfx-1236753977/"
         },
         {
-          "headline": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
-          "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/"
+          "headline": "Smuggled Candy Black Market Drama to Open Rotterdam, With Film on Love and Loss Closing Fest",
+          "summary": "\"In 'Candy Kings,' a crime story becomes an extraordinarily tender exploration of fatherhood,\" while 'Rita and Wil is \"a deeply intimate experience that remains all too often absent from our screens.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/rotterdam-2027-iffr-opening-film-candy-kings-closing-movie-1236773753/"
         }
       ]
     },
@@ -929,16 +929,22 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Yoruba Media Labs Reviving Classic Canadian Gameshow ‘Just Like Mom’ As Video Podcast & Eyes Global Franchise Expansion",
-          "summary": "EXCLUSIVE: Just Like Mom, the classic Canadian gameshow, is being revived as a video podcast, the first step in a plan to establish a global franchise around the format. L.A.-based content incubator Yoruba Media Labs has secured an exclusive option on the format from rights holder Bell Media and plans to reintroduce it globally.",
+          "headline": "Skydance Network 5 & Rupert Murdoch’s Tabloid The Sun Strike Documentary Deal",
+          "summary": "Having both made a big contribution to the Huw Edwards canon, Skydance UK network 5 and Rupert Murdoch’s tabloid The Sun have struck a deal to make documentaries. The news comes following the success of Lucy Letby: Scapegoat?, which was produced by The Sun’s in-house video department for 5 (formerly Channel 5).",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/just-like-mom-video-podcast-revival-1237245377/"
+          "url": "https://deadline.com/2026/12/the-sun-channel-5-doc-deal-lucy-letby-scapegoat-huw-edwards-1237246579/"
         },
         {
-          "headline": "‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy",
-          "summary": "Harry Potter‘s cast and crew will be subject to all sorts of non-disclosure agreements to protect the show’s secrets, but Lox Pratt has revealed that he almost blew his cover within seconds of being cast as Draco Malfoy. The young actor — who got his big break on BBC/Netflix series Lord of the Flies — […]",
+          "headline": "‘You Are Here’: First Look At David Nicholls Series For BBC & Starz",
+          "summary": "Here’s a first look at Matthew Macfadyen and Claire Foy in BBC and Starz drama series You Are Here. The romantic drama series, adapted by David Nicholls from his bestselling novel of the same name, has been filming on location in the Lake District and around Manchester in England.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-lox-pratt-nearly-broke-nda-draco-malfoy-1237234042/"
+          "url": "https://deadline.com/2026/12/you-are-here-first-look-bbc-starz-david-nicholls-series-1237246449/"
+        },
+        {
+          "headline": "AMC Global Media Will Manage Ad Sales for Lionsgate U.S. FAST Channels",
+          "summary": "AMC Global Media will pick up ad-sales duties tied to 27 different U.S. FAST channels operated by Lionsgate, spotlighting some of the new types of business arrangements sprouting as more media companies focus on streaming audiences.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/amc-global-media-lionsgate-fast-channels-advertising-sales-1236970971/"
         },
         {
           "headline": "Roku Inks Deal for True Crime YouTube Series ‘Dr. Insanity’",
@@ -951,12 +957,6 @@
           "summary": "Of the 250 top streaming shows of 2025, UCLA found that zero Asian, Native or Middle Eastern and North African (MENA) women were lead characters as no Native, MENA or Latina women and very few Asian and Black women created the year's highest-streamed shows.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/hollywood-diversity-report-creator-lead-top-streaming-shows-1236773469/"
-        },
-        {
-          "headline": "‘Chainsaw Man’ Creator’s Early Work Became Prime Video’s Emmy-Nominated ‘Tatsuki Fujimoto 17-26’ by Letting Seven Directors ‘Go All Out’",
-          "summary": "Before “Chainsaw Man” and “Look Back,” Fujimoto Tatsuki was writing short stories, eight of them from age 17 to 26. Producer Oyama Ryo, president and CEO of Avex Animation Labels, turned them into an anime anthology by splitting them among seven directors and six animation studios, with no attempt to make the results match.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/chainsaw-man-creator-early-work-tatsuki-fujimoto-17-26-1236971098/"
         }
       ]
     },
@@ -965,7 +965,25 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "Audra McDonald, Earvin “Magic” Johnson, Jacob Elordi & Margot Robbie Will Co-Chair 2027 Met Gala",
+          "headline": "‘The Life Of Chuck’, ‘Mr. Nobody Against Putin’ Are Most-Viewed 2026 Films On Library-Backed Streamer Kanopy",
+          "summary": "EXCLUSIVE: The Life of Chuck and Mr. Nobody Against Putin were the most-viewed narrative and documentary films, respectively, on library-backed streaming service Kanopy in 2026.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/kanopy-streaming-2026-most-watched-the-life-of-chuck-1237245913/"
+        },
+        {
+          "headline": "HarbourView Equity Partners Closes $300 Million Securitization Deal Backed by Film and TV Assets",
+          "summary": "HarbourView Equity Partners has closed a securitization deal valued at more than $300 million that is backed by the firm’s film and TV receivables. The deal allows HarbourView to access capital based on securities based on the income streams from its film and TV holdings, which deliver a steady stream of contractually guaranteed licensing revenue.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/expendables-harbourview-sheresse-300-million-securitization-1236969662/"
+        },
+        {
+          "headline": "Fanatics Studios Hires Talia Spera as First-Ever President of Live Events (EXCLUSIVE)",
+          "summary": "Fanatics Studios has hired Talia Spera as its first-ever president of live events. Spera, who comes from experiential marketing and event company Superfly, will be based in New York City and report directly to CEO Michael D.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/fanatics-studios-hires-talia-spera-president-live-events-1236969135/"
+        },
+        {
+          "headline": "Audra McDonald, Margot Robbie, Earvin “Magic” Johnson & Jacob Elordi Will Co-Chair 2027 Met Gala",
           "summary": "Audra McDonald, Earvin “Magic” Johnson, Jacob Elordi and Margot Robbie will co-chair this spring’s 2027 Met Gala alongside Anna Wintour, organizers announced today. The extravagant gala – officially known as The Costume Institute Benefit – is set for Monday, May 3, 2027.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/2027-met-gala-audra-mcdonald-jacob-elordi-margot-robbie-1237246571/"
@@ -975,24 +993,6 @@
           "summary": "The series from 'Popcast' will offer select performance opportunities to \"legends or legends in the making\" as the Times highlights that the new format is different from NPR's 'Tiny Desk.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/digital/the-new-york-times-debuts-filmed-concert-series-in-its-newsroom-starting-with-rosalia-1236773191/"
-        },
-        {
-          "headline": "Ryan Paevey Signs Multi-Year, Multi-Picture Deal With Great American Media",
-          "summary": "EXCLUSIVE: Great American Media has signed Ryan Paevey to a multi-year, multi-picture agreement following the success of Great American Christmas’ sixth season. The agreement expands the company’s family of stars and its portfolio of original programming across Great American Pure Flix, Great American Family, and GFAM+.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/ryan-peavey-great-american-media-deal-1237246211/"
-        },
-        {
-          "headline": "Kodak Brings Back Microfilm As AI Scrambles Cybersecurity",
-          "summary": "Everything old is new again, and low-fi may be the name of the game for next year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/kodak-microfilm-ai-cybersecurity-1236773488/"
-        },
-        {
-          "headline": "Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit",
-          "summary": "Cinema United and high-profile YouTubers are stepping forward ahead of a House of Representatives Ways & Means Committee hearing on Thursday.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/movie-theaters-creators-federal-film-tax-credit-1236773269/"
         }
       ]
     },
@@ -1001,16 +1001,10 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Alex Ponce Signs With SLANG Music: ‘He’s Already Broken Barriers for Ecuadorian Artists’",
-          "summary": "Alex Ponce has signed a record deal with SLANG Music, founded by music industry veteran Rene McLean under the Influence Media Partners umbrella, Billboard can exclusively announce Thursday (Dec. 10).",
+          "headline": "Shakira Recaps Her Record-Breaking Year & New Music Mindset | Billboard Presents",
+          "summary": "Shakira breaks down “Dai Dai” plus the record smashing year that made it one of her biggest eras yet. From hitting No.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/alex-ponce-slang-music-signing-exclusive/"
-        },
-        {
-          "headline": "Kelly Clarkson Gives Peek Into Her Dating Life and How it Matches Her Songwriting Preference: ‘Also Probably Why I’m Alone’",
-          "summary": "Since her divorce from late husband Brandon Blackstock in 2022, Kelly Clarkson , 44, has rarely talked about what her dating life is like now. The singer and coach on The Voice offered a window into her mindset on romance in an interview w ith Gold Derby on Tuesday (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/kelly-clarkson-talks-dating-life-songwriting-why-im-alone-1236401708/"
+          "url": "https://www.billboard.com/video/shakira-billboard-presents/"
         },
         {
           "headline": "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
@@ -1029,9 +1023,15 @@
           "summary": "Goulding had accused TaP Management’s Benedict Mawson and Edward Millett of failing to disclose a business relationship that constituted a conflict of interest",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/ellie-goulding-drops-lawsuit-against-ex-managers-over-live-nation-ties/"
+        },
+        {
+          "headline": "A Twin Peaks Video Game Is Coming",
+          "summary": "With the blessing of David Lynch’s estate",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-10T09:45:35-05:00"
+  "updatedAt": "2026-12-10T10:13:43-05:00"
 }
