@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+          "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+        },
+        {
+          "headline": "AI agents could soon work, earn money and operate without a boss",
+          "summary": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/"
+        },
+        {
           "headline": "Google’s new Gemini transcription models are built right into the app",
           "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.",
           "source": "The Verge",
@@ -22,18 +34,6 @@
           "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
-        },
-        {
-          "headline": "Meta adds paid plan to Edits with more storage and higher AI limits",
-          "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
-        },
-        {
-          "headline": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "See if you can solve the GCHQ Christmas card challenge",
-          "summary": "Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss"
+          "headline": "LIVE: Eisenkot ousts Netanyahu as Israeli prime minister",
+          "summary": "24/7 coverage of breaking news and live events",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/"
         },
         {
-          "headline": "Israeli lawmakers poised to oust Prime Minister Netanyahu",
-          "summary": "Long-time Israeli leader and Trump ally Benjamin Netanyahu's government is widely expected to be replaced today by a new coalition helmed by centrist Gadi Eisenkot.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
-        },
-        {
-          "headline": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
-          "summary": "Bryan Kohberger is serving four consecutive life sentences for the murders of Ethan Chapin, Kaylee Goncalves, Xana Kernodle and Madison Mogen",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/"
-        },
-        {
-          "headline": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-          "summary": "Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Nurse killed by inmate killed at correctional facility, officials say",
+          "headline": "Nurse killed by inmate at correctional facility, officials say",
           "summary": "A nurse was killed at a correctional facility in Tennessee on Wednesday, according to officials.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660"
+        },
+        {
+          "headline": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+          "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "House fails to advance sweeping overhaul of college sports",
+          "summary": "A key procedural vote on a sweeping bill to overhaul college sports failed in the House after a dozen Republicans voted no, a rebuke for legislation that easily passed the Senate.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/protect-college-sports-act-house-trump-ncaa-nil/"
+        },
+        {
+          "headline": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+          "summary": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
         }
       ]
     },
@@ -78,6 +78,166 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131128455458697382",
+          "created_at": "2026-12-10T20:46:32.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Toppling Netanyahu was the priority, even though an Eisenkot government does not adopt the Joint Arab List's demands, list head Youssef Jabareen told Al Hadath.\n\nJabareen called the Arab community a decisive factor in bringing down Netanyahu and Smotrich. The right and the",
+          "url": "https://x.com/Osint613/status/2131128455458697382",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131126031943880912",
+          "created_at": "2026-12-10T20:36:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: Eisenkot has now OFFICIALLY taken over in Israel, replacing Netanyahu.\n\n@stevegrubershow https://t.co/4AqQQ0o9TW",
+          "url": "https://x.com/RealAmVoice/status/2131126031943880912",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131125619408908333",
+          "created_at": "2026-12-10T20:35:16.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Are people actually becoming more intelligent in the age of AI?\n\nIn terms of execution, knowledge access, and problem-solving capacity, absolutely.\n\nIn terms of discernment, the answer is far less obvious.\n\nSomeone using AI to automate twenty hours of work has acquired enormous",
+          "url": "https://x.com/_The_Prophet__/status/2131125619408908333",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131125615235375430",
+          "created_at": "2026-12-10T20:35:15.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "👀 https://t.co/YnWLFUTGPW",
+          "url": "https://x.com/LauraLoomer/status/2131125615235375430",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131125298666336370",
+          "created_at": "2026-12-10T20:34:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Michelle Obama publicly makes EXCUSES FOR CRIMINALS\n\n“Why wouldn't I break down your house or rob you or try to take your car? Because I don't own any of this… This country is not mine.” \n\nDems continue to perpetuate violence. DANGEROUS.😵‍💫\n\nhttps://t.co/6CJoW5YmD2",
+          "url": "https://x.com/RealAmVoice/status/2131125298666336370",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131125123340284072",
+          "created_at": "2026-12-10T20:33:18.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Gadi Eisenkot sworn in as new Israel Prime Minister, takes oath of office. https://t.co/ZKHpeQ3t0U",
+          "url": "https://x.com/Osint613/status/2131125123340284072",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131124370726940829",
+          "created_at": "2026-12-10T20:30:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Gadi Eisenkot takes the prime minister's chair for the first time. https://t.co/9ZyWLeLorK",
+          "url": "https://x.com/Osint613/status/2131124370726940829",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131124063829684689",
+          "created_at": "2026-12-10T20:29:05.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The Knesset approved Eisenkot’s government by a vote of 58 to 50. https://t.co/XZApOXn8qr",
+          "url": "https://x.com/Osint613/status/2131124063829684689",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131123601495544264",
+          "created_at": "2026-12-10T20:27:15.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Gadi Eisenkot officially becomes Israel's next Prime Minister, ending Benjamin Netanyahu’s cumulative 19 years in office. https://t.co/2JdCAO71nz",
+          "url": "https://x.com/KobeissiLetter/status/2131123601495544264",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131122910261608847",
+          "created_at": "2026-12-10T20:24:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: Gadi Eisenkot officially announced as new prime minister, after his government approved in Knesset. https://t.co/wzbcazEOTB",
+          "url": "https://x.com/Osint613/status/2131122910261608847",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131122374426976577",
+          "created_at": "2026-12-10T20:22:23.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Two years ago yesterday, a jury of 12 New Yorkers found Daniel Penny not guilty of criminally negligent homicide in the death of Jordan Neely.\n\nAt the time, Mamdani just couldn’t help himself, posting: “Today’s verdict is not justice.”\n\nPenny was protecting other subway https://t.co/RpicTVLRBF",
+          "url": "https://x.com/glennbeck/status/2131122374426976577",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131122283729293723",
+          "created_at": "2026-12-10T20:22:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Natural gas closed just under $4 today, up 9% for its best finish since January, while stocks took another beating. This isn't a cold-weather trade: forecasters still see a warmer-than-normal December and storage is sitting above the five-year average. What changed is LNG feedgas https://t.co/J5AsE2pNUO",
+          "url": "https://x.com/_Investinq/status/2131122283729293723",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131121946356248966",
+          "created_at": "2026-12-10T20:20:40.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The NCAA has no authority to make any rules. Any time they try they are immediately struck down by judges as antitrust violations. The entire basis of this bill was to give an antitrust exemption to allow rules to be made. Without the antitrust exemption there are no rules. https://t.co/uTMGteDPLI",
+          "url": "https://x.com/ClayTravis/status/2131121946356248966",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131121904174158179",
+          "created_at": "2026-12-10T20:20:30.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Multimillionaire Ro Khanna denies trading stocks after getting called out for it.  \n\nhttps://t.co/ACs8pUGj1K",
+          "url": "https://x.com/RealAmVoice/status/2131121904174158179",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131121868543569995",
+          "created_at": "2026-12-10T20:20:22.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Knowledge tells us what reality has already revealed. \n\nIntelligence allows us to infer what reality has yet to reveal.",
+          "url": "https://x.com/_The_Prophet__/status/2131121868543569995",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131121625382715497",
+          "created_at": "2026-12-10T20:19:24.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Natural gas prices surge over +10% on the day, now trading above $4.00 for the first time since February 2nd. https://t.co/BvO7SP5SN1",
+          "url": "https://x.com/KobeissiLetter/status/2131121625382715497",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131120688899736001",
           "created_at": "2026-12-10T20:15:41.000Z",
@@ -149,36 +309,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131118526761173296",
-          "created_at": "2026-12-10T20:07:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Naftali Bennett voted against forming an Eisenkot government.",
-          "url": "https://x.com/Osint613/status/2131118526761173296",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131117860684722500",
-          "created_at": "2026-12-10T20:04:26.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "A 69-year-old tourist takes on a crocodile in Mexico, two terrifying grizzly bear encounters in Montana, a  close call with a mountain lion, and a man-eating tiger escapes a zoo in India. Danny G. and I break it all down on the latest Animal Thunderdome:\nhttps://t.co/OxhiZfO0rp",
-          "url": "https://x.com/ClayTravis/status/2131117860684722500",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131117343904530449",
-          "created_at": "2026-12-10T20:02:23.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Defense Minister Israel Katz got his IDF farewell today at Camp Rabin. The General Staff Forum thanked him for his contribution to Israel's security.\n\nIDF https://t.co/VKYtmP1KoS",
-          "url": "https://x.com/Osint613/status/2131117343904530449",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131114779465105598",
           "created_at": "2026-12-10T19:52:12.000Z",
           "author_name": "OutKick",
@@ -189,52 +319,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2131114477626048725",
-          "created_at": "2026-12-10T19:51:00.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu's final moments in the prime minister's office this term: his staff applauding him. https://t.co/73FD3at9Nc",
-          "url": "https://x.com/Osint613/status/2131114477626048725",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131114039304491072",
           "created_at": "2026-12-10T19:49:15.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
           "text": "Hasan Piker wants therapy, not jail, for the 13-year-old accused of stomping Jacky Liang, 42, to death at a Brooklyn subway station on Thanksgiving Eve, according to the New York Post. \n\nPiker says the boy could be \"reintegrated into normal society.\" https://t.co/vrfW0qefZb",
           "url": "https://x.com/RealAmVoice/status/2131114039304491072",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131113585510343113",
-          "created_at": "2026-12-10T19:47:27.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran's Chief Rabbi, Rabbi Yehuda Gerami, lit Hanukkah candles and sang Maoz Tzur with worshipers at the Yusef Abad synagogue in Tehran this evening. Iran's IRNA news agency also published footage of young Iranian Jews celebrating Hanukkah at a luxury hotel in Isfahan. https://t.co/lkkTxFlBBG",
-          "url": "https://x.com/Osint613/status/2131113585510343113",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131112712348614938",
-          "created_at": "2026-12-10T19:43:59.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Hezbollah supporters still protesting outside the government building . https://t.co/AAtUUMxHIh",
-          "url": "https://x.com/Osint613/status/2131112712348614938",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131112463919730870",
-          "created_at": "2026-12-10T19:43:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MAMDANI MEETS WITH THE MUSLIM MAYOR OF LONDON: TEARING DOWN WESTERN CULTURE\n\n@JackPosobiec and @Laralogan warn Americans and Republicans that you NEED to be paying attention to these \"Muslim supremacists.\" https://t.co/3FKyyZI9qt",
-          "url": "https://x.com/RealAmVoice/status/2131112463919730870",
           "verified": true,
           "verified_type": "business"
         },
@@ -249,32 +339,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131109582424748464",
-          "created_at": "2026-12-10T19:31:33.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: @POTUS unloads on the Fed as they drive the stock market down $2.3 trillion \n\nhttps://t.co/bZioy9Gbx5",
-          "url": "https://x.com/RealAmVoice/status/2131109582424748464",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131108929140662321",
           "created_at": "2026-12-10T19:28:57.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: President Trump accuses the Fed of erasing $2.3 trillion worth of market cap by raising interest rates. https://t.co/qCfuM2FNxd",
           "url": "https://x.com/KobeissiLetter/status/2131108929140662321",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131108672743026757",
-          "created_at": "2026-12-10T19:27:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Two girls, ages 12 and 14, were fatally shot outside Weinland Park Elementary School in Columbus, Ohio. Allesha Young, 37, faces two murder charges and claims she acted in self-defense. \n\nHowever, police say video footage shows a mutual fight involving “maybe one or two punches.” https://t.co/XHHQPZOyEk",
-          "url": "https://x.com/RealAmVoice/status/2131108672743026757",
           "verified": true,
           "verified_type": "business"
         },
@@ -319,16 +389,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131097905146593579",
-          "created_at": "2026-12-10T18:45:09.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "AI and robotics are gaining momentum.\n\nGlobal venture capital funding for robotics and physical AI companies hit a record $50.4 billion in the first 9 months of 2026.\n\nThis is already +92% higher than the entirety of 2025 and nearly 10 times the amount raised in 2020. https://t.co/YowANwhU5s https://t.co/97Z70FAWKG",
-          "url": "https://x.com/KobeissiLetter/status/2131097905146593579",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131096822659813648",
           "created_at": "2026-12-10T18:40:51.000Z",
           "author_name": "StockMarket.News",
@@ -337,16 +397,6 @@
           "url": "https://x.com/_Investinq/status/2131096822659813648",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131090578519798013",
-          "created_at": "2026-12-10T18:16:02.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The S&amp;P 500 and Nasdaq 100 extend losses to over -2.5% on the day.\n\nUS stocks have now erased more than $1.5 trillion worth of market cap today. https://t.co/HTQpZupr0y",
-          "url": "https://x.com/KobeissiLetter/status/2131090578519798013",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131088587718525389",
@@ -415,16 +465,6 @@
           "author_handle": "LauraLoomer",
           "text": "They keep getting hacked. 🤡 https://t.co/daM6NAD2rs",
           "url": "https://x.com/LauraLoomer/status/2131076298697245113",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131074716127707389",
-          "created_at": "2026-12-10T17:13:00.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Worth noticing what isn't moving: the 10-year is flat around 4.94% while the Dow is down roughly 1,170 points. That makes this a Fed-path and dollar selloff, not a bond tantrum. DXY is up 0.7% to 105.4, the euro is back under 1.08, and prediction markets now give a January hike https://t.co/fSfrEyyp4P",
-          "url": "https://x.com/_Investinq/status/2131074716127707389",
           "verified": true,
           "verified_type": "blue"
         },
@@ -619,16 +659,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131013065445380200",
-          "created_at": "2026-12-10T13:08:01.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "No we aren’t. \n\nThe administration takes more meetings with jihadists like Mamdani, El-Sayed, and Jolani than the amount of jihadists they have deported. \n\nYou can’t say you want to deport every jihadist and then praise jihadists as “handsome” and “a very nice guy”.\n\nIf you want https://t.co/6A7S7aUD8y",
-          "url": "https://x.com/LauraLoomer/status/2131013065445380200",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131011899907326450",
           "created_at": "2026-12-10T13:03:23.000Z",
           "author_name": "Sport & State",
@@ -747,26 +777,6 @@
           "url": "https://x.com/_The_Prophet__/status/2130771143451939039",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130770210185707632",
-          "created_at": "2026-12-09T21:03:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "No one in America should be terrified of any politician. Left or right. EVER.\n\nBut yet, Zohran Mamdani was proud to boast at a rally, advertised with taxpayer funds, that the rich “will be terrified” of what he has planned for them in New York.\n\nAnd who exactly is he trying to https://t.co/KHedR7ksD6",
-          "url": "https://x.com/glennbeck/status/2130770210185707632",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130768786148233653",
-          "created_at": "2026-12-09T20:57:21.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️The universe is not a linear machine, it’s a recursive feedback loop.\n\nIt evolves by observing itself.\n\nAtoms form cells.\nCells form brains.\nBrains form stories.\nStories reshape minds.\nMinds observe the universe.\nAnd the universe reconfigures in response.\n\nThis loop never ends.",
-          "url": "https://x.com/_The_Prophet__/status/2130768786148233653",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -781,16 +791,16 @@
           "url": "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/"
         },
         {
-          "headline": "Nvidia's Jensen Huang returns to Capitol Hill for classified hearing",
-          "summary": "The Nvidia executive returned to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
-        },
-        {
           "headline": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
           "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions. (Image credit: Julia Demaree Nikhinson)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+        },
+        {
+          "headline": "Thune says Senate will vote on House bill to avoid shutdown",
+          "summary": "Senate Majority Leader John Thune said the chamber plans to move forward with a House-passed measure to keep the government funded.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
         },
         {
           "headline": "Democrats introducing bill seeking to rebuild DOD effort to reduce civilian casualties",
@@ -811,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-          "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+          "headline": "Defense act containing chip export controls fails to advance in House vote",
+          "summary": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
         },
         {
-          "headline": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-          "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
+          "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+          "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html"
+          "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
         },
         {
           "headline": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
@@ -847,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "6 Lions coordinators takeaways: Unsung heroes, false start issues",
-          "summary": "Nov 1, 2026; Detroit, Michigan, USA; Detroit Lions linebacker Trevor Nowaske (53) reacts to a missed field goal by the Minnesota Vikings during the first quarter at Ford Field. Mandatory Credit: Lon Horwedel-Imagn Images | IMAGN IMAGES via Reuters Connect As the Detroit Lions prepare for the Tennessee Titans this week, all three Lions coordinators met…",
+          "headline": "Giants beat reporter Art Stapleton apologizes for role in Kayvon Thibodeaux’s feud with Boomer Esiason",
+          "summary": "Credit: CBS Sports Network Boomer Esiason didn’t want to trade insults with Kayvon Thibodeaux, but he did have some choice words for the reporter who gave out his phone number without consent. Earlier this week, Esiason called Thibodeaux out for his “horrendous” performance during the New York Giants’ loss to the San Francisco 49ers.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/6-lions-coordinators-takeaways-unsung-200000506.html"
+          "url": "https://sports.yahoo.com/nfl/articles/giants-beat-reporter-art-stapleton-203034858.html"
         },
         {
-          "headline": "NFL predictions: Beat the Seahawks? BBV staff doesn’t think Giants can",
-          "summary": "Mike Macdonald | Getty Images Members of the Big Blue View staff are not optimistic about the New York Giants chances this weekend against the Seattle Seahawks. Below, see our picks for that game and the rest of the Week 14 NFL slate.",
+          "headline": "Conference League: Hearts chase victory over Bosnia's Borac to revive play-off hopes",
+          "summary": "Listen to Sportsound commentary from Tynecastle McPake & Spittal return to Hearts' XI to face Bosnians Hosts need win to keep qualification hopes alive Hogh scores late penalty winner to earn Celtic win Conference League: Hearts chase victory over Bosnia's Borac to revive play-off hopes",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-beat-seahawks-bbv-200000124.html"
+          "url": "https://sports.yahoo.com/soccer/articles/conference-league-build-hearts-against-195154451.html"
         },
         {
           "headline": "Dylan Stewart declares for the 2027 NFL Draft: South Carolina EDGE projects as top-10 pick",
@@ -871,10 +881,10 @@
           "url": "https://www.cbssports.com/college-basketball/news/big-ten-basketball-grades-first-month-illinois-michigan-state/"
         },
         {
-          "headline": "Pereira expects heavyweight title shot if he beats Pavlovich",
-          "summary": "Alex Pereira says there is a \"plan already\" in place to award him another shot at the heavyweight title if he beats Sergei Pavlovich at UFC 335 on Saturday night.",
+          "headline": "Bristol City sack Skubala after Derby defeat",
+          "summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
           "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -882,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Parks and Recreation’s’ Jim O’Heir, David Dastmalchian, Jonathan Silverman Back Holocaust Survivor Short ‘Watching Walter’ (Exclusive)",
+          "summary": "The trio join as executive producers of the short film from director Mitch Yapko and writer Mark Dylan, in which Stephen Tobolowsky plays a real-life watchmaker who learned his craft while in a concentration camp.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jim-oheir-david-dastmalchian-eps-holocaust-survivor-short-1236774067/"
+        },
         {
           "headline": "Jaafar Jackson on His Three Years of Preparation for ‘Michael’ and ‘Exhausting’ Two-Day ‘Thriller’ Shoot",
           "summary": "Before diving into the character of a lifetime by playing global superstar Michael Jackson, Jaafar Jackson had to learn how to act because the film marked his debut role. The singer’s nephew worked for three years learning to navigate all the moving parts of a film set and how to remain vulnerable on camera, while […]",
@@ -895,22 +911,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066/"
         },
         {
-          "headline": "Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”",
-          "summary": "‘The Brothers McMullan’ director is at the Tribeca Lisboa Festival to screen his latest movie, ‘Finnegan’s Foursome.’",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/edward-burns-backs-federal-film-tax-credit-1236774093/"
-        },
-        {
           "headline": "'9 to 5,' 'Coming to America' and 'The Avengers' named to National Film Registry",
           "summary": "The Library of Congress announced Wednesday its 25 picks for the National Film Registry. The films are chosen for their cultural importance.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/09/nx-s1-6070587/films-added-to-the-library-of-congress-film-registry-2026"
         },
         {
-          "headline": "‘Digger’: Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly",
-          "summary": "Kazu Hiro had to keep up with director Alejandro G. Inarritu’s evolving vision for how the titular character should look.",
+          "headline": "Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”",
+          "summary": "‘The Brothers McMullan’ director is at the Tribeca Lisboa Festival to screen his latest movie, ‘Finnegan’s Foursome.’",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/transforming-tom-cruise-prosthetic-digger-1236773408/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/edward-burns-backs-federal-film-tax-credit-1236774093/"
         }
       ]
     },
@@ -961,8 +971,8 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/jeremy-renner-mayor-of-kingstown-relocation-pittsburgh-1236774009/"
         },
         {
-          "headline": "Mediawan & Lionsgate In Talks Over Possible Merger",
-          "summary": "French entertainment company Mediawan is reportedly in talks with Lionsgate to acquire The Hunger Games $4.05 billion entertainment conglomerate. We’re out to Mediawan for comment and will update once we hear back.",
+          "headline": "Lionsgate & Mediawan In Talks Over Possible Merger – Report",
+          "summary": "French entertainment company Mediawan is said to be in talks to acquire Lionsgate, the TV and film studio behind the The Hunger Games, Twilight, John Wick and Michael. Mediawan didn’t immediately respond to a request for comment.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/lionsgate-mediwan-merger-talks-1237247050/"
         },
@@ -991,6 +1001,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Lindsey Buckingham Is an Indie Rock Artist Now",
+          "summary": "The former Fleetwood Mac musician will release his next solo album on Secretly Canadian",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/lindsey-buckingham-is-an-indie-rock-artist-now/"
+        },
+        {
           "headline": "From Fleetwood Mac To Lady Gaga, These Artists Often Top Year-End Charts With Years-Old Hits",
           "summary": "These enduring recordings often rank high on Billboard ’s year-end charts long after their releases, and in 2026 they topped several — whether due to boosts from special performances and high-profile synchs or that they’re simply too beloved to ever go away. “Everlong,” Foo Fighters (Hard Rock Streaming Songs) The defining hit from the band’s 1997 second…",
           "source": "Billboard",
@@ -1013,15 +1029,9 @@
           "summary": "In it, he calls her “the greatest celebrity the world has ever known”",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/randy-newman-wrote-a-song-about-taylor-swift/"
-        },
-        {
-          "headline": "Charli XCX Looks Back on 2026 (and Razzes John Summit)",
-          "summary": "\"I always knew that my work from the mid-2010s, alongside that of my peers, was part of something interesting, helping pave the way for a different type of pop star to be front and centre,\" she writes",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/charli-xcx-2026-wuthering-heights-music-fashion-film-essay-1235673518/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-10T15:16:58-05:00"
+  "updatedAt": "2026-12-10T15:48:49-05:00"
 }
