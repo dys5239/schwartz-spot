@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Cryptography for normies",
+          "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+        },
+        {
           "headline": "Instinct brings its AI agent to Google Messages with RCS support",
           "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
           "source": "Wired",
           "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
-        },
-        {
-          "headline": "Suspected AI cyberattacks hit state unemployment websites",
-          "summary": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Luigi Mangione's state murder trial will proceed as judge rejects double jeopardy argument",
-          "summary": "A New York judge ruled Luigi Mangione's state murder case will continue and double jeopardy from his federal case does not apply.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/"
+          "headline": "Luigi Mangione must face state murder trial, New York court rules",
+          "summary": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "U.S. inflation eased in November, new CPI data shows",
-          "summary": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped.",
+          "headline": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+          "summary": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa"
+        },
+        {
+          "headline": "Putin touts nuclear arsenal during marathon year-end press conference",
+          "summary": "Critics say the event is highly choreographed, questions are vetted and interactions with callers are staged to portray Putin as in touch with the Russian people.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+          "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/"
+        },
+        {
+          "headline": "Stocks tumble as investors fret over inflation and interest rates",
+          "summary": "Dow dives more than 1,000 points and other stock indexes slide as new economic data shows inflation remains hot.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
         },
         {
           "headline": "Police investigating drugging and sexual assault of 18 women in Scotland",
           "summary": "Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "UK life expectancy at highest-ever level but north-south divide widens",
-          "summary": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trump administration strips ABA's authority to accredit law schools",
-          "summary": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131083528825958667",
+          "created_at": "2026-12-10T17:48:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "$AVGO just raised its fiscal 2027 AI chip revenue forecast to $125 billion, up from $115 billion\n\nThe stock ran as much as 8.9% this morning and is still in the green while the S&amp;P 500 is down around 2%\n\nQ4 AI semiconductor revenue came in at $22.3 billion, up 245% from a year https://t.co/m4atlIpRUN",
+          "url": "https://x.com/_Investinq/status/2131083528825958667",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131082854583218686",
+          "created_at": "2026-12-10T17:45:20.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️ https://t.co/bsMfyCIABQ https://t.co/IsTVI6mrKW",
+          "url": "https://x.com/_The_Prophet__/status/2131082854583218686",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131082307758862759",
+          "created_at": "2026-12-10T17:43:10.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Iran will soon use technology from captured American subsurface vessels against its enemies, an Iranian operations commander claimed. \n\nHe added that his team fully extracted the vessels' internal memory. Their storage location, origin and operational route were identified. https://t.co/vPUkFz5lJj https://t.co/egNnzgSrQA",
+          "url": "https://x.com/Osint613/status/2131082307758862759",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131081564406857758",
+          "created_at": "2026-12-10T17:40:13.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JUST IN: Netanyahu has left the Prime Minister's Office, reportedly for the last time.\n\nThis video is spreading like wildfire on social media, showing Netanyahu leaving.\n\nhttps://t.co/oedc6j7rP4",
+          "url": "https://x.com/RealAmVoice/status/2131081564406857758",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131078618457452903",
+          "created_at": "2026-12-10T17:28:30.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The Dow extends losses to nearly -1,300 points on the day as the post-Fed selloff gains momentum.\n\nThe S&amp;P 500 has erased -$1.3 trillion worth of market cap today. https://t.co/mLAUf81SkI",
+          "url": "https://x.com/KobeissiLetter/status/2131078618457452903",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131078105783746615",
+          "created_at": "2026-12-10T17:26:28.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "If we regulate AI what stops them from developing overseas?\n\nDo we ban apps and technology?\n\nWhat about local models? https://t.co/SopQmjvlYg",
+          "url": "https://x.com/Timcast/status/2131078105783746615",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131076781293834591",
+          "created_at": "2026-12-10T17:21:12.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THE TOOTSIES OF TOEVID-19 😳\n\nDid you hear about Fauci's foot fetish? Rand Paul has uncovered Fauci's messages and photos to assistant Patricia Conrad, \"nice feet\". 🤢\n\nWhich was worse; the diary or toevid-19? https://t.co/HqJIhbRn7D",
+          "url": "https://x.com/RealAmVoice/status/2131076781293834591",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131076634866237921",
+          "created_at": "2026-12-10T17:20:37.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Boxing fans have spent decades begging the people who run the sport to give us the fights we want to see. \n\nWhat if one of those promoters just ran the entire sport?\n\nPresident Trump’s expected signing of the Muhammad Ali Boxing Revival Act could fundamentally change the business",
+          "url": "https://x.com/SportNState/status/2131076634866237921",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131076298697245113",
+          "created_at": "2026-12-10T17:19:17.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "They keep getting hacked. 🤡 https://t.co/daM6NAD2rs",
+          "url": "https://x.com/LauraLoomer/status/2131076298697245113",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2131074989101023293",
           "created_at": "2026-12-10T17:14:05.000Z",
@@ -139,16 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131073072325153084",
-          "created_at": "2026-12-10T17:06:28.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu:\n\nWe have a clear understanding with our American friends that we will not move a millimeter from our current lines in Gaza until Hamas is disarmed and the entire Gaza Strip is demilitarized.\n\nDo not give up on this. Stand firm. Do not change it.",
-          "url": "https://x.com/Osint613/status/2131073072325153084",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131071445807616494",
           "created_at": "2026-12-10T17:00:00.000Z",
           "author_name": "OutKick",
@@ -165,16 +245,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: US pending home sales fell -14% year-over-year in November, marking the biggest decline since May 2023.\n\nThis means US pending home sales fell by -1,385 units, to 300,860 units, their lowest since April 2020.\n\nThis marks the 7th consecutive monthly decline, totaling https://t.co/qc9oOluKpq",
           "url": "https://x.com/KobeissiLetter/status/2131071428308975971",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131071424672801179",
-          "created_at": "2026-12-10T16:59:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "THE CHARLIE KIRK SHOW https://t.co/ZtZfg1dAuN",
-          "url": "https://x.com/RealAmVoice/status/2131071424672801179",
           "verified": true,
           "verified_type": "business"
         },
@@ -235,16 +305,6 @@
           "author_handle": "RealAmVoice",
           "text": ".@POTUS CALLS ON STATES TO REMOVE JUDGES \"WHO KEEP LETTING PEOPLE OUT\"\n\n\"It is CRAZY!\" https://t.co/qIPcE9ARse",
           "url": "https://x.com/RealAmVoice/status/2131060938203918845",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131060300770410532",
-          "created_at": "2026-12-10T16:15:43.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "JUSTICE: @POTUS CALLS FOR JUVENILE REFORM!\n\n\"My Order calls for juveniles who are members of criminal gangs to be charged as adults for violent crimes and it calls for mandatory expulsion and imprisonment for any minor who commits a violent act in a public school.\" https://t.co/Cixv4ReP8z",
-          "url": "https://x.com/RealAmVoice/status/2131060300770410532",
           "verified": true,
           "verified_type": "business"
         },
@@ -429,16 +489,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131021854706225183",
-          "created_at": "2026-12-10T13:42:57.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Dow futures extend losses to over -600 points on the day as US Core CPI inflation rises to 2.9%. https://t.co/pXYjp2IA78",
-          "url": "https://x.com/KobeissiLetter/status/2131021854706225183",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131019534345937254",
           "created_at": "2026-12-10T13:33:44.000Z",
           "author_name": "SpaceX",
@@ -489,16 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131012059311796589",
-          "created_at": "2026-12-10T13:04:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "DeepSeek wants a $250 billion price tag for its Shanghai IPO\n\nThat's nearly 3x the roughly $90 billion it was valued at in October, just two months ago, per Reuters\n\nBack in June the number was about $50 billion\n\nThe plan is to file before the Lunar New Year break starts February https://t.co/mXnrDuGPSb",
-          "url": "https://x.com/_Investinq/status/2131012059311796589",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131011899907326450",
           "created_at": "2026-12-10T13:03:23.000Z",
           "author_name": "Sport & State",
@@ -517,16 +557,6 @@
           "url": "https://x.com/Outkick/status/2131011058139566489",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2131009022916456908",
-          "created_at": "2026-12-10T12:51:57.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Tax the whites rally https://t.co/mb5RHec6sm",
-          "url": "https://x.com/Timcast/status/2131009022916456908",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130960295254450378",
@@ -609,16 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130846463626248410",
-          "created_at": "2026-12-10T02:06:00.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "President Trump is meeting with Miriam Adelson, @marklevinshow, and David Milstein (Mark Levin’s step son) right now at the White House where the Hanukkah party is taking place tonight. \n\nGet ready for the meltdowns. https://t.co/xJc5vnwIGL",
-          "url": "https://x.com/LauraLoomer/status/2130846463626248410",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130840029488677106",
           "created_at": "2026-12-10T01:40:26.000Z",
           "author_name": "Clay Travis",
@@ -645,16 +665,6 @@
           "author_handle": "ClayTravis",
           "text": "The rich pay infinitely more than their fair share already. And if you pay a dollar a year in federal income taxes you pay more than half of all Americans pay in federal income taxes. It’s insane. https://t.co/USAYLZkLxi",
           "url": "https://x.com/ClayTravis/status/2130836999963812289",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130822638427869680",
-          "created_at": "2026-12-10T00:31:20.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "The ’90s gave us some of Hollywood’s most iconic movies, but not every great film from the decade got the recognition it deserved.\n\nHere are 10 overlooked gems worth revisiting, courtesy of @ByJasonFoster.\nhttps://t.co/gZPVUVJXsz",
-          "url": "https://x.com/SportNState/status/2130822638427869680",
           "verified": true,
           "verified_type": "blue"
         },
@@ -747,36 +757,6 @@
           "url": "https://x.com/_The_Prophet__/status/2130768786148233653",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130721123205869989",
-          "created_at": "2026-12-09T17:47:57.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡Your whole education trained you for the one thing machines now do for free.  \n\nCompleting assignments someone else wrote. That's what school graded, what junior jobs paid for, and what AI now does in seconds.\n\nThat's why career advice feels broken. All advice is a guess about https://t.co/v99KoOz4KY",
-          "url": "https://x.com/_The_Prophet__/status/2130721123205869989",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130718460024090822",
-          "created_at": "2026-12-09T17:37:22.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡The degree stopped working as unemployment insurance. \n\nAmericans aged 23 to 29 with college degrees now have a higher jobless rate than the workforce as a whole. A decade ago they were about 1.4 points below it. And the extra pay a degree earns has barely moved since 2010.",
-          "url": "https://x.com/_The_Prophet__/status/2130718460024090822",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130716491146506713",
-          "created_at": "2026-12-09T17:29:32.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡Workers got scarcer and still lost ground.\n\nWorkers' share of US output just fell to the lowest level since records began in 1947. Over roughly the same stretch, the foreign-born workforce shrank by more than a million.\n\nIn a normal market, that combination doesn't happen. When https://t.co/d3JMB45vTF https://t.co/H9R3GnKLyl",
-          "url": "https://x.com/_The_Prophet__/status/2130716491146506713",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -809,10 +789,10 @@
           "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
         },
         {
-          "headline": "Trump invites two Democrats who bucked their party over Israel to White House Hanukkah receptions",
-          "summary": "President Donald Trump hosted two Democratic lawmakers who he's tried to convince to join the GOP at the White House on Wednesday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/trump-invites-democrats-bucked-party-israel-white-house-138806003"
+          "headline": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
+          "summary": "Days after President Trump signed BAAJA, the DOJ argued a court now has less power to block his golf course redesign. Legal experts see it as an early test of a new administration strategy.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj"
         }
       ]
     },
@@ -821,34 +801,34 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-          "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+          "headline": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+          "summary": "The average long-term U.S. mortgage rate rose for the first time in three weeks, a setback for prospective homebuyers already facing mounting borrowing costs in the wake of a sharp runup in home loan rates this fall",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-723-138821375"
         },
         {
-          "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-          "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
+          "headline": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+          "summary": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"
+        },
+        {
+          "headline": "Nvidia’s China problem: A map through the indictments",
+          "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+        },
+        {
+          "headline": "U.S. inflation eased in November, new CPI data shows",
+          "summary": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
         },
         {
           "headline": "India and UK discuss closer trade ties and iron out differences over whisky",
           "summary": "India has agreed to release impounded shipments of Scotch whisky after talks with British finance ministers in New Delhi",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/india-uk-discuss-closer-trade-ties-iron-differences-138818921"
-        },
-        {
-          "headline": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans",
-          "summary": "The Essence Festival of Culture will move to Atlanta next year, marking a shift after more than three decades in New Orleans",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/essence-festival-culture-moves-atlanta-2027-after-30-138814442"
-        },
-        {
-          "headline": "Inflation stays high at 3.7% in November even as gas prices fall",
-          "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department. (Image credit: Joe Raedle)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
         }
       ]
     },
@@ -857,22 +837,16 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Cowboys name Tyler Smith their Walter Payton Man of the Year club winner",
+          "summary": "At 6-foot-5 and 328 pounds, Cowboys guard Tyler Smith is one of the biggest men on the team's roster. Now he's been put forward to win the league's biggest award.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/cowboys-name-tyler-smith-walter-173019792.html"
+        },
+        {
           "headline": "Pereira expects heavyweight title shot if he beats Pavlovich",
-          "summary": "Alex Pereira says he is relishing the challenge of becoming the first UFC fighter to win titles in three different weight classes as he prepares to reignite his heavyweight career this weekend.",
+          "summary": "Alex Pereira says there is a \"plan already\" in place to award him another shot at the heavyweight title if he beats Sergei Pavlovich at UFC 335 on Saturday night.",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Josip Stanišić singled out: How Vincent Kompany raged during halftime as Slavia Prague beat Bayern Munich",
-          "summary": "(Photo by F. Noever/FC Bayern via Getty Images) | FC Bayern via Getty Images According to a report by Tz , Vincent Kompany was not a happy man on Tuesday night.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/josip-stani-singled-vincent-kompany-170000000.html"
-        },
-        {
-          "headline": "Jenica Lewis makes a name for herself: Notre Dame freshman drills six 3-pointers in thrilling upset of UConn",
-          "summary": "Lewis scored 22 points off the bench, going a staggering 6 of 8 from outside in the 74-70 comeback win",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/womens-college-basketball/news/jenica-lewis-makes-a-name-for-herself-notre-dame-upset-uconn/"
         },
         {
           "headline": "Bristol City sack Skubala after Derby defeat",
@@ -885,6 +859,12 @@
           "summary": "Jeremy Fears Jr. scored 23 points and No.",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/fears-scores-23-points-4-michigan-state-pulls-138806592"
+        },
+        {
+          "headline": "Cal Baptist never trailed and beat Utah 80-77",
+          "summary": "Ethan Duncan leads California Baptist to an 80-77 victory over Utah with five 3-pointers and 17 points",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/cal-baptist-trailed-beat-utah-80-77-138806598"
         }
       ]
     },
@@ -892,6 +872,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Fatherland’ DP Lukasz Sal on Why Simplicity Was Key in Filming the Black and White Drama",
+          "summary": "“Even the light was simple, very modest, like a documentary,” Sal says of Pawel Pawlikowski’s movie.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/fatherland-lukasz-zal-black-white-filmmaking-1236773345/"
+        },
         {
           "headline": "How Kling AI Helped Make Chinese Animated Feature ‘Born of the Tide’ in 19 Months",
           "summary": "Kling AI’s generative tools helped take Chinese animated feature “Born of the Tide” from script to finished film in 19 months, and reshaped how its directors make animation along the way. The 105-minute film, about the Tanka seafaring people of southern China in the late Qing dynasty, was made with Kling AI as exclusive technology […]",
@@ -911,12 +897,6 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/heated-rivalry-christmas-movie-scott-kip-theaters-2027-1236773884/"
         },
         {
-          "headline": "The “Casting Olympics” Behind ‘Being Heumann’",
-          "summary": "Casting directors Bernard Telsey and Adam Caldwell searched for dozens of disabled performers to bring Judy Heumann’s activist circle to the screen.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/being-heumann-casting-disability-1236773343/"
-        },
-        {
           "headline": "'9 to 5,' 'Coming to America' and 'The Avengers' named to National Film Registry",
           "summary": "The Library of Congress announced Wednesday its 25 picks for the National Film Registry. The films are chosen for their cultural importance.",
           "source": "NPR",
@@ -928,6 +908,18 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "Will We See ‘All’s Fair’ Season 3? Ryan Murphy Is Hopeful",
+          "summary": "Critically savaged, the show still has its fans, and Murphy says he wants to keep serving them.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/alls-fair-season-3-status-murphy-kardashian-1236773726/"
+        },
+        {
+          "headline": "‘The Spot’ Trailer: Claire Danes, Ewan McGregor Are Suspected of Hit and Run in Hulu Drama Series",
+          "summary": "Hulu has released the trailer for the upcoming drama series “The Spot” starring Claire Danes and Ewan McGregor. The official logline for the show states that it follows “a successful surgeon (Danes) and her schoolteacher husband (McGregor) who begin to suspect she might be responsible for a child’s hit-and-run death.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434/"
+        },
         {
           "headline": "‘RuPaul’s Drag Race’ Season 19 Judges & Guest Stars: Tyla, Hilary Duff, Rei Ami, Eric André & More",
           "summary": "RuPaul’s Drag Race Season 19 will crown America’s Next Drag Superstar, with the help of a lineup of stars and judges who will change a queen’s life. Host RuPaul Charles will be joined on the judging panel by mainstay judges Michelle Visage, Carson Kressley, Ross Mathews, Ts Madison, Jamal Sims and Law Roach.",
@@ -945,18 +937,6 @@
           "summary": "E! is bringing back Fashion Police with Queer Eye’s Tan France as host.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/e-fashion-police-tan-france-host-1237246280/"
-        },
-        {
-          "headline": "‘Slow Horses’ Producer See-Saw Films and Fifth Season to Partner on TV Slate Including ‘Dangerous Liaisons’ and ‘Angus, Thongs and Full-Frontal Snogging’",
-          "summary": "Fifth Season, the studio behind hit show “East of Eden” and “Severance,” and See-Saw Films, best known for series such as “Slows Horses” and “Heartstopper,” have signed a partnership on a slate of scripted TV projects. The move is part of a strategic shift for Fifth Season in which it will focus on partnering with […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/"
-        },
-        {
-          "headline": "As NBC Turns 100, Warren Littlefield Looks Back at the “Must-See TV” Era",
-          "summary": "(And forward to more 'Fargo.')",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/nbc-100-warren-littlefield-interview-must-see-tv-shows-1236773140/"
         }
       ]
     },
@@ -964,6 +944,18 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "Food Content Creator Pierce Abernathy Signs With Range (Exclusive)",
+          "summary": "The celebrity chef and model based in Brooklyn, New York will be represented by its culinary division.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/pierce-abernathy-range-media-1236770738/"
+        },
+        {
+          "headline": "Topic Studios Promotes Jasmine Daghighian & Kate Golding",
+          "summary": "EXCLUSIVE: Topic Studios has announced the promotion of Jasmine Daghighian to SVP, Film and Kate Golding to Creative Executive, Film and Documentary. Daghighian, previously VP of Film, will continue to shepherd the studio’s slate of films, including Sarah-Violet Bliss’ romantic thriller Scorn, starring Adria Arjona and Kingsley Ben-Adir, which is slated…",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/topic-studios-promotions-jasmine-daghighian-kate-golding-1237246787/"
+        },
         {
           "headline": "How Hollywood Weaponizes Layoffs Against Women",
           "summary": "The lawyer who won $100M in equal pay for the women of Riot Games writes that contraction can be a cover for getting rid of those who stand up for themselves. She has some advice.",
@@ -981,18 +973,6 @@
           "summary": "AMC Global Media will handle advertising sales for Lionsgate’s 27 FAST channels operating in the U.S. under a new partnership struck by the media companies.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/amc-global-ad-sales-lionsgate-fast-channels-1237246583/"
-        },
-        {
-          "headline": "YouTube Launches Dedicated Books Hub",
-          "summary": "The new destination at youtube.com/books brings together creator recaps, To Be Read lists, book clubs and titles from partners including INaudio and Podium.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/digital/youtube-launches-books-hub-1236773848/"
-        },
-        {
-          "headline": "Anthropic Leader Dario Amodei Named Time Magazine’s 2026 Person Of The Year",
-          "summary": "Anthropic founder and CEO Dario Amodei has been named Time magazine’s 2026 Person of the Year, Time editor-in-chief Sam Jacobs announced today. “More than anyone else,” Jacobs wrote in his magazine column, “Amodei is the author of this dizzying moment.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/dario-amodei-time-magazine-person-of-the-year-1237246591/"
         }
       ]
     },
@@ -1001,37 +981,37 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "SXSW to Spotlight Emerging Talent With Class of 2027 Showcases",
-          "summary": "The South by Southwest (SXSW) festival announced a new artist showcase on Thursday (Dec. 10) called the Class of 2027.",
+          "headline": "The Azoff Company Launches Music Rights Network, Acquires Iconoclast’s Portfolio",
+          "summary": "Irving Azoff ’s parent company of live, management, frontline and catalog businesses is launching the Music Rights Network with funds from HPS Investment Partners and its purpose is to acquire and manage catalog companies that have come up for a second sale. Their first acquisition is the catalog assembled by Iconoclast.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/sxsw-class-2027-emerging-talent-showcase-top-87-chart-1236401829/"
+          "url": "https://www.billboard.com/pro/azoff-company-music-rights-network-iconoclast-portfolio/"
         },
         {
-          "headline": "Nogizaka46 Earns 34th Japan Hot 100 No. 1 With ‘Kimi Loss’ as Super Tozanbu Makes First Chart Appearance",
-          "summary": "Nogizaka46 ‘s “Kimi Loss” soars 46-1 on the Billboard Japan Hot 100 , released Dec. 9.",
+          "headline": "John Legend Says Ms. Lauryn Hill Passed on ‘Ordinary People’ Remix Before Hopping on ‘So High’: ‘It’s Too Perfect’",
+          "summary": "John Legend ended up recruiting Ms. Lauryn Hill for the Cloud 9 Remix to “So High,” but he originally wanted the “Ex-Factor” artist to join him on another Get Lifted standout.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/"
+          "url": "https://www.billboard.com/music/rb-hip-hop/john-legend-lauryn-hill-ordinary-people-so-high-remix-1236401495/"
+        },
+        {
+          "headline": "Tiny Desk Radio: Damian 'Jr. Gong' Marley, Corinne Bailey Rae, Sting and Shaggy",
+          "summary": "We've got vibes for days. We share sets from reggae star Damien \"Jr.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158691/tiny-desk-radio-damian-jr-gong-marley-corinne-bailey-rae-sting-and-shaggy"
+        },
+        {
+          "headline": "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
+          "summary": "Austin fest will put an \"even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.\"",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/"
         },
         {
           "headline": "Olivia Dean: Tiny Desk Concert",
           "summary": "Olivia Dean's been everywhere and now she's here. The British singer-songwriter delivers the most magnetic set performed at NPR headquarters this year.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/10/g-s1-155513/olivia-dean-tiny-desk-concert"
-        },
-        {
-          "headline": "OsamaSon Drop-Dashes Into Sonic the Hedgehog 4 Soundtrack",
-          "summary": "Give “Too Fast 4 U!” a spin now",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/osamason-drop-dashes-into-sonic-the-hedgehog-4-soundtrack/"
-        },
-        {
-          "headline": "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
-          "summary": "The evocative song comes off the singer’s recent album, Lost Weekend",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-punch-brothers-kill-me-live-kimmel-1235673326/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-10T12:18:36-05:00"
+  "updatedAt": "2026-12-10T12:49:43-05:00"
 }
