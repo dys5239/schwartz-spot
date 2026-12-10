@@ -314,7 +314,28 @@ SPORTS_TEMPLATE_RE = re.compile(
     # since Nov 15, all small-college). Ranked and pro-team games still pass.
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? \d+ (points )?(help|helps|lead|leads|lift|lifts|power|powers|carry|carries) "
     r"[^,]+ \d+-\d+ in (OT|overtime|2OT|3OT|double overtime|triple overtime)$|"
-    r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b",
+    # Editor (Dec 9): more AP small-college variants (replay since Nov 15: all unranked
+    # small/mid-major games; pro and ranked recaps still pass):
+    # comma pair "Thomas, Hill lead Kennesaw State past Georgia State 75-73" (basketball-size
+    # scores only, so football recaps like "Bailey, Gause lead NC State to 28-10 win" pass),
+    # possessive "Vice's double-double lifts Kansas State over IU Indianapolis 81-66" (7 runs),
+    # stat line "Edmonds has 19 points, 8 rebounds to lead TCU to 88-51 win over Alabama
+    # State" (9 runs), and "Georgia Tech ends two-game skid with 71-62 victory over The Citadel".
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+, [^,]+ lead [^,]+ (past|over) [^,]+ "
+    r"(?:[4-9]\d|1\d\d)-(?:[4-9]\d|1\d\d)( in [\w -]+)?$|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+, [^,]+ lead [^,]+ to (an? )?"
+    r"(?:[4-9]\d|1\d\d)-(?:[4-9]\d|1\d\d) (\S+ )?(win|victory) over [^,]+$|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? (first career |season-high |career-high )?(double-double|triple-double) "
+    r"(help|helps|lead|leads|lift|lifts|power|powers|carry|carries|sends?) [^,]+ \d+-\d+|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (has|had|scores|posts|totals) \d+ points, \d+ (rebounds|assists)"
+    r"( and \d+ \w+)? (to (lead|help|lift|power|carry|guide|propel)|in|as|and) [^,]+ \d+-\d+|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (ends|snaps) (a )?[\w-]+-game (skid|losing streak) with (an? )?\d+-\d+ (win|victory) over [^,]+$|"
+    r"\bodds\b.*\b(picks?|prediction|best bets?)\b|\b(prediction|picks?)\b.*\bodds\b|"
+    # Editor (Dec 9): expert picks/prediction columns without the word "odds" ("Pro Picks:
+    # Chiefs will edge the Bengals ..." 4 runs, "Prisco's Week 14 NFL picks: ..." , "Week 14
+    # picks, score predictions: ...", "FPL GW12 Scout Picks"). Draft picks / "picks off" pass.
+    r"^pro picks:|\bweek \d+ (nfl |college football )?(expert )?picks\b|\bnfl week \d+ (expert )?picks\b|"
+    r"\bscore predictions\b|\bour picks for\b|\bscout picks\b",
     re.I,
 )
 # Editor (Nov 25): Billboard's "Duran Duran's Biggest Billboard Hits" list took the
