@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows. (Image credit: Maxime Buathier)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+        },
+        {
+          "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        },
+        {
           "headline": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
           "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
           "source": "TechCrunch",
@@ -22,18 +34,6 @@
           "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-        },
-        {
-          "headline": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
-        },
-        {
-          "headline": "AI agents could soon work, earn money and operate without a boss",
-          "summary": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Republican pushes to ban lawmakers, presidents from buying stocks",
-          "summary": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
+          "headline": "Former CISA director on new alarms about AI raised by tech executives",
+          "summary": "Jen Easterly, CEO of the RSA Conference and former director of the U.S. Cybersecurity and Infrastructure Security Agency during the Biden administration, joins \"The Takeout\" to discuss the Nvidia scandal and new warnings about artificial intelligence.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/"
+          "url": "https://www.cbsnews.com/video/former-cisa-director-on-new-alarms-about-ai-raised-by-tech-executives/"
         },
         {
-          "headline": "Sen. Mitch McConnell speaks on Senate floor for first time since hospitalization",
-          "summary": "Kentucky Republican Sen. Mitch McConnell spoke on the Senate floor Wednesday for the first time since he was hospitalized over the summer.",
+          "headline": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+          "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Why this super El Niño is raising new questions about our changing climate",
+          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Rep. Ro Khanna says he's \"leaning towards\" presidential bid",
+          "summary": "CBS News chief Washington analyst Robert Costa spoke with Rep. Ro Khanna Wednesday, with Khanna saying he's \"leaning towards\" a presidential campaign.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/sen-mitch-mcconnell-speaks-on-the-senate-floor-for-first-time-since-hospitalization/"
+          "url": "https://www.cbsnews.com/video/rep-ro-khanna-says-hes-leaning-towards-presidential-bid/"
         },
         {
-          "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-          "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Can £26,000 buy you a decent job in China? This family thought so",
-          "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "New Kansas Sen. Adam Hamilton wants Dems to nominate 'centrist' in 2028",
-          "summary": "Democrats should nominate a \"centrist\" for president in 2028 who can \"bring people on the left and right together\" Senator-elect Adam Hamilton told ABC News Wednesday.",
+          "headline": "WATCH: Nicky Hilton’s lobster salad comment sparks online etiquette debate & other stories",
+          "summary": "What the government shutdown means for travelers; Federal ban on hemp products is set to take effect on December 11; One lucky Illinois resident wins the $781M Mega Millions jackpot prize",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/new-kansas-sen-adam-hamilton-dems-nominate-centrist/story?id=138797372"
+          "url": "https://abcnews.com/video/138801067/"
         }
       ]
     },
@@ -79,14 +79,154 @@
       "stories": [],
       "posts": [
         {
-          "id": "2130805505954373926",
-          "created_at": "2026-12-09T23:23:15.000Z",
+          "id": "2130825149058331055",
+          "created_at": "2026-12-10T00:41:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Gadi Eisenkot’s proposed cabinet for Israel’s 38th government includes 25 ministers from 5 parties, with Avigdor Liberman slated for defense, Yair Golan taking over Ben-Gvirs security seat and Yair Lapid for foreign affairs. https://t.co/P3ifGWfAkH",
+          "url": "https://x.com/Osint613/status/2130825149058331055",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130823823033315534",
+          "created_at": "2026-12-10T00:36:02.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "U.S. President Donald Trump:\n\n\"We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT\". https://t.co/esVIyj8iUe",
+          "url": "https://x.com/Osint613/status/2130823823033315534",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130823287571894721",
+          "created_at": "2026-12-10T00:33:55.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "A man stands on a SEPTA bus and holds up the whole route. They keep telling us to ditch our cars for this? https://t.co/l4nk8SJVtq",
-          "url": "https://x.com/RealAmVoice/status/2130805505954373926",
+          "text": "Johannesburg is days away from running out of cash, and its streets look like a landfill. \n\nSouth Africa once had nuclear weapons. Now it can't keep sewage off the sidewalks. https://t.co/e7vIAvP9vv",
+          "url": "https://x.com/RealAmVoice/status/2130823287571894721",
           "verified": true,
           "verified_type": "business"
+        },
+        {
+          "id": "2130822702051037473",
+          "created_at": "2026-12-10T00:31:35.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Im guna win it all https://t.co/2Uz9QdGmpM",
+          "url": "https://x.com/Timcast/status/2130822702051037473",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130822638427869680",
+          "created_at": "2026-12-10T00:31:20.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The ’90s gave us some of Hollywood’s most iconic movies, but not every great film from the decade got the recognition it deserved.\n\nHere are 10 overlooked gems worth revisiting, courtesy of @ByJasonFoster.\nhttps://t.co/gZPVUVJXsz",
+          "url": "https://x.com/SportNState/status/2130822638427869680",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130821680343986416",
+          "created_at": "2026-12-10T00:27:32.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Allesha Young has been arrested for allegedly shooting and k*lling two girls outside an Ohio school.\n\nYoung is reportedly the mother of a third girl who was involved in a fight with the two victims.\n\nShe is now being held on a $2 MILLION bond. https://t.co/dLNt3DuXbR",
+          "url": "https://x.com/RealAmVoice/status/2130821680343986416",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130820555192361237",
+          "created_at": "2026-12-10T00:23:03.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Whole lotta nonsense here. If you are truly repentant for something terrible that you’ve done (say, producing countless hours of porn and profiting immensely from it) then BY DEFINITION you are ashamed of it. If you are not ashamed, you are not repentant. There is no such thing https://t.co/XH3kN4fcmH",
+          "url": "https://x.com/MattWalshBlog/status/2130820555192361237",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130818527300850043",
+          "created_at": "2026-12-10T00:15:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "62 posts from Kamala Harris about George Floyd.\n\nZERO posts about Jacky Liang.\n\nJacky Liang's life mattered. Where is the outrage?! https://t.co/UPi4NP4J3o",
+          "url": "https://x.com/RealAmVoice/status/2130818527300850043",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130816010961793396",
+          "created_at": "2026-12-10T00:05:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Philadelphia Sheriff Rochelle Bilal seems to have a hard time getting through her own prepared remarks.\n\nThis is from today's press event: https://t.co/I5NxiRGiYF",
+          "url": "https://x.com/RealAmVoice/status/2130816010961793396",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130815894372733230",
+          "created_at": "2026-12-10T00:04:32.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "US options trading volume is skyrocketing:\n\nAverage daily options trading volume is up to 71.5 million contracts so far in 2026, the highest level on record in data going back to 1973.\n\nThis figure has more than doubled since 2020 and has more than tripled since 2019.\n\nBy https://t.co/N7SJ1Mj5nK",
+          "url": "https://x.com/KobeissiLetter/status/2130815894372733230",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130815356302447074",
+          "created_at": "2026-12-10T00:02:24.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "We really need to stop instinctively defending anyone who gets canceled by the woke mob. I’m as guilty of this as anyone. Leftist nerds like this guy don’t deserve our defense. I’m glad that he got taken down by his own ideology. That’s justice.",
+          "url": "https://x.com/MattWalshBlog/status/2130815356302447074",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130814401288507466",
+          "created_at": "2026-12-09T23:58:36.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Actually I’m glad this dork got fired https://t.co/kbbGWPZzWW",
+          "url": "https://x.com/MattWalshBlog/status/2130814401288507466",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130813745869758687",
+          "created_at": "2026-12-09T23:56:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FLYNN DEMANDS ACCOUNTABILITY: ‘IF ACTIONS AREN’T TAKEN, MORE WORDS WON’T MATTER’\n\n@GenFlynn urges President Trump to take decisive action following the release of newly declassified FBI records detailing the surveillance of his communications while serving as National Security https://t.co/l6ej1fvxg2",
+          "url": "https://x.com/RealAmVoice/status/2130813745869758687",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130812236155191791",
+          "created_at": "2026-12-09T23:50:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "I hope I’m right, but I don’t think Amy Coney Barrett is about to flip on the AR-15 issue. Yes, she asked about heavy regulations and extra taxes. But listen to the full exchange.\n\nBarrett had already put Connecticut’s lawyer on the spot by pointing out that the same arguments https://t.co/eBz1p34zjR",
+          "url": "https://x.com/glennbeck/status/2130812236155191791",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2130810748419076292",
+          "created_at": "2026-12-09T23:44:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Bradley Tusk isn't buying Jensen Huang's memory\n\n\"That's someone that needs to be fired immediately and very well might end up in prison\"\n\nThe House transcript released Friday has Huang saying \"I don't know\" or \"I don't recall\" 260 times over about 11 hours, and one investigator https://t.co/nWKCgiWOGp",
+          "url": "https://x.com/_Investinq/status/2130810748419076292",
+          "verified": true,
+          "verified_type": "blue"
         },
         {
           "id": "2130803978942206110",
@@ -97,36 +237,6 @@
           "url": "https://x.com/MattWalshBlog/status/2130803978942206110",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130803659806011881",
-          "created_at": "2026-12-09T23:15:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Ken Jeong donates $15,000 to the family of slain NYC chef Jacky Liang as donations surpass $8 MILLION.\n\nThe actor and comedian paid tribute to the 42-year-old chef who tragically died following a brutal subway beating while returning home from work.\n\nThe outpouring of support for https://t.co/CIR64j92YV",
-          "url": "https://x.com/RealAmVoice/status/2130803659806011881",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130803427890663564",
-          "created_at": "2026-12-09T23:15:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CAUGHT ON CAMERA: ICE officers enter a Houston home and discover a criminal illegal immigrant hiding in the attic beneath boxes and carpet.\n\nThe man had reportedly been deported SIX times and self-deported twice.\n\nThe arrest comes as Houston moves to limit local police",
-          "url": "https://x.com/RealAmVoice/status/2130803427890663564",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2130800408461541855",
-          "created_at": "2026-12-09T23:03:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "PARENTS PUSH BACK: Massachusetts parents showed up to a school board meeting dressed in Christmas attire after an elementary school reportedly banned Christmas decorations to be more “inclusive” and “sensitive” to other cultures.\n\nOne fired-up mother declared:\n\n“To eliminate",
-          "url": "https://x.com/RealAmVoice/status/2130800408461541855",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130800000095429059",
@@ -147,16 +257,6 @@
           "url": "https://x.com/glennbeck/status/2130799666161762657",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130798410978472433",
-          "created_at": "2026-12-09T22:55:04.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Ro Khanna says he wants to amend the Constitution to allow foreign-born citizens like Mamdani to run for president. https://t.co/gQH5izGEBf",
-          "url": "https://x.com/RealAmVoice/status/2130798410978472433",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130798227507278015",
@@ -199,16 +299,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130792871347302448",
-          "created_at": "2026-12-09T22:33:03.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Gadi Eisenkot posted a campaign video in Jan 2026 that uses AI to depict Netanyahu handing 200 shekels to a Shas party member.\n\nThe caption reads, “Budget in return for draft evasion.”\n\n(I don’t see Israelis putting up with this kind of blatant hypocrisy. The incoming government https://t.co/w3Rq9pmm03",
-          "url": "https://x.com/Osint613/status/2130792871347302448",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130790095842320835",
           "created_at": "2026-12-09T22:22:01.000Z",
           "author_name": "StockMarket.News",
@@ -227,16 +317,6 @@
           "url": "https://x.com/KobeissiLetter/status/2130789586733335036",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2130789554839859253",
-          "created_at": "2026-12-09T22:19:52.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: IAEA chief Rafael Grossi told Fox News Digital that inspectors cannot verify whether any of Iran’s roughly 970 pounds of uranium enriched up to 60% has been diverted since U.S. and Israeli strikes disrupted monitoring.\n\nWithout access to nuclear sites, Grossi warned,",
-          "url": "https://x.com/Osint613/status/2130789554839859253",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2130788076582556059",
@@ -287,16 +367,6 @@
           "url": "https://x.com/LauraLoomer/status/2130783636194771065",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130783433144340808",
-          "created_at": "2026-12-09T21:55:33.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "SUMMARY OF NVIDIA'S, $NVDA, 10-Q FILING:\n\n1. Nvidia confirms material weaknesses did NOT result in misstatements of previously issued financial statements\n\n2. Nvidia says the US government had \"no evidence\" that Jensen Huang violated any laws\n\n3. The White House provided",
-          "url": "https://x.com/KobeissiLetter/status/2130783433144340808",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2130783043438952601",
@@ -509,16 +579,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2130730552328077392",
-          "created_at": "2026-12-09T18:25:25.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "You may recall that in the story of the Prodigal Son, he returns and throws himself at the mercy of his father in humility. He does not immediately parlay his past sinful behavior into a lucrative speaking career. He does not show up and attempt to dispense advice. https://t.co/R14xM8kYRr",
-          "url": "https://x.com/MattWalshBlog/status/2130730552328077392",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130730195892273177",
           "created_at": "2026-12-09T18:24:00.000Z",
           "author_name": "StockMarket.News",
@@ -579,26 +639,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130713560770592774",
-          "created_at": "2026-12-09T17:17:54.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "We've reached the week in the college football calendar where SEC fans have only 2 ways to engage with the sport they hold dear: convincing themselves they’re excited for Army-Navy and creating Heisman conspiracy theories. \n\n@mattyfoles on Gunner Stockton’s rare Heisman snub:",
-          "url": "https://x.com/SportNState/status/2130713560770592774",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130706036969623560",
-          "created_at": "2026-12-09T16:48:00.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Bank of Canada hiked to 2.75%, its second straight move up, but the October line about possibly needing to raise further is gone from the statement. Traders took it as a one-and-done: USD/CAD jumped from about 1.422 to 1.428 within minutes of the release, and the loonie is still https://t.co/DyhcvWDMPr",
-          "url": "https://x.com/_Investinq/status/2130706036969623560",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130705554733682972",
           "created_at": "2026-12-09T16:46:05.000Z",
           "author_name": "Elon Musk",
@@ -619,32 +659,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130674609909616844",
-          "created_at": "2026-12-09T14:43:07.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "“The rich” are not the ones stomping your head into the pavement https://t.co/vGvnLz3SS9",
-          "url": "https://x.com/MattWalshBlog/status/2130674609909616844",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2130663239793123357",
           "created_at": "2026-12-09T13:57:56.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/9/26 https://t.co/gQfiD0bV86",
           "url": "https://x.com/glennbeck/status/2130663239793123357",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130657114888810616",
-          "created_at": "2026-12-09T13:33:36.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "“Brood cow.” \n\nWe need to get these feminists out of the movement. They have nothing to offer. Just girlboss platitudes and open disdain for anything resembling “traditional gender roles.” We already get all of that from the Left. We don’t need it from the Right. https://t.co/woBvrqaSAQ",
-          "url": "https://x.com/MattWalshBlog/status/2130657114888810616",
           "verified": true,
           "verified_type": "blue"
         },
@@ -695,26 +715,6 @@
           "author_handle": "Timcast",
           "text": "UK Troops DEPLOYED To Estonia, EXPLOSION at Russian Nuclear Site https://t.co/jnmwd6PPvq",
           "url": "https://x.com/Timcast/status/2130467408879956146",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130462779064684695",
-          "created_at": "2026-12-09T00:41:23.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Tim Pool Show got #92 HYPED ON Youtube on our interview with Elon\n\nEveryone go hype it up!!\n\nhttps://t.co/lO4kzUbZks",
-          "url": "https://x.com/Timcast/status/2130462779064684695",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2130453400966008895",
-          "created_at": "2026-12-09T00:04:07.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Jacky Liang worked 11-hour shifts to provide for his family. And now he’s the 9th person murdered on the NYC subway this year.\n\nI’m glad his family is getting visas so they can come and bury him. It’s nice to see Mamdani and Trump agree on something like that. That’s the right https://t.co/E44wWToNPo",
-          "url": "https://x.com/glennbeck/status/2130453400966008895",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,6 +775,24 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Trump fumes after failed pressure campaign on Fed interest rates",
+          "summary": "The Federal Reserve raised rates Wednesday for the second time this year. The president had publicly lobbied for a “giant” cut.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804"
+        },
+        {
+          "headline": "House passes bill to avoid shutdown as broader Senate deal stalls",
+          "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+        },
+        {
+          "headline": "Wilmington library pushes back on Biden Presidential Center plan",
+          "summary": "The Wilmington Institute Free Library says it has not agreed to vacate its historic building, one day after Mayor John Carney announced that the site had been chosen for former President Joe Biden's presidential center.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/wilmington-institute-free-library-biden-center-pushback/"
+        },
+        {
           "headline": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
           "summary": "In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed.",
           "source": "NPR",
@@ -785,24 +803,6 @@
           "summary": "Saturday’s House runoffs in Louisiana, the last elections of the 2026 midterms, are starting to draw national attention from both parties.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/politics-news/louisiana-runoffs-begin-draw-national-attention-politics-desk-rcna613793"
-        },
-        {
-          "headline": "House passes bill to limit stock trading by presidents, lawmakers",
-          "summary": "The House on Wednesday passed expanded stock trading limits aimed at preventing lawmakers, presidents, vice presidents and Supreme Court justices from profiting off of their positions.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/"
-        },
-        {
-          "headline": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
-          "summary": "The House voted to pass a bill to keep the government funded through March 19 and avert a shutdown when money expires at the end of the week.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682"
-        },
-        {
-          "headline": "Is The Netanyahu Era Over?",
-          "summary": "Gadi Eisenkot is set to become Israel's 15th prime minister, ending Benjamin Netanyahu's tenure as the country's longest serving leader. Eisenkot's fragile coalition relies on the support of parties that represent conflicting voting blocs such as Ra'am, an Arab party, and United Torah Judaism, a Haredi (Orthodox) one.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/is-netanyahu-era-over/"
         }
       ]
     },
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-          "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+          "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
         },
         {
-          "headline": "House advances bill to curb congressional stock trading, with few legislative days left",
-          "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+          "headline": "Senate stumbles on funding proposal, as shutdown looms",
+          "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html"
+          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
         },
         {
           "headline": "Patel bought risky chip stock fund the day Trump paused tariffs",
@@ -853,18 +853,6 @@
           "url": "https://abcnews.com/Sports/wireStory/pro-picks-chiefs-edge-bengals-patrick-mahomes-joe-138802544"
         },
         {
-          "headline": "Iraola on van Dijk injury worry and Liverpool’s defeat to Porto",
-          "summary": "Liverpool captain Virgil van Dijk missed the 2-1 Champions League defeat to Porto because of a swollen knee, Andoni Iraola has confirmed. The defender was left out of the squad after feeling pain following the weekend defeat to Chelsea and will now be assessed ahead of Saturday’s Premier League clash with Leeds United.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/iraola-van-dijk-injury-worry-232800523.html"
-        },
-        {
-          "headline": "Arteta concerned by ‘very unusual’ Arsenal display in defeat to Real Madrid",
-          "summary": "Mikel Arteta says some aspects of Arsenal’s performance in their 4-2 defeat to Real Madrid were “really strange”. The Gunners found themselves 2-0 down inside five minutes at the Emirates Stadium as they were handed a first Champions League defeat of the season .",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/arteta-concerned-very-unusual-arsenal-231900840.html"
-        },
-        {
           "headline": "Brazil's Palmeiras beats Mexican club Toluca 2-1 to advance in Intercontinental Cup",
           "summary": "Ramón Sosa has scored a late winner to give Brazilian club Palmeiras a 2–1 victory over Mexico’s Toluca in the Intercontinental Cup to claim the “Derby of the Americas.”",
           "source": "ABC News",
@@ -875,6 +863,18 @@
           "summary": "Our first official playoff clinches could happen this week, but it's not as easy as simply winning one game.",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/"
+        },
+        {
+          "headline": "Kate Koval scores career-high 26, No. 24 Baylor women beat Texas Southern 115-51",
+          "summary": "Kate Koval had a career-high 26 points on 11-of-13 shooting and 10 rebounds, Taliah Scott also had a double-double and No. 24 Baylor beat Texas Southern 115-51 on Wednesday to extend its win streak to six games",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/kate-koval-scores-career-high-26-24-baylor-138795890"
+        },
+        {
+          "headline": "Saints loss to Carolina on Sunday means more than playoff elimination",
+          "summary": "With their 33-20 loss to the Green Bay Packers on Sunday, the New Orleans Saints dropped to a 3-9 record. This Sunday, the Saints play at the 6-6 Carolina Panthers .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/saints-loss-carolina-sunday-means-003036366.html"
         }
       ]
     },
@@ -883,10 +883,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "James Cameron “Fired” ‘Avatar’ Stunt Coordinator Garrett Warren So He’d Start Directing. Now We Have ‘Painter’",
-          "summary": "The stunts veteran is behind the movie starring Amber Midthunder as a woman who must rescue her abducted father, played by Walton Goggins.",
+          "headline": "‘Slayground’ Trailer: Jeremy Saulnier Is Poised to Kick Off 2027 with a Bang",
+          "summary": "The filmmaker behind 'Green Room' and 'Rebel Ridge' is back with a Halloween fugitive thriller about a scare actor who wakes up in a haunted attraction and makes a grisly discovery.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/james-cameron-garrett-warren-painter-1236773249/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/slayground-trailer-jeremy-saulnier-1236773441/"
+        },
+        {
+          "headline": "Robert Pattinson on His Busy Year and James Bond Casting: “What Am I Supposed to Do, Say No?”",
+          "summary": "The 'Primetime' star jokingly responded to memes suggesting he's being cast in every major Hollywood movie, taking jobs from other actors.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-james-bond-casting-busy-year-1236773294/"
         },
         {
           "headline": "Florian Zeller on Finding a ‘Delicate, Almost Feminine’ Side of Javier Bardem for ‘Bunker’ and the Cat With Anthony Hopkins’ Eyes",
@@ -895,22 +901,16 @@
           "url": "https://variety.com/2026/film/awards/florian-zeller-bunker-javier-bardem-anthony-hopkins-cat-1236969349/"
         },
         {
-          "headline": "John Leguizamo Slams Elon Musk as an ‘Unlearned Man’ for Attacking ‘The Odyssey’ Casting: That He ‘Comments on Art Is Pretty Crazy’",
-          "summary": "John Leguizamo slammed Elon Musk as “an unlearned man” in an IndieWire digital cover story as part of the actor’s continued press tour for “The Odyssey,” which has already earned him best supporting actor nominations from the Golden Globes and Critics’ Choice Awards this season. X owner and SpaceX founder Musk routinely spoke out against […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577/"
-        },
-        {
-          "headline": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
-          "summary": "Jason Momoa, Florence Pugh, Anya Taylor-Joy and Robert Pattinson also star in the conclusion of this epic screen adaptation of Frank Herbert’s classic sci-fi saga.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
-        },
-        {
           "headline": "'9 to 5,' 'Coming to America' and 'The Avengers' named to National Film Registry",
           "summary": "The Library of Congress announced Wednesday its 25 picks for the National Film Registry. The films are chosen for their cultural importance.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/09/nx-s1-6070587/films-added-to-the-library-of-congress-film-registry-2026"
+        },
+        {
+          "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "summary": "NAZA filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.'/> \"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
         }
       ]
     },
@@ -955,16 +955,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit",
+          "summary": "Cinema United and high-profile YouTubers are stepping forward ahead of a House of Representatives Ways & Means Committee hearing on Thursday.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/movie-theaters-creators-federal-film-tax-credit-1236773269/"
+        },
+        {
           "headline": "TF1, M6 Begin Merger Talks to Create French Broadcast Giant",
           "summary": "France's biggest free-to-air broadcaster is looking to buy the country's fourth-largest channel in the latest in a wave of consolidation sweeping Europe's TV industry.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/tf1-m6-merger-talks-create-french-tv-giant-1236773296/"
-        },
-        {
-          "headline": "Telemundo Shake Up: Javier Pons Named President With Luis Fernández Set to Retire Next Year",
-          "summary": "Fernández has led NBCUniversal's Spanish-language division for the past three years and will retire by next summer.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/new-telemundo-president-javier-pons-luis-fernandez-retires-1236773146/"
         },
         {
           "headline": "Comedian Matt Friend Sets Blame The Voices Stand-Up Tour For 2027",
@@ -991,16 +991,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Olivia Dean ‘Art of Loving’ Song Lawsuit Reaches Settlement to End Case Over Bill Withers Track",
-          "summary": "A tentative settlement has been struck to end a lawsuit alleging an Olivia Dean track stole material from the late Bill Withers ’ iconic “Just the Two of Us.” In a court filing on Wednesday (Dec. 9) obtained and first reported by Billboard , attorneys for both sides say they have “reached an agreement in principle for the amicable resolution of the case…",
+          "headline": "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
+          "summary": "Steve Schnur , worldwide president of music for Electronic Arts and a pioneer in music supervision for games, is set to receive the Legacy Award at the 2027 Guild of Music Supervisors Awards. The 17th annual awards ceremony will be held on Sunday, Feb.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/olivia-dean-art-of-loving-song-lawsuit-settlement/"
+          "url": "https://www.billboard.com/pro/steve-schnur-award-2027-guild-of-music-supervisors-awards/"
         },
         {
-          "headline": "Mase Thinks Druski’s New Netflix Show ‘Collect & Praise Is ‘ Very Dangerous’",
-          "summary": "Mase has some strong opinions about Druski ‘s new Netflix series Collect & Praise , in which the social media personality pokes fun at the megachurch ecosystem by playing a corrupt, money-hungry pastor who’s constantly scheming on his constituents alongside his deacon played by comedian Mike Epps. During a recent episode of It Is What It Is , Mase’s…",
+          "headline": "MusiCares Expands Program to Support Touring Professionals’ Health & Wellbeing",
+          "summary": "MusiCares has expanded its Resilience on the Road program, an initiative designed to increase access to healthcare, financial support and wellness resources for touring professionals. The initiative is guided by an advisory group led by Irving Azoff , chairman/CEO of The Azoff Company; tour manager Marty Hom ; and Coran Capshaw of Red Light Management.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/culture/tv-film/mase-druski-netflix-show-collect-praise-dangerous-1236400418/"
+          "url": "https://www.billboard.com/pro/musicares-expands-program-support-touring-pros-health/"
+        },
+        {
+          "headline": "A Twin Peaks Video Game Is Coming",
+          "summary": "With the blessing of David Lynch’s estate",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/"
         },
         {
           "headline": "Billy Strings, Julie Andrews Documentaries Set to Premiere at Sundance Film Festival",
@@ -1013,15 +1019,9 @@
           "summary": "The musician's former team at TaP Management denied her claims and planned to defend against them in court",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/ellie-goulding-withdraws-lawsuit-against-former-managers-1235672991/"
-        },
-        {
-          "headline": "Modern Baseball Announce 10th Anniversary Reissue of Holy Ghost",
-          "summary": "The beloved Philadelphia emo band has tacked on unreleased rarities, demos, and live tracks",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-09T18:41:16-05:00"
+  "updatedAt": "2026-12-09T19:45:17-05:00"
 }
