@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        },
+        {
+          "headline": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+          "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+        },
+        {
           "headline": "Cryptography for normies",
           "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
           "source": "The Verge",
@@ -18,22 +30,10 @@
           "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
         },
         {
-          "headline": "Meta adds paid plan to Edits with more storage and higher AI limits",
-          "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
-        },
-        {
           "headline": "Meet the man who designed Anthropic’s wild corporate structure",
           "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees…",
           "source": "The Verge",
           "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
-        },
-        {
-          "headline": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-          "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Missing motorcyclist found alive 7 days after crash in Montrose County",
-          "summary": "A man who crashed his motorcycle survived after he was found seven days later in Montrose County.",
+          "headline": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
+          "summary": "Hertz customers report being hit with big repair bills and other charges for minor damage detected by an AI scanning system. Sen.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/missing-motorcyclist-found-alive-7-days-after-crash-montrose-county-western-colorado/"
+          "url": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/"
+        },
+        {
+          "headline": "Nurse killed by inmate killed at correctional facility, officials say",
+          "summary": "A nurse was killed at a correctional facility in Tennessee on Wednesday, according to officials.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660"
+        },
+        {
+          "headline": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+          "summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses"
+        },
+        {
+          "headline": "Trump made honorary FBI agent as he visits Quantico",
+          "summary": "The designation is ceremonial in nature.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-named-honorary-fbi-agent-visits-quantico-source/story?id=138811509"
         },
         {
           "headline": "Nvidia's Jensen Huang returns to Capitol Hill for classified hearing",
           "summary": "The Nvidia executive returned to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
-        },
-        {
-          "headline": "Senate Majority Leader John Thune signals government shutdown is all but averted",
-          "summary": "Thune told reporters he'll try to send the House-passed bill to Trump's desk.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
-        },
-        {
-          "headline": "Canada has been quietly building its own foreign spy service, Mark Carney says",
-          "summary": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-          "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions. (Image credit: Julia Demaree Nikhinson)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131104738418553079",
+          "created_at": "2026-12-10T19:12:18.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US House Democrats introduce legislation to raise the federal minimum wage from $7.25 to $25 per hour.\n\nThis would mark a +245% increase in the federal minimum wage, which has remained unchanged since 2009.\n\nUnder the proposed legislation, a full-time minimum wage",
+          "url": "https://x.com/KobeissiLetter/status/2131104738418553079",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131102899916980589",
+          "created_at": "2026-12-10T19:04:59.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Bessent:\n\nWe've shown that the world does not need Iranian oil.\n\nOur Gulf allies have gotten out two billion barrels of crude. \n\nSince the summer, the Iranians have gotten out zero.",
+          "url": "https://x.com/Osint613/status/2131102899916980589",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131102230350590166",
+          "created_at": "2026-12-10T19:02:20.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Here’s your Daily dose of Human Events with @JackPosobiec. Tune in every M-F at 2PM ET. @HumanEventsLive https://t.co/Hwj9pHgsjt",
+          "url": "https://x.com/RealAmVoice/status/2131102230350590166",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131101139441778748",
+          "created_at": "2026-12-10T18:58:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, extends losses to nearly -6% on the day and erases all gains since Jensen Huang was reinstated as CEO.\n\nThe stock is now down -49% from its October 6th record high. https://t.co/TdGrM2A9rW",
+          "url": "https://x.com/KobeissiLetter/status/2131101139441778748",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131100739409944742",
+          "created_at": "2026-12-10T18:56:24.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡For all of history, nobody could repossess what you knew.\n\nRented intelligence can be repossessed.\n\nAs more of how people and companies think runs through AI, that capability lives on someone else's servers, under their rules, subject to their updates. A business that has run https://t.co/97BexKaGjH",
+          "url": "https://x.com/_The_Prophet__/status/2131100739409944742",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131100621470158875",
+          "created_at": "2026-12-10T18:55:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "What Are Your Thoughts On Netanyahu Leaving The Prime Minister's Office For Good? 🤔",
+          "url": "https://x.com/RealAmVoice/status/2131100621470158875",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131100389114249560",
+          "created_at": "2026-12-10T18:55:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "On paper this was a cybersecurity day: NBC reported a foreign adversary got into two US Cyber Command networks, the Air Force locked down its Platform One software system after Chinese code was reportedly found inside, and Dimon was on the Hill talking cyber risk. The stocks https://t.co/1yiXXuUKoa",
+          "url": "https://x.com/_Investinq/status/2131100389114249560",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131097905146593579",
+          "created_at": "2026-12-10T18:45:09.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "AI and robotics are gaining momentum.\n\nGlobal venture capital funding for robotics and physical AI companies hit a record $50.4 billion in the first 9 months of 2026.\n\nThis is already +92% higher than the entirety of 2025 and nearly 10 times the amount raised in 2020. https://t.co/YowANwhU5s https://t.co/97Z70FAWKG",
+          "url": "https://x.com/KobeissiLetter/status/2131097905146593579",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131097243348304078",
+          "created_at": "2026-12-10T18:42:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Do You Think AOC Can Win Chuck Schumer's Senate Seat? 🤔",
+          "url": "https://x.com/RealAmVoice/status/2131097243348304078",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131096822659813648",
           "created_at": "2026-12-10T18:40:51.000Z",
@@ -199,26 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131082307758862759",
-          "created_at": "2026-12-10T17:43:10.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran will soon use technology from captured American subsurface vessels against its enemies, an Iranian operations commander claimed. \n\nHe added that his team fully extracted the vessels' internal memory. Their storage location, origin and operational route were identified. https://t.co/vPUkFz5lJj https://t.co/egNnzgSrQA",
-          "url": "https://x.com/Osint613/status/2131082307758862759",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131081564406857758",
-          "created_at": "2026-12-10T17:40:13.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "JUST IN: Netanyahu has left the Prime Minister's Office, reportedly for the last time.\n\nThis video is spreading like wildfire on social media, showing Netanyahu leaving.\n\nhttps://t.co/oedc6j7rP4",
-          "url": "https://x.com/RealAmVoice/status/2131081564406857758",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131078618457452903",
           "created_at": "2026-12-10T17:28:30.000Z",
           "author_name": "The Kobeissi Letter",
@@ -237,16 +307,6 @@
           "url": "https://x.com/Timcast/status/2131078105783746615",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131076781293834591",
-          "created_at": "2026-12-10T17:21:12.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "THE TOOTSIES OF TOEVID-19 😳\n\nDid you hear about Fauci's foot fetish? Rand Paul has uncovered Fauci's messages and photos to assistant Patricia Conrad, \"nice feet\". 🤢\n\nWhich was worse; the diary or toevid-19? https://t.co/HqJIhbRn7D",
-          "url": "https://x.com/RealAmVoice/status/2131076781293834591",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131076634866237921",
@@ -299,26 +359,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131071428308975971",
-          "created_at": "2026-12-10T16:59:56.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US pending home sales fell -14% year-over-year in November, marking the biggest decline since May 2023.\n\nThis means US pending home sales fell by -1,385 units, to 300,860 units, their lowest since April 2020.\n\nThis marks the 7th consecutive monthly decline, totaling https://t.co/qc9oOluKpq",
-          "url": "https://x.com/KobeissiLetter/status/2131071428308975971",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131069590293905682",
-          "created_at": "2026-12-10T16:52:38.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Ro Khanna wants to amend the Constitution so MAMDANI can run for president. 🤡\n\nWhat a terrible can of worms this would be! \n\nhttps://t.co/9kJlnKXgUq",
-          "url": "https://x.com/RealAmVoice/status/2131069590293905682",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131065726026780673",
           "created_at": "2026-12-10T16:37:17.000Z",
           "author_name": "Matt Walsh",
@@ -355,26 +395,6 @@
           "author_handle": "LauraLoomer",
           "text": "They are all the same at the end of the day. https://t.co/C5mCK8JSJr",
           "url": "https://x.com/LauraLoomer/status/2131057623025742076",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131050298311335989",
-          "created_at": "2026-12-10T15:35:58.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The Dow Jones Industrial Average extends losses to over -1,000 points on the day after the Fed hikes rates and market volatility jumps. https://t.co/YqanrtbmSD",
-          "url": "https://x.com/KobeissiLetter/status/2131050298311335989",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131048045320216646",
-          "created_at": "2026-12-10T15:27:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "The Fed is finalizing its big bank capital overhaul today, and the relief came in a bit smaller than the drafts: capital for the largest banks falls 4.1% cumulatively, versus roughly 4.8% floated for Wall Street banks in March. The board split 4-3, with Jefferson, Cook and Barr https://t.co/4UrJRebrq9",
-          "url": "https://x.com/_Investinq/status/2131048045320216646",
           "verified": true,
           "verified_type": "blue"
         },
@@ -417,16 +437,6 @@
           "url": "https://x.com/ClayTravis/status/2131040221848592846",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131038044878725370",
-          "created_at": "2026-12-10T14:47:17.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The Nasdaq 100 erases all losses and turns green on the day as investors buy the dip in technology stocks. https://t.co/HzZMhZmrVi",
-          "url": "https://x.com/KobeissiLetter/status/2131038044878725370",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131032803538272582",
@@ -765,6 +775,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+          "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions. (Image credit: Julia Demaree Nikhinson)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+        },
+        {
           "headline": "Thune says Senate will vote on House bill to avoid shutdown",
           "summary": "Senate Majority Leader John Thune said the chamber plans to move forward with a House-passed measure to keep the government funded.",
           "source": "CBS News",
@@ -787,12 +803,6 @@
           "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee. (Image credit: JOSE LUIS MAGANA)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
-        },
-        {
-          "headline": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
-          "summary": "Days after President Trump signed BAAJA, the DOJ argued a court now has less power to block his golf course redesign. Legal experts see it as an early test of a new administration strategy.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj"
         }
       ]
     },
@@ -801,28 +811,28 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Stocks tumble as investors fret over inflation and interest rates",
-          "summary": "Dow dives more than 1,000 points and other stock indexes slide as new economic data shows inflation remains hot.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
-        },
-        {
-          "headline": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-          "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+          "headline": "Here's the inflation breakdown for November 2026 — in one chart",
+          "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
         },
         {
-          "headline": "Million of Nutribullet blenders recalled after hundreds of injuries",
+          "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+          "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+        },
+        {
+          "headline": "Millions of Nutribullet blenders recalled after hundreds of injuries",
           "summary": "Product safety regulators said the blenders, which were sold at major retailers such as Amazon and Walmart, can overpressurize.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/"
         },
         {
-          "headline": "My biggest investing mistake of 2026 — and what I learned from it",
-          "summary": "You must mitigate mistakes to control risk, and controlling risk can be the most important part of trading and investing.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html"
+          "headline": "Stocks tumble as investors fret over inflation and interest rates",
+          "summary": "Dow dives more than 1,000 points and other stock indexes slide as new economic data shows inflation remains hot.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
         },
         {
           "headline": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
@@ -837,10 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Greg Maddux 1993 Season Tops All Braves Debut Years",
-          "summary": "Fans watch the game during Indian Valley's 34-20 win against Shelby in a Division IV state final on Saturday, Dec. 5, 2026, at Tom Benson Hall of Fame Stadium in Canton, Ohio.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/greg-maddux-1993-season-tops-182612103.html"
+          "headline": "Grading every Big Ten team after first month of action: Top takeaways, new studs, early concerns",
+          "summary": "The Big Ten has two of the best teams in the country, but not the quality of depth in the middle of the conference compared to previous seasons",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/big-ten-basketball-grades-first-month-illinois-michigan-state/"
         },
         {
           "headline": "Pereira expects heavyweight title shot if he beats Pavlovich",
@@ -873,20 +883,20 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical",
-          "summary": "The unfiltered filmmaker goes deep on his Oscar underdog, \"frustrating\" conversations around box office and AI, and running his first full-fledged campaign.",
+          "headline": "Ben Whishaw Joins Zendaya in Alex Garland’s New Sci-Fi Movie for A24 (Exclusive)",
+          "summary": "Emma D'Arcy also stars in the untitled feature that is aiming to launch production next year.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066/"
         },
         {
-          "headline": "‘Dune: Part Three’ Cinematographer Linus Sandgren on Shooting With Different Formats, From Film to Imax",
-          "summary": "Sandgren replaced Greig Fraser, who was the director of photography on parts one and two.",
+          "headline": "Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”",
+          "summary": "‘The Brothers McMullan’ director is at the Tribeca Lisboa Festival to screen his latest movie, ‘Finnegan’s Foursome.’",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/edward-burns-backs-federal-film-tax-credit-1236774093/"
         },
         {
           "headline": "James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct ‘Two Event-Scale Theatrical Tentpoles’",
-          "summary": "James Cameron is getting into business with Skydance. The director of “Titanic” and “Avatar” has signed an exclusive partnership with the sprawling company.",
+          "summary": "James Cameron is getting into business with Skydance. The blockbuster director of “Titanic” and “Avatar” and his company Lightstorm have signed an exclusive partnership with the sprawling conglomerate.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/"
         },
@@ -909,22 +919,22 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Love Story’ Star Sarah Pidgeon Joins ‘The Corrections’ Series at Netflix",
-          "summary": "Sarah Pidgeon has joined “The Corrections” series adaptation at Netflix, Variety has learned. Pidgeon will star in the series alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, and Ebon Moss-Bachrach.",
+          "headline": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
+          "summary": "Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738/"
+          "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/"
+        },
+        {
+          "headline": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
+          "summary": "Netflix‘s The Corrections has rounded out its core cast with another high-profile hire. Sarah Pidgeon, coming off an Emmy nomination for her breakout role in FX’s Love Story: John F.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948/"
         },
         {
           "headline": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’",
           "summary": "EXCLUSIVE: Comedy Dynamics will release Open. Now., the debut stand-up comedy special from comedian, actor and television writer Feraz Ozel, on Prime Video, Apple TV and more on Tuesday, December 15.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915/"
-        },
-        {
-          "headline": "Lena Dunham Exits Broadway’s ’10 Things I Hate About You’ Musical As Book Writer Citing Schedule Conflicts",
-          "summary": "Lena Dunham will no longer be writing the book for the upcoming Broadway musical adaptation of 10 Things I Hate About You, producers announced today, citing scheduling conflicts. Dunham, described in the announcement as “one of the driving forces” behind the creation of the project, will segue into a producer role for the musical, scheduled […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/lena-dunham-broadways-10-things-i-hate-about-you-1237246865/"
         },
         {
           "headline": "The Most Influential Shows of NBC’s First 100 Years",
@@ -944,6 +954,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "Linden Entertainment Signs ‘The Mummy: Book Of The Dead’s Tara Emad",
+          "summary": "EXCLUSIVE: Linden Entertainment has signed Tara Emad, the Egyptian-Montenegrin actress who’s set to make her Hollywood debut in Matt Bettinelli and Olpin Tyler Gillett’s The Mummy: Book of The Dead, starring alongside Academy Award winners Brendan Fraser and Rachel Weisz. Plot and character details for the film have been kept under wraps.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952/"
+        },
         {
           "headline": "Get Big or Die Trying: Europe’s TV Giants Race to Merge, But Will Scale Be Enough?",
           "summary": "TF1's proposed takeover of M6, RTL's Sky Deutschland deal and Sky's pact for ITV's broadcast business reflect a scramble as audiences and ad dollars shift to streaming and YouTube.",
@@ -967,12 +983,6 @@
           "summary": "Spotter, Tubi and Rock Squad have expanded their partnership with four new exclusive titles arriving on Tubi starting Dec. 16.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/tubi-spotter-and-rock-squad-expand-partnership-1236970640/"
-        },
-        {
-          "headline": "AMC Global To Handle Sales For Lionsgate FAST Channels Via New Partnership",
-          "summary": "AMC Global Media will handle advertising sales for Lionsgate’s 27 FAST channels operating in the U.S. under a new partnership struck by the media companies.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/amc-global-ad-sales-lionsgate-fast-channels-1237246583/"
         }
       ]
     },
@@ -981,16 +991,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Publishing Briefs: Pete Townshend and Questlove Join Primary Wave’s Artist Advisory Board",
-          "summary": "Primary Wave has launched the Artist Advisory Board, which will be joined by Pete Townshend and Questlove. David Simoné has been appointed as chairman of the board.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/publishing-briefs-pete-townshend-questlove-primary-wave/"
+          "headline": "Charli XCX Looks Back on 2026 (and Razzes John Summit)",
+          "summary": "\"I always knew that my work from the mid-2010s, alongside that of my peers, was part of something interesting, helping pave the way for a different type of pop star to be front and centre,\" she writes",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/charli-xcx-2026-wuthering-heights-music-fashion-film-essay-1235673518/"
         },
         {
-          "headline": "Slash Offering 15 Classic Guitars From Collection to Raise Funds for Mental Health Support",
-          "summary": "Slash is offering up 15 of his classic electric guitars as part of his first-ever charity auction. The Strings of Impact sale, which will help raise funds and awareness for mental health support, suicide prevention and musicians in need will kick off on Friday (Dec.",
+          "headline": "Olivia Dean Brings Elegance & Bops to Her Soulful Tiny Desk Concert: ‘I’ve Been Waiting to Do This’",
+          "summary": "Olivia Dean had been waiting years to get her chance to perform a Tiny Desk Concert , but — ahem — “A Couple Minutes” delay was more than worth it for the fans, as the British singer’s refreshing debut at the NPR office in Washington, D.C., was released on Thursday (Dec. 10).",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/rock/slash-15-guitars-auction-raise-funds-mental-health-support-1236401932/"
+          "url": "https://www.billboard.com/music/pop/olivia-dean-tiny-desk-concert-debut-1236401946/"
+        },
+        {
+          "headline": "Zendaya Channels Mother Monster in Iconic Throwback Lady Gaga Look at ‘Dune: Part 3’ Premiere",
+          "summary": "Ra-ra-ah-ah-ah, roma-roma-ma, Zendaya , ooh, la-la! The Dune star wants Lady Gaga ‘s bad romance.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/zendaya-lady-gaga-bad-romance-look-dune-part-3-premiere-1236401974/"
         },
         {
           "headline": "Tiny Desk Radio: Damian 'Jr. Gong' Marley, Corinne Bailey Rae, Sting and Shaggy",
@@ -1000,18 +1016,12 @@
         },
         {
           "headline": "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
-          "summary": "Austin fest will put an \"even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.\"",
+          "summary": "Austin fest will put an “even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.”",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/"
-        },
-        {
-          "headline": "Olivia Dean: Tiny Desk Concert",
-          "summary": "Olivia Dean's been everywhere and now she's here. The British singer-songwriter delivers the most magnetic set performed at NPR headquarters this year.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/g-s1-155513/olivia-dean-tiny-desk-concert"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-10T13:43:13-05:00"
+  "updatedAt": "2026-12-10T14:14:42-05:00"
 }
