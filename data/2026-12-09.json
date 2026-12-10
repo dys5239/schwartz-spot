@@ -89,16 +89,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2130860031889625427",
-          "created_at": "2026-12-10T02:59:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TURNING POINT TONIGHT https://t.co/AyBqJBChD5",
-          "url": "https://x.com/RealAmVoice/status/2130860031889625427",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2130853004362354701",
           "created_at": "2026-12-10T02:32:00.000Z",
           "author_name": "Sport & State",
@@ -175,6 +165,16 @@
           "author_handle": "RealAmVoice",
           "text": "TRUMP ON IRAN: ‘THEY’RE IN DEEP TROUBLE, AND WE’RE GOING TO KEEP IT THAT WAY’\n\n@POTUS highlights the strength of the U.S.-Israeli military partnership and the significant damage inflicted on Iran’s military capabilities.\n\nTrump doubles down on his commitment to preventing Iran https://t.co/vxBRRDXkLn",
           "url": "https://x.com/RealAmVoice/status/2130843789321179351",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2130842451111710884",
+          "created_at": "2026-12-10T01:50:04.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TRUMP HIGHLIGHTS GOLAN HEIGHTS RECOGNITION AND HOSTAGE RECOVERY\n\n@POTUS highlights his recognition of Israeli sovereignty over the Golan Heights, noting that it went beyond his original campaign promises.\n\n“You know, I've done more than I promised.”\n\nTrump also recalls emotional https://t.co/9gpiXCxSnE",
+          "url": "https://x.com/RealAmVoice/status/2130842451111710884",
           "verified": true,
           "verified_type": "business"
         },
@@ -801,6 +801,12 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+          "summary": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
+        },
+        {
           "headline": "Fed raises rates despite Trump's push for cuts",
           "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
           "source": "CBS News",
@@ -823,12 +829,6 @@
           "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
-        },
-        {
-          "headline": "Senate stumbles on funding proposal, as shutdown looms",
-          "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
         }
       ]
     },
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Ava Heiden's 17 points, 13 rebounds help No. 8 Iowa to a 65-51 win over Iowa State",
-          "summary": "IOWA CITY, Iowa (AP) — Ava Heiden had 17 points and 13 rebounds, and No. 8 Iowa continued its dominance over rival Iowa State with a 65-51 win on Wednesday night.",
+          "headline": "Baylor has 5 in double-figure scoring, beats Queens University 85-60",
+          "summary": "WACO, Texas (AP) — Isaac Celiscar scored 17 points and grabbed eight rebounds to lead Baylor to an 85-60 victory over Queens University on Wednesday night. Baylor built a two-point halftime advantage and used a 17-4 run in the second half for a 73-50 lead with 6:14 remaining.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/ava-heidens-17-points-13-030411165.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/baylor-5-double-figure-scoring-032749240.html"
         },
         {
-          "headline": "Gracie Merkle's 17 points lead No. 14 Minnesota women over Northern Iowa 84-46",
-          "summary": "MINNEAPOLIS (AP) — Gracie Merkle scored 17 points on perfect 8-of-8 shooting, and No. 14 Minnesota remained unbeaten with an 84-46 win over Northern Iowa on Wednesday night.",
+          "headline": "Liz Schepers, Abby Newhook help Fleet double up Charge 4-2 in home opener",
+          "summary": "BOSTON (AP) — Liz Schepers scored a pair of power-play goals and Abby Newhook added a goal and three assists to rally the Boston Fleet to a 4-2 victory over the Ottawa Charge on Wednesday night in a home opener at Agganis Arena. Susanna Tapani had the go-ahead goal in the third period and reigning MVP Aerin Frankel had three of her 24 saves in the final…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/gracie-merkles-17-points-lead-025716007.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/liz-schepers-abby-newhook-help-032214786.html"
         },
         {
           "headline": "Week 14 clinch scenarios for NFL playoffs: How two teams can punch their postseason ticket",
@@ -873,6 +873,12 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
+          "summary": "On a chilly Wednesday evening, a crowd of buttoned-up media and entertainment types descended upon Capitale in Lower Manhattan for A Year in Time — a ritzy gala event honoring “the transformative leadership and impact that defined the past year, featuring keynote conversations with some of the year’s most influential newsmakers.” Following performances…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/"
+        },
+        {
           "headline": "Robert Downey Jr. Would ‘Rip’ Up ‘Iron Man’ Script Pages and Shout ‘This Is S—,’ Recalls Gwyneth Paltrow: We ‘Did a Lot of Improvising’",
           "summary": "It was an “Iron Man” reunion on Gwyneth Paltrow’s “Goop Guide” podcast Wednesday as the actress was joined by Robert Downey Jr. to talk about all things “Avengers: Doomsday,” their 30-year friendship and retread their experiences playing Pepper Potts and Tony Stark in the Marvel superhero flick.",
           "source": "Variety",
@@ -891,12 +897,6 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/traces-of-justice-detective-chinatown-director-1236771542/"
         },
         {
-          "headline": "Florian Zeller on Finding a ‘Delicate, Almost Feminine’ Side of Javier Bardem for ‘Bunker’ and the Cat With Anthony Hopkins’ Eyes",
-          "summary": "Javier Bardem hasn’t been this good in over a decade. That’s how my conversation begins with Oscar winner Florian Zeller, the writer and director of “Bunker,” which world premiered at the Venice Film Festival back in Sept.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/awards/florian-zeller-bunker-javier-bardem-anthony-hopkins-cat-1236969349/"
-        },
-        {
           "headline": "'9 to 5,' 'Coming to America' and 'The Avengers' named to National Film Registry",
           "summary": "The Library of Congress announced Wednesday its 25 picks for the National Film Registry. The films are chosen for their cultural importance.",
           "source": "NPR",
@@ -908,6 +908,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "TPEC Changes Name, Extends Membership Beyond TV Publicity",
+          "summary": "The Television Publicity Executive Committee — commonly known as “TPEC” — announced Wednesday that it had officially changed its name to The Publicists in Entertainment Collective (TPEC). “The new identity was selected to reflect the expanding television business, with the organization now including publicists in all areas of programming PR, including…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/tpec-changes-name-extends-membership-awards-1236970968/"
+        },
         {
           "headline": "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
           "summary": "Marlyne Barrett was remembered by her Chicago Med family on Wednesday. A title card was revealed at the end of tonight’s episode: “Last Christmas I Gave You My Heart…” that read, “In memory of Marlyne Barrett.” Tonight’s fall finale is the first episode to air since Barrett’s death on December 5th after a brief illness.",
@@ -925,12 +931,6 @@
           "summary": "A “Wheel of Fortune” contestant just set the record for the longest winning streak in show history. Contestant and North Carolina teacher Blake Roberson set a record with his seven-night winning streak.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/wheel-of-fortune-contestant-holiday-record-win-streak-1236970807/"
-        },
-        {
-          "headline": "France’s TF1 Moves to Acquire M6 in $2.1 Billion Deal: ‘To Compete With Global Tech Platforms, We Also Need Scale’",
-          "summary": "Four years after their planned merger fell apart over antitrust concerns, France’s two biggest commercial broadcasters, TF1 and M6, are giving it another shot at consolidation, this time through an acquisition. TF1, its parent company Bouygues and M6’s largest shareholder RTL Group have entered into exclusive negotiations for TF1 to acquire M6 in a deal […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/french-broadcasting-tf1-m6-revive-2-1-billion-merger-1236970825/"
         },
         {
           "headline": "For Better or for Worse, ‘All’s Fair’ Became a Parody of Itself in Season 2",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T22:13:14-05:00"
+  "updatedAt": "2026-12-09T22:42:31-05:00"
 }
