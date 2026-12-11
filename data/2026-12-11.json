@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Iran orders second nationwide shutdown in a week",
-          "summary": "Iran orders second shutdown in a week amid efforts to save fuel, as their Yemeni Houthi allies tell Riyadh residents to evacuate.",
+          "headline": "U.S. military destroys alleged \"narco sub,\" killing 2 people",
+          "summary": "The strike was the second one this week on an alleged trafficking vessel after SOCOM sank a ship in the Caribbean​ on Sunday.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/"
+          "url": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/"
         },
         {
-          "headline": "Eamonn Holmes death like losing a member of my family, says Hunniford",
-          "summary": "The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
+          "headline": "Catherine hosts annual royal carol service at Westminster Abbey",
+          "summary": "The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Appeals court upholds ruling Hegseth can't punish Kelly for unlawful orders video",
-          "summary": "Kelly and other lawmakers told service members they can refuse unlawful orders.",
+          "headline": "Russian strike on passenger bus in Ukraine kills at least 20, injures 11: Officials",
+          "summary": "At least 20 people were killed and 11 injured after Russian forces struck a passenger bus in the southeastern Ukrainian city of Zaporizhzhia, local authorities said.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147"
+          "url": "https://abcnews.com/International/4-killed-car-explosion-central-kyiv-ukraines-police/story?id=138842503"
         },
         {
-          "headline": "Senate taking test vote on funding bill to avoid shutdown",
-          "summary": "The Senate is taking up the House-passed measure before it can go to Trump.",
+          "headline": "Senate easily advances government funding in key test vote",
+          "summary": "The timing for the final vote is still not clear.",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
         },
         {
-          "headline": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-          "summary": "Where can you watch the fight, will the bars be open, and will there be trains?",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss"
+          "headline": "Israel reacts to Eisenkot's new government, Netanyahu's ousting",
+          "summary": "Israelis are reacting to their newly formed government and the ousting of former Prime Minister Benjamin Netanyahu. Journalist Anouk Lorie joins with more.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/israel-reacts-to-eisenkots-new-government-netanyahus-ousting/"
         }
       ]
     },
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131440206272168081",
+          "created_at": "2026-12-11T17:25:20.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Netflix wins U.S. broadcast rights to the 2030 and 2034 Men's World Cups, AP reports. https://t.co/11YZEpeDT8",
+          "url": "https://x.com/Osint613/status/2131440206272168081",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2131437252454588587",
           "created_at": "2026-12-11T17:13:35.000Z",
@@ -395,16 +405,6 @@
           "author_handle": "SportNState",
           "text": "Mamdani wants to “Tax the Rich.” But what happens when your city’s pro athletes are its most geographically mobile millionaires?\n\n@mattyfoles spoke with a sports agent about how New York’s proposed tax hikes could impact free agency, franchise operations, and competitive balance",
           "url": "https://x.com/SportNState/status/2131393932017766502",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131391176934863216",
-          "created_at": "2026-12-11T14:10:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu pledged to support Eisenkot in any action against Iran and urged him to act against Iran, according to Israeli media. He also told Eisenkot not to withdraw from the security lines in Lebanon, Syria and Gaza.",
-          "url": "https://x.com/Osint613/status/2131391176934863216",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,6 +775,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Senate advances bill to avoid shutdown, teeing up final vote",
+          "summary": "The Senate advanced a House-passed measure on Friday to keep the government funded and avoid a shutdown, teeing up a final vote.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+        },
+        {
           "headline": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
           "summary": "An appeals court backed a federal judge who blocked Defense Secretary Pete Hegseth from retaliating against Sen. Mark Kelly for urging service members to “refuse illegal orders.”",
           "source": "NBC News",
@@ -797,12 +803,6 @@
           "summary": "President Donald Trump is hosting world leaders at his Miami-area golf course next week, and it shows how the former real estate mogul has mixed his personal properties with the trappings of the presidency",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/trump-mixes-properties-presidency-g20-decry-bad-optics-138844829"
-        },
-        {
-          "headline": "A federal THC ban is a buzzkill for customers and businesses",
-          "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (Image credit: Bill Chappell/NPR)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
         }
       ]
     },
@@ -811,16 +811,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-          "summary": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
+          "headline": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+          "summary": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
         },
         {
-          "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
-          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+          "headline": "Congress gets closer to averting government shutdown after Senate vote",
+          "summary": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html"
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+        },
+        {
+          "headline": "South African police: Teen flew to Hong Kong without having travel documents checked",
+          "summary": "South African authorities say that a teenager boarded a Cathay Pacific flight last week and flew to Hong Kong without having his travel documents checked",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/south-african-police-16-year-flew-hong-kong-138852252"
         },
         {
           "headline": "Principal Financial 401(k) plan users locked out of their accounts",
@@ -833,12 +839,6 @@
           "summary": "Nvidia CEO Jensen Huang faced more questions from lawmakers on the House Intelligence Committee at a closed-door meeting Thursday. Jo Ling Kent has more.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/fallout-from-nvidia-continues-after-jensen-huangs-closed-door-testimony-before-house-panel/"
-        },
-        {
-          "headline": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-          "summary": "A self-described ethical hacker claims to have published the passports of celebrities and world leaders, including OpenAI chief Sam Altman and Prince Harry",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626"
         }
       ]
     },
@@ -847,16 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Saints will need another strong rushing performance to beat Panthers",
-          "summary": "For the third time in four weeks, the New Orleans Saints will be on the road when they travel to take on the Carolina Panthers . The Saints come into this game at 3-9, losers of four straight and with one more loss officially eliminating them from postseason contention.",
+          "headline": "Packers relied on man coverage and 6-man blitzes in win over Saints",
+          "summary": "NEW ORLEANS, LA - DECEMBER 6: Xavier McKinney #29 of the Green Bay Packers intercepts a pass intended for Chris Olave #12 of the New Orleans Saints during the second half of a game at Caesars Superdome on December 6, 2026, in New Orleans, Louisiana. (Photo by Derick Hingle/Icon Sportswire via Getty Images) | Icon Sportswire via Getty Images The Green Bay…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/saints-another-strong-rushing-performance-170614644.html"
-        },
-        {
-          "headline": "Lions name Amon-Ra St. Brown as Walter Payton NFL Man of the Year Club Winner",
-          "summary": "The Detroit Lions recognized wide receiver Amon-Ra St. Brown as their 2026 Walter Payton NFL Man of the Year Club Winner.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/lions-name-amon-ra-st-170128309.html"
+          "url": "https://sports.yahoo.com/nfl/articles/packers-relied-man-coverage-6-173000532.html"
         },
         {
           "headline": "Spurs, Celtics decide NBA Cup winner at Indianapolis' historic Hinkle Fieldhouse",
@@ -871,10 +865,16 @@
           "url": "https://abcnews.com/Sports/wireStory/mammoth-beat-blues-3-1-5th-straight-home-138838102"
         },
         {
-          "headline": "Why Thunder believe 'things are slowing down' for Ajay Mitchell after win over Suns",
-          "summary": "Navigating the pick-and-roll, Ajay Mitchell hopped-skipped over to an open sliver of space inside the paint. He went up for the driving layup that banked in.",
+          "headline": "Predators beat Vancouver 5-1 for NHL-worst Canucks' 9th straight loss",
+          "summary": "Ryan O’Reilly scored twice and had an assist, Roman Josi also had two goals and the Nashville Predators beat Vancouver 5-1 on Thursday night, handing the NHL-worst Canucks their ninth straight loss",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/predators-beat-vancouver-5-1-nhl-worst-canucks-138838103"
+        },
+        {
+          "headline": "Kirk Cousins Melts Down on the Bench After Throwing Brutal Interception in Viral ‘Thursday Night Football’ Moment",
+          "summary": "Kirk Cousins on Dec. 10, 2026 Credit: Amazon Prime Video NEED TO KNOW Kirk Cousins had a hilarious reaction on the sidelines after throwing an interception in the Vikings game on Dec.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/why-thunder-believe-things-slowing-170004597.html"
+          "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-melts-down-bench-173605515.html"
         }
       ]
     },
@@ -883,28 +883,28 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Ian McKellen and Channing Tatum Didn’t Understand a Key ‘Avengers: Doomsday’ Moment While Filming: ‘Do You Know What’s Going on in This Scene?’",
-          "summary": "Ian McKellen is playing Magneto again in the upcoming “Avengers: Doomsday,” but the complex lore of the comic book series left him and his co-star Channing Tatum confused during a key part. His “Doomsday” co-stars Simu Liu and Tatum were being interviewed by Kino TV when Liu brought up a story about working alongside McKellen […]",
+          "headline": "‘George Michael: The Faith Tour’ Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie",
+          "summary": "George Michael isn’t just a great entertainer — he’s an ecstatic being. He’s a whirling, twirling go-go macho diva who turns his funk-pop grooves into a kind of sacrament.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/ian-mckellen-channing-tatum-avengers-doomsday-1236972435/"
+          "url": "https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355/"
+        },
+        {
+          "headline": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music",
+          "summary": "The “Avengers: Doomsday” soundtrack has been released on streaming platforms. The score is composed by Alan Silvestri, who is no stranger to the Marvel Cinematic Universe.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550/"
+        },
+        {
+          "headline": "Ludwig Göransson Built ‘The Odyssey’ Score With 35 Bronze Gongs and an Ancient Flute",
+          "summary": "The composer tracked down rare instruments, recorded Albanian shepherds and layered James Blake’s voice into the music to create sounds audiences hadn’t heard before.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-odyssey-ludwiggoransson-score-greece-1236769980/"
         },
         {
           "headline": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
           "summary": "“Who is going to play 100-year-old Marilyn Monroe if not Ellen Burstyn?” the filmmaker says of the legendary actress.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/"
-        },
-        {
-          "headline": "‘Mother Bhumi’ Director Chong Keat Aun Unveils Comfort Women Drama, ‘Comb Sister’ Film at Hainan Festival",
-          "summary": "Malaysian director Chong Keat Aun (“Mother Bhumi”) unveiled two features in development at the Hainan Island International Film Festival: a film about Malaysia’s last “comb sister” and a World War II drama about comfort women in Kuala Lumpur. He presented the projects at “Dialogue on Film and Cultural Cooperation in Southeast Asia,” a panel at […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/mother-bhumi-director-chong-keat-aun-two-new-films-hainan-1236972521/"
-        },
-        {
-          "headline": "Alec Baldwin Says Donald Trump Has Left Americans “Spiritually Exhausted”",
-          "summary": "The '30 Rock' actor said the U.S. midterm elections signaled the start of “trying to shake that off” while appearing at the Tribeca Lisboa Festival in Portugal.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/alec-baldwin-trump-era-spiritually-exhausted-1236774825/"
         },
         {
           "headline": "In 'The Debut,' middling musical theater proves magical",
@@ -919,10 +919,22 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "J.K. Rowling Will Not Attend ‘Harry Potter’ Series World Premiere in London",
-          "summary": "J.K. Rowling will not be in attendance at the world premiere of HBO’s “Harry Potter” series in London next week.",
+          "headline": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
+          "summary": "Netflix is closing in on securing rights to the 2030 and 2034 FIFA World Cup soccer tournaments, according to a statement Friday from rival bidder Fox Sports. Neither FIFA nor Netflix could confirm a deal for the rights when contacted by Deadline, with Netflix declining to comment.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/"
+        },
+        {
+          "headline": "‘From’ Wraps Production on Fifth and Final Season",
+          "summary": "The MGM+ horror series “From” has wrapped production on its fifth and final season. The cast shared the news in an Instagram post on the show’s official account.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/jk-rowling-harry-potter-premiere-london-1236972496/"
+          "url": "https://variety.com/2026/tv/news/from-final-season-5-production-wrap-1236972577/"
+        },
+        {
+          "headline": "J.K. Rowling Won’t Attend HBO’s ‘Harry Potter’ Premiere Amid Controversy",
+          "summary": "The divisive author says she's skipping the debut season's world premiere in London.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-hbo-harry-potter-premiere-1236774876/"
         },
         {
           "headline": "Anthropic CEO Dario Amodei Doesn’t Like ‘SNL’ Impression but Says Tech Billionaires ‘Have Thin Skin’ Regarding Media Portrayal: ‘You Need to Be a Grown-Up About It’",
@@ -935,18 +947,6 @@
           "summary": "EXCLUSIVE: Comedian Jonnie W. is set to release a new hour, Right Where You Belong, on YouTube at 8 a.m.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/jonnie-w-comedy-special-youtube-premiere-date-1237247580/"
-        },
-        {
-          "headline": "Lucien Laviscount Felt Destined for Alfie in ‘Emily in Paris.’ Now He’s Deciding What’s Next",
-          "summary": "As the hit Netflix series prepares to conclude with its sixth and final season, it's a bittersweet goodbye for his character, Alfie, but only the beginning for Laviscount, who scored his breakout moment on the Lily Collins-led show.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/lucien-laviscount-emily-in-paris-s6-tyler-perry-interview-1236772340/"
-        },
-        {
-          "headline": "Prime Video Gives Heartland Twist To NBA Cup Final As League Ratings Surge",
-          "summary": "Three years after being greeted with skepticism, the NBA Cup has evolved into a significant event on the sports calendar, thanks in no small part to Amazon Prime Video. Tonight, the tournament’s championship game will see the Boston Celtics take on the San Antonio Spurs at Hinkle Fieldhouse.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/nba-cup-final-amazon-prime-video-1237247220/"
         }
       ]
     },
@@ -991,6 +991,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Hear Dead Man’s Bones’ New Song “Blue Light”",
+          "summary": "The second comeback single from Ryan Gosling and Zach Shields’ ooky-spooky folk duo",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/hear-dead-mans-bones-new-song-blue-light/"
+        },
+        {
           "headline": "Cameron Whitcomb & Wyatt Flores Get Candid About Fame, Loneliness & Mental Health | Billboard",
           "summary": "This is partner content. What happens when the stage lights go down?",
           "source": "Billboard",
@@ -1013,15 +1019,9 @@
           "summary": "Carlile, alongside bandmates Tim and Phil Hanseroth, performed a harmony-laden cover of “I’ll Be There For You” at the network’s centennial celebration",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/brandi-carlile-covers-friends-theme-ill-be-there-for-you-1235674371/"
-        },
-        {
-          "headline": "MJ Lenderman Shares Holiday Song “J. Christmas”",
-          "summary": "“Santa and the mall cops/All said goodbye to joy”",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-11T12:17:30-05:00"
+  "updatedAt": "2026-12-11T12:48:59-05:00"
 }
