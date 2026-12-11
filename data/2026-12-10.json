@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Nurse killed by inmate at Tennessee prison, authorities say",
+          "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
+        },
+        {
           "headline": "Chris Mason: Five big moments for PM before Christmas break",
           "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.",
           "source": "BBC News",
@@ -64,12 +70,6 @@
           "summary": "Lawmakers expressed disgust and frustration after Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door hearing on Thursday, which they say left many questions unanswered. Patrick McGee, a contributing writer at The Free Press, joins CBS News to share more.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/"
-        },
-        {
-          "headline": "Nicky Hilton apologizes after blasting her nanny for ordering a lobster salad",
-          "summary": "After facing online backlash, Heiress Nicky Hilton has apologized for comments she made on a podcast criticizing her nanny for ordering a $54 lobster salad. Jason Frank, a writer at Vulture, joins \"The Daily Report\" to discuss.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/nicky-hilton-apologizes-for-blasting-her-nanny-for-ordering-a-lobster-salad/"
         }
       ]
     },
@@ -79,12 +79,22 @@
       "stories": [],
       "posts": [
         {
-          "id": "2131208340177113166",
-          "created_at": "2026-12-11T02:03:58.000Z",
+          "id": "2131214425826734464",
+          "created_at": "2026-12-11T02:28:09.000Z",
           "author_name": "OutKick",
           "author_handle": "Outkick",
-          "text": "Kirk Cousins throwing picks to the Pats defense  https://t.co/PTuoIBa6uz",
-          "url": "https://x.com/Outkick/status/2131208340177113166",
+          "text": "Tommy DeVito decided it was his turn to get in on the pick party  https://t.co/JxF756QXYR",
+          "url": "https://x.com/Outkick/status/2131214425826734464",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131211131658318107",
+          "created_at": "2026-12-11T02:15:04.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: South Korea’s KOSPI falls nearly -5% as the selloff in technology stocks spreads to Asian markets. https://t.co/jb0l9ASMaq",
+          "url": "https://x.com/KobeissiLetter/status/2131211131658318107",
           "verified": true,
           "verified_type": "business"
         },
@@ -415,16 +425,6 @@
           "author_handle": "KobeissiLetter",
           "text": "Full Statement Below:\n\n\"Chairman Crawford, Vice Chairman Kelly, Ranking Member Himes, and members of the Committee, thank you for the opportunity to be here today and to answer your questions.\n\nI want to begin by taking responsibility.\n\nMy affair with Alice Huang was a serious",
           "url": "https://x.com/KobeissiLetter/status/2131156732319563921",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131156536311366076",
-          "created_at": "2026-12-10T22:38:07.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang's full statement to the US House Intelligence Committee has been released.\n\nKey takeaways from the statement:\n\n1. Huang apologizes for his affair and acknowledges \"poor judgment\" regarding security\n\n2. Huang says he has seen \"no evidence\"",
-          "url": "https://x.com/KobeissiLetter/status/2131156536311366076",
           "verified": true,
           "verified_type": "business"
         },
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Houston Rockets jersey history No. 52 - Chuck Nevitt (1982-83, '88-90)",
-          "summary": "The Houston Rockets have had players donning a total of 52 different jersey numbers (and have one not part of any numerical series for Houston assistant coach and general manager Carroll Dawson) since their founding at the start of the 1967-68 season, worn by just under 500 players in the course of Rockets history. To honor all of the players who wore…",
+          "headline": "Ben Hammond, Isaiah Elohim each score 17 and Virginia Tech dismantles Maryland Eastern Shore 83-51",
+          "summary": "BLACKSBURG, Va. (AP) — Ben Hammond had 17 points and 10 assists, Isaiah Elohim also scored 17 points and Virginia Tech rolled past Maryland Eastern Shore 83-51 on Thursday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/houston-rockets-jersey-history-no-020016881.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ben-hammond-isaiah-elohim-score-022252383.html"
+        },
+        {
+          "headline": "4 keys for Celtics to beat Spurs in NBA Cup Final",
+          "summary": "appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/4-keys-celtics-beat-spurs-021233340.html"
         },
         {
           "headline": "Wake Forest built a winner, then college football's food chain swallowed it whole",
@@ -879,12 +885,6 @@
           "summary": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Fears scores 23 points and No. 4 Michigan State pulls away for a 76-66 win over Maryland",
-          "summary": "Jeremy Fears Jr. scored 23 points and No.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/fears-scores-23-points-4-michigan-state-pulls-138806592"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘The Lord of the Rings: Legolas’ Video Game in the Works From Crystal Dynamics",
+          "summary": "A new “The Lord of the Rings” video games is coming and this one stars everyone’s favorite archer from Mirkwood forest. Unveiled via a brief teaser video during The Game Awards on Thursday, “The Lord of the Rings: Legolas” is a video game in the works at “Tomb Raider” developer Crystal Dynamics.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/"
+        },
         {
           "headline": "Janet Jackson Defends Justin Timberlake, 22 Years After Super Bowl Incident: ‘He Was Treated Unfairly’ and ‘Is Still Going Through It’",
           "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Janet Jackson opens up about the infamous Super Bowl wardrobe malfunction during a brief appearance in Apple TV’s four-part documentary series “Timberlake,” defending Justin Timberlake by stating he was “treated very unfairly” over…",
@@ -903,12 +909,6 @@
           "summary": "The trailblazing Oscar nominee spoke with The Hollywood Reporter in front of an audience of film students at Chapman University.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/ava-duvernay-awards-chatter-pod-14th-oscars-so-white-1236766115/"
-        },
-        {
-          "headline": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
-          "summary": "Lady Gaga has been cast as a voice and motion-capture actor for CD Projekt Red’s highly anticipated “The Witcher 4” video game. In a new trailer for the game, which debuted Thursday during The Game Awards, we’re introduced to Gaga’s character, the literally bloodthirsty Aurelia.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/"
         },
         {
           "headline": "Alec Baldwin Says Americans Must Become “One Among Many” in a Global World",
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
+          "summary": "The cast of “Family Ties” reunited on Thursday, Dec. 10, as part of NBC’s massive 100-year celebration.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635/"
+        },
+        {
           "headline": "‘Seinfeld’ Reunion Reimagines Show’s Original Pitch Meeting – NBC 100th Anniversary Special",
           "summary": "Ever wanted to see Jerry Seinfeld and Larry David in bad wigs? Well, you got your chance during the mini Seinfeld reunion on NBC’s 100th Anniversary special.",
           "source": "Deadline",
@@ -939,12 +945,6 @@
           "summary": "Lucy, Ghoul and Maximus are back in New Vegas as Fallout teases a first look at Season 3. At Thursday’s 2026 Game Awards, Prime Video shared a sneak peak at the third season of the video game adaptation, which they announced will debut on the platform in Summer 2027.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/"
-        },
-        {
-          "headline": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100",
-          "summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the three-hour, live TV special celebrating NBC’s 100-year anniversary.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/"
         },
         {
           "headline": "Streaming Ratings: ‘Hunting Wives’ Shoots Back Onto Charts With Season 2 Premiere",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T21:15:18-05:00"
+  "updatedAt": "2026-12-10T21:41:21-05:00"
 }
