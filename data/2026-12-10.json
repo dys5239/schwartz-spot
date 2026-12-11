@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Democrats slam proposed USDA change to SNAP benefits",
-          "summary": "Over 6 million Americans could lose their benefits if the proposed rule changes go into effect, the USDA said.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/democrats-push-back-usda-proposed-rule-change-erode/story?id=138648378"
-        },
-        {
           "headline": "Zaire Wade, son of Dwyane Wade, indicted on attempted murder",
           "summary": "A Los Angeles County grand jury indicted Zaire Wade, the son of Miami Heat legend Dwyane Wade, on several charges related to an alleged domestic violence case from earlier this year.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/dwyane-wade-zaire-wade-indicted-attempted-murder-la-county/"
         },
         {
+          "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+          "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Democrats slam proposed USDA change to SNAP benefits",
+          "summary": "Over 6 million Americans could lose their benefits if the proposed rule changes go into effect, the USDA said.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/democrats-push-back-usda-proposed-rule-change-erode/story?id=138648378"
+        },
+        {
           "headline": "Government investigating breach appearing to expose royals and ex-PMs' passports",
           "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Nurse killed by inmate at Tennessee prison, authorities say",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131242497909325975",
+          "created_at": "2026-12-11T04:19:42.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Tommy Cutlets tosses a chicken parm sub and this slopfest is over  https://t.co/yG2DXn1HX9",
+          "url": "https://x.com/Outkick/status/2131242497909325975",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131239442853892562",
           "created_at": "2026-12-11T04:07:34.000Z",
@@ -347,16 +357,6 @@
           "url": "https://x.com/_The_Prophet__/status/2131185386991014046",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131180258325909859",
-          "created_at": "2026-12-11T00:12:23.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Mack Hollins truly is 1 of 1  https://t.co/9jnH1fMEe7",
-          "url": "https://x.com/Outkick/status/2131180258325909859",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131179998480683104",
@@ -775,6 +775,18 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
+          "summary": "A Colorado judge has temporarily blocked new restrictions on transgender athletes, just weeks before they were set to take effect",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/judge-halts-enforcement-transgender-sports-ban-passed-colorado-138834625"
+        },
+        {
+          "headline": "Lawmakers not satisfied with Jensen Huang’s answers after closed-door testimony",
+          "summary": "After listening to closed-door testimony from embattled Nvidia CEO Jensen Huang Thursday, members of the House Intelligence Committee said they are still left with more questions than answers.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
+        },
+        {
           "headline": "Thune says Senate will vote on House bill to avoid shutdown",
           "summary": "Senate Majority Leader John Thune said the chamber plans to move forward with a House-passed measure to keep the government funded.",
           "source": "CBS News",
@@ -791,18 +803,6 @@
           "summary": "During a Senate confirmation hearing for Lt. Gen.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers"
-        },
-        {
-          "headline": "Man detained by ICE for 2 years severely burns hands while doing electrical work",
-          "summary": "A 26-year-old man detained for nearly two years by U.S. Immigration and Customs Enforcement suffered severe burns on his hands after he was asked to fix an electrical conductor, records show",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/man-detained-ice-2-years-severely-burns-hands-138829148"
-        },
-        {
-          "headline": "The 2028 Democratic field could be dominated by men: From the Politics Desk",
-          "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/politics-news/2028-democratic-field-dominated-men-politics-desk-rcna613946"
         }
       ]
     },
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+          "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+        },
+        {
           "headline": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
           "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
-        },
-        {
-          "headline": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-          "summary": "It certainly looks like Costco has gotten back to its winning ways.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html"
         },
         {
           "headline": "Stock market sees major selloff amid stubborn inflation, higher interest rates",
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Wizards block 20 shots in a win over Indiana, the team's most since Manute Bol patrolled the paint",
-          "summary": "WASHINGTON (AP) — Not since the days of Manute Bol had Washington blocked shots like this. The Wizards blocked 20 shots Thursday night in a 106-105 victory over the Indiana Pacers.",
+          "headline": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+          "summary": "The Vikings won their third consecutive game, outlasting the Patriots 10-9 on Thursday Night Football. Minnesota is 10-3, while New England is 7-6.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/wizards-block-20-shots-win-035540311.html"
+          "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-vikings-hold-043649969.html"
         },
         {
-          "headline": "Mizzou can’t keep pace with No. 19 Illinois in 86-68 loss",
-          "summary": "Mizzou stayed within reach of No. 19 Illinois for most of three quarters Thursday night.",
+          "headline": "Young's key shot, Wizards' 20 blocks lead to win over Pacers to snap Indy's streak at 3",
+          "summary": "WASHINGTON (AP) — Trae Young had 26 points and 12 assists, and his floater with 9.1 seconds remaining lifted the Washington Wizards to a 106-105 victory over the Indiana Pacers on Thursday night. Pascal Siakam’s 3-pointer put Indiana ahead by a point with 13.3 seconds remaining, but Young quickly answered.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/mizzou-t-keep-pace-no-035427338.html"
+          "url": "https://sports.yahoo.com/nba/articles/youngs-key-shot-wizards-20-043100860.html"
         },
         {
           "headline": "Wake Forest built a winner, then college football's food chain swallowed it whole",
@@ -919,16 +919,22 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "David Letterman, Conan O’Brien Joke About ‘Tonight Show’ Pasts at ‘NBC100’ Live Celebration",
+          "summary": "The former 'Late Night' hosts got in some jabs as they paid tribute to Johnny Carson.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/david-letterman-conan-obrien-joke-tonight-show-nbc-100-1236774589/"
+        },
+        {
+          "headline": "Justin Timberlake Details Britney Spears Breakup, Admits He “Should’ve Asked More Questions” About Janet Jackson Super Bowl Fallout in Docuseries",
+          "summary": "In the first two episodes of Apple TV's 'Timberlake,' the pop star talks about the letter discovery that ended his relationship with Spears and the \"Cry Me a River\" video, and Jackson says he \"was treated very unfairly.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/justin-timberlake-doc-reveals-britney-spears-janet-jackson-1236774517/"
+        },
+        {
           "headline": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
           "summary": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/"
-        },
-        {
-          "headline": "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
-          "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Justin Timberlake and Britney Spears’ romance is at the center of his the documentary, “Timberlake.” The first two episodes of the Apple TV doc, directed by Fisher Stevens, dropped on Dec.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621/"
         },
         {
           "headline": "‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie",
@@ -937,16 +943,10 @@
           "url": "https://deadline.com/2026/12/baywatch-stephen-amell-reveals-wife-cassandra-jean-role-1237247833/"
         },
         {
-          "headline": "Milo Ventimiglia Remembers Hayden Panettiere’s “Beautiful Soul”: “She Was Magnetic”",
-          "summary": "The two starred on NBC's 'Heroes' from 2006 to 2010.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/milo-ventimiglia-hayden-panettieres-tribute-heroes-1236774567/"
-        },
-        {
-          "headline": "‘Family Ties’ Cast Reunites Onstage During ‘NBC100’ Special: “Thank You For Bringing Us All Back Together”",
-          "summary": "Family Ties stars Michael Gross, Tina Yothers, Justine Bateman and Tracy Pollan, who played Alex P. Keaton’s girlfriend, gathered onstage around Michael J.",
+          "headline": "‘Seinfeld’ Reunion Reimagines Show’s Original Pitch Meeting – NBC 100th Anniversary Special",
+          "summary": "Ever wanted to see Jerry Seinfeld and Larry David in bad wigs? Well, you got your chance during the mini Seinfeld reunion on NBC’s 100th Anniversary special.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593/"
+          "url": "https://deadline.com/2026/12/seinfeld-reunion-reimagines-shows-original-pitch-meeting-1237247611/"
         }
       ]
     },
@@ -991,10 +991,10 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
-          "summary": "Jackson refused to discuss the controversial \"wardrobe malfunction\" directly in new Apple TV+ documentary series Timberlake",
+          "headline": "Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him",
+          "summary": "Timberlake and Spears famously dated from 1999 to 2002",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-janet-jackson-super-bowl-timberlake-doc-1235673827/"
+          "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-breakup-cheating-1235673516/"
         },
         {
           "headline": "John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T23:12:49-05:00"
+  "updatedAt": "2026-12-10T23:48:28-05:00"
 }
