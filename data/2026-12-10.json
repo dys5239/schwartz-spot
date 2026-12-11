@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Democrats slam proposed USDA change to SNAP benefits",
+          "summary": "Over 6 million Americans could lose their benefits if the proposed rule changes go into effect, the USDA said.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/democrats-push-back-usda-proposed-rule-change-erode/story?id=138648378"
+        },
+        {
           "headline": "Zaire Wade, son of Dwyane Wade, indicted on attempted murder",
           "summary": "A Los Angeles County grand jury indicted Zaire Wade, the son of Miami Heat legend Dwyane Wade, on several charges related to an alleged domestic violence case from earlier this year.",
           "source": "CBS News",
@@ -64,12 +70,6 @@
           "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
-        },
-        {
-          "headline": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
-          "summary": "The Israeli Knesset voted to approve Eisenkot's new government.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131239442853892562",
+          "created_at": "2026-12-11T04:07:34.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Bravo, Gwynne! https://t.co/n2u0Yi0aRt",
+          "url": "https://x.com/elonmusk/status/2131239442853892562",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131236448183710103",
+          "created_at": "2026-12-11T03:55:40.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The Finnish military says it is temporarily restricting airspace over the eastern Gulf of Finland due to the potential need to intercept drones.",
+          "url": "https://x.com/Osint613/status/2131236448183710103",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2131230507526668542",
           "created_at": "2026-12-11T03:32:03.000Z",
@@ -529,16 +549,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131134595836100996",
-          "created_at": "2026-12-10T21:10:56.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "AI firm American Intelligence alerted the U.S. military in November that it had found Chinese-made code inside programs on Platform One, the Air Force's key software delivery system for the F-35 and other jets. \n\nThe Air Force has since restricted access to the system, according",
-          "url": "https://x.com/Osint613/status/2131134595836100996",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131125619408908333",
           "created_at": "2026-12-10T20:35:16.000Z",
           "author_name": "SightBringer",
@@ -757,16 +767,6 @@
           "url": "https://x.com/elonmusk/status/2130959696656031982",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2130959325086785944",
-          "created_at": "2026-12-10T09:34:29.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "True https://t.co/3SF1oTlVsi",
-          "url": "https://x.com/elonmusk/status/2130959325086785944",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Antetokounmpo, Adebayo lead Heat in 139-89 rout of Cavaliers",
-          "summary": "MIAMI (AP) — Giannis Antetokounmpo scored 21 points, Bam Adebayo had 20 points and 11 rebounds, and the Miami Heat routed the Cleveland Cavaliers 139-89 on Thursday night. The 50-point margin of victory is the second largest in franchise history behind only a 142-82 home rout of Portland on March 29, 2024.",
+          "headline": "Wizards block 20 shots in a win over Indiana, the team's most since Manute Bol patrolled the paint",
+          "summary": "WASHINGTON (AP) — Not since the days of Manute Bol had Washington blocked shots like this. The Wizards blocked 20 shots Thursday night in a 106-105 victory over the Indiana Pacers.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/antetokounmpo-adebayo-lead-heat-139-032451353.html"
+          "url": "https://sports.yahoo.com/nba/articles/wizards-block-20-shots-win-035540311.html"
         },
         {
-          "headline": "Madison Booker's 17 points and 10 assists lead No. 3 Texas to 104-42 win over Arkansas State",
-          "summary": "AUSTIN, Texas (AP) — Madison Booker had 17 points and 10 assists, and the No. 3 Texas women defeated Arkansas State 104-42 Thursday night.",
+          "headline": "Mizzou can’t keep pace with No. 19 Illinois in 86-68 loss",
+          "summary": "Mizzou stayed within reach of No. 19 Illinois for most of three quarters Thursday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/madison-bookers-17-points-10-031857460.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/mizzou-t-keep-pace-no-035427338.html"
         },
         {
           "headline": "Wake Forest built a winner, then college football's food chain swallowed it whole",
@@ -883,16 +883,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Post Malone Developing Strategy Video Game Featuring Cybernetic Cowboys",
-          "summary": "Post Malone is developing a video game that’s largely inspired by his love for the trading card game Magic: The Gathering. Titled “Sundown,” the game is a sci-fi western, online multiplayer deckbuilding strategy game.",
+          "headline": "‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory",
+          "summary": "“Grand Theft Auto VI” is now the most decorated game in the history of the Game Awards. Rockstar Games’ blockbuster won game of the year on Thursday night at the Peacock Theater in Los Angeles, capping a haul of eight trophies at the 13th annual ceremony.",
           "source": "Variety",
-          "url": "https://variety.com/2026/gaming/news/post-malone-video-game-sundown-1236971830/"
+          "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/"
         },
         {
-          "headline": "‘It Takes Two’ Video Game Sequel Coming in 2028",
-          "summary": "A sequel to the popular co-op game “It Takes Two” is coming in 2028 from developer Hazelight Studios. The news was revealed Thursday during The Game Awards by Hazelight chief Josef Fares, who rolled out the first-look footage for the game, which is titled “It Takes Another Two.” Per Hazelight’s description for the “It Takes […]",
+          "headline": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman",
+          "summary": "The next entry in DC’s fighting video game series “Injustice” has been revealed at the Game Awards on Thursday night. Ed Boon, creative director of developer NetherRealm Studios, took the stage to formally announce “Injustice 3,” while poking fun that the sequel had leaked online ahead of time.",
           "source": "Variety",
-          "url": "https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144/"
+          "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226/"
         },
         {
           "headline": "Ava DuVernay on Her New Trump-Inspired Doc ‘14th,’ the Roots of Her Social Conscience and the Decade Since #OscarsSoWhite",
@@ -919,6 +919,18 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+          "summary": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/"
+        },
+        {
+          "headline": "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
+          "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Justin Timberlake and Britney Spears’ romance is at the center of his the documentary, “Timberlake.” The first two episodes of the Apple TV doc, directed by Fisher Stevens, dropped on Dec.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621/"
+        },
+        {
           "headline": "‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie",
           "summary": "As Baywatch legacy Hobie Buchannon returns to the beach for the upcoming reboot, the show will serve as a family affair behind the scenes as well. During Thursday’s Los Angeles premiere of the Fox series at the Hammer Museum, Hobie actor Stephen Amell walked the red carpet with wife and first-time co-star Cassandra Jean, who […]",
           "source": "Deadline",
@@ -935,18 +947,6 @@
           "summary": "Family Ties stars Michael Gross, Tina Yothers, Justine Bateman and Tracy Pollan, who played Alex P. Keaton’s girlfriend, gathered onstage around Michael J.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593/"
-        },
-        {
-          "headline": "Streaming Ratings: ‘Hunting Wives’ Shoots Back Onto Charts With Season 2 Premiere",
-          "summary": "'Percy Jackson and the Olympians' also scores a series best in Thanksgiving week.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-23-29-2026-1236774375/"
-        },
-        {
-          "headline": "TelevisaUnivision Ups CFO Juan Pablo Newman To CEO, Replacing Daniel Alegre After Two-Year Run",
-          "summary": "TelevisaUnivision has promoted CFO Juan Pablo Newman to CEO, replacing Daniel Alegre after a two-year run at the helm of the Hispanic media giant. The privately held company, whose operations are split between Mexico and the U.S.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/televisaunivision-ceo-daniel-alegre-exit-1237245422/"
         }
       ]
     },
@@ -954,6 +954,18 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "‘GTA VI’ Heists Game Of Year At The 2026 Game Awards",
+          "summary": "Get in the getaway car and pack the bullets, because Rockstar Games’ long-awaited and record-breaking Grand Theft Auto VI stole the Game of the Year prize at the 13th annual Game Awards, which were handed out Thursday night at the Peacock Theater in Los Angeles. Since its release in November, GTA VI has hit the […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+        },
+        {
+          "headline": "TelevisaUnivision Ups CFO Juan Pablo Newman To CEO, Replacing Daniel Alegre After Two-Year Run",
+          "summary": "TelevisaUnivision has promoted CFO Juan Pablo Newman to CEO, replacing Daniel Alegre after a two-year run at the helm of the Hispanic media giant. The privately held company, whose operations are split between Mexico and the U.S.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/televisaunivision-ceo-daniel-alegre-exit-1237245422/"
+        },
         {
           "headline": "Skydance’s Warner Bros. TV Sets Org Chart, Combines Some Functions With CBS Studios",
           "summary": "Several WBTV executives will depart after the restructuring.",
@@ -967,22 +979,10 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/hollywood-federal-tax-credit-skeptics-1236773608/"
         },
         {
-          "headline": "Disney Names L.A. Rams Exec Jennifer Prince To Newly Created Head Of Commercial Partnerships Post",
-          "summary": "Disney has appointed Los Angeles Rams exec Jennifer Prince to the newly created position of Head of Commercial Partnerships. Prince, who has been Chief Commercial Officer of the Rams, will look to “expand opportunities for leading brands around the world” in partnership with Disney, according to an announcement Thursday.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/disney-los-angeles-rams-head-of-commercial-partnerships-1237247204/"
-        },
-        {
-          "headline": "Tubi, Spotter and Rock Squad Expand Partnership With 4 Exclusive Titles (EXCLUSIVE)",
-          "summary": "Spotter, Tubi and Rock Squad have expanded their partnership with four new exclusive titles arriving on Tubi starting Dec. 16.",
+          "headline": "Disney Hires L.A. Rams Exec Jen Prince as Its First Head of Commercial Partnerships",
+          "summary": "Jen Prince is trading her rams’ horns for mouse ears. Disney has hired Prince, a veteran media and business executive, in the newly created role of head of commercial partnerships in which she will oversee brand partnerships across the company’s entire portfolio of businesses.",
           "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/tubi-spotter-and-rock-squad-expand-partnership-1236970640/"
-        },
-        {
-          "headline": "HarbourView Equity Partners Closes $300 Million Securitization Deal Backed by Film and TV Assets",
-          "summary": "HarbourView Equity Partners has closed a securitization deal valued at more than $300 million that is backed by the firm’s film and TV receivables. The deal allows HarbourView to access capital based on securities based on the income streams from its film and TV holdings, which deliver a steady stream of contractually guaranteed licensing revenue.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/expendables-harbourview-sheresse-300-million-securitization-1236969662/"
+          "url": "https://variety.com/2026/biz/news/disney-jennifer-prince-head-of-commercial-partnerships-1236971563/"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T22:43:37-05:00"
+  "updatedAt": "2026-12-10T23:12:49-05:00"
 }
