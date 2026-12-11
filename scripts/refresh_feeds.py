@@ -335,7 +335,17 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Chiefs will edge the Bengals ..." 4 runs, "Prisco's Week 14 NFL picks: ..." , "Week 14
     # picks, score predictions: ...", "FPL GW12 Scout Picks"). Draft picks / "picks off" pass.
     r"^pro picks:|\bweek \d+ (nfl |college football )?(expert )?picks\b|\bnfl week \d+ (expert )?picks\b|"
-    r"\bscore predictions\b|\bour picks for\b|\bscout picks\b",
+    r"\bscore predictions\b|\bour picks for\b|\bscout picks\b|"
+    # Editor (Dec 10): AP small-college variants that slipped today: "Cal Baptist never trailed
+    # and beat Utah 80-77" (13 runs), "Ben Hammond, Isaiah Elohim each score 17 and Virginia Tech
+    # dismantles Maryland Eastern Shore 83-51", "Darius Bivins scores 17 off bench to spark Saint
+    # Mary's to 77-73 victory ..."; prediction/odds columns ("Predicting upsets in Week 14 of NFL
+    # season", "NFL predictions: ...", "Fury vs Joshua odds: ...") and fan-site "MBB Recap: ...".
+    # Ranked and pro-team games still pass.
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ never trailed (and|as|in) [^,]+ \d+-\d+|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b).+ (each |both )?score \d+ (points )?and [^,]+ \d+-\d+$|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|posts|totals|has) \d+ (points )?off (the )?bench to (help|lead|lift|power|carry|guide|propel|push|steer|spark) |"
+    r"\bpredicting upsets\b|^(nfl|nba|nhl|college football|cfb|week \d+) predictions\b|^[^:]+ vs\.? [^:]+ odds:|^[mw]bb recap:",
     re.I,
 )
 # Editor (Nov 25): Billboard's "Duran Duran's Biggest Billboard Hits" list took the
