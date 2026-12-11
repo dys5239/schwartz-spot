@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "summary": "Now Google's SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI ,…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        },
+        {
+          "headline": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+          "summary": "President Donald Trump is directing his administration to tie some state government grants to security protocols",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/trump-orders-federal-cybersecurity-review-ai-fueled-attacks-138860526"
+        },
+        {
           "headline": "5 reasons investors are freaking out about AI and fleeing stocks",
           "summary": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
           "source": "CBS News",
@@ -22,18 +34,6 @@
           "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
-        },
-        {
-          "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-        },
-        {
-          "headline": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-          "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
         }
       ]
     },
@@ -42,16 +42,10 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Deadly shooting at Islamic center was \"targeted attack, police say",
-          "summary": "At least one person was killed and a second wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+          "headline": "Anthropic's Dario Amodei says we \"should take as much time as we need\" to build AI models safely",
+          "summary": "Anthropic CEO Dario Amodei said tech companies shouldn't build the next generation of AI models if they pose a threat to humanity. \"If we don't believe that we can build the next generation of AI models, you know, without it running rogue and going out of control, we shouldn't build it.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
-        },
-        {
-          "headline": "Troops will see lower increase in housing benefits in 2027",
-          "summary": "The Pentagon is increasing military housing allowances by an average of 2.3% next year, a modest boost to a key benefits for offsetting cost-of-living expenses.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/troops-lower-increase-housing-benefits-2027/story?id=138848472"
+          "url": "https://www.cbsnews.com/video/anthropics-dario-amodei-says-we-should-take-as-much-time-as-we-need-to-build-ai-models/"
         },
         {
           "headline": "House passes farm bill that delays SNAP cuts for 2 years",
@@ -60,16 +54,22 @@
           "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397"
         },
         {
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          "headline": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+          "summary": "At least one person was killed and a second was wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
         },
         {
-          "headline": "Principal 401(k)s remain inaccessible. Customers are suing.",
-          "summary": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
+          "headline": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism. (Image credit: Jenny Kane)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+        },
+        {
+          "headline": "Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelans",
+          "summary": "The Supreme Court has issued a stay of a lower court ruling that would reinstate temporary protected status for hundreds of thousands of Venezuelan immigrants.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597"
         }
       ]
     },
@@ -78,6 +78,136 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131528303412412912",
+          "created_at": "2026-12-11T23:15:24.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Read this expose of the Milwaukee Islamic Dawah Center and then pay attention to which lawmakers (Republican and Democrat) rush to promote the Islamic center without doing any research about its radical associations.\n\nYou can condemn an act of violence while rejecting the third https://t.co/GfRs3o2uG2",
+          "url": "https://x.com/LauraLoomer/status/2131528303412412912",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131528254863327588",
+          "created_at": "2026-12-11T23:15:12.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US household net worth fell -$1.3 trillion in Q3 2026, to $186.0 trillion, the largest quarterly decline since Q3 2022.\n\nThis follows a +$14.0 trillion increase in Q2 2026, the biggest quarterly increase on record by a wide margin.\n\nThe loss was driven by declines in https://t.co/xbPRcqpH25",
+          "url": "https://x.com/KobeissiLetter/status/2131528254863327588",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131528107869823244",
+          "created_at": "2026-12-11T23:14:37.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Before Army and Navy take the field today, @ByGusWilson went behind the scenes with the two academies to learn how the uniforms worn in one of college football’s greatest rivalries come together:\nhttps://t.co/WEqeh1mA84",
+          "url": "https://x.com/SportNState/status/2131528107869823244",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131527697025167707",
+          "created_at": "2026-12-11T23:12:59.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Muslims think it’s “instigating violence” when you reject Islam, which openly calls for violence against non-Muslims. \n\nI said you can reject violence while also recognizing that mosques are military command centers for Muslims where they stockpile weapons and teach congregants https://t.co/pgGWZPznUI",
+          "url": "https://x.com/LauraLoomer/status/2131527697025167707",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131527011759739118",
+          "created_at": "2026-12-11T23:10:16.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Why is Fox News citing designated Islamic terrorist organizations and interviewing jihadists on TV right now to push Islamic hate crime “statistics” when we know that many of these “hate crimes” have been over exaggerated or misrepresented by Muslims themselves and the groups",
+          "url": "https://x.com/LauraLoomer/status/2131527011759739118",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131526675100008712",
+          "created_at": "2026-12-11T23:08:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MILWAUKEE MOSQUE SHOOTING UPDATE\n\n@jsolomonReports reports on the deadly shooting at an Islamic center in Milwaukee, Wisconsin, which authorities believe was a targeted attack against the Muslim community.\n\nOne victim was killed, and the suspected 19-year-old gunman reportedly https://t.co/DswxReepVY",
+          "url": "https://x.com/RealAmVoice/status/2131526675100008712",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131526346870308955",
+          "created_at": "2026-12-11T23:07:37.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Muslims are dangerous. \n\nThey worship a pedophile named Mohammed who raped a 9 year old and married her at 6.\n\nI am against child rape and enablers of child rape. \n\nTherefore I am against Islam. \n\nWhat’s your point? \n\nThe Islamic center also has ties to Islamic jihadists, as I https://t.co/5nimlN1K6z",
+          "url": "https://x.com/LauraLoomer/status/2131526346870308955",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131525184213385479",
+          "created_at": "2026-12-11T23:03:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: The Supreme Court has reportedly HALTED a Ninth Circuit appeals court ruling that would restore deportation protections for thousands of Venezuelans.\n\nAnd liberal Justice Elena Kagan had to sign off on it since she oversees emergency appeals out of California.",
+          "url": "https://x.com/RealAmVoice/status/2131525184213385479",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131524847956070765",
+          "created_at": "2026-12-11T23:01:40.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Why do Muslims have 2 sets of rules?\n\nThis is what they say when Jews are attacked.  https://t.co/A7XBcPX4v1",
+          "url": "https://x.com/LauraLoomer/status/2131524847956070765",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131523422144635187",
+          "created_at": "2026-12-11T22:56:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "USAID’S COMEBACK? FORMER EMPLOYEES PUSH FOR A SUCCESSOR AGENCY\n\n“The Trump administration, they've been doing a lot of pruning, but not a lot of uprooting.”\n\n@nataliegwinters details how former USAID employees are reportedly lobbying incoming members of Congress through an https://t.co/aCoY2Tx223",
+          "url": "https://x.com/RealAmVoice/status/2131523422144635187",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131522163433730411",
+          "created_at": "2026-12-11T22:51:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Netflix acquiring the World Cup broadcast rights is bad news for sports fans. We're paying more and getting less, and putting one of the biggest sporting events in the world behind a paywall is only going to hurt the growth of soccer in America. https://t.co/cI3nZxNHDW",
+          "url": "https://x.com/ClayTravis/status/2131522163433730411",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131521530744234359",
+          "created_at": "2026-12-11T22:48:29.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "https://t.co/SaJONuzQbG https://t.co/Qv4YSD8xEO",
+          "url": "https://x.com/Outkick/status/2131521530744234359",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131520655002915292",
+          "created_at": "2026-12-11T22:45:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "There’s a new report that the federal government wants to get embedded in frontier AI development, and I think two very different questions are getting tangled up here.\n\nIf we’re talking about keeping dangerous technology out of the wrong hands, that’s one thing. I’m not in any https://t.co/7epYe6W1UV",
+          "url": "https://x.com/glennbeck/status/2131520655002915292",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2131519987806278056",
           "created_at": "2026-12-11T22:42:21.000Z",
@@ -139,56 +269,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131515962478166500",
-          "created_at": "2026-12-11T22:26:21.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Wow! Watch this! \n\nIslam in Wisconsin! https://t.co/jYZx98ET87",
-          "url": "https://x.com/LauraLoomer/status/2131515962478166500",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131515574530228682",
-          "created_at": "2026-12-11T22:24:49.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Every supporter of Islam is violent.\n\nRemember this. \n\nIt’s why we have to start making these people go back to where they came from. \n\nThey don’t belong in America. https://t.co/erVdtdfupk",
-          "url": "https://x.com/LauraLoomer/status/2131515574530228682",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131515028004077890",
-          "created_at": "2026-12-11T22:22:38.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Two things can be true at once. You can condemn the violence and you can also recognize and report on the Islamic center’s ties to Islamic jihad and the Muslim Brotherhood and condemn that too.\n\nYou don’t need to be shamed into saying nice things about an Islamic center with ties https://t.co/GfRs3o2uG2",
-          "url": "https://x.com/LauraLoomer/status/2131515028004077890",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131513946956005877",
-          "created_at": "2026-12-11T22:18:21.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "The Islamic Center of Milwaukee is a hotbed of extremism.\n\nAnyone who has been tracking the Muslim Brotherhood in America knows this Islamic Center is bad bad news.",
-          "url": "https://x.com/LauraLoomer/status/2131513946956005877",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131513733495066784",
-          "created_at": "2026-12-11T22:17:30.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Alleged video from a friend of the 3 subway kids showing the 2 minutes before they k*lled Jacky Liang.\n\nhttps://t.co/N07gU8a4lO",
-          "url": "https://x.com/RealAmVoice/status/2131513733495066784",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131512758491390066",
           "created_at": "2026-12-11T22:13:37.000Z",
           "author_name": "Clay Travis",
@@ -209,52 +289,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131511845672321336",
-          "created_at": "2026-12-11T22:10:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Jake Dickert leaving Wake Forest for Michigan is different than Lane Kiffin leaving Ole Miss for LSU. I don't begrudge either coach for taking a better job, but both situations are a product of a fundamentally broken college football calendar. https://t.co/Arm7In4v4w",
-          "url": "https://x.com/ClayTravis/status/2131511845672321336",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131511032766247140",
           "created_at": "2026-12-11T22:06:46.000Z",
           "author_name": "SightBringer",
           "author_handle": "_The_Prophet__",
           "text": "⚡Every form of power is a claim on someone else's time.\n\nYour employer buys your hours. A loan sells your future hours before you've lived them. Taxes take a share of every hour you work. The feed harvests your minutes. The state makes you wait in its lines.\n\nMoney is how they https://t.co/fdJr1ajlgr",
           "url": "https://x.com/_The_Prophet__/status/2131511032766247140",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131510592498254329",
-          "created_at": "2026-12-11T22:05:01.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TED NUGENT CALLS OUT ‘ENGINEERED RECIDIVISM’ FOLLOWING JACKY LIANG’S DEATH\n\n@TedNugent delivers a fiery response to the deadly NYC subway attack on Jacky Liang, condemning a justice system that he argues repeatedly fails to hold violent offenders accountable.\n\n“I hope more people https://t.co/3AFcMa5Q9b",
-          "url": "https://x.com/RealAmVoice/status/2131510592498254329",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131510001915076744",
-          "created_at": "2026-12-11T22:02:40.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "UPDATE: Contrary to earlier reports, the suspected gunman in the Milwaukee Islamic Center shooting is reportedly ALIVE and in CRITICAL CONDITION at a local hospital.\n\nAuthorities have yet to release his identity, though he is believed to be a 19-year-old male.\n\nThe total number",
-          "url": "https://x.com/RealAmVoice/status/2131510001915076744",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131509314191798616",
-          "created_at": "2026-12-11T21:59:56.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "You have to be very fast when you expose these Muslims because they have so much money to spin Victimhood narratives and you have to make sure people see these Islamic center’s ties to Jihadists so people have second thoughts about supporting them no matter how much they cry. https://t.co/rgwcvjqGh0",
-          "url": "https://x.com/LauraLoomer/status/2131509314191798616",
           "verified": true,
           "verified_type": "blue"
         },
@@ -419,16 +459,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131486554057285656",
-          "created_at": "2026-12-11T20:29:30.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "\"Shoot that motherf*cker. It's gonna go in at some point\"\n\nSay what you want about Darius Acuff, but he's a shooter through and through 😂 https://t.co/uVbTzvDYIZ",
-          "url": "https://x.com/Outkick/status/2131486554057285656",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131486159188730231",
           "created_at": "2026-12-11T20:27:56.000Z",
           "author_name": "SightBringer",
@@ -579,16 +609,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131451072375845161",
-          "created_at": "2026-12-11T18:08:30.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "In a sporting world increasingly defined by self-interest, college football's two proudest rivals worked together to protect something much bigger than themselves.\n\n@mattyfoles spoke to @TT_Army_AD and @MKellyUSNA about how Army and Navy fought to preserve America's Game — and",
-          "url": "https://x.com/SportNState/status/2131451072375845161",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131449242610765842",
           "created_at": "2026-12-11T18:01:14.000Z",
           "author_name": "Tim Pool",
@@ -647,16 +667,6 @@
           "url": "https://x.com/Osint613/status/2131436312225800668",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131435632299778108",
-          "created_at": "2026-12-11T17:07:09.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: President Trump announces that Russia's President Putin has agreed to a \"holiday ceasefire\" in the Russia-Ukraine war from December 31st through January 2nd and January 6th through January 8th.\n\nAn additional ceasefire from December 24th through December 26th is being https://t.co/b0fseOFKpw",
-          "url": "https://x.com/KobeissiLetter/status/2131435632299778108",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131435594127688105",
@@ -767,16 +777,6 @@
           "url": "https://x.com/glennbeck/status/2131174930293395477",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131159524497379682",
-          "created_at": "2026-12-10T22:50:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Now they’re warning us that all these interest rate hikes could push us into a recession… Great. \n\nYou know what? Let’s just say we do hit a recession. Are you supposed to just stop working? Stop building?\n\nHell no.\n\nLook at the Great Depression. Right in the middle of that, we https://t.co/qJqluOMCys",
-          "url": "https://x.com/glennbeck/status/2131159524497379682",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -785,34 +785,34 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Vikings defense meets the moment again as Cashman's return in the middle sparks dominance vs. Pats",
+          "summary": "The defense delivered for the Minnesota Vikings when they needed it most",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/vikings-defense-meets-moment-cashmans-return-middle-sparks-138861254"
+        },
+        {
+          "headline": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
+          "summary": "New Mexico Democrats are calling for public hearings after whistleblower agents confirmed reports that the U.S. Drug Enforcement Administration allowed large amounts of fentanyl to reach the streets",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181"
+        },
+        {
+          "headline": "Two people dead, including suspect, in shooting at a Milwaukee mosque",
+          "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+        },
+        {
           "headline": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
           "summary": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
         },
         {
-          "headline": "Mississippi approves new House and Senate maps to boost Republican seats",
-          "summary": "Mississippi lawmakers have approved new state House and Senate districts that could help Republicans gain seats in next year's elections",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/mississippi-approves-new-house-senate-maps-boost-republican-138859181"
-        },
-        {
-          "headline": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
-          "summary": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
-        },
-        {
           "headline": "Trump says Putin agreed to holiday ceasefire with Ukraine",
           "summary": "President Trump said Friday that Russian President Vladimir Putin agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
-        },
-        {
-          "headline": "Senate advances a short-term funding bill to avert a shutdown this weekend",
-          "summary": "With a midnight deadline approaching, a short-term funding bill cleared a procedural hurdle in the Senate on Friday, paving the way for the Congress to pass it later in the day.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
         }
       ]
     },
@@ -821,16 +821,22 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
+          "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+        },
+        {
           "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
           "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
         },
         {
-          "headline": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-          "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+          "headline": "Principal 401(k)s remain inaccessible. Customers are suing.",
+          "summary": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
         },
         {
           "headline": "How insurance quietly reshapes our homes",
@@ -843,12 +849,6 @@
           "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/"
-        },
-        {
-          "headline": "Millions of Americans locked out of their retirement accounts",
-          "summary": "Millions of Americans have been locked out of their retirement accounts for nine days. The company Principal is being criticized for the lack of transparency.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts"
         }
       ]
     },
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Packers edge rusher Lukas Van Ness playing through broken toe",
-          "summary": "Green Bay Packers edge rusher Lukas Van Ness told Bill Huber of Packers on SI that he is playing through a fractured toe suffered during a practice before playing the Los Angeles Rams in Week 12. Van Ness played 47 snaps against the Rams and 33 snaps against the New Orleans Saints despite the broken toe.",
+          "headline": "Recap: Bayern Munich 5-0 1. FC Nürnberg (Frauen-Bundesliga)",
+          "summary": "(Photo by Adam Pretty/Getty Images) | Getty Images Bayern Munich demolished 1. FC Nürnberg 5-0 in the first game back from the women’s international break.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/packers-edge-rusher-lukas-van-222719532.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/recap-bayern-munich-5-0-230000998.html"
+        },
+        {
+          "headline": "Former France World Cup winner Lloris announces retirement",
+          "summary": "Hugo Lloris shows off the World Cup at Charles de Gaulle Airport as the France team return after winning the final in Moscow in 2018 (Lionel BONAVENTURE) Former France captain and 2018 World Cup-winner Hugo Lloris has retired from football, his club Los Angeles FC announced on Friday. The veteran goalkeeper, who skippered Les Bleus to glory at the 2018…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/former-france-world-cup-winner-193423078.html"
         },
         {
           "headline": "Spurs, Celtics decide NBA Cup winner at Indianapolis' historic Hinkle Fieldhouse",
@@ -879,12 +885,6 @@
           "summary": "Michael Cooper scored 19 points off the bench, Lee Dort had a double-double, and California outlasted Southeastern Louisiana 77-62",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/michael-cooper-lee-dort-lead-cal-77-62-138839018"
-        },
-        {
-          "headline": "Littler sweeps past Kist to start Worlds title defence",
-          "summary": "Luke Littler has made the final in all three of his World Championship campaigns [Press Association] Luke Littler started his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist. The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/littler-sweeps-past-kist-start-222546675.html"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
+          "summary": "Jesse Eisenberg has been writing musical theater music for 20 years. “I’ve been too shy to show it to people,” he admits in the middle of promoting his latest film, “The Debut.” Eisenberg is somewhere in New York, on his way to an appearance.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911/"
+        },
         {
           "headline": "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
           "summary": "The actor, who has booked a string of projects since departing the sketch show in 2025, says he had a good bathroom cry before landing a role in Netflix’s new Cameron Diaz comedy.",
@@ -911,12 +917,6 @@
           "url": "https://variety.com/2026/film/news/rideback-rise-2027-fellows-1236972011/"
         },
         {
-          "headline": "Hollywood Tax Credit Backers Look to 2027 as Time Runs Out on Lame Duck Session",
-          "summary": "Backers of a federal film incentive won’t officially give up on passing the bill this session until Congress adjourns next week. But with the Senate poised to pass a government funding resolution on Friday, and no other bill emerging that could serve as a vehicle for a Hollywood tax credit, supporters now recognize that it […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/hollywood-tax-credit-2027-lame-duck-congress-1236972646/"
-        },
-        {
           "headline": "In 'The Debut,' middling musical theater proves magical",
           "summary": "The Debut. '/> Jesse Eisenberg understands community theater.",
           "source": "NPR",
@@ -928,6 +928,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus",
+          "summary": "The gods gather to decide Percy's fate in the conclusion to the Disney+ show's season.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/percy-jackson-season-3-finale-ming-na-wen-hera-1236775097/"
+        },
         {
           "headline": "Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”",
           "summary": "After his version of blind justice came back from cancelation once, Charlie Cox isn’t too concerned about what Marvel decides to do with Daredevil next. Following the Disney+ cancellation of Daredevil: Born Again after the upcoming third season, the actor behind Matt Murdock/Daredevil admitted he “would have put money on the fact that it was […]",
@@ -951,12 +957,6 @@
           "summary": "The casts of NBC’s most beloved series reunited on Thursday at the “NBC100” primetime special, filmed live at the Dolby Theater in Los Angeles. But among those missing from the celebration was Meredith Baxter.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/why-meredith-baxter-wasnt-in-family-ties-reunion-nbc100-1236972773/"
-        },
-        {
-          "headline": "2027 Producers Guild Awards’ Children’s, Sports and Shortform Nominees Revealed",
-          "summary": "Winners will be announced at East and West Coast celebrations in February.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-producers-guild-awards-childrens-sports-shortform-nominees-1236774938/"
         }
       ]
     },
@@ -1001,22 +1001,22 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
+          "summary": "A federal judge has refused to block Washington, D.C.’s new cap on concert ticket resale prices, clearing a key hurdle for the law to go into effect in 2027. A Thursday (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/"
+        },
+        {
+          "headline": "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event",
+          "summary": "TOMORROW X TOGETHER is working with UNICEF to fight for a better tomorrow on behalf of young people. The quintet comprised of Yeonjun, Soobin, Beomgyu, Taehyun and Hueningkai appeared at the United Nations General Assembly Hall in New York City on Friday (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/"
+        },
+        {
           "headline": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
           "summary": "In a new lawsuit, the Dutch singer claims he has “not received a single dollar” from Doechii’s hit",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/"
-        },
-        {
-          "headline": "UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs",
-          "summary": "Universal Music Group (UMG) said on Friday (Dec. 11) that it launched a joint venture with Singapore-based investment firm Temasek to invest in music catalogs by artists from China and the Chinese diaspora, with the companies expected to commit a combined $800 million.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/pro/universal-music-buy-chinese-catalogs-temasek-jv/"
-        },
-        {
-          "headline": "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
-          "summary": "This is partner content. Who scored the No.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/video/what-is-no-1-song-on-the-billboard-hot-100-year-end-chart/"
         },
         {
           "headline": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T17:43:33-05:00"
+  "updatedAt": "2026-12-11T18:19:02-05:00"
 }
