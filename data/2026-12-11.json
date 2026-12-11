@@ -42,10 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-          "summary": "Where can you watch the fight, will the bars be open, and will there be trains?",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss"
+          "headline": "Thune says Senate will vote on House bill to avoid shutdown",
+          "summary": "Senate Majority Leader John Thune said the chamber plans to move forward with a House-passed measure to keep the government funded.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+        },
+        {
+          "headline": "How Republicans, Democrats plan to avert a government shutdown by the end of today",
+          "summary": "Congress is grappling with potential solutions as government funding is set to expire at 12 a.m. on Dec.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/how-republicans-democrats-plan-to-avert-a-government-shutdown-by-the-end-of-today/"
         },
         {
           "headline": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
@@ -54,22 +60,16 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Harry, Meghan among millions apparently caught up in passport hack",
-          "summary": "A self-described ethical hacker says he has published the passports of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/"
+          "headline": "Indonesia elects new vice president as authorities probe alleged plot",
+          "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
         },
         {
-          "headline": "New Israeli leader likely to visit D.C. quickly, U.S. envoy says",
-          "summary": "New Prime Minister Gadi Eisenkot will likely visit the White House in \"a matter of weeks,\" U.S. Ambassador to Israel Mike Huckabee tells CBS News.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-visit-us-trump-soon-huckabee-cbs-interview/"
-        },
-        {
-          "headline": "Senate Majority Leader John Thune signals government shutdown is all but averted",
-          "summary": "Thune told reporters he'll try to send the House-passed bill to Trump's desk.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+          "headline": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,126 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131391176934863216",
+          "created_at": "2026-12-11T14:10:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Netanyahu pledged to support Eisenkot in any action against Iran and urged him to act against Iran, according to Israeli media. He also told Eisenkot not to withdraw from the security lines in Lebanon, Syria and Gaza.",
+          "url": "https://x.com/Osint613/status/2131391176934863216",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131390713023897991",
+          "created_at": "2026-12-11T14:08:39.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ",
+          "url": "https://x.com/SpaceX/status/2131390713023897991",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131389798040608856",
+          "created_at": "2026-12-11T14:05:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Japan just set its next five-year defense budget at 66.3 trillion yen, roughly $410 billion and 54% above the last plan. The number is less interesting than the funding. Takaichi says she'll weigh tax hikes, corporate tax included, which tells you Tokyo knows it can't lean on https://t.co/0j3hvuJKLz",
+          "url": "https://x.com/_Investinq/status/2131389798040608856",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131388801524371564",
+          "created_at": "2026-12-11T14:01:04.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Liftoff! https://t.co/oE1gh20ysX",
+          "url": "https://x.com/SpaceX/status/2131388801524371564",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131388598301945924",
+          "created_at": "2026-12-11T14:00:15.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A Houthi drone launched toward western Saudi Arabia was intercepted, the Saudi-led coalition announced",
+          "url": "https://x.com/Osint613/status/2131388598301945924",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131388015125930161",
+          "created_at": "2026-12-11T13:57:56.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/11/26 https://t.co/gnDdxIdbJB",
+          "url": "https://x.com/glennbeck/status/2131388015125930161",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131387546781503836",
+          "created_at": "2026-12-11T13:56:05.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: Manhattan rent hits a new all-time high of $8,746 per month for a 2-bedroom\n\nSo much for affordability... https://t.co/ECfvRKBojp",
+          "url": "https://x.com/RealAmVoice/status/2131387546781503836",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131386794138571084",
+          "created_at": "2026-12-11T13:53:05.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Jake Dickert picked Michigan, left Wake Forest behind and STILL wants to coach the Demon Deacons in the Rose Bowl. \n\nThe audacity.\nhttps://t.co/jgRxFiwR6o",
+          "url": "https://x.com/Outkick/status/2131386794138571084",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131386649351499860",
+          "created_at": "2026-12-11T13:52:31.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Yechiel Leiter has resigned from his post as Israel's ambassador to the United States. https://t.co/2opZixj5Cj",
+          "url": "https://x.com/Osint613/status/2131386649351499860",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131385246289731992",
+          "created_at": "2026-12-11T13:46:56.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Watch Falcon 9 launch the @NRO_gov’s NROL-53 mission from pad 4E in California https://t.co/UpiLF2pnkM",
+          "url": "https://x.com/SpaceX/status/2131385246289731992",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131384962742165764",
+          "created_at": "2026-12-11T13:45:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "PRE-SAVE \"Red, White, and Blue Collar\" at https://t.co/MUd6KPGanF",
+          "url": "https://x.com/RealAmVoice/status/2131384962742165764",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131384787843666352",
+          "created_at": "2026-12-11T13:45:07.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🇺🇸 America has a new anthem — and here’s your FIRST LISTEN!\n\nFaith. Family. Hard work. Sacrifice. Jason Bellard’s new single, “Red, White &amp; Blue Collar,” celebrates the hardworking men and women who love God, provide for their families and embody the American spirit.\n\n🎶 Dropping https://t.co/1lkrYWepbt",
+          "url": "https://x.com/RealAmVoice/status/2131384787843666352",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131383814614057158",
           "created_at": "2026-12-11T13:41:15.000Z",
@@ -189,16 +309,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131369355363368997",
-          "created_at": "2026-12-11T12:43:47.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NYT Report: Cuban President Miguel Díaz-Canel and Raúl Castro are among senior officials offered exile in Turkey by the Trump administration.\n\nThe offer came with a warning: a possible military operation like Venezuela.\n\nMost have resisted. At least one may be open to leaving,",
-          "url": "https://x.com/Osint613/status/2131369355363368997",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131367027856052344",
           "created_at": "2026-12-11T12:34:32.000Z",
           "author_name": "OutKick",
@@ -209,32 +319,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2131366949934518501",
-          "created_at": "2026-12-11T12:34:14.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Houthis threaten to hit Saudi Arabia's Jeddah port over the coalition attack on Hodeidah.\n\nSpokesperson Yahya Saree demanded immediate evacuation and told shipping companies to keep clear.",
-          "url": "https://x.com/Osint613/status/2131366949934518501",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131366510446641461",
           "created_at": "2026-12-11T12:32:29.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "Not sure why people are shocked to see the news this week that Tucker Qatarlson is the person who helped get @kaitlancollins her job at CNN.\n\nTucker and his Hitler loving brother love Kaitlin. \n\nHere’s a video of them gushing over Kaitlin in April. \n\nWill Tucker start recruiting https://t.co/235YZ0Ss0o",
           "url": "https://x.com/LauraLoomer/status/2131366510446641461",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131366426703224865",
-          "created_at": "2026-12-11T12:32:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump welcomed Netanyahu's exit after Gadi Eisenkot took over as Israel's prime minister.\n\n\"It was time, don't you think? This is a big turn for the country,\" Trump told Axios.",
-          "url": "https://x.com/Osint613/status/2131366426703224865",
           "verified": true,
           "verified_type": "blue"
         },
@@ -369,16 +459,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131230507526668542",
-          "created_at": "2026-12-11T03:32:03.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "IBM CEO Arvind Krishna says the $30 billion quantum target IBM just gave investors is \"likely a conservative number\"\n\n\"I would actually tell you that the range for 2035 is 30 to 100 billion\"\n\n\"Every other tech revolution, whether it was mainframes or cloud or LLMs, would tell you https://t.co/qmfCwnX1FJ",
-          "url": "https://x.com/_Investinq/status/2131230507526668542",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131228984444592543",
           "created_at": "2026-12-11T03:26:00.000Z",
           "author_name": "The Kobeissi Letter",
@@ -419,16 +499,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131208160132407395",
-          "created_at": "2026-12-11T02:03:15.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Kirk Cousins is picked off AGAIN https://t.co/sXZ3cstCaC",
-          "url": "https://x.com/Outkick/status/2131208160132407395",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131205676533760154",
           "created_at": "2026-12-11T01:53:23.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -449,16 +519,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131200583767887941",
-          "created_at": "2026-12-11T01:33:09.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: @POTUS &amp; @FLOTUS take the stage at the Congressional Ball\n\n@taymitchell_tv https://t.co/ZhfsDz1Jzq",
-          "url": "https://x.com/RealAmVoice/status/2131200583767887941",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131199694852304955",
           "created_at": "2026-12-11T01:29:37.000Z",
           "author_name": "Sport & State",
@@ -469,32 +529,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131197907680231738",
-          "created_at": "2026-12-11T01:22:31.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "POTUS speaking at the White House Congressional Ball! https://t.co/NWnr6e9h26",
-          "url": "https://x.com/RealAmVoice/status/2131197907680231738",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131197093096145396",
           "created_at": "2026-12-11T01:19:17.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
           "text": "Investors beware:\n\nOver the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.\n\nHeadlines are increasingly being spun in a way that makes them seem far more negative than they would've been prior to the Nvidia, $NVDA, situation and",
           "url": "https://x.com/KobeissiLetter/status/2131197093096145396",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131195374144499859",
-          "created_at": "2026-12-11T01:12:27.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Democrats may not always agree with President Trump, but they apparently don't turn down a White House Christmas party! 😂🎄 Rep. Haley Stevens spotted at tonight's Congressional Ball!\n\n@taymitchell_tv https://t.co/wuMVIjJwvI",
-          "url": "https://x.com/RealAmVoice/status/2131195374144499859",
           "verified": true,
           "verified_type": "business"
         },
@@ -737,36 +777,6 @@
           "url": "https://x.com/MattWalshBlog/status/2131065726026780673",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131031101661683831",
-          "created_at": "2026-12-10T14:19:41.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "@NRO_gov Standing down from today's launch due to a vessel in the keep out zone. Now targeting tomorrow, Friday December 11 for Falcon 9 to launch NROL-53 to orbit",
-          "url": "https://x.com/SpaceX/status/2131031101661683831",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131025622596268187",
-          "created_at": "2026-12-10T13:57:55.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/10/26 https://t.co/rLmSSU8m30",
-          "url": "https://x.com/glennbeck/status/2131025622596268187",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131022853718024298",
-          "created_at": "2026-12-10T13:46:55.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Watch Falcon 9 launch the @NRO_gov’s NROL-53 mission from pad 4E in California https://t.co/A5mxTD2IqZ",
-          "url": "https://x.com/SpaceX/status/2131022853718024298",
-          "verified": true,
-          "verified_type": "business"
         }
       ]
     },
@@ -811,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
-          "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+          "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+          "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
+          "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
         },
         {
-          "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-          "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+          "headline": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+          "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+          "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
         },
         {
           "headline": "Stocks tumble as investors fret over inflation and interest rates",
@@ -847,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Mia Minestrella scores 2 goals, Duke women beat Wake Forest 5-1, advance to College Cup title game",
-          "summary": "Mia Minestrella scored two goals, Sam Courtwright and Rylee Mclanahan each had a goal and an assist and Duke beat Wake Forest 5-1 in the women’s College Cup semifinals",
+          "headline": "Avery Howell scores 18 on 7-of-9 shooting, No. 16 Washington women beat Southern 60-23",
+          "summary": "Avery Howell had 18 points on 7-of-9 shooting, Sayvia Sellers added 13 points and six assists and No. 16 Washington beat Southern 60-23",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mia-minestrella-scores-2-goals-duke-women-beat-138837467"
+          "url": "https://abcnews.com/Sports/wireStory/avery-howell-scores-18-7-9-shooting-16-138837744"
         },
         {
-          "headline": "Jordan Mason rushes for TD, Vikings survive 3 turnovers by Kirk Cousins to beat Patriots 10-9",
-          "summary": "Jordan Mason rushed for a touchdown and rookie Jacob Thomas intercepted New England’s Tommy DeVito in the final minute to help the Minnesota Vikings survive three turnovers by quarterback Kirk Cousins and hold on to beat the Patriots 10-9",
+          "headline": "Predators beat Vancouver 5-1 for NHL-worst Canucks' 9th straight loss",
+          "summary": "Ryan O’Reilly scored twice and had an assist, Roman Josi also had two goals and the Nashville Predators beat Vancouver 5-1 on Thursday night, handing the NHL-worst Canucks their ninth straight loss",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jordan-mason-rushes-td-vikings-survive-3-turnovers-138837649"
+          "url": "https://abcnews.com/Sports/wireStory/predators-beat-vancouver-5-1-nhl-worst-canucks-138838103"
         },
         {
           "headline": "Will Celtic take Europa League chance after another late winner?",
@@ -865,16 +875,16 @@
           "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Avery Howell scores 18 on 7-of-9 shooting, No. 16 Washington women beat Southern 60-23",
-          "summary": "Avery Howell had 18 points on 7-of-9 shooting, Sayvia Sellers added 13 points and six assists and No. 16 Washington beat Southern 60-23",
+          "headline": "Lendeborg scores 25, Curry has 23 as Warriors beat Nuggets 142-117 in highest scoring game of season",
+          "summary": "Yaxel Lendeborg had 25 points, Stephen Curry added 23 points, and the Golden State Warriors beat the Denver Nuggets 142-117",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/avery-howell-scores-18-7-9-shooting-16-138837744"
+          "url": "https://abcnews.com/Sports/wireStory/lendeborg-scores-25-curry-23-warriors-beat-nuggets-138839345"
         },
         {
-          "headline": "VfB Stuttgart receive mixed injury news ahead of Union Berlin clash",
-          "summary": "Ramon Hendriks is expected to be sidelined for several weeks, VfB Stuttgart announced on Friday. The versatile defender sustained a foot injury during Stuttgart's 0-1 defeat to LOSC Lille in the Champions League on Wednesday, further adding to the club's defensive injury woes.",
+          "headline": "3 things we'd like to see from Raiders QB Fernando Mendoza vs Chargers",
+          "summary": "Las Vegas Raiders rookie quarterback Fernando Mendoza will be making his fourth career start versus the Los Angeles Chargers in Week 14. The Raiders are favorites over the 1-11 Chargers on Sunday .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/vfb-stuttgart-receive-mixed-injury-133600886.html"
+          "url": "https://sports.yahoo.com/nfl/articles/3-things-wed-see-raiders-140150585.html"
         }
       ]
     },
@@ -883,34 +893,34 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Misan Harriman Boards IDA Award-Winning Documentary ‘Concrete Land’ as Executive Producer (EXCLUSIVE)",
-          "summary": "“Concrete Land,” the Jordanian-Palestinian documentary that has been gaining momentum as awards season shifts into higher gear, has added acclaimed photographer and Oscar-nominated filmmaker Misan Harriman as an executive producer. Directed by Asmahan Bkerat and co-produced and edited by Ban Maraqa, the feature documentary was shot over eight years using…",
+          "headline": "‘You Have to Direct Me Someday’: Sebastian Stan and Olivia Wilde on ‘The Invite,’ Feeling Trapped by Your Looks and Why Controversy Is ‘Almost a Compliment’",
+          "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/misan-harriman-boards-ida-winner-concrete-land-1236967519/"
+          "url": "https://variety.com/2026/film/features/olivia-wilde-sebastian-stan-the-invite-fjord-directing-1236966546/"
+        },
+        {
+          "headline": "‘Witch on the Holy Night’ Debuts English Dub Trailer Featuring ‘Demon Slayer’ Star Abby Trott",
+          "summary": "Produced by ufotable, the studio behind ‘Demon Slayer,’ the anime feature will be released in U.S. theaters by Sony Pictures Entertainment and Crunchyroll on Jan.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/witch-on-the-holy-night-english-dub-trailer-1236774659/"
+        },
+        {
+          "headline": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+          "summary": "Of course, they don’t actually eliminate Fidel Castro in “Killing Castro” — after all, this is not a Quentin Tarantino fabrication — but, then again, they didn’t assassinate Charles de Gaulle in “The Day of the Jackal,” either. Director Eif Rivera’s fanciful fact-based thriller isn’t quite in the same league as Fred Zinnemann’s crackerjack 1973 […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/"
+        },
+        {
+          "headline": "‘La Gradiva’ Leads Nominations for France’s Lumière Awards",
+          "summary": "Marine Atlan’s debut feature, about French teens on a school trip to Italy, continues its awards season hot streak with nominations including best director and best first film in France’s answer to the Golden Globes.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/la-gradiva-leads-nominations-for-frances-lumiere-awards-1236774776/"
         },
         {
           "headline": "In 'The Debut,' middling musical theater proves magical",
           "summary": "The Debut. '/> Jesse Eisenberg understands community theater.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/11/nx-s1-6071887/the-debut-review"
-        },
-        {
-          "headline": "Sundance-Bound ‘Serra’ Boarded by Cercamon (EXCLUSIVE)",
-          "summary": "Sebastien Chesneau’s Cercamon has boarded world sales for “Serra,” the debut feature by Kosovo- and Switzerland-based director Aulona Selmani, just announced as part of Sundance’s World Dramatic Competition. The film, whose title means “Greenhouse,” is billed as an earthy, intricate yet luminous family drama centering on a mother-daughter relationship…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/sundance-serra-cercamon-1236971388/"
-        },
-        {
-          "headline": "Europe’s Animation Producers Call for Streaming Quotas for Cartoons, Kids’ Content",
-          "summary": "Producers want France-style investment rules for animation across Europe and are opposing proposed cuts to EU media funding.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/europe-animation-wants-streaming-quotas-for-cartoons-1236774728/"
-        },
-        {
-          "headline": "In a disappointing year for Hollywood, international films are the best of 2026",
-          "summary": "The Christophers; Once Upon a Time in Harlem ; Possible Love; All of a Sudden; Dreams in Nightmares and Paper Tiger. '/> Fresh Air film critic Justin Chang shares his 10 favorite movies of the year.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026"
         }
       ]
     },
@@ -919,22 +929,22 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "BBC Chart Show Refuses To Play “Tasteless” AI Song Protesting Against “Netflix Tax”",
+          "summary": "EXCLUSIVE: The BBC’s official music chart show will not play an AI-generated song lampooning plans to extend the licence fee to commercial streaming services, dubbed the “Netflix tax.” BBC Radio 1’s The Official Chart show will omit “Touched by the BBC” from its top 40 playlist, telling Deadline that it was “part of a tasteless […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/"
+        },
+        {
+          "headline": "Netflix Sets ‘Malbaie’ As First French-Canadian Scripted Series",
+          "summary": "EXCLUSIVE: Netflix has given the greenlight to its first French-language scripted series out of Canada, we can reveal. Malbaie will be a seven-part series shooting in the Charlevoix region and Montreal, Quebec, and comes from creators and writers Michel Brouillette and Stéphanie Perreault, who are known as writing partners on the likes of Un an […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/netflix-malbaie-first-french-canadian-scripted-series-1237246595/"
+        },
+        {
           "headline": "Kurdistan Film Commission Seeks International Creator to Lead First Premium Kurdish Drama Series",
           "summary": "Founder Bavi Yassin discusses a development-stage initiative for a flagship drama, a writers' room and a 2027 familiarization tour for studio executives.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/kurdistan-series-initiative-launch-original-ip-global-market-1236771898/"
-        },
-        {
-          "headline": "Ex-Spotify & Sony Exec Anna Wilcken Among Trio Of BBC Studios Audio Hires",
-          "summary": "EXCLUSIVE: BBC Studios Audio is building out the ranks. In recent weeks, the podcast arm of BBC Studios added to its team with the hires of Annabel Wilcken, Hannah Talbot and Jack Claramunt, as the audio sectors continues to evolve towards video podcasting.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/bbc-studios-audio-hires-1237248086/"
-        },
-        {
-          "headline": "French Thriller Series ‘Dead Water,’ Starring ‘The White Lotus’ Actress Laura Smet, Heads To MHz Choice In The U.S.",
-          "summary": "EXCLUSIVE: French drama series Dead Water has sold into the U.S. and several other territories.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/french-thriller-series-dead-water-laura-smet-mhz-choice-1237248094/"
         },
         {
           "headline": "‘The Traitors’ U.K. Confirms Season 5 Release Schedule, Unveils Trailer and Two More BBC iPlayer Spinoffs",
@@ -955,16 +965,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Former Lionsgate Exec Susan Hummel Joins Elevation Pictures as Distribution Head (Exclusive)",
+          "summary": "Hummel will drive post-theatrical distribution strategy under president Noah Segal at the indie Canadian banner with key backing from Teddy Schwarzman’s Black Bear.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/susan-hummel-joins-elevation-pictures-1236774742/"
+        },
+        {
           "headline": "Does the U.K. Need a Tax Credit for Commercials in the Age of AI?",
           "summary": "Experts discussed existing production incentives in film and TV, global competition for ad productions and the rise of artificial intelligence at Focus 2026 in London.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/"
-        },
-        {
-          "headline": "Universal Music, Singapore’s Temasek Planning $800M Venture to Invest in Chinese Music Catalogs",
-          "summary": "\"Greater China’s influence on the global music industry goes far beyond its market size,\" says Timothy Xu, chairman & CEO, Greater China, at UMG about the vision for Strait Music.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/"
         },
         {
           "headline": "‘GTA VI’ Heists Game Of Year At The 2026 Game Awards",
@@ -991,10 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc",
-          "summary": "Licensing music for movies can sometimes be tricky, especially if the song you’re after is from a major artist who doesn’t typically allow their songs to be used in film or TV shows. But when you’re Colin Farrell, and you just appeared in a Taylor Swift music video, the ask might be a bit easier.",
+          "headline": "A&R Exec Derrick Aroh to Lead Creative Strategy at Def Jam: Sources",
+          "summary": "Industry veteran Derrick Aroh has been tapped to lead creative strategy at Def Jam Recordings, sources tell Billboard . Most recently senior vp of A&R at RCA Records, Aroh will oversee artist development, A&R and creative innovation when he starts his new role in the new year.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/culture/tv-film/colin-farrell-praise-taylor-swift-did-solid-licensing-song-1236403319/"
+          "url": "https://www.billboard.com/pro/def-jam-hires-ar-exec-derrick-aroh-lead-creative-strategy/"
+        },
+        {
+          "headline": "JoJo Siwa Tells Internet to Can the ‘Timeline’ Talk While Discussing Chris Hughes Breakup For the First Time: ‘Go On About Your Day’",
+          "summary": "JoJo Siwa has seen and heard the rumors about what caused her breakup with boyfriend Chris Hughes and for the first time on Thursday (Dec. 10) the singer/dancer addresses the reports and clarified what she said was one very important fact about end of the couple’s nearly two-year relationship.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/lifestyle/jojo-siwa-timeline-talks-chris-hughes-break-up-first-time-1236403379/"
         },
         {
           "headline": "Jim Pugh's 'New American Symphonies' feels both vintage and current",
@@ -1013,15 +1029,9 @@
           "summary": "The thrashing track was written for the forthcoming DC Comics video game Injustice 3",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/imagine-dragons-lil-baby-dont-forget-where-you-came-from-1235674214/"
-        },
-        {
-          "headline": "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade",
-          "summary": "The BRIT Awards has announced the first winner for its 2027 edition on Friday (Dec. 11): pop legends Take That .",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/take-that-brit-awards-2027-outstanding-contribution-prize-1236401931/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-11T08:43:31-05:00"
+  "updatedAt": "2026-12-11T09:15:22-05:00"
 }
