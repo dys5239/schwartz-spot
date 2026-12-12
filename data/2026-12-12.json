@@ -6,16 +6,10 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "OpenAI reportedly sees major revenue slowdown",
-          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-        },
-        {
-          "headline": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
-          "summary": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/"
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         },
         {
           "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
@@ -34,6 +28,12 @@
           "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+        },
+        {
+          "headline": "Data centers are eyesores. Better design could help more than just their looks",
+          "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "Government shutdown averted as Trump signs short-term funding bill",
+          "summary": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+        },
         {
           "headline": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
           "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
@@ -64,12 +70,6 @@
           "summary": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Baby delivered alive after Israeli strike kills his parents in Gaza",
-          "summary": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/"
         }
       ]
     },
@@ -78,6 +78,96 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131812994078183869",
+          "created_at": "2026-12-12T18:06:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Chief of the General Staff Zamir, meeting with new Defense Minister Lieberman:\n\n\"We need more soldiers, that's the truth\"",
+          "url": "https://x.com/Osint613/status/2131812994078183869",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131812339217490335",
+          "created_at": "2026-12-12T18:04:03.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli flag stomped on in Tyre, southern Lebanon by protesting Hezbollah supporters. https://t.co/inTlpAIDnA",
+          "url": "https://x.com/Osint613/status/2131812339217490335",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131811318789189667",
+          "created_at": "2026-12-12T18:00:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "America's Top 10 for 12/12/26 - #1 STORY OF THE WEEK\n\n@realwayneroot Breaks Down the Top 10 Stories of the Week https://t.co/xDaiRLJJqz",
+          "url": "https://x.com/RealAmVoice/status/2131811318789189667",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131811298233233653",
+          "created_at": "2026-12-12T17:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "REAL AMERICA'S MUSIC (RAM) LIVE https://t.co/OvCuGbismt",
+          "url": "https://x.com/RealAmVoice/status/2131811298233233653",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131811097892233514",
+          "created_at": "2026-12-12T17:59:07.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Almost Army-Navy time 🤩🇺🇸 https://t.co/UKDBm5pprS",
+          "url": "https://x.com/Outkick/status/2131811097892233514",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131810840101961800",
+          "created_at": "2026-12-12T17:58:06.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Will be posting my expose soon. \n\nKeep your notifications on. \n\nQatar is going to have a scandal on their hands when the Emir arrives in Miami for the G20 later today. \n\nStay tuned. https://t.co/l4LxOt8JYc",
+          "url": "https://x.com/LauraLoomer/status/2131810840101961800",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131810782035714394",
+          "created_at": "2026-12-12T17:57:52.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NYC subway etiquette has apparently reached a whole new low. 😳\n\nA woman wants an occupied seat, so instead of asking the passenger to move, she just sits ON them. https://t.co/LeUD950ZFJ",
+          "url": "https://x.com/RealAmVoice/status/2131810782035714394",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131810113019408817",
+          "created_at": "2026-12-12T17:55:12.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Qatari has been actively working to buy off the administration. https://t.co/TrxOBBCLck",
+          "url": "https://x.com/LauraLoomer/status/2131810113019408817",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131808582979010838",
+          "created_at": "2026-12-12T17:49:07.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "President Trump has boarded Marine One en route to NEW JERSEY for the Army Navy football game today at MetLife Stadium https://t.co/u9jhJdh8gs",
+          "url": "https://x.com/RealAmVoice/status/2131808582979010838",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131806402360340604",
           "created_at": "2026-12-12T17:40:28.000Z",
@@ -129,26 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131800590057652289",
-          "created_at": "2026-12-12T17:17:22.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Ron Prosor is Israel's new ambassador to the U.S., appointed by PM Eisenkot. https://t.co/3PwKeOww5K https://t.co/qLku53zFY3",
-          "url": "https://x.com/Osint613/status/2131800590057652289",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131799947473220024",
-          "created_at": "2026-12-12T17:14:49.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Morocco's King criticized parts of Israel's previous coalition in a congratulatory letter to Eisenkot, writing that their \"violations and extreme positions\" had \"fueled the division and damaged Israel's image in the world.\" He also voiced hope for \"equal protection in accordance",
-          "url": "https://x.com/Osint613/status/2131799947473220024",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131799742766035282",
           "created_at": "2026-12-12T17:14:00.000Z",
           "author_name": "The Kobeissi Letter",
@@ -189,36 +259,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131792444836470988",
-          "created_at": "2026-12-12T16:45:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"For the first time in your life, Lutnick, stand up and be a man.\" Steve Bannon goes off on War Room. https://t.co/zhiGcOIHxg",
-          "url": "https://x.com/RealAmVoice/status/2131792444836470988",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131791596463006099",
-          "created_at": "2026-12-12T16:41:38.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "🚨 BREAKING: Deadly explosion rocks an explosives manufacturing plant near Belgrade, Serbia.\n\nAt least 11 people are reportedly dead and more than 1,600 injured.\n\nThe facility has reportedly supplied large quantities of explosives to Ukraine through third-party countries.\n\nThe https://t.co/39O5PDyoVG",
-          "url": "https://x.com/RealAmVoice/status/2131791596463006099",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131788672412586208",
-          "created_at": "2026-12-12T16:30:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"President Trump, You Have a Decision to Make About What Comes Next. I Hope You Choose to Fight, Fight, Fight. The Future of America Depends on It.\" - @realwayneroot\n\nAmerica's Top 10 for 12/12/26 - COMMENTARY https://t.co/bdeI9kWgYM",
-          "url": "https://x.com/RealAmVoice/status/2131788672412586208",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131787148231667930",
           "created_at": "2026-12-12T16:23:57.000Z",
           "author_name": "Elon Musk",
@@ -235,16 +275,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: The US federal deficit rose +$9 billion YoY in November to $183 billion.\n\nThis comes as government spending surged +$30 billion YoY, to $540 billion.\n\nAt the same time, receipts jumped +$21 billion, to $357 billion, including $20 billion in tariff revenue.\n\nIn the first https://t.co/8FqHuBaFTa",
           "url": "https://x.com/KobeissiLetter/status/2131784643301249390",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131784375872225667",
-          "created_at": "2026-12-12T16:12:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"Fire all of them, Steve. Fire every last one. The Republican Party at this point has died.\" @BenBergquam torches congressional Republicans. https://t.co/J06xVjoxsF",
-          "url": "https://x.com/RealAmVoice/status/2131784375872225667",
           "verified": true,
           "verified_type": "business"
         },
@@ -409,16 +439,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131712385261994291",
-          "created_at": "2026-12-12T11:26:52.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "More attacks on @marcorubio by Team Vance brought to you by the Daily Caller @DailyCaller, which was founded by Tucker Carlson. \n\nNed Ryun is the director of the Rockbridge group, which was founded by JD Vance and which will be key to the financing of JD’s 2028 campaign. \n\nI https://t.co/TJrGt3Vj4E https://t.co/2nUaYrJMRL",
-          "url": "https://x.com/LauraLoomer/status/2131712385261994291",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131660054185103361",
           "created_at": "2026-12-12T07:58:55.000Z",
           "author_name": "Elon Musk",
@@ -459,32 +479,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131628703612326188",
-          "created_at": "2026-12-12T05:54:21.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "I really hope our country can heal someday. \n\nI remember the 90s and how much safer everyone felt and how life was so much more easy going. \n\nI wish we could go back to the 90s. America actually felt like America. I vividly remember it. \n\nRemember how good those days were?",
-          "url": "https://x.com/LauraLoomer/status/2131628703612326188",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131583944592380322",
           "created_at": "2026-12-12T02:56:29.000Z",
           "author_name": "OutKick",
           "author_handle": "Outkick",
           "text": "Anthony Joshua defeats Tyson Fury in what was definitely one of the boxing matches of all time  https://t.co/xROKsQegJ1",
           "url": "https://x.com/Outkick/status/2131583944592380322",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131579617966531039",
-          "created_at": "2026-12-12T02:39:18.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“They’re booing you for Christ's sake. Let’s have a fight.”\n\nRef standing on business 😤 https://t.co/sNfotVlSj7",
-          "url": "https://x.com/Outkick/status/2131579617966531039",
           "verified": true,
           "verified_type": "business"
         },
@@ -785,34 +785,34 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Senate passes House bill to avoid government shutdown",
-          "summary": "The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of the midnight deadline.",
+          "headline": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
+          "summary": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+          "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/"
         },
         {
-          "headline": "Supreme Court halts order reinstating deportation protections for some",
-          "summary": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
+          "headline": "Senate votes to avoid government shutdown",
+          "summary": "The Senate approved a House-passed measure to keep the government through mid-March late Friday night, avoiding a government shutdown. The measure now heads to President Trump's desk.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/"
+          "url": "https://www.cbsnews.com/video/senate-votes-to-avoid-government-shutdown/"
+        },
+        {
+          "headline": "Senate passes stopgap bill, narrowly averting government shutdown",
+          "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+        },
+        {
+          "headline": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+          "summary": "We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house"
         },
         {
           "headline": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
           "summary": "New Mexico Democrats are calling for public hearings after whistleblower agents confirmed reports that the U.S. Drug Enforcement Administration allowed large amounts of fentanyl to reach the streets",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181"
-        },
-        {
-          "headline": "What we know about the Milwaukee Islamic center shooting",
-          "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
-        },
-        {
-          "headline": "Mississippi approves new House and Senate maps to boost Republican seats",
-          "summary": "Mississippi lawmakers have approved new state House and Senate districts that could help Republicans gain seats in next year's elections",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/mississippi-approves-new-house-senate-maps-boost-republican-138859181"
         }
       ]
     },
@@ -820,6 +820,12 @@
       "id": "economy",
       "title": "Economy",
       "stories": [
+        {
+          "headline": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
+          "summary": "At the upcoming Group of 20 summit, President Donald Trump is expected to sign a trade deal with Vietnam, have a private dinner with Chinese President Xi Jinping and meet with Turkish President Recep Tayyip Erdogan",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/g20-trump-expected-dine-xi-meet-erdogan-sign-138873628"
+        },
         {
           "headline": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
           "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
@@ -833,22 +839,16 @@
           "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"
         },
         {
-          "headline": "Data centers are eyesores. Better design could help more than just their looks",
-          "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture"
-        },
-        {
           "headline": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
           "summary": "Inflation and the impact on household spending will dominate the latest economic updates this week",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/inflation-retail-sales-focus-week-holiday-shopping-season-138867928"
         },
         {
-          "headline": "Brazil’s Congress approves another fiscal package by Lula to curb spending",
-          "summary": "Brazil's Congress has approved President Lula's plan to control government spending and address rising debt",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/brazils-congress-approves-fiscal-package-lula-curb-spending-138863177"
+          "headline": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism. (Image credit: Jenny Kane)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
         }
       ]
     },
@@ -857,16 +857,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Aho’s OT Winner Proves Canes Depth Despite Sloppy Play",
-          "summary": "James Guillory-Imagn Images The Carolina Hurricanes survived a scare against the New York Islanders on Friday night, but the victory looked nothing like the dominant wins fans are used to seeing. Sebastian Aho scored 56 seconds into overtime to seal a 3-2 win.",
+          "headline": "Only 2 teams in NFL can clinch playoff berth in Week 14",
+          "summary": "It is Week 14 in the NFL and nobody has clinched a playoff spot. That could happen this weekend.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/aho-ot-winner-proves-canes-173243091.html"
-        },
-        {
-          "headline": "Falkirk 0-0 Aberdeen: What McGlynn said",
-          "summary": "Falkirk manager John McGlynn : \"There's been a bit of upheaval during the game, never mind all the stuff off the pitch with injuries - losing Scott Bain and Scott Tanser at half-time. \"Denis Melniks hasn't trained all week.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/falkirk-0-0-aberdeen-mcglynn-173212040.html"
+          "url": "https://sports.yahoo.com/nfl/articles/only-2-teams-nfl-clinch-175130510.html"
         },
         {
           "headline": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
@@ -885,6 +879,12 @@
           "summary": "John Nicolson made a save in a penalty shootout and the Beavers defeated SMU 5-3 after the teams played to a 1-1 draw on Friday night in the College Cup semifinals",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/john-nicolson-saves-penalty-kick-oregon-state-beats-138866936"
+        },
+        {
+          "headline": "Aho scores 56 seconds into OT to give the Hurricanes a 3-2 win over the Islanders",
+          "summary": "Sebastian Aho scored 56 seconds into overtime to give the Carolina Hurricanes a 3-2 victory over the New York Islanders on Friday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/aho-scores-56-seconds-ot-give-hurricanes-3-138865755"
         }
       ]
     },
@@ -893,10 +893,10 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Isla Fisher Shares a Surprising Upside of Fame for a Hollywood Star",
-          "summary": "The Australian actor and writer also talked about what her 18-year-old self expected of stardom as an ingenue while attending the Tribeca Lisboa Festival in Portugal.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/isla-fisher-upside-fame-hollywood-tribeca-lisboa-fest-1236775388/"
+          "headline": "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
+          "summary": "Valeska Grisebach’s “The Dreamed Adventure,” winner of the Jury Prize at Cannes in May, took best picture and best scriptwriter at the 8th Hainan Island International Film Festival’s Golden Coconut Awards, handed out at an open-air seaside ceremony on Dec. 12.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/"
         },
         {
           "headline": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
@@ -911,10 +911,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-features/frank-miller-remembered-spirit-1236775170/"
         },
         {
-          "headline": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
-          "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/"
+          "headline": "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
+          "summary": "He wielded a hatchet in ‘Big Trouble in Little China,’ portrayed Genghis Khan in ‘Bill & Ted’s Excellent Adventure’ and succumbed to Brandon Lee in ‘Rapid Fire.’",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/"
         },
         {
           "headline": "In 'The Debut,' middling musical theater proves magical",
@@ -929,12 +929,6 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
-          "summary": "Al Leong, the actor and martial artist who played memorable villains in Lethal Weapon and Die Hard and a Twinkie-loving pal of Bill & Ted on their Excellent Adventure, died Thursday, December 10, at a Burbank medical facility of complications from a recent stroke. He was 74.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/al-leong-dead-1237248926/"
-        },
-        {
           "headline": "Scott Patterson Confirms Involvement in ‘Gilmore Girls’ Doc for HBO Max: “Something I’m Very Proud to Be a Part of”",
           "summary": "The actor, who plays Luke Danes on the beloved series, also opens up about channeling the character once again during the newly expanded Gilmore Girls Holidays fan event at Warner Bros. Studio Tour Hollywood.",
           "source": "The Hollywood Reporter",
@@ -945,6 +939,12 @@
           "summary": "Hulu is not proceeding with its comedy pilot starring and executive produced by Jake Johnson and Damon Wayans Jr., which was inspired by the 1996 Jim Carrey movie The Cable Guy, Deadline has confirmed. The untitled project’s producer Sony Pictures Television, whose film studio sibling released the film, plans to shop it elsewhere.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/"
+        },
+        {
+          "headline": "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
+          "summary": "As generations of network stars returned to the screen for NBC100: The Live Celebration, at least one familiar face was missing. Family Ties alum Meredith Baxter, who played matriarch Elyse Keaton on the sitcom, missed the onstage reunion with her co-stars during Thursday’s special because she “became ill,” her rep explained after Michael J.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/family-ties-meredith-baxter-missed-nbc100-ill-1237248863/"
         },
         {
           "headline": "‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus",
@@ -1001,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback",
+          "summary": "Boston Calling Music Festival is taking another year off. Organizers announced Friday (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/"
+        },
+        {
           "headline": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
           "summary": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/"
-        },
-        {
-          "headline": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
-          "summary": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers say as fest's return is pushed back for second straight year",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/"
         },
         {
           "headline": "Remembering Don McLean's Vincent' after the singer-songwriter dies at 81",
@@ -1019,19 +1019,19 @@
           "url": "https://www.npr.org/2026/12/12/nx-s1-6074070/remembering-don-mcleans-vincent-after-the-singer-songwriter-dies-at-81"
         },
         {
-          "headline": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
-          "summary": "It took Guns N’ Roses three goes to get their Melbourne show off the ground. Twice on Friday night (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/"
-        },
-        {
           "headline": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
           "summary": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/"
+        },
+        {
+          "headline": "Yo La Tengo Detail Spring 2027 Tour",
+          "summary": "Experience “An Evening With Yo La Tengo” across North America in May and June",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-12T12:46:00-05:00"
+  "updatedAt": "2026-12-12T13:10:03-05:00"
 }
