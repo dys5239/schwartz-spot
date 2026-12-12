@@ -42,16 +42,16 @@
       "title": "News",
       "stories": [
         {
+          "headline": "116-year-old Pennsylvania woman confirmed as the world's oldest living person",
+          "summary": "Guinness World Records confirmed that Naomi Whitehead, who currently lives in Mercer County, is the world's oldest person.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/mercer-county-woman-named-oldest-living-person-on-earth/"
+        },
+        {
           "headline": "Senate passes House bill to avoid government shutdown",
           "summary": "The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of the midnight deadline.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
-        },
-        {
-          "headline": "A dancer met her future husband. Then she had to fight for her life.",
-          "summary": "Cynthia Brown was in a new relationship and eager to see where it went. Then doctors found a mysterious mass.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/health-lung-cancer-aggressive-treatment-baptist-health-florida-miami/"
         },
         {
           "headline": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131743216764641417",
+          "created_at": "2026-12-12T13:29:23.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "The U.S. Senate has overwhelmingly passed the Continuing Resolution to fund the federal government through March 19 in an 82-14 vote.\n\nThe measure now heads to President Trump’s desk, where he is expected to sign it.\n\nGovernment shutdown set to be averted. https://t.co/qsre8oxHIT",
+          "url": "https://x.com/RealAmVoice/status/2131743216764641417",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131742758079512699",
+          "created_at": "2026-12-12T13:27:34.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Step 1: find that abandoned cargo ship and reclaim it\n\nStep 2: multibond several 18 Starlink clusters\n\nStep 3: Pirate AI dev https://t.co/TTa180iMbU",
+          "url": "https://x.com/Timcast/status/2131742758079512699",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2131738748790735317",
           "created_at": "2026-12-12T13:11:38.000Z",
@@ -315,16 +335,6 @@
           "author_handle": "RealAmVoice",
           "text": "VINCE GOES OFF ON CONGRESS: ‘THAT’S MISLEADING. THAT IS BOGUS.’\n\nVince takes aim at Elizabeth Warren and lawmakers on BOTH sides of the aisle over their response to the Nvidia scandal, arguing that Washington has overlooked decades of Chinese espionage, cyberattacks, and https://t.co/HBZa9njwSh",
           "url": "https://x.com/RealAmVoice/status/2131572568087756991",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131566549752307830",
-          "created_at": "2026-12-12T01:47:22.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "21-year-old David Alston has been identified as the victim killed in the Milwaukee mosque shooting.\n\nAlston was serving as a volunteer security guard. He had attended the mosque for more than a decade and taught children to read Arabic, according to The New York Times.\n\n“To be",
-          "url": "https://x.com/RealAmVoice/status/2131566549752307830",
           "verified": true,
           "verified_type": "business"
         },
@@ -669,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131474309482754470",
-          "created_at": "2026-12-11T19:40:50.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "I got mine https://t.co/LomU2OK9xI",
-          "url": "https://x.com/Timcast/status/2131474309482754470",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131471591087427699",
           "created_at": "2026-12-11T19:30:02.000Z",
           "author_name": "Sport & State",
@@ -847,34 +847,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jack Benter scores 28 points off the bench as Purdue routs No. 17 Tennessee 90-63",
-          "summary": "Jack Benter came off the bench to score 28 points, leading Purdue to a 90-63 rout of No. 17 Tennessee on Friday night",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jack-benter-scores-28-points-off-bench-purdue-138865938"
-        },
-        {
-          "headline": "Carl Romberg scores in 2nd half, Marshall beats Cornell 1-0 to advance to College Cup final",
-          "summary": "Carl Romberg scored in the second half, Alan Horrocks made a career-high nine saves to earn a clean sheet, and Marshall beat Cornell 1-0 on Friday night in the College Cup semifinals",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/carl-romberg-scores-2nd-half-marshall-beats-cornell-138864796"
-        },
-        {
-          "headline": "Another blowout for No. 2 Michigan women: 93-51 over No. 16 Maryland in Big Ten opener",
-          "summary": "Te’Yala Delfosse and Olivia Olson scored 19 points apiece as No. 2 Michigan rolled through its Big Ten opener, beating No.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/blowout-2-michigan-women-93-51-16-maryland-138864977"
-        },
-        {
-          "headline": "Where LSU football finished regular season in ESPN's SP+ rankings",
-          "summary": "LSU football finished the 2026 season, its first under head coach Lane Kiffin, on a high note. The purple and gold snapped a three-game skid by winning its last regular-season game at Arkansas, finishing the year 7-5.",
+          "headline": "Auburn edge Jared Smith will return for the 2027 season",
+          "summary": "Following a successful first season for Alex Golesh, retaining some the Tigers best players was key to maintaining the momentum. On Friday, another key member of the Auburn football team announced he was returning in sophomore edge Jared Smith.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/where-lsu-football-finished-regular-130818799.html"
+          "url": "https://sports.yahoo.com/college-football/articles/auburn-edge-jared-smith-return-133615929.html"
         },
         {
-          "headline": "Watch WSL: Chelsea 3-0 up inside 19 minutes against London City Lionesses",
-          "summary": "Watch live BBC coverage at top of page Thompson strike , Lete own goal and Kaptein header puts Chelsea in command WSL leaders Chelsea unbeaten, London City Lionesses top scorers and four points off top Tell us what you make of this growing WLS rivalry Watch WSL: Chelsea 3-0 up inside 19 minutes against London City Lionesses",
+          "headline": "Sharks beat the Kings 5-2 to split a home-and-home set",
+          "summary": "Michael Misa broke a tie with 51 seconds left in the second period and the San Jose Sharks beat the Los Angeles Kings 5-2 on Friday night to split a home-and-home set",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/sharks-beat-kings-5-2-split-home-home-138867030"
+        },
+        {
+          "headline": "John Nicolson saves penalty kick and Oregon State beats SMU to reach College Cup final",
+          "summary": "John Nicolson made a save in a penalty shootout and the Beavers defeated SMU 5-3 after the teams played to a 1-1 draw on Friday night in the College Cup semifinals",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/john-nicolson-saves-penalty-kick-oregon-state-beats-138866936"
+        },
+        {
+          "headline": "Cuylle scores his second goal of game at 1:25 of OT lift Rangers past Red Wings, 5-4",
+          "summary": "Will Cuylle scored his second goal of the game at 1:25 of overtime to give the New York Rangers a 5-4 victory over the Detroit Red Wings on Friday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/cuylle-scores-goal-game-125-ot-lift-rangers-138865582"
+        },
+        {
+          "headline": "Barcelona president sends a message to Real Madrid: ‘I call for harmony setting aside the rivalry’",
+          "summary": "Barcelona and Real Madrid have shared a rocky bond over the years, coming together for certain projects but largely maintaining a strong rivalry on a sporting and cultural level. The divide between Madrid and Catalonia, after all, also has a deep-rooted political backing and is one which will perhaps remain as the most historic rivalry in the sport.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/watch-wsl-build-leaders-chelsea-114858655.html"
+          "url": "https://sports.yahoo.com/soccer/articles/barcelona-president-sends-message-real-133900527.html"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T08:18:21-05:00"
+  "updatedAt": "2026-12-12T08:45:15-05:00"
 }
