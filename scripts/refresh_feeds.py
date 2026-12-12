@@ -268,7 +268,8 @@ PRO_NICKNAMES = (
 # Florida 73-62") and betting odds/picks posts. Not a team filter.
 SPORTS_TEMPLATE_RE = re.compile(
     r"\b(secures|earns) (an? )?\d+-\d+ (win|victory) (over|against)\b|\bdefeats [^,]+ \d+-\d+$|"
-    r"^[^,]+ (scores|puts up|has|posts|totals) \d+, [^,]+ \d+-\d+$|"
+    # Editor (Dec 11): also "Campbell scores 17 off the bench, Liberty downs Kentucky Christian 118-47".
+    r"^[^,]+ (scores|puts up|has|posts|totals) \d+( off (the )?bench)?, [^,]+ \d+-\d+$|"
     r"^[^,\s]+[’']s? \d+ (help|helps|lead|leads|lift|lifts|power|powers|carry|carries) [^,]+ \d+-\d+$|"
     # Editor (Nov 23): AP small-college "Name scores 28 to help Utah Valley hold off ..." template.
     r"^[^,]+ (scores|puts up|posts|totals|has) \d+ (points )?to (help|lead|lift|power|carry) |"
@@ -625,10 +626,34 @@ SPORTS_TERMS_RE = re.compile(
 )
 
 
+# Editor (Dec 11): AP game features filed under ABC /Politics/wireStory/ that use
+# no league word ("Vikings defense meets the moment again ... vs. Pats" held
+# Politics 8 runs). News/Politics guard only (never applied to Sports): a pro
+# team nickname that is unambiguous outside sports, in the headline, plus a
+# game word in headline or summary. Ambiguous nicknames (Senators, Bills,
+# Commanders, Patriots, Giants, Jets, Hurricanes, Cardinals ...) are left out.
+NEWS_TEAM_HEAD_RE = re.compile(
+    r"\b(Celtics|Hornets|Cavaliers|Cavs|Mavericks|Mavs|Nuggets|Pistons|Pacers|Clippers|Lakers|Grizzlies|"
+    r"Timberwolves|Pelicans|Knicks|76ers|Sixers|Trail Blazers|Spurs|Raptors|Bruins|Sabres|Blackhawks|"
+    r"Blue Jackets|Red Wings|Oilers|Canadiens|Flyers|Penguins|Kraken|Maple Leafs|Canucks|Golden Knights|"
+    r"Falcons|Ravens|Bengals|Browns|Cowboys|Broncos|Packers|Texans|Colts|Jaguars|Raiders|Chargers|Dolphins|"
+    r"Vikings|Steelers|49ers|Niners|Seahawks|Buccaneers|Bucs|Pats|Yankees|Mets|Dodgers|Red Sox|Cubs|"
+    r"White Sox|Phillies|Astros|Braves|Padres|Mariners|Orioles|Blue Jays)\b"
+)
+NEWS_GAME_CONTEXT_RE = re.compile(
+    r"\b(defen[cs]e|defensive|offense|offensive|vs\.?|coach(es|ing)?|games?|season|starters?|rookies?|wins?|"
+    r"loss|beat|beats|rout|routs|scores?|scored|injur\w+|lineup|roster|sweep|streak|draft|playoffs?)\b",
+    re.I,
+)
+
+
 def is_sports_item(story: dict) -> bool:
     if SPORTS_URL_RE.search(story.get("url") or ""):
         return True
-    blob = f"{story.get('headline') or ''} {story.get('summary') or ''}"
+    head = story.get("headline") or ""
+    blob = f"{head} {story.get('summary') or ''}"
+    if NEWS_TEAM_HEAD_RE.search(head) and NEWS_GAME_CONTEXT_RE.search(blob):
+        return True
     return bool(SPORTS_TERMS_RE.search(blob))
 
 

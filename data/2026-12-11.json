@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+          "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+        },
+        {
           "headline": "Senate passes funding bill to avert shutdown, sending measure to Trump",
           "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
           "source": "ABC News",
@@ -58,18 +70,6 @@
           "summary": "Punch, a baby monkey that became a viral sensation, clutching a soft toy after he was abandoned by his mother, has died at a zoo in Japan, officials say.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
-        },
-        {
-          "headline": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
-          "summary": "One person was killed and a second person wounded in a shooting Friday at an Islamic center in Milwaukee. The 19-year-old suspect, who was shot and killed by an armed bystander, according to police, was wearing white supremacist symbols, four current and former law enforcement officials told CBS News.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/"
-        },
-        {
-          "headline": "Ministers urged to 'get a grip' on wellness industry",
-          "summary": "\"I genuinely believe that lives are at risk if the government doesn't,\" says health committee chair Layla Moran.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -797,22 +797,22 @@
           "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
         },
         {
-          "headline": "Vikings defense meets the moment again as Cashman's return in the middle sparks dominance vs. Pats",
-          "summary": "The defense delivered for the Minnesota Vikings when they needed it most",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/vikings-defense-meets-moment-cashmans-return-middle-sparks-138861254"
-        },
-        {
           "headline": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
           "summary": "New Mexico Democrats are calling for public hearings after whistleblower agents confirmed reports that the U.S. Drug Enforcement Administration allowed large amounts of fentanyl to reach the streets",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181"
         },
         {
-          "headline": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
-          "summary": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
+          "headline": "What we know about the Milwaukee Islamic center shooting",
+          "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+        },
+        {
+          "headline": "Mississippi approves new House and Senate maps to boost Republican seats",
+          "summary": "Mississippi lawmakers have approved new state House and Senate districts that could help Republicans gain seats in next year's elections",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/mississippi-approves-new-house-senate-maps-boost-republican-138859181"
         }
       ]
     },
@@ -821,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-          "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
-        },
-        {
           "headline": "Brazil’s Congress approves another fiscal package by Lula to curb spending",
           "summary": "Brazil's Congress has approved President Lula's plan to control government spending and address rising debt",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/brazils-congress-approves-fiscal-package-lula-curb-spending-138863177"
+        },
+        {
+          "headline": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+          "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
         },
         {
           "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Cuylle scores his second goal of game at 1:25 of OT lift Rangers past Red Wings, 5-4",
+          "summary": "DETROIT (AP) — Will Cuylle scored his second goal of the game at 1:25 of overtime to give the New York Rangers a 5-4 victory over the Detroit Red Wings on Friday night. Adam Fox, Vladislav Gavrikov and Mika Zibanejad also scored for the Rangers, who blew a 4-0 second-period lead, but were still able to break a three-game losing streak.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/cuylle-scores-second-goal-game-025705489.html"
+        },
+        {
+          "headline": "Carl Romberg scores in 2nd half, Marshall beats Cornell 1-0 to advance to College Cup final",
+          "summary": "Carl Romberg scored in the second half, Alan Horrocks made a career-high nine saves to earn a clean sheet, and Marshall beat Cornell 1-0 on Friday night in the College Cup semifinals",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/carl-romberg-scores-2nd-half-marshall-beats-cornell-138864796"
+        },
+        {
           "headline": "Another blowout for No. 2 Michigan women: 93-51 over No. 16 Maryland in Big Ten opener",
-          "summary": "COLLEGE PARK, Md. — Te’Yala Delfosse and Olivia Olson scored 19 points apiece as No.",
+          "summary": "Te’Yala Delfosse and Olivia Olson scored 19 points apiece as No. 2 Michigan rolled through its Big Ten opener, beating No.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/blowout-2-michigan-women-93-51-16-maryland-138864977"
+        },
+        {
+          "headline": "Tyson Foerster has natural hat, Woll makes 33 saves in Flyers' 4-0 win over Flames",
+          "summary": "PHILADELPHIA (AP) — Tyson Foerster had a natural hat trick, Joseph Woll made 33 saves and the Philadelphia Flyers beat the Calgary Flames 4-0 on Friday night to end a five-game losing streak. Foerster had his first hat trick of the season and second in the NHL.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/another-blowout-no-2-michigan-021416473.html"
+          "url": "https://sports.yahoo.com/nhl/articles/tyson-foerster-natural-hat-woll-024054564.html"
         },
         {
-          "headline": "Jeremiah Smith Maxwell Award winner: Ohio State star honored",
-          "summary": "Stop me if you've heard this. Ohio State superstar receiver Jeremiah Smith won an award (okay several of them) on Friday night.",
+          "headline": "Spartans Survive Again in Overtime: Three Stars from the Win Over Minnesota",
+          "summary": "Overtime kings—or the Michigan State Spartans ? You tell me.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-maxwell-award-winner-021035075.html"
-        },
-        {
-          "headline": "Spurs, Celtics decide NBA Cup winner at Indianapolis' historic Hinkle Fieldhouse",
-          "summary": "The NBA Cup championship game is set to be played at Hinkle Fieldhouse, the historic on-campus arena at Butler University",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/spurs-celtics-decide-nba-cup-winner-indianapolis-historic-138841756"
-        },
-        {
-          "headline": "Sydney Watts has 1st career hat trick, Vanderbilt women beat Notre Dame 3-1 in College Cup semis",
-          "summary": "Sydney Watts scored three goals for her first career hat trick and Vanderbilt beat Notre Dame 3-0 in the semifinals of the NCAA College Cup",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sydney-watts-1st-career-hat-trick-vanderbilt-women-138834258"
-        },
-        {
-          "headline": "Bruins roll past the Lightning 5-1 as DiPietro shines with 33 saves",
-          "summary": "Fraser Minten, JJ Peterka, and Morgan Geekie each had a goal and an assist and the Boston Bruins beat the Tampa Bay Lightning 5-1",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/bruins-roll-past-lightning-5-1-dipietro-shines-138836658"
+          "url": "https://sports.yahoo.com/college-sports/articles/spartans-survive-again-overtime-three-023849572.html"
         }
       ]
     },
@@ -1004,7 +1004,7 @@
           "headline": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
           "summary": "2026 has been a jam-packed year for Charli xcx. The pop star released a pair of albums, starred in multiple films (including her own The Moment mockumentary), and is set to put a bow on the campaign with a Saturday Night Live performance on Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/rb-hip-hop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/"
+          "url": "https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/"
         },
         {
           "headline": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T21:42:31-05:00"
+  "updatedAt": "2026-12-11T22:10:45-05:00"
 }
