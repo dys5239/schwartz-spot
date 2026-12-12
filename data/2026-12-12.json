@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Movie critic unpacks what fans can expect from the holiday season's new releases",
-          "summary": "This year's holiday movie season is full of excitement, drama and fun for the whole family. Here's what to know about upcoming blockbusters, including superhero flicks, awards darlings and more.",
+          "headline": "Chef brings Michelin star-winning Korean flavors to the public",
+          "summary": "Chef Hooni Kim's Meju became the first Korean restaurant to earn a Michelin star. Since then, he has striven to tell \"the real story of Korean cuisine,\" and now, his Little Banchan Shop brings those tastes to the masses.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/holiday-season-movies-new-releases/"
+          "url": "https://www.cbsnews.com/video/chef-hooni-kim-michelin-star-korean-food-little-banchan-shop/"
         },
         {
-          "headline": "Gifting suggestions for readers",
-          "summary": "Amazon Books' editorial director Sarah Gelman offers suggestions and tips to find the perfect Christmas gifts for the bookworms in your life.",
+          "headline": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+          "summary": "Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "How \"Now You See Me\" brings magic to Broadway",
+          "summary": "The blockbuster \"Now You See Me\" movie series made nearly a billion dollars at the worldwide box office. Now, the mind-bending illusions have come to the New York City stage in a new Broadway production.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/gifting-suggestions-for-readers/"
+          "url": "https://www.cbsnews.com/video/how-now-you-see-me-brings-magic-to-broadway/"
         },
         {
           "headline": "Rare baby rhino makes first public appearance",
@@ -64,12 +70,6 @@
           "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
-        },
-        {
-          "headline": "Senate passes funding bill to avert shutdown, sending measure to Trump",
-          "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131775961314070770",
+          "created_at": "2026-12-12T15:39:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A Palestinian Islamic Jihad commander killed in an Israeli airstrike in central Gaza had been described in media reports as a player on the Palestinian national basketball team, according to the IDF. The military identified him as Musa Khaled Omar Musa, deputy commander of PIJ's",
+          "url": "https://x.com/Osint613/status/2131775961314070770",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131774577227501788",
+          "created_at": "2026-12-12T15:34:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 Child traffickers, convicted child sex offenders and fentanyl dealers arrested in latest ICE roundup.\n\nThe Trump administration's crackdown on what DHS calls the “worst of the worst” continues, with the latest arrests including a man convicted of trafficking minors and another https://t.co/Gz0T919N5P",
+          "url": "https://x.com/RealAmVoice/status/2131774577227501788",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131774125907849632",
+          "created_at": "2026-12-12T15:32:12.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "At least 11 killed, 1,642 injured following massive explosion near Belgrade, Serbia last night: https://t.co/hHopmzAdIM",
+          "url": "https://x.com/Osint613/status/2131774125907849632",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131773932378226977",
+          "created_at": "2026-12-12T15:31:26.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"They were doing opposition research on every Republican, on every conservative, on every MAGA figure, on every Trump associate, and on Trump himself.\" @jsolomonReports on the FBI. https://t.co/BZD7SSalqv",
+          "url": "https://x.com/RealAmVoice/status/2131773932378226977",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131773573630931091",
+          "created_at": "2026-12-12T15:30:01.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"We now know that Barack Obama was directly involved in Crossfire Hurricane.\" @jsolomonReports unloads on Obama after he publicly warned about the state of democracy. https://t.co/3rQUSPGKAG",
+          "url": "https://x.com/RealAmVoice/status/2131773573630931091",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131773407675245014",
+          "created_at": "2026-12-12T15:29:21.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on America’s game 🇺🇸\nhttps://t.co/PVDtZEibHa",
+          "url": "https://x.com/Outkick/status/2131773407675245014",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131773352285016340",
+          "created_at": "2026-12-12T15:29:08.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "More on America’s game 🇺🇸\nhttps://t.co/PVDtZEhDRC",
+          "url": "https://x.com/Outkick/status/2131773352285016340",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131768520685830614",
           "created_at": "2026-12-12T15:09:56.000Z",
@@ -197,36 +267,6 @@
           "url": "https://x.com/SportNState/status/2131750923190050941",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131750092663029859",
-          "created_at": "2026-12-12T13:56:42.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "ABOARD THE USS NIMITZ: A PIECE OF AMERICAN NAVAL HISTORY\n\nCaptain Joe Furco, the 22nd commanding officer of the USS Nimitz, gives Real America’s Voice a look inside his historic in-port cabin, which serves as both his workspace and the ship’s tribute room.\n\nAmong its treasures https://t.co/v9oxt5GRV9",
-          "url": "https://x.com/RealAmVoice/status/2131750092663029859",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131747528924164460",
-          "created_at": "2026-12-12T13:46:31.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "97.3 GPA. 1560 SAT score. Captain of two math teams. Varsity volleyball player. Jazz ensemble musician.\n\nREJECTED by Harvard.\n\n“Stop Asian Hate” liberals: 🦗🦗🦗 https://t.co/mdMLfvglFv",
-          "url": "https://x.com/RealAmVoice/status/2131747528924164460",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131743216764641417",
-          "created_at": "2026-12-12T13:29:23.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "The U.S. Senate has overwhelmingly passed the Continuing Resolution to fund the federal government through March 19 in an 82-14 vote.\n\nThe measure now heads to President Trump’s desk, where he is expected to sign it.\n\nGovernment shutdown set to be averted. https://t.co/qsre8oxHIT",
-          "url": "https://x.com/RealAmVoice/status/2131743216764641417",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131738748790735317",
@@ -375,26 +415,6 @@
           "author_handle": "Outkick",
           "text": "Anthony Joshua defeats Tyson Fury in what was definitely one of the boxing matches of all time  https://t.co/xROKsQegJ1",
           "url": "https://x.com/Outkick/status/2131583944592380322",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131579617966531039",
-          "created_at": "2026-12-12T02:39:18.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“They’re booing you for Christ's sake. Let’s have a fight.”\n\nRef standing on business 😤 https://t.co/sNfotVlSj7",
-          "url": "https://x.com/Outkick/status/2131579617966531039",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131563035940835651",
-          "created_at": "2026-12-12T01:33:24.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "When you’re on your way to the principal’s office and your boy is already sitting outside  https://t.co/x4bAQebZix",
-          "url": "https://x.com/Outkick/status/2131563035940835651",
           "verified": true,
           "verified_type": "business"
         },
@@ -719,26 +739,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131440206272168081",
-          "created_at": "2026-12-11T17:25:20.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netflix wins U.S. broadcast rights to the 2030 and 2034 Men's World Cups, AP reports. https://t.co/11YZEpeDT8",
-          "url": "https://x.com/Osint613/status/2131440206272168081",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131436312225800668",
-          "created_at": "2026-12-11T17:09:51.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "U.S. President Donald Trump says Russian President Vladimir Putin has agreed to two temporary ceasefires in Ukraine, covering December 31 to January 2 and January 6 to January 8, with both beginning shortly after midnight.\n\nTrump said an additional ceasefire covering December 24 https://t.co/NTGstLWWEm",
-          "url": "https://x.com/Osint613/status/2131436312225800668",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131390713023897991",
           "created_at": "2026-12-11T14:08:39.000Z",
           "author_name": "SpaceX",
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Heat’s 50-Point Rout Proves They Are The Real Deal",
-          "summary": "Credit: Sam Navarro-Imagn Images The Miami Heat won on Thursday and erased the Cleveland Cavaliers in a 139-89 rout that left no doubt about their status. This 50-point margin marks the second-largest win in franchise history, a feat only matched by a victory over Portland two seasons ago.",
+          "headline": "Clovers thump Thunder as Edinburgh edge Lightning",
+          "summary": "Clovers have won both of their opening games with a bonus point [Huw Evans Picture Agency] Brython Thunder 7-35 Clovers Last season's runners up Clovers impressed again as they secured a comfortable bonus point win over Brython Thunder in Llanelli. Both games involving Welsh side's began with a touching minute's applause in honour of Welsh internationals…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/heat-50-point-rout-proves-150300935.html"
+          "url": "https://sports.yahoo.com/college-sports/articles/clovers-thump-thunder-edinburgh-edge-151950821.html"
         },
         {
-          "headline": "Bears Discussion: Dolphins preview, Jaguars game recap, Super Bowl thoughts",
-          "summary": "DETROIT, MICHIGAN - NOVEMBER 26: Jeffery Simmons #99 of the Chicago Bears lines up before a play during an NFL football game against the Detroit Lions at Ford Field on November 26, 2026 in Detroit, Michigan. (Photo by Kevin Sabitus/Getty Images) | Getty Images Now sitting at 10-2, the Bears prepare to head into arguably their easiest matchup of the…",
+          "headline": "Paul George and 3 top stars of Celtics’ NBA Cup win over Spurs",
+          "summary": "Kirby Lee-Imagn Images Paul George and 3 top stars of Celtics’ NBA Cup win over Spurs appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bears-discussion-dolphins-preview-jaguars-150000147.html"
+          "url": "https://sports.yahoo.com/nba/articles/paul-george-3-top-stars-151915600.html"
         },
         {
-          "headline": "Jack Benter scores 28 points off the bench as Purdue routs No. 17 Tennessee 90-63",
-          "summary": "Jack Benter came off the bench to score 28 points, leading Purdue to a 90-63 rout of No. 17 Tennessee on Friday night",
+          "headline": "Sharks beat the Kings 5-2 to split a home-and-home set",
+          "summary": "Michael Misa broke a tie with 51 seconds left in the second period and the San Jose Sharks beat the Los Angeles Kings 5-2 on Friday night to split a home-and-home set",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jack-benter-scores-28-points-off-bench-purdue-138865938"
+          "url": "https://abcnews.com/Sports/wireStory/sharks-beat-kings-5-2-split-home-home-138867030"
         },
         {
-          "headline": "Carl Romberg scores in 2nd half, Marshall beats Cornell 1-0 to advance to College Cup final",
-          "summary": "Carl Romberg scored in the second half, Alan Horrocks made a career-high nine saves to earn a clean sheet, and Marshall beat Cornell 1-0 on Friday night in the College Cup semifinals",
+          "headline": "John Nicolson saves penalty kick and Oregon State beats SMU to reach College Cup final",
+          "summary": "John Nicolson made a save in a penalty shootout and the Beavers defeated SMU 5-3 after the teams played to a 1-1 draw on Friday night in the College Cup semifinals",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/carl-romberg-scores-2nd-half-marshall-beats-cornell-138864796"
+          "url": "https://abcnews.com/Sports/wireStory/john-nicolson-saves-penalty-kick-oregon-state-beats-138866936"
         },
         {
-          "headline": "Another blowout for No. 2 Michigan women: 93-51 over No. 16 Maryland in Big Ten opener",
-          "summary": "Te’Yala Delfosse and Olivia Olson scored 19 points apiece as No. 2 Michigan rolled through its Big Ten opener, beating No.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/blowout-2-michigan-women-93-51-16-maryland-138864977"
+          "headline": "Ulster beat Bayonne for first home win since May",
+          "summary": "Ulster scored five tries in their 29-14 victory over Bayonne [Getty Images] EPCR Challenge Cup Ulster (17) 29 Tries: B Ward, McCann, Mullins 2, Brigg Cons: Doak, Murphy Bayonne (7) 14 Tries: Martocq, Bosch Cons: Segonds 2 Ulster maintained their perfect start to this season's European Challenge Cup with a bonus-point win over Bayonne at Affidea Stadium.…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/general/articles/ulster-beat-bayonne-first-home-151206269.html"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Al Leong, Martial Artist and Bad Guy in ‘Lethal Weapon,’ ‘Die Hard’ and More, Dies at 74",
+          "summary": "He wielded a hatchet in ‘Big Trouble in Little China,’ portrayed Genghis Khan in ‘Bill & Ted’s Excellent Adventure’ and succumbed to Brandon Lee in ‘Rapid Fire.’",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/"
+        },
         {
           "headline": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
           "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m.",
@@ -903,12 +909,6 @@
           "summary": "Ruben Ostlund, the Swedish two-time Palme d’Or winner presiding over this year’s jury at the 8th Hainan Island International Film Festival, used a masterclass at the festival to break down how he builds his films around dilemmas. The session was titled “Observing the Everyday: Absurdity and Reality in the Films of Ruben Ostlund.” Ostlund’s satires […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/"
-        },
-        {
-          "headline": "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
-          "summary": "\"I could throw rocks all day and I'm not going to get a Jim Brown. I'm not going to get a Charles Bronson.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/"
         },
         {
           "headline": "Devon Sawa, Rico Nasty Join ‘Gasoline’ From ‘SLC Punk!’ Director James Merendino (Exclusive)",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T10:15:52-05:00"
+  "updatedAt": "2026-12-12T10:40:43-05:00"
 }
