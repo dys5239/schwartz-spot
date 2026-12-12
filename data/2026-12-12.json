@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Researchers derailed AI cyberattacks with video games",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
           "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
           "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
-        },
-        {
-          "headline": "Data centers are eyesores. Better design could help more than just their looks",
-          "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-          "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+          "headline": "Lacey Turner forced to withdraw from Strictly after injury",
+          "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Trump says he signed funding bill to avert government shutdown",
+          "headline": "Belgium's prime minister resigns after failed budget negotiations",
+          "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Trump signs funding bill to avert government shutdown",
           "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-        },
-        {
-          "headline": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
-          "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
-        },
-        {
-          "headline": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-          "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
         },
         {
           "headline": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
           "summary": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+        },
+        {
+          "headline": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+          "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131830311143313476",
+          "created_at": "2026-12-12T19:15:28.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Stop what you’re doing and watch this before Army-Navy 🇺🇸 https://t.co/X75dk9Q2aV",
+          "url": "https://x.com/Outkick/status/2131830311143313476",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131827827611717875",
+          "created_at": "2026-12-12T19:05:36.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The open for Army-Navy is fantastic. https://t.co/dks0Her0Bj",
+          "url": "https://x.com/ClayTravis/status/2131827827611717875",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131827528709140715",
+          "created_at": "2026-12-12T19:04:24.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Catch this week's @TedNugent \"SPIRIT CAMPFIRE SHOW\" 🔥Today At 3PM ET. Check Out The Preview Reel! https://t.co/AWyDzN0RBT",
+          "url": "https://x.com/RealAmVoice/status/2131827528709140715",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131826976532910113",
+          "created_at": "2026-12-12T19:02:13.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Shin Bet's Nili unit and the Southern Command fire center eliminated 13 Hamas and Islamic Jihad terrorists in Gaza yesterday. It took a few hours.\n\nNukhba operatives were killed. So were members of the naval and aerial units, plus a terrorist who infiltrated Israel on October 7.",
+          "url": "https://x.com/Osint613/status/2131826976532910113",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131826477473624423",
+          "created_at": "2026-12-12T19:00:14.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚨 DISTURBING FOOTAGE: 12-year-old accused of murdering Jacky Liang allegedly attacked a schoolgirl MONTHS before the deadly subway beating — as a crowd stood by and watched. https://t.co/SOeTGyMFtF",
+          "url": "https://x.com/RealAmVoice/status/2131826477473624423",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131826333273456879",
+          "created_at": "2026-12-12T18:59:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The IRGC rejected a U.S. proposal to send medicine and gasoline to Iran through the UAE in exchange for a 72-hour pause in attacks on Strait of Hormuz shipping. Tehran is instead seeking a broader reciprocal deal that includes sanctions relief and an end to the U.S. naval",
+          "url": "https://x.com/Osint613/status/2131826333273456879",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131825819060408490",
+          "created_at": "2026-12-12T18:57:37.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I’m on the over today in Army-Navy. Can’t wait to watch. Fitting capstone to a fantastic college football regular season.",
+          "url": "https://x.com/ClayTravis/status/2131825819060408490",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131825799929929746",
+          "created_at": "2026-12-12T18:57:32.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THOUSANDS of people are in the streets of NYC demanding JUSTICE for Chef Jacky Liang, after a group of black teens MURDERED him last week https://t.co/oQpRNviGdX",
+          "url": "https://x.com/RealAmVoice/status/2131825799929929746",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131825012030021823",
+          "created_at": "2026-12-12T18:54:24.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Trump demands sweeping changes to juvenile justice laws following the brutal killing of NYC chef Jacky Liang.\n\nIn a fiery Truth Social post, President Trump blasted the potential punishment facing the 12-year-old accused in Liang's murder, arguing that just 18 months of detention https://t.co/SRI9KeyDuV",
+          "url": "https://x.com/RealAmVoice/status/2131825012030021823",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131824249451028953",
+          "created_at": "2026-12-12T18:51:23.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@MrAndyNgo says the trans lobby has \"lots of allies in the media that can absolutely destroy you\" and militants on the streets—speaking from experience after he was \"nearly killed by Antifa.\"\n\n@JamesOKeefeIII https://t.co/aagEIR6mGr",
+          "url": "https://x.com/RealAmVoice/status/2131824249451028953",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131821656913953274",
           "created_at": "2026-12-12T18:41:04.000Z",
@@ -149,36 +249,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2131812994078183869",
-          "created_at": "2026-12-12T18:06:39.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Chief of the General Staff Zamir, meeting with new Defense Minister Lieberman:\n\n\"We need more soldiers, that's the truth\"",
-          "url": "https://x.com/Osint613/status/2131812994078183869",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131812339217490335",
-          "created_at": "2026-12-12T18:04:03.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Israeli flag stomped on in Tyre, southern Lebanon by protesting Hezbollah supporters. https://t.co/inTlpAIDnA",
-          "url": "https://x.com/Osint613/status/2131812339217490335",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131811318789189667",
-          "created_at": "2026-12-12T18:00:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "America's Top 10 for 12/12/26 - #1 STORY OF THE WEEK\n\n@realwayneroot Breaks Down the Top 10 Stories of the Week https://t.co/xDaiRLJJqz",
-          "url": "https://x.com/RealAmVoice/status/2131811318789189667",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131811097892233514",
           "created_at": "2026-12-12T17:59:07.000Z",
           "author_name": "OutKick",
@@ -199,16 +269,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131810782035714394",
-          "created_at": "2026-12-12T17:57:52.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NYC subway etiquette has apparently reached a whole new low. 😳\n\nA woman wants an occupied seat, so instead of asking the passenger to move, she just sits ON them. https://t.co/LeUD950ZFJ",
-          "url": "https://x.com/RealAmVoice/status/2131810782035714394",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131810113019408817",
           "created_at": "2026-12-12T17:55:12.000Z",
           "author_name": "Laura Loomer",
@@ -219,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131808582979010838",
-          "created_at": "2026-12-12T17:49:07.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "President Trump has boarded Marine One en route to NEW JERSEY for the Army Navy football game today at MetLife Stadium https://t.co/u9jhJdh8gs",
-          "url": "https://x.com/RealAmVoice/status/2131808582979010838",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131804590106431526",
           "created_at": "2026-12-12T17:33:15.000Z",
           "author_name": "Elon Musk",
@@ -237,16 +287,6 @@
           "url": "https://x.com/elonmusk/status/2131804590106431526",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131803773035253896",
-          "created_at": "2026-12-12T17:30:01.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "America's Top 10 for 12/12/26 - Segment 3 - Interview with @JovanHPulitzer\n\n@realwayneroot Breaks Down the Top 10 Stories of the Week https://t.co/SvsKqam2XE",
-          "url": "https://x.com/RealAmVoice/status/2131803773035253896",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131799742766035282",
@@ -287,16 +327,6 @@
           "url": "https://x.com/SportNState/status/2131793505181634647",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131792444836470988",
-          "created_at": "2026-12-12T16:45:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"For the first time in your life, Lutnick, stand up and be a man.\" Steve Bannon goes off on War Room. https://t.co/zhiGcOIHxg",
-          "url": "https://x.com/RealAmVoice/status/2131792444836470988",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131787148231667930",
@@ -489,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131583944592380322",
-          "created_at": "2026-12-12T02:56:29.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Anthony Joshua defeats Tyson Fury in what was definitely one of the boxing matches of all time  https://t.co/xROKsQegJ1",
-          "url": "https://x.com/Outkick/status/2131583944592380322",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131553474039218629",
           "created_at": "2026-12-12T00:55:25.000Z",
           "author_name": "SightBringer",
@@ -595,26 +615,6 @@
           "author_handle": "glennbeck",
           "text": "There’s a new report that the federal government wants to get embedded in frontier AI development, and I think two very different questions are getting tangled up here.\n\nIf we’re talking about keeping dangerous technology out of the wrong hands, that’s one thing. I’m not in any https://t.co/7epYe6W1UV",
           "url": "https://x.com/glennbeck/status/2131520655002915292",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131518960554430645",
-          "created_at": "2026-12-11T22:38:16.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "If I were taxed less, I would employ far more people. Who do you trust to spend money efficiently and effectively, small business owners like me or the government? https://t.co/AftWr6OgXD",
-          "url": "https://x.com/ClayTravis/status/2131518960554430645",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131517638832513056",
-          "created_at": "2026-12-11T22:33:01.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Well, that should be spicy. https://t.co/qvcrdfvpPP",
-          "url": "https://x.com/ClayTravis/status/2131517638832513056",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+          "summary": "The deadly attack on a Milwaukee mosque comes near the close of a year of both triumph and trauma for Muslim Americans",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/tragically-predictable-attack-milwaukee-mosque-caps-year-trauma-138874512"
+        },
+        {
           "headline": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
           "summary": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI.",
           "source": "CBS News",
@@ -807,12 +813,6 @@
           "summary": "We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house"
-        },
-        {
-          "headline": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
-          "summary": "New Mexico Democrats are calling for public hearings after whistleblower agents confirmed reports that the U.S. Drug Enforcement Administration allowed large amounts of fentanyl to reach the streets",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181"
         }
       ]
     },
@@ -839,16 +839,16 @@
           "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
         },
         {
-          "headline": "Belgium's prime minister resigns after failing to break budget deadlock",
-          "summary": "Belgium's Royal Palace says that Prime Minister Bart De Wever has resigned after failing to break a budget deadlock that has plagued his government for more than a year",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/belgiums-prime-minister-resigns-after-failing-break-budget-138870266"
+          "headline": "Data centers are eyesores. Better design could help more than just their looks",
+          "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture"
         },
         {
-          "headline": "How insurance quietly reshapes our homes",
-          "summary": "As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes"
+          "headline": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
+          "summary": "Inflation and the impact on household spending will dominate the latest economic updates this week",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/inflation-retail-sales-focus-week-holiday-shopping-season-138867928"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Burton Albion 2-5 Reading: Brewing Up A Storm",
-          "summary": "Kyreece Lisbie celebrates his second of the afternoon Here we are, December 12, less than two weeks away from Christmas and is it just me, or is it weird that this is only our second League One game of the month? That’s not right, surely?",
+          "headline": "Britt Prince, Natalie Potts combine for 36 points and No. 25 Nebraska women blow out Texas A&M 88-52",
+          "summary": "LINCOLN, Neb. (AP) — Britt Prince and Natalie Potts each scored 18 points and No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/burton-albion-2-5-reading-182505190.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/britt-prince-natalie-potts-combine-190853739.html"
         },
         {
-          "headline": "Celestini discusses defeat at Sheffield United",
-          "summary": "Burnley manager Fabio Celestini speaks to BBC Radio Lancashire, reflecting on the 3-0 defeat to Sheffield United. For a written selection of his quotes, click here.",
+          "headline": "PSG take bragging rights with derby win over Paris FC",
+          "summary": "Quentin Ndjantou fired home just before half-time as Paris Saint-Germain regained bragging rights in the French capital with a 2-0 Ligue 1 win over Paris FC. The defending champions went into the game on the back of an 11-match domestic winning streak, but had lost in both of their last two games against their close neighbours.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/celestini-discusses-defeat-sheffield-united-182258393.html"
+          "url": "https://sports.yahoo.com/soccer/articles/psg-bragging-rights-derby-win-190327606.html"
         },
         {
           "headline": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
@@ -875,16 +875,16 @@
           "url": "https://www.cbssports.com/soccer/news/alyssa-thompson-leads-chelsea-5-1-victory-london-city-lionesses/"
         },
         {
-          "headline": "Sharks beat the Kings 5-2 to split a home-and-home set",
-          "summary": "Michael Misa broke a tie with 51 seconds left in the second period and the San Jose Sharks beat the Los Angeles Kings 5-2 on Friday night to split a home-and-home set",
+          "headline": "Jack Benter scores 28 points off the bench as Purdue routs No. 17 Tennessee 90-63",
+          "summary": "Jack Benter came off the bench to score 28 points, leading Purdue to a 90-63 rout of No. 17 Tennessee on Friday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sharks-beat-kings-5-2-split-home-home-138867030"
+          "url": "https://abcnews.com/Sports/wireStory/jack-benter-scores-28-points-off-bench-purdue-138865938"
         },
         {
-          "headline": "John Nicolson saves penalty kick and Oregon State beats SMU to reach College Cup final",
-          "summary": "John Nicolson made a save in a penalty shootout and the Beavers defeated SMU 5-3 after the teams played to a 1-1 draw on Friday night in the College Cup semifinals",
+          "headline": "Carl Romberg scores in 2nd half, Marshall beats Cornell 1-0 to advance to College Cup final",
+          "summary": "Carl Romberg scored in the second half, Alan Horrocks made a career-high nine saves to earn a clean sheet, and Marshall beat Cornell 1-0 on Friday night in the College Cup semifinals",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/john-nicolson-saves-penalty-kick-oregon-state-beats-138866936"
+          "url": "https://abcnews.com/Sports/wireStory/carl-romberg-scores-2nd-half-marshall-beats-cornell-138864796"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Why Zach Woods’ Perpetual Nice-Guy Image Vanishes When Writing Movies",
+          "summary": "“I just try to be greedy and selfish and write from appetite,” the ‘Silicon Valley and ‘The Office’ star told the Tribeca Lisboa Festival on Saturday.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/zach-woods-nice-image-vanishes-writing-films-tribeca-1236775405/"
+        },
         {
           "headline": "Sebastian Stan Wanted to Be Called ‘Chris’ and ‘Americanize’ Himself ‘As Much as Possible’ After Moving to the U.S. as a Child: My Name ‘Felt Weird and Different’",
           "summary": "Sebastian Stan could have been known as Chris Stan. The actor said he wanted to change his name to Chris when he first moved to the U.S.",
@@ -905,16 +911,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/"
         },
         {
-          "headline": "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
-          "summary": "Valeska Grisebach’s “The Dreamed Adventure,” winner of the Jury Prize at Cannes in May, took best picture and best scriptwriter at the 8th Hainan Island International Film Festival’s Golden Coconut Awards, handed out at an open-air seaside ceremony on Dec. 12.",
+          "headline": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
+          "summary": "The box office reign of “The Hunger Games: Sunrise on the Reaping” has come to an end. Angel Studios’ biblical drama “Zero A.D.: The Birth of Christ” overtook the dystopian prequel for the top spot on Friday, unseating it for the first time since its release.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/"
-        },
-        {
-          "headline": "Isla Fisher Shares a Surprising Upside of Fame for a Hollywood Star",
-          "summary": "The Australian actor and writer also talked about what her 18-year-old self expected of stardom as an ingenue while attending the Tribeca Lisboa Festival in Portugal.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/isla-fisher-upside-fame-hollywood-tribeca-lisboa-fest-1236775388/"
+          "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/"
         },
         {
           "headline": "In 'The Debut,' middling musical theater proves magical",
@@ -928,6 +928,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘The Murder of JonBenét Ramsey’ Creator on Wanting to Speak With the Family, That Final Scene and Editing Out the Burke Ramsey Theory",
+          "summary": "SPOILER ALERT: This interview contains spoilers from “The Murder of JonBenét Ramsey,” now streaming on Netflix. How do you resolve a cold case that, by definition, hasn’t been solved yet?",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-creator-editing-out-burke-ramsey-theory-1236968374/"
+        },
         {
           "headline": "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
           "summary": "Al Leong, the actor and martial artist who played memorable villains in Lethal Weapon and Die Hard and a Twinkie-loving pal of Bill & Ted on their Excellent Adventure, died Thursday, December 10, at a Burbank medical facility of complications from a recent stroke. He was 74.",
@@ -951,12 +957,6 @@
           "summary": "The gods gather to decide Percy's fate in the conclusion to the Disney+ show's season.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/percy-jackson-season-3-finale-ming-na-wen-hera-1236775097/"
-        },
-        {
-          "headline": "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
-          "summary": "Andrew Truelove, the man who rushed “Today Show” anchor Craig Melvin while he was working and yelled a racial slur at him, has pleaded guilty to committing a hate crime. In a statement to Variety, the Manhattan District Attorney’s Office confirmed that “On Dec.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/craig-melvin-today-show-attacker-guilty-hate-crime-1236972756/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T13:41:49-05:00"
+  "updatedAt": "2026-12-12T14:16:47-05:00"
 }
