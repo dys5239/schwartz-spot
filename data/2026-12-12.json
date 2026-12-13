@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Republicans win 2 runoffs in Louisiana in final 2026 House races",
+          "summary": "The two runoffs were the final outstanding U.S. House races of the midterms.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"
+        },
+        {
+          "headline": "At least 11 dead, more than 1,700 injured in blasts at explosives factory",
+          "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+        },
+        {
           "headline": "Burnham says plan will address 'social vandalism' of austerity",
           "summary": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.",
           "source": "BBC News",
@@ -58,18 +70,6 @@
           "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
-          "summary": "The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
-        },
-        {
-          "headline": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
-          "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
         }
       ]
     },
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131955833630310856",
+          "created_at": "2026-12-13T03:34:15.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Look at how the Asian community is responding to the brutal murder of Jacky Liang.\n\nOver 100 cities across America came together today, waving American flags and demanding law and order. https://t.co/8kKqBEwxPS",
+          "url": "https://x.com/RealAmVoice/status/2131955833630310856",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131940594260001069",
           "created_at": "2026-12-13T02:33:41.000Z",
@@ -305,16 +315,6 @@
           "author_handle": "RealAmVoice",
           "text": "\"That roar you just heard was Air Force One...\" https://t.co/1J8YX8TSwx",
           "url": "https://x.com/RealAmVoice/status/2131893937455681724",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131893566561792239",
-          "created_at": "2026-12-12T23:26:49.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@SECWAR just administered the Oath of Enlistment to 40 young patriots at AMERICA’S GAME.\n\nTHE BEST OUR NATION HAS TO OFFER!!! https://t.co/ZG2ldlSaNG",
-          "url": "https://x.com/RealAmVoice/status/2131893566561792239",
           "verified": true,
           "verified_type": "business"
         },
@@ -765,16 +765,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Republicans win two House runoffs in Louisiana",
-          "summary": "Republicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
-        },
-        {
           "headline": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani",
           "summary": "The family of Liang “Jacky” Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
+        },
+        {
+          "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+          "summary": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
+        },
+        {
+          "headline": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
+          "summary": "The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
         },
         {
           "headline": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
@@ -787,12 +793,6 @@
           "summary": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors"
-        },
-        {
-          "headline": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
-          "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/"
         }
       ]
     },
@@ -837,16 +837,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 24 Nebraska survives scare, tops Missouri 83-75 in overtime",
-          "summary": "KANSAS CITY, Mo. (AP) — Braden Frager had a game-high 22 points as No.",
+          "headline": "Aerin Frankl's 25 saves help Fleet beat Sceptres 2-1 in a shootout",
+          "summary": "TORONTO (AP) — Aerin Frankl made 25 saves and stopped four of five shots in the shootout as the Boston Fleet beat the Toronto Sceptres 2-1 on Saturday night. Loren Gabel put the Fleet (1-1-0-1) in front with a wrist shot off a face-off win from linemate Shay Maloney early in the second period.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-24-nebraska-survives-scare-025151852.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/aerin-frankls-25-saves-help-033232324.html"
         },
         {
-          "headline": "Defenseman Owen Power scores in OT to lift the Sabres past the Ducks, 3-2",
-          "summary": "BUFFALO, N.Y. (AP) — Defenseman Owen Power scored at 48 seconds of overtime to give the Buffalo Sabres a 3-2 victory over the Anaheim Ducks on Saturday night.",
+          "headline": "What happened in the chaotic final minute of regulation in Nebraska's wild comeback win vs. Missouri",
+          "summary": "Missouri had a chance to win the game at the end of regulation, but Jason Crowe Jr. missed three free throws",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/nebraska-missouri-overtime-recap-wild-ending-regulation/"
+        },
+        {
+          "headline": "Wagner scores 18 before sprained left ankle as Magic send 76ers to 3rd straight loss, 118-100",
+          "summary": "PHILADELPHIA (AP) — Franz Wagner scored 18 points before leaving with a sprained left ankle, Jalen Suggs had 22 points and the Orlando Magic beat Philadelphia 118-100 on Saturday night, a season-high third straight loss for the 76ers. LeBron James , Joel Embiid and the rest of the Sixers are getting roughed up and booed over their first bit of adversity…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/defenseman-owen-power-scores-ot-025010412.html"
+          "url": "https://sports.yahoo.com/nba/articles/wagner-scores-18-sprained-left-031826278.html"
         },
         {
           "headline": "Punch, Freeman score 20 points, No. 3 Texas beats No. 16 Miami 85-80 in OT to stay undefeated",
@@ -855,16 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/punch-freeman-score-20-points-3-texas-beats-138880038"
         },
         {
-          "headline": "Oral Roberts defeats Louisiana 68-67 in OT",
-          "summary": "Led by Luke Gray's 29 points, the Oral Roberts Golden Eagles defeated the Louisiana Ragin' Cajuns 68-67 in overtime on Saturday",
+          "headline": "Marquette jumps out early and rolls past Mississippi State 73-59",
+          "summary": "Marquette secures its fourth straight win by defeating Mississippi State 73-59 on Saturday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/oral-roberts-defeats-louisiana-68-67-ot-138878987"
-        },
-        {
-          "headline": "Army outduels Navy in 27-24 thriller",
-          "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
+          "url": "https://abcnews.com/Sports/wireStory/marquette-jumps-early-rolls-past-mississippi-state-73-138880043"
         }
       ]
     },
@@ -909,16 +909,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
+          "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Burnout” As Yellowjackets approaches its final destination, this week’s episode brought Natalie’s arc one step closer to the end. Series co-creators Bart Nickerson and Ashley Lyle explained to Deadline that they included a haunting rendition of the show’s theme song,…",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/yellowjackets-creators-theme-song-natalie-crash-course-adult-self-1237249013/"
+        },
+        {
           "headline": "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
           "summary": "After 30 years, the family of JonBenét Ramsey is still seeking justice for her killing, which is the subject of Netflix’s latest true crime series. Following Thursday’s release of The Murder of JonBenét Ramsey, the late child beauty pageant winner’s family claimed that “no one involved ever contacted us,” declaring that their daughter and sister […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/"
-        },
-        {
-          "headline": "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
-          "summary": "Jamie Newton, who Survivor fans will recognize from Season 11’s Survivor: Guatemala, has died. He was 45.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/jamie-newton-dies-survivor-guatemala-1237249004/"
         },
         {
           "headline": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
@@ -969,10 +969,10 @@
           "url": "https://deadline.com/2026/12/nexstar-tegna-merger-appeals-court-ruling-1237248643/"
         },
         {
-          "headline": "Lego’s Parent Company Acquires Theme Park Group Merlin Entertainments",
-          "summary": "Lego’s ultimate parent company Kirkbi has acquired theme park operator Merlin Entertainments. Kirkbi is a Danish trust owned by the family of Kirk Kristiansen, who founded the Lego Group in 1932.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/global/lego-acquires-merlin-entertainments-1236972402/"
+          "headline": "Lego Owner Acquires Theme Park Company Merlin, Operator of Legoland",
+          "summary": "Financial terms of the deal between Lego owner KIRKBI A/S and Merlin owner Blackstone were not disclosed.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/lego-owner-buys-legoland-owner-merlin-entertainment-1236775157/"
         }
       ]
     },
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T22:14:31-05:00"
+  "updatedAt": "2026-12-12T22:42:30-05:00"
 }
