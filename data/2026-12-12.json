@@ -42,22 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "How to keep your parcels safe from thieves ahead of Christmas",
+          "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+          "summary": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Army outduels Navy in 27-24 thriller",
           "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
-        },
-        {
-          "headline": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-          "summary": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
-          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Community honors volunteer security guard killed in attack at Islamic center",
@@ -99,16 +99,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131916994371047814",
-          "created_at": "2026-12-13T00:59:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HONOREES CLAIM KENNEDY CENTER HONORS, GLOBES UNVEIL NOMINEES | RAM LIVE https://t.co/eIaE3NBwW0",
-          "url": "https://x.com/RealAmVoice/status/2131916994371047814",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131915023274684792",
           "created_at": "2026-12-13T00:52:05.000Z",
           "author_name": "StockMarket.News",
@@ -127,16 +117,6 @@
           "url": "https://x.com/_The_Prophet__/status/2131914629094019165",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131914498860863922",
-          "created_at": "2026-12-13T00:50:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@theBeauDavidson hosts RAM Live covering major entertainment and culture stories. Tune in every Saturday at 9PM ET. https://t.co/K2oQXxRnQd",
-          "url": "https://x.com/RealAmVoice/status/2131914498860863922",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131914455181066540",
@@ -349,6 +329,16 @@
           "verified_type": "blue"
         },
         {
+          "id": "2131885232303526280",
+          "created_at": "2026-12-12T22:53:42.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@nickshirleyy stops and chats with @POTUS at the big game today! https://t.co/TTsDFdhagn",
+          "url": "https://x.com/RealAmVoice/status/2131885232303526280",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
           "id": "2131881296691609626",
           "created_at": "2026-12-12T22:38:04.000Z",
           "author_name": "StockMarket.News",
@@ -387,6 +377,16 @@
           "url": "https://x.com/SportNState/status/2131870709592793311",
           "verified": true,
           "verified_type": "blue"
+        },
+        {
+          "id": "2131869644525052290",
+          "created_at": "2026-12-12T21:51:46.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TEXAS IS TAKING A STAND AGAINST SHARIA LAW\n\nThere are East County TX resolutions being actively pursued right now. Where congressional efforts are addressing concerns surrounding religious legal systems. @ChrisSBurgard explains. https://t.co/UnW739iIxd",
+          "url": "https://x.com/RealAmVoice/status/2131869644525052290",
+          "verified": true,
+          "verified_type": "business"
         },
         {
           "id": "2131869061621453293",
@@ -745,6 +745,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani",
+          "summary": "The family of Liang “Jacky” Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
+        },
+        {
           "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
           "summary": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
           "source": "NBC News",
@@ -767,12 +773,6 @@
           "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/"
-        },
-        {
-          "headline": "Government shutdown averted as Trump signs short-term funding bill",
-          "summary": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
         }
       ]
     },
@@ -787,6 +787,12 @@
           "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
         },
         {
+          "headline": "Trump signs funding bill to avoid government shutdown",
+          "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+        },
+        {
           "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
           "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
           "source": "CNBC",
@@ -797,12 +803,6 @@
           "summary": "Vice President JD Vance plans to tell corporate leaders that President Donald Trump has significantly influenced the U.S. immigration debate",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/vance-fortune-100-ceos-trump-won-argument-immigration-138875464"
-        },
-        {
-          "headline": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-          "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html"
         },
         {
           "headline": "Belgium's prime minister resigns after failing to break budget deadlock",
@@ -817,34 +817,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
-          "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft. Rattler eventually joined the NFL in the 2024 draft, as a fifth-round pick of the Saints.",
+          "headline": "What Tommy Lloyd, Caleb Holt and Motiejus Krivas said after win over Tennessee Tech",
+          "summary": "NEW YORK, NY - DECEMBER 05: Tommy Lloyd of the Arizona Wildcats during the Hall of Fame Series game New York City game against the St. John's Red Storm at Madison Square Garden on December 5, 2026 in New York.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/spencer-rattler-one-brink-being-010046702.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/tommy-lloyd-caleb-holt-motiejus-013000243.html"
         },
         {
-          "headline": "Seton Hall basketball stuns Rutgers at buzzer with clutch game-winner",
-          "summary": "Credit: Wendell Cruz-Imagn Images Seton Hall basketball stuns Rutgers at buzzer with clutch game-winner appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
+          "headline": "Sarah Strong scores 29 as No. 6 UConn beats Tennessee 86-78",
+          "summary": "HARTFORD, Conn. (AP) — Sarah Strong had 29 points, 14 rebounds and eight assists to lead No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/seton-hall-basketball-stuns-rutgers-005436333.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/sarah-strong-scores-29-no-012207777.html"
         },
         {
-          "headline": "Johnson, Basinger lead South Dakota State to 33-23 win, advance to a FCS playoff semifinal",
-          "summary": "Josiah Johnson and James Basinger combined for 271 yards rushing and three touchdowns, and South Dakota State defeated Youngstown State 33-23 on Saturday in an FCS playoffs quarterfinal",
+          "headline": "Jordan Scott scores career-high 20 points, leads No. 4 Michigan State to an 83-55 win over Merrimack",
+          "summary": "Jordan Scott made a pair of four-point plays and scored a career-high 20 points, helping No. 4 Michigan State beat Merrimack 83-55",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/johnson-basinger-lead-south-dakota-state-33-23-138878088"
+          "url": "https://abcnews.com/Sports/wireStory/jordan-scott-scores-career-high-20-points-leads-138877314"
         },
         {
-          "headline": "Schrewsberry scores career-high 31, Smith clutch late from line in Notre Dame's win over Ohio State",
-          "summary": "Braeden Shrewsberry put in a career-high 31 points and Braeden Smith scored Notre Dame’s last nine as the Fighting Irish rallied to beat Ohio State 88-85 on Saturday",
+          "headline": "Tyler Tanner leads No. 10 Vanderbilt with 21 points in 109-59 blowout of West Georgia",
+          "summary": "Tyler Tanner had 21 points and six assists to lead unbeaten No. 10 Vanderbilt to a 109-59 rout of West Georgia",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/schrewsberry-scores-career-high-31-smith-clutch-late-138878089"
+          "url": "https://abcnews.com/Sports/wireStory/tyler-tanner-leads-10-vanderbilt-21-points-109-138877573"
         },
         {
-          "headline": "Jamari Phillips posts double-double to power Washington State to 72-66 victory over UNLV",
-          "summary": "HENDERSON, Nev. (AP) — Jamari Phillips finished with 23 points and 11 rebounds to propel Washington State to a 72-66 victory over UNLV on Saturday.",
+          "headline": "Forbes and Walton lead No. 22 West Virginia women over Villanova 81-61",
+          "summary": "VILLANOVA, Pa. (AP) — Skylar Forbes scored 17 of her 22 points in the second half, Zahirah Walton finished with 21 points and No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/jamari-phillips-posts-double-double-005130308.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/forbes-walton-lead-no-22-012051546.html"
         }
       ]
     },
@@ -852,6 +852,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
+          "summary": "For any Christian families who haven’t got their fill of the Nativity from this year’s round of Sunday school pageants, “Zero A.D.: The Birth of Christ” offers an extra iteration of the story — beefed up with some adjacent Biblical drama and PG-13 bloodshed, and rather more glossily presented than your average church play, with […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/"
+        },
         {
           "headline": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
           "summary": "Quentin Tarantino is reflecting on the “real men” of 1950s Hollywood — and how different modern leading men are from them. The director spoke with host Conrad Flynn on a recent episode of “The Flynn Effect” podcast about his casting process and a few of his favorite ‘50s actors, including Ralph Meeker and Aldo Ray.",
@@ -865,22 +871,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/"
         },
         {
-          "headline": "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
-          "summary": "“The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/"
-        },
-        {
           "headline": "James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal",
           "summary": "The filmmaker said he would have \"debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the 'Avatar' sequels,\" adding that he'll continue the franchise \"when the time is right.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/"
         },
         {
-          "headline": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
-          "summary": "Al Leong, the martial artist and Hollywood henchman from movies like “Lethal Weapon” and “Die Hard,” died Thursday in Burbank, Calif., of complications from a recent stroke. He was 74.",
+          "headline": "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
+          "summary": "“The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/"
+          "url": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/"
         }
       ]
     },
@@ -993,5 +993,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T20:15:11-05:00"
+  "updatedAt": "2026-12-12T20:42:26-05:00"
 }
