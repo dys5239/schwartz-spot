@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "AI agents are inventing their own languages. Should humans worry?",
+          "summary": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry"
+        },
+        {
           "headline": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
           "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
           "source": "Wired",
@@ -28,12 +34,6 @@
           "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
           "source": "Wired",
           "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
-        },
-        {
-          "headline": "Hackers target state services like payroll and unemployment as AI exposes flaws",
-          "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws"
         }
       ]
     },
@@ -74,20 +74,707 @@
       ]
     },
     {
+      "id": "x",
+      "title": "On X",
+      "stories": [],
+      "posts": [
+        {
+          "id": "2132092186242003332",
+          "created_at": "2026-12-13T12:36:04.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Former Ukrainian Minister of Defense Fedorov:\n\nLast month, we eliminated 50,000 Russians. We have video confirmation.\n\nI announced this strategy back in January.\n\nWhen I announced that we would eliminate 50,000 Russians, it also looked somewhat futuristic at the time. But today https://t.co/DrrL6QErfQ",
+          "url": "https://x.com/Osint613/status/2132092186242003332",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132090705128395199",
+          "created_at": "2026-12-13T12:30:11.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Hahaha holy shit https://t.co/4hzq5azfdA",
+          "url": "https://x.com/Timcast/status/2132090705128395199",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132084217907392910",
+          "created_at": "2026-12-13T12:04:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Gideon Sa'ar, Israel's outgoing foreign minister, told the handover ceremony that the British foreign secretary is hostile to Israel and is not a strategic partner. Lapid spoke with the British official yesterday, Sa'ar noted, while he himself spoke with him only once. \"His goal",
+          "url": "https://x.com/Osint613/status/2132084217907392910",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132083313766515141",
+          "created_at": "2026-12-13T12:00:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Good morning and welcome to RAV's SUNDAY INSPIRATION TV! https://t.co/53PSXISlXB",
+          "url": "https://x.com/RealAmVoice/status/2132083313766515141",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132082976569594311",
+          "created_at": "2026-12-13T11:59:28.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A new branch dedicated to robotics and unmanned systems will lead an Israeli military effort to procure 1 million attack drones within 3 years. The purchase falls under the IDF's new multi-year plan. https://t.co/Mwf3jJwPdV",
+          "url": "https://x.com/Osint613/status/2132082976569594311",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132081959341859065",
+          "created_at": "2026-12-13T11:55:25.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "To keep up his \"diplomatic ties,\" Netanyahu is heading to the U.S. within weeks.\n\ni24NEWS",
+          "url": "https://x.com/Osint613/status/2132081959341859065",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132078116344324131",
+          "created_at": "2026-12-13T11:40:09.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Tehran claims it has replaced all of the air defense systems it lost in the U.S.-Israeli war and is now upgrading some of them, according to Iran's air defense commander.",
+          "url": "https://x.com/Osint613/status/2132078116344324131",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132068948078141857",
+          "created_at": "2026-12-13T11:03:43.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BIRBALSINGH SLAMS EDUCATION CRISIS, DEWAR EXPOSES CHURCH MOTION | AMERICA SHINES https://t.co/aGUNTgzlry",
+          "url": "https://x.com/RealAmVoice/status/2132068948078141857",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131984349885055468",
+          "created_at": "2026-12-13T05:27:34.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "New to moomoo? Deposit $100+ to start unlocking rewards: up to $1,000 in NVDA stock, up to 8.1% APY on uninvested cash, and up to $200 in trading coupons. Terms apply: https://t.co/j1Y9S9d9mo\n\nInvesting in specific sectors carries greater risk and may be affected by policy or",
+          "url": "https://x.com/_Investinq/status/2131984349885055468",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131984245966967193",
+          "created_at": "2026-12-13T05:27:09.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Everyone has an opinion on $NVDA. Big funds and insiders have to report what they actually did.\n\nSmart Money Tracker on @moomoo shows institutional holdings and insider moves, filing by filing.",
+          "url": "https://x.com/_Investinq/status/2131984245966967193",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131977138983387557",
+          "created_at": "2026-12-13T04:58:54.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "OH NO CHARLES OLIVEIRA JUST GOT SLEPT WITHIN A MINUTE\n\nDIEGO LOPES IS THE NEW BMF https://t.co/snwZqhQWhv",
+          "url": "https://x.com/Outkick/status/2131977138983387557",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131975908009676911",
+          "created_at": "2026-12-13T04:54:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The WSJ says PepsiCo's board is weighing internal candidates to replace Ramon Laguarta, who holds both the CEO and chairman jobs. $PEP closed Friday at $133.97, about 21% under its February high, in a year when staples were supposed to be the safe place to hide. A weekend leak https://t.co/XN4yqdtjw3",
+          "url": "https://x.com/_Investinq/status/2131975908009676911",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131975208198439340",
+          "created_at": "2026-12-13T04:51:14.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Alex Pereira. 🗿 https://t.co/wt8yNR9J2V",
+          "url": "https://x.com/Outkick/status/2131975208198439340",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131974165473198114",
+          "created_at": "2026-12-13T04:47:05.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Update: this woman also “canceled” her “subscription” because of me two years ago. So this is three cancellations since 2024, by my count. I caused two of them. https://t.co/wBJ0nm98gM",
+          "url": "https://x.com/MattWalshBlog/status/2131974165473198114",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131961246719111549",
+          "created_at": "2026-12-13T03:55:45.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Trump admin official tells me Queertargate was the talk of the town tonight at several of the DC holiday parties. \n\nI’m told gay members of the admin who are closeted are freaking out in their chat rooms and many are calling around, frantically trying to figure out what’s coming https://t.co/k1E0D3vuLV",
+          "url": "https://x.com/LauraLoomer/status/2131961246719111549",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131955833630310856",
+          "created_at": "2026-12-13T03:34:15.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Look at how the Asian community is responding to the brutal murder of Jacky Liang.\n\nOver 100 cities across America came together today, waving American flags and demanding law and order. https://t.co/8kKqBEwxPS",
+          "url": "https://x.com/RealAmVoice/status/2131955833630310856",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131940594260001069",
+          "created_at": "2026-12-13T02:33:41.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "“The Army-Navy Game was spectacular!” \n\nName a President that loves college football as much as Trump, we’ll wait.  https://t.co/EYerAefhrI",
+          "url": "https://x.com/Outkick/status/2131940594260001069",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131936573742846002",
+          "created_at": "2026-12-13T02:17:43.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "It should fill you with rage that we are providing housing for foreigners and in the process pricing real American citizens out of the market https://t.co/FES3fcIPE8",
+          "url": "https://x.com/MattWalshBlog/status/2131936573742846002",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131935659552395339",
+          "created_at": "2026-12-13T02:14:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "1% of profits\n\nThat's roughly what AI is adding to the bottom line at a major money center bank, according to Jim Chanos, who says the CEO walked through the numbers at the bank's holiday lunch this week\n\n\"The numbers struck me as shockingly low\"\n\nThe CEO also said AI is pushing https://t.co/f1cKdOVITF",
+          "url": "https://x.com/_Investinq/status/2131935659552395339",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131930538487201818",
+          "created_at": "2026-12-13T01:53:44.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A heated argument on the NYC subway ended with a woman threatening to cut a man. On public transit in this city, there's no such thing as relaxing on the way home. https://t.co/K2o5LRNzLO",
+          "url": "https://x.com/RealAmVoice/status/2131930538487201818",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131928516195483999",
+          "created_at": "2026-12-13T01:45:42.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "HUGE CROWD AT THE RALLY FOR JACKY LIANG  Crowds rallied in NYC and across the country on National Jacky Liang Day for the Brooklyn chef killed in a subway attack\n\nhttps://t.co/UsvPo5S9VJ",
+          "url": "https://x.com/RealAmVoice/status/2131928516195483999",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131927925196804313",
+          "created_at": "2026-12-13T01:43:21.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Leaving aside the substance of your tweet, which is needless to say quite gay, your approach to punctuation is extremely confusing. I’ve never seen someone so desperate to avoid using a period. Very strange. https://t.co/mbcdJOm8yu",
+          "url": "https://x.com/MattWalshBlog/status/2131927925196804313",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131927720825418008",
+          "created_at": "2026-12-13T01:42:32.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "“Keep God first.” \n\nJeremiah Smith’s message to the kids out there chasing their own dreams 🥹 https://t.co/8npjexdwfL",
+          "url": "https://x.com/Outkick/status/2131927720825418008",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131919636086276278",
+          "created_at": "2026-12-13T01:10:25.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "THE HEISMAN TROPHY GOES TO JEREMIAH SMITH https://t.co/A4kMNzMqqL",
+          "url": "https://x.com/Outkick/status/2131919636086276278",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131917384864981487",
+          "created_at": "2026-12-13T01:01:28.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️His error is assuming that demonstrating a causal dependency establishes the ultimate origin of a phenomenon.\n\nAnesthesia disrupts the brain’s ability to sustain ordinary conscious experience. This is consistent with two fundamentally different models of reality:\n\n1. The brain https://t.co/ada2xZaZ3m",
+          "url": "https://x.com/_The_Prophet__/status/2131917384864981487",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131915023274684792",
+          "created_at": "2026-12-13T00:52:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Chamath Palihapitiya thinks the AI problem has moved from the stock chart to the balance sheet\n\n\"Too much of the US economy is hitched to AI and too much of AI is hitched to creaky balance sheets\"\n\n\"Right now what's giving is the equity, but the debt could also give\"\n\nHis chain https://t.co/AYSGxy6FRy",
+          "url": "https://x.com/_Investinq/status/2131915023274684792",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131914629094019165",
+          "created_at": "2026-12-13T00:50:31.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Imagine a superintelligence rendering decades of intercepted military communications readable overnight.\n\nThe governments that transmitted them have no idea.\n\nBanks continue settling transactions. Embassies exchange classified information. Military commanders transmit orders.",
+          "url": "https://x.com/_The_Prophet__/status/2131914629094019165",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131901978129346929",
+          "created_at": "2026-12-13T00:00:15.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Imagine being the founder of a billion-dollar software company and realizing that the most profitable decision you can make is to stop building it.\n\nYour revenue is growing. Your customers are renewing. Your investors want you to expand.\n\nYet you know that the technology you",
+          "url": "https://x.com/_The_Prophet__/status/2131901978129346929",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131900606759772361",
+          "created_at": "2026-12-12T23:54:48.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Our Real History episode on Watergate is now available for free.\n\nYou’re going to want to watch this one. Personally, I learned a lot while making this episode. The details of the story are insane. \n\nEverything You Were Taught About Watergate Is Wrong:\n\nhttps://t.co/q6mgA126Qd",
+          "url": "https://x.com/MattWalshBlog/status/2131900606759772361",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131899470778683462",
+          "created_at": "2026-12-12T23:50:17.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️AI is compressing the lifespan of competitive advantage faster than many software companies can monetize it.\n\nThe entire venture capital model rests on a temporal assumption: build something difficult today, capture the economic returns from that difficulty for years. When https://t.co/QQ7LmDWdTu",
+          "url": "https://x.com/_The_Prophet__/status/2131899470778683462",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131896040584311216",
+          "created_at": "2026-12-12T23:36:39.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "BREAKING:\n\nHamad Al-Muftah @hmmm1983, the Deputy Chief of Mission for the Embassy of Qatar has locked down his Instagram account. \n\nHe is followed by a lot of Trump admin officials and Hamad appears to also be following several homoerotic accounts. \n\n@marcorubio must demand that https://t.co/FN4KgssGi8 https://t.co/k1E0D3vuLV",
+          "url": "https://x.com/LauraLoomer/status/2131896040584311216",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131895329054183486",
+          "created_at": "2026-12-12T23:33:49.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Really silly and disappointing performance, Brandon. Most of your “rebuttal” is just making faces at the camera. You don’t even attempt to address any of the key points, like the fact that she became a Christian and immediately started selling courses on Christianity, or the fact https://t.co/u3dLAgLW8s",
+          "url": "https://x.com/MattWalshBlog/status/2131895329054183486",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131894639019925828",
+          "created_at": "2026-12-12T23:31:05.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The gap between the average US credit card interest rate and the effective Fed Funds Rate is up to 18.5 percentage points, its widest on record.\n\nIn other words, the difference between what consumers pay to borrow on credit cards and the rate at which financial https://t.co/giZUcKvZgp",
+          "url": "https://x.com/KobeissiLetter/status/2131894639019925828",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131894072939860001",
+          "created_at": "2026-12-12T23:28:50.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "If you have ever wondered why there are so many gay men who bend over backwards to Islam working in the Trump administration, you’re going to want to read this expose I just released. \n\nTwo of my sources (gay men) who wanted to work at the Department of War and DHS told me that https://t.co/k1E0D3vuLV",
+          "url": "https://x.com/LauraLoomer/status/2131894072939860001",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131891936478847334",
+          "created_at": "2026-12-12T23:20:20.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "FINAL: Army beats Navy 🇺🇸 https://t.co/FeGxmdbieD",
+          "url": "https://x.com/SportNState/status/2131891936478847334",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131889266502365572",
+          "created_at": "2026-12-12T23:09:44.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "RIP to one of college football’s best running jokes.\n\nBrian Kelly is officially headed to Western Michigan, putting an end to the memes imagining him embracing the culture of every school with a coaching vacancy.\n\n@ByGusWilson gives the trend a proper send-off:",
+          "url": "https://x.com/SportNState/status/2131889266502365572",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131885657920598399",
+          "created_at": "2026-12-12T22:55:24.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Waller correctly identifies the limits of decentralization but draws the wrong conclusion from them. \n\nThe existence of trusted institutions does not establish the necessity of centralized financial markets.\n\nA tokenized Treasury requires the government to honor its debt. But https://t.co/y64abPYRmg",
+          "url": "https://x.com/_The_Prophet__/status/2131885657920598399",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131879502741422286",
+          "created_at": "2026-12-12T22:30:56.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Queertargate is giving a whole new meaning to “whistleblower” today. \n\n#Queertargate https://t.co/k1E0D3vuLV",
+          "url": "https://x.com/LauraLoomer/status/2131879502741422286",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131874531136753707",
+          "created_at": "2026-12-12T22:11:11.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Army Mule Wanted Some Camera Time 😂\n\n@StephOtey check in from Army-Navy: https://t.co/RZHhApjVAU",
+          "url": "https://x.com/SportNState/status/2131874531136753707",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131870709592793311",
+          "created_at": "2026-12-12T21:56:00.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "President Trump tosses hats to military academy students at halftime of the Army-Navy Game 🇺🇸 https://t.co/LWj0LJddDA",
+          "url": "https://x.com/SportNState/status/2131870709592793311",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131869061621453293",
+          "created_at": "2026-12-12T21:49:27.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Following my expose today in which I exposed the Deputy Chief of Mission at the Embassy of the State of Qatar in Washington, D.C. as a closeted homosexual who appears to be running an alleged gay honeypot operation on gay Trump administration officials and gay men who want to https://t.co/k1E0D3vuLV",
+          "url": "https://x.com/LauraLoomer/status/2131869061621453293",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131862502220730372",
+          "created_at": "2026-12-12T21:23:23.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Sights &amp; Scenes from the First Half of Army/Navy 🇺🇸 https://t.co/0cWXsbf6Jw",
+          "url": "https://x.com/SportNState/status/2131862502220730372",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131854933465211183",
+          "created_at": "2026-12-12T20:53:18.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The anonymous mailbag @SportNState is a day late. My bad! You can read it at Army-Navy halftime. And keep the great questions coming. https://t.co/a86WqmRnXl",
+          "url": "https://x.com/ClayTravis/status/2131854933465211183",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131834802928263558",
+          "created_at": "2026-12-12T19:33:19.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "AI is taking over global exports:\n\nWorld semiconductor exports surged +$82 billion in Q3 2026, to a record $600 billion.\n\nThis marks the 6th consecutive quarterly increase, totaling +$334 billion.\n\nSince 2020, global semiconductor exports have more than tripled.\n\nMeanwhile, oil https://t.co/O2GlZrfend",
+          "url": "https://x.com/KobeissiLetter/status/2131834802928263558",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131827827611717875",
+          "created_at": "2026-12-12T19:05:36.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The open for Army-Navy is fantastic. https://t.co/dks0Her0Bj",
+          "url": "https://x.com/ClayTravis/status/2131827827611717875",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131825819060408490",
+          "created_at": "2026-12-12T18:57:37.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I’m on the over today in Army-Navy. Can’t wait to watch. Fitting capstone to a fantastic college football regular season.",
+          "url": "https://x.com/ClayTravis/status/2131825819060408490",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131821656913953274",
+          "created_at": "2026-12-12T18:41:04.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Boom.\n\nIts political https://t.co/slNlQvkrsC",
+          "url": "https://x.com/Timcast/status/2131821656913953274",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131818281640001606",
+          "created_at": "2026-12-12T18:27:40.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Funny 😂 https://t.co/dFxWR1ecVE",
+          "url": "https://x.com/elonmusk/status/2131818281640001606",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131816697417924914",
+          "created_at": "2026-12-12T18:21:22.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Most powerful vehicle of any kind ever made by humans https://t.co/EwDZmS5Qmq",
+          "url": "https://x.com/elonmusk/status/2131816697417924914",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131814842235531333",
+          "created_at": "2026-12-12T18:14:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: China’s trade surplus jumped +$92 billion YoY in the first 11 months of 2026, or +8.6%, to a record $1.16 trillion.\n\nThis puts China's trade surplus on track to surpass the 2025 all-time high of $1.18 trillion.\n\nIn November alone, China's surplus rose +$8 billion YoY, https://t.co/ZzWh63nbay",
+          "url": "https://x.com/KobeissiLetter/status/2131814842235531333",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131804590106431526",
+          "created_at": "2026-12-12T17:33:15.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Before buying things for your business or home, ask Grok @Bot to research the best products and prices. \n\nIt will save you thousands of dollars immediately.",
+          "url": "https://x.com/elonmusk/status/2131804590106431526",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131799742766035282",
+          "created_at": "2026-12-12T17:14:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "The US government is on a major hiring spree.\n\nThe government job openings rate is now up to 3.6%, its highest since October 2024.\n\nThis measures the number of vacant government jobs as a % of all filled and available government positions.\n\nSince November 2025, this figure has https://t.co/Ml1xiVMkoe",
+          "url": "https://x.com/KobeissiLetter/status/2131799742766035282",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131796049769513259",
+          "created_at": "2026-12-12T16:59:19.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Nothing is sacred to SI 😂 https://t.co/7b2JHlxgbp",
+          "url": "https://x.com/elonmusk/status/2131796049769513259",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131794819584491979",
+          "created_at": "2026-12-12T16:54:26.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 https://t.co/RpwynDwH40",
+          "url": "https://x.com/SpaceX/status/2131794819584491979",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131787148231667930",
+          "created_at": "2026-12-12T16:23:57.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Interesting https://t.co/a9vd9320ST",
+          "url": "https://x.com/elonmusk/status/2131787148231667930",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131784643301249390",
+          "created_at": "2026-12-12T16:14:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US federal deficit rose +$9 billion YoY in November to $183 billion.\n\nThis comes as government spending surged +$30 billion YoY, to $540 billion.\n\nAt the same time, receipts jumped +$21 billion, to $357 billion, including $20 billion in tariff revenue.\n\nIn the first https://t.co/8FqHuBaFTa",
+          "url": "https://x.com/KobeissiLetter/status/2131784643301249390",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131782541233262863",
+          "created_at": "2026-12-12T16:05:39.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "The tower doesn't collapse only after all the supports are knocked out\n\nThe tower collapses when the weight of the mass becomes to much for the mass below. We dont need AGI or ASI to destroy the economy.\n\nAt even 25% economic disruption the whole system collapses.\n\nWe need to https://t.co/bICsD8FWhX",
+          "url": "https://x.com/Timcast/status/2131782541233262863",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131780007374504123",
+          "created_at": "2026-12-12T15:55:34.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Its not a sample, shes just singing over his song https://t.co/PARpDa4ujH",
+          "url": "https://x.com/Timcast/status/2131780007374504123",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131767666310328650",
+          "created_at": "2026-12-12T15:06:32.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Learn sales and social engineering https://t.co/NuAe5R14OI",
+          "url": "https://x.com/Timcast/status/2131767666310328650",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131553332745613777",
+          "created_at": "2026-12-12T00:54:51.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "At the white house Christmas party. https://t.co/KrnCi1kBui",
+          "url": "https://x.com/glennbeck/status/2131553332745613777",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131532884544819558",
+          "created_at": "2026-12-11T23:33:36.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "@jockowillink I had a great conversation with Jocko about manhood, raising boys, and his new movie Way of the Warrior Kid.\n\nWe get into some things every man should hear. https://t.co/nVPhbvI2Az",
+          "url": "https://x.com/glennbeck/status/2131532884544819558",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131532556214628638",
+          "created_at": "2026-12-11T23:32:18.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "When you're a kid, getting bullied can make you think you’re the only person in the world who knows what that feels like. But @jockowillink wants to remind everyone, including adults who experience this, that you’re not:\n\n“A lot of times when someone is getting bullied, they feel https://t.co/PCEkeCkiuq",
+          "url": "https://x.com/glennbeck/status/2131532556214628638",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131520655002915292",
+          "created_at": "2026-12-11T22:45:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "There’s a new report that the federal government wants to get embedded in frontier AI development, and I think two very different questions are getting tangled up here.\n\nIf we’re talking about keeping dangerous technology out of the wrong hands, that’s one thing. I’m not in any https://t.co/7epYe6W1UV",
+          "url": "https://x.com/glennbeck/status/2131520655002915292",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131498289677865071",
+          "created_at": "2026-12-11T21:16:08.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Don McLean spent eight and a half minutes telling us how America lost something. And somehow, most of us have spent the last 50 years singing along to “American Pie” without realizing what he meant.\n\nThere’s one part of that song in particular that America needs to understand, https://t.co/XUuPSh1CaT",
+          "url": "https://x.com/glennbeck/status/2131498289677865071",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131486113667973211",
+          "created_at": "2026-12-11T20:27:45.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9 launches NROL-53 to orbit from California https://t.co/lG2yQbc7TS",
+          "url": "https://x.com/SpaceX/status/2131486113667973211",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131390713023897991",
+          "created_at": "2026-12-11T14:08:39.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ",
+          "url": "https://x.com/SpaceX/status/2131390713023897991",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131388801524371564",
+          "created_at": "2026-12-11T14:01:04.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Liftoff! https://t.co/oE1gh20ysX",
+          "url": "https://x.com/SpaceX/status/2131388801524371564",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131385246289731992",
+          "created_at": "2026-12-11T13:46:56.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Watch Falcon 9 launch the @NRO_gov’s NROL-53 mission from pad 4E in California https://t.co/UpiLF2pnkM",
+          "url": "https://x.com/SpaceX/status/2131385246289731992",
+          "verified": true,
+          "verified_type": "business"
+        }
+      ]
+    },
+    {
       "id": "politics",
       "title": "Politics",
       "stories": [
         {
-          "headline": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-          "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers.",
+          "headline": "How midterm losses are emboldening Republicans to push back against Trump",
+          "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan"
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump"
         },
         {
-          "headline": "He went to buy a couch; that's when he found out he could be sent back to prison",
-          "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
+          "headline": "All eyes are on Trump and Xi at the Miami G20 summit",
+          "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison"
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
         },
         {
           "headline": "Judge orders D.C. golf course and park to remain open indefinitely",
@@ -114,6 +801,18 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
+          "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule"
+        },
+        {
+          "headline": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+          "summary": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia"
+        },
+        {
           "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
           "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
           "source": "CNBC",
@@ -126,22 +825,10 @@
           "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html"
         },
         {
-          "headline": "How poetry can help you when you have a beauty emergency",
-          "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
-        },
-        {
           "headline": "Vance to tell Fortune 100 CEOs that Trump 'won the argument' on immigration",
           "summary": "Vice President JD Vance plans to tell corporate leaders that President Donald Trump has significantly influenced the U.S. immigration debate",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/vance-fortune-100-ceos-trump-won-argument-immigration-138875464"
-        },
-        {
-          "headline": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
-          "summary": "At the upcoming Group of 20 summit, President Donald Trump is expected to sign a trade deal with Vietnam, have a private dinner with Chinese President Xi Jinping and meet with Turkish President Recep Tayyip Erdogan",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/g20-trump-expected-dine-xi-meet-erdogan-sign-138873628"
         }
       ]
     },
@@ -186,16 +873,22 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
+          "summary": "Audrey Tautou is writing the screenplay for an animated feature and is open to working with Chinese producers and directors, the “Amelie” star said at a masterclass at the 8th Hainan Island International Film Festival in Sanya. Tautou, the festival’s ambassador and on her first trip to Hainan, said she had only just started the […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/"
+        },
+        {
+          "headline": "'The Incredibles' director Brad Bird returns with retro-futuristic noir 'Ray Gunn'",
+          "summary": "A private investigator helps a starlet accused of murder in \"Ray Gunn,\" Brad Bird's latest animated film. NPR's Ayesha Rascoe gets behind the very stylish scenes with the celebrated director.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-5872430/the-incredibles-director-brad-bird-returns-with-retro-futuristic-noir-ray-gunn"
+        },
+        {
           "headline": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
           "summary": "For any Christian families who haven’t got their fill of the Nativity from this year’s round of Sunday school pageants, “Zero A.D.: The Birth of Christ” offers an extra iteration of the story — beefed up with some adjacent Biblical drama and PG-13 bloodshed, and rather more glossily presented than your average church play, with […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/"
-        },
-        {
-          "headline": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
-          "summary": "Quentin Tarantino is reflecting on the “real men” of 1950s Hollywood — and how different modern leading men are from them. The director spoke with host Conrad Flynn on a recent episode of “The Flynn Effect” podcast about his casting process and a few of his favorite ‘50s actors, including Ralph Meeker and Aldo Ray.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/"
         },
         {
           "headline": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
@@ -208,12 +901,6 @@
           "summary": "The filmmaker said he would have \"debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the 'Avatar' sequels,\" adding that he'll continue the franchise \"when the time is right.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/"
-        },
-        {
-          "headline": "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
-          "summary": "“The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/"
         }
       ]
     },
@@ -312,10 +999,10 @@
           "url": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/"
         },
         {
-          "headline": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-          "summary": "New York politicians called for cancelation of rapper's Sony Hall show on Dec. 14 following Banks' \"dehumanizing comments\" about \"Jacky\" Liang",
+          "headline": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
+          "summary": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers say as fest's return is pushed back for second straight year",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/"
+          "url": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/"
         },
         {
           "headline": "Remembering Don McLean's Vincent' after the singer-songwriter dies at 81",
@@ -326,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T07:11:07-05:00"
+  "updatedAt": "2026-12-13T07:45:12-05:00"
 }
