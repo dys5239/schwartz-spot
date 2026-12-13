@@ -646,6 +646,15 @@ NEWS_GAME_CONTEXT_RE = re.compile(
     re.I,
 )
 
+# Editor (Dec 12): game recaps with no league word or pro nickname (e.g. CBS News
+# "Army outduels Navy in 27-24 thriller" in News). Replay vs 2,484 News/Politics
+# headlines since Oct 1: only that item newly matches.
+NEWS_GAME_SCORE_RE = re.compile(
+    r"\boutduel(s|ed)?\b|\b\d{1,3}-\d{1,3} (thriller|nail-?biter|classic|rout|blowout|shootout|upset|"
+    r"double-overtime|overtime|OT)\b",
+    re.I,
+)
+
 
 def is_sports_item(story: dict) -> bool:
     if SPORTS_URL_RE.search(story.get("url") or ""):
@@ -653,6 +662,8 @@ def is_sports_item(story: dict) -> bool:
     head = story.get("headline") or ""
     blob = f"{head} {story.get('summary') or ''}"
     if NEWS_TEAM_HEAD_RE.search(head) and NEWS_GAME_CONTEXT_RE.search(blob):
+        return True
+    if NEWS_GAME_SCORE_RE.search(head):
         return True
     return bool(SPORTS_TERMS_RE.search(blob))
 

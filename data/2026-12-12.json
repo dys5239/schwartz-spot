@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+          "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself. (Image credit: Kayla Wolf)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman"
+        },
+        {
           "headline": "Escaped tiger recaptured alive in India after a week on loose",
           "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
           "source": "BBC News",
@@ -54,22 +60,16 @@
           "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Army outduels Navy in 27-24 thriller",
-          "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
-        },
-        {
-          "headline": "Community honors volunteer security guard killed in attack at Islamic center",
-          "summary": "The family of the man killed Friday during a shooting at a Milwaukee Islamic center and the city's Muslim community came together to honor Dawud Alston's sacrifice.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098"
-        },
-        {
           "headline": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
           "summary": "The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+        },
+        {
+          "headline": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+          "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
         }
       ]
     },
@@ -765,16 +765,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Republicans win two House runoffs in Louisiana",
+          "summary": "Republican candidates won a pair of deep-red House districts in runoffs Saturday in Louisiana, NBC News projects.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
+        },
+        {
           "headline": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani",
           "summary": "The family of Liang “Jacky” Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
-        },
-        {
-          "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
-          "summary": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
         },
         {
           "headline": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Mammoth score 3 short-handed goals in a 7-1 romp over the Blackhawks",
-          "summary": "CHICAGO (AP) — Lawson Crouse and Kevin Stenlund scored short-handed goals in a 59-second span during a second-period penalty, helping the Utah Mammoth rout the Chicago Blackhawks 7-1 on Saturday night for their second straight victory. With Utah defenseman John Marino off for tripping Oliver Moore, Crouse beat goalie Spencer Knight with a backhander at…",
+          "headline": "No. 24 Nebraska survives scare, tops Missouri 83-75 in overtime",
+          "summary": "KANSAS CITY, Mo. (AP) — Braden Frager had a game-high 22 points as No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/mammoth-score-3-short-handed-023635814.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-24-nebraska-survives-scare-025151852.html"
         },
         {
-          "headline": "No. 24 Nebraska beats Mizzou in OT after late foul is bailed out by 3 missed free throws",
-          "summary": "Nebraska defeated Missouri 83-75 on Saturday, getting the win in overtime thanks to three very unlucky shots. In spite of a foul that could have led to a big upset, the No.",
+          "headline": "Defenseman Owen Power scores in OT to lift the Sabres past the Ducks, 3-2",
+          "summary": "BUFFALO, N.Y. (AP) — Defenseman Owen Power scored at 48 seconds of overtime to give the Buffalo Sabres a 3-2 victory over the Anaheim Ducks on Saturday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/article/no-24-nebraska-beats-mizzou-in-ot-after-late-foul-is-bailed-out-by-3-missed-free-throws-023425249.html"
+          "url": "https://sports.yahoo.com/nhl/articles/defenseman-owen-power-scores-ot-025010412.html"
         },
         {
           "headline": "Punch, Freeman score 20 points, No. 3 Texas beats No. 16 Miami 85-80 in OT to stay undefeated",
@@ -861,10 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/oral-roberts-defeats-louisiana-68-67-ot-138878987"
         },
         {
-          "headline": "Tide Takes Down #7 St John’s, 90-83",
-          "summary": "NEW YORK, NEW YORK - DECEMBER 08: Aden Holloway #2 of the Alabama Crimson Tide looks on during the second half against the Houston Cougars in the 2026 Jimmy V Classic at Madison Square Garden on December 08, 2026 in New York City. (Photo by Caleb Bowlin/Getty Images) | Getty Images The beleaguered Alabama Crimson Tide basketball team has been on a skid…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/tide-takes-down-7-st-022518108.html"
+          "headline": "Army outduels Navy in 27-24 thriller",
+          "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
         }
       ]
     },
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T21:45:43-05:00"
+  "updatedAt": "2026-12-12T22:05:35-05:00"
 }
