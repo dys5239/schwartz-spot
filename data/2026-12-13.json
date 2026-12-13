@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Trump expected to meet with new Israeli prime minister, sources say",
-          "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+          "headline": "What to know as Trump prepares to host G20 summit at Doral resort",
+          "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/"
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+        },
+        {
+          "headline": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials. (Image credit: Tamil Nadu Forest Department)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+        },
+        {
+          "headline": "At least 14 dead, more than 1,700 injured in blasts at explosives factory",
+          "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
         },
         {
           "headline": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
@@ -54,22 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Burnham won't walk out if Putin joins G20 via video",
-          "summary": "The prime minister tells reporters he will stay in meetings to \"call out\" Russia's invasion of Ukraine.",
+          "headline": "Burnham rejects claims his Man City dealings look 'dodgy'",
+          "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Judge orders D.C. golf course and park to remain open indefinitely",
-          "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
-        },
-        {
-          "headline": "Florida to get 1 to 3 inches of rain per hour as cross-country storm strikes",
-          "summary": "A powerful cross-country storm that started in the Pacific Northwest is prompting flash-flooding threats from Southeast Texas to the Florida panhandle.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232"
+          "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2132246185465565233",
+          "created_at": "2026-12-13T22:48:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "BP has worked the North Sea for more than six decades, and Sky News says it is now close to handing that business to Serica Energy, a far smaller London-listed producer, ahead of groups tied to Shell/Equinor and TotalEnergies/Repsol. It's only about 5% of $BP output, roughly https://t.co/kXC4nt36kw",
+          "url": "https://x.com/_Investinq/status/2132246185465565233",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132243101305671782",
+          "created_at": "2026-12-13T22:35:45.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "What a catch by Kittle 💪 https://t.co/EycfSsziyg",
+          "url": "https://x.com/Outkick/status/2132243101305671782",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132242934254690322",
+          "created_at": "2026-12-13T22:35:05.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Sunday scaries are hitting HARD https://t.co/CI5ohMJdpW",
+          "url": "https://x.com/Outkick/status/2132242934254690322",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132240159601315876",
+          "created_at": "2026-12-13T22:24:03.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WATCH: First responders rush to the scene of a reported active shooter at College Mall in Bloomington, Indiana.\n\nhttps://t.co/5VRBOMGqdr",
+          "url": "https://x.com/RealAmVoice/status/2132240159601315876",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132239337399951454",
+          "created_at": "2026-12-13T22:20:47.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: As of the latest data, the top 1% of US households are now worth over $60 trillion, which is 14 TIMES what the bottom 50% hold.\n\nSince the 2020 Pandemic, the top 1% has officially gained over +$30 trillion in net worth.\n\nIn other words, just 1.4 million US households https://t.co/MSFzgauOjc https://t.co/No9N07AtAg",
+          "url": "https://x.com/KobeissiLetter/status/2132239337399951454",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132238731515949563",
+          "created_at": "2026-12-13T22:18:23.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FAKE immigration attorney accused of stealing $5.2 MILLION from clients — and deliberately setting some up for deportation.\n\nThe Trump DOJ has charged Dayana Barreto-Garcia with an alleged scheme involving forged signatures, fraudulent green card applications and directing https://t.co/Uj4Ctfj5TZ",
+          "url": "https://x.com/RealAmVoice/status/2132238731515949563",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2132238181479112719",
           "created_at": "2026-12-13T22:16:12.000Z",
@@ -175,16 +235,6 @@
           "author_handle": "Outkick",
           "text": "Big Man TOUCHDOWN 🤣 https://t.co/vHhP7XEhac",
           "url": "https://x.com/Outkick/status/2132226345812017569",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132226191482355858",
-          "created_at": "2026-12-13T21:28:33.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A New York City man gave a homeless stranger his coat and was robbed and beaten for it. Cities like this have taught people that helping is dangerous. https://t.co/B3l5gGrGS1",
-          "url": "https://x.com/RealAmVoice/status/2132226191482355858",
           "verified": true,
           "verified_type": "business"
         },
@@ -329,16 +379,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132219015682547999",
-          "created_at": "2026-12-13T21:00:02.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Stephen Coughlin says they're \"just standing high on Mount Olympus, throwing down thunderbolts at you.\" His verdict: \"we're in a death crucible.\"\n\n@S_Coughlin_DC @CowboyLogic_RAV https://t.co/r40Lxo5ijz",
-          "url": "https://x.com/RealAmVoice/status/2132219015682547999",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132219014390981102",
           "created_at": "2026-12-13T21:00:02.000Z",
           "author_name": "Glenn Beck",
@@ -367,26 +407,6 @@
           "url": "https://x.com/_Investinq/status/2132214983757025495",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132213630678520016",
-          "created_at": "2026-12-13T20:38:38.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Things are getting HEATED between the Lions and Titans! 😳 https://t.co/Bru0fqp9YF",
-          "url": "https://x.com/Outkick/status/2132213630678520016",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132213347705639254",
-          "created_at": "2026-12-13T20:37:31.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Dolphin fans are in shambles 😭 https://t.co/ANjY58knVH",
-          "url": "https://x.com/Outkick/status/2132213347705639254",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132211521891795189",
@@ -519,16 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132172441791128013",
-          "created_at": "2026-12-13T17:54:58.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Keep watching emotion and sentiment.\n\nTomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&amp;P 500 market cap.\n\nWe believe this will be a key determinant of sentiment around the AI trade https://t.co/No9N07AtAg",
-          "url": "https://x.com/KobeissiLetter/status/2132172441791128013",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132170875268919532",
           "created_at": "2026-12-13T17:48:45.000Z",
           "author_name": "Laura Loomer",
@@ -595,16 +605,6 @@
           "author_handle": "Timcast",
           "text": "Hahaha holy shit https://t.co/4hzq5azfdA",
           "url": "https://x.com/Timcast/status/2132090705128395199",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131984349885055468",
-          "created_at": "2026-12-13T05:27:34.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "New to moomoo? Deposit $100+ to start unlocking rewards: up to $1,000 in NVDA stock, up to 8.1% APY on uninvested cash, and up to $200 in trading coupons. Terms apply: https://t.co/j1Y9S9d9mo\n\nInvesting in specific sectors carries greater risk and may be affected by policy or",
-          "url": "https://x.com/_Investinq/status/2131984349885055468",
           "verified": true,
           "verified_type": "blue"
         },
@@ -755,22 +755,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Trump set to meet with new Israeli PM Gadi Eisenkot",
-          "summary": "New Israeli Prime Minister Gadi Eisenkot is expected to meet with President Donald Trump at Mar-a-Lago next week, a senior White House official told NBC News.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366"
+          "headline": "Democrats choose Philadelphia to host the party's 2028 national convention",
+          "summary": "The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/democrats-choose-philadelphia-host-partys-2028-national-convention-138892445"
         },
         {
-          "headline": "What to know as Trump prepares to host G20 summit at Doral resort",
-          "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+          "headline": "Trump expected to meet with new Israeli prime minister, sources say",
+          "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+          "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/"
         },
         {
-          "headline": "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-          "summary": "The following is the transcript of the interview with Neel Kashkari, Minneapolis Fed president and CEO, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
+          "headline": "Judge orders D.C. golf course and park to remain open indefinitely",
+          "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
+          "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
         },
         {
           "headline": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
@@ -797,10 +797,10 @@
           "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
         },
         {
-          "headline": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-          "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+          "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+          "summary": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html"
+          "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html"
         },
         {
           "headline": "Rewriting the rules: How a self-published author's novel became a New York Times bestseller",
@@ -827,28 +827,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 12 TCU women topple Penn State 66-43 for Mark Campbell's 100th win with Horned Frogs",
-          "summary": "FORT WORTH, Texas (AP) — Clara Silva scored 17 points, Lanie Grant added 14 and TCU coach Mark Campbell picked up his 100th win as coach of the 12th-ranked Horned Frogs, 66-43 over Penn State on Sunday. Lara Somfai had 12 points and 10 rebounds for TCU (13-1).",
+          "headline": "Howard scores 26, Grambling beats New Orleans 81-80 in OT",
+          "summary": "GRAMBLING, La. (AP) — Isaiah Howard's 26 points helped Grambling defeat New Orleans 81-80 in overtime on Sunday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-12-tcu-women-topple-220917263.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/howard-scores-26-grambling-beats-223729208.html"
         },
         {
-          "headline": "Rapid Reaction: Northwestern surges in the third quarter, beating Kansas 75-73 in Allen Fieldhouse",
-          "summary": "After capturing its first Big Ten win against Indiana last week, Northwestern (7-5, 1-0 B1G) captured its first road win of the season in a trip to Allen Fieldhouse in Lawrence, Kan., defeating the Kansas Jayhawks 75-73. Lily Carmody, in her third career double-double, led the ‘Cats with 21 points and 10 rebounds.",
+          "headline": "Justin Herbert accounts for three TDs as Chargers lead Raiders 21-6 at half",
+          "summary": "In his first game with Shane Day calling plays, Justin Herbert is having his best game of the season. Herbert accounted for all three of the team's first-half touchdowns as the Chargers took a 21-6 lead into the locker room at halftime.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/rapid-reaction-northwestern-surges-third-220811760.html"
-        },
-        {
-          "headline": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
-          "summary": "Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 and three scores, and the Carolina Panthers tied the franchise’s single-game scoring record with a 52-35 victory over the New Orleans Saints",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/bryce-young-chuba-hubbard-combine-7-tds-panthers-138891507"
+          "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-accounts-three-tds-223446506.html"
         },
         {
           "headline": "Maryland makes women's basketball history with 57-0 first-half shutout against Mount St. Mary's",
           "summary": "The only other scoreless half in NCAA Division I history came in 1979 by the Duke men's team",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/womens-college-basketball/news/maryland-makes-history-with-57-0-first-half-shutout-against-mount-st-marys/"
+        },
+        {
+          "headline": "Mason Falslev scores career-high 39 points to help No. 25 Utah State breeze past Winthrop 127-72",
+          "summary": "Mason Falslev scored 29 of his career-high 39 points in the first half and had eight assists to lead No. 25 Utah State to a 127-72 victory over Winthrop on Saturday",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/mason-falslev-scores-career-high-39-points-25-138882400"
         },
         {
           "headline": "Mammoth score 3 short-handed goals in a 7-1 romp over the Blackhawks",
@@ -899,16 +899,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional”",
+          "summary": "Following news of Lee Majors death, Hollywood is mourning the death of the Six Million Dollar Man star. On Sunday, after Majors died at age 87, William Shatner, Rob Lowe, Bruce Campbell and more were among those who paid tribute to the “good man and true professional” on social media.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/"
+        },
+        {
           "headline": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’",
           "summary": "Annie Potts is clarifying comments she made expressing her disappointment in how “Young Sheldon” ended. Potts starred as Connie “Meemaw” Tucker on the CBS sitcom from 2017 to 2024 and recently came under scrutiny for her comments in Jessica Radloff’s book, “Young Sheldon: The (Juicier-Than-Meemaw’s-Brisket) Inside Story of the Hit Comedy.” In it, the…",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/annie-potts-criticizes-media-young-sheldon-1236973563/"
-        },
-        {
-          "headline": "‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star",
-          "summary": "As the world mourns the death of the Six Million Dollar Man, the Bionic Woman has paid tribute. Following news of Lee Majors’ death at age 87, Lindsay Wagner looked back on filming their respective shows together and some of her “fondest memories” with her co-star in the years that followed.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/"
         },
         {
           "headline": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T17:16:59-05:00"
+  "updatedAt": "2026-12-13T17:48:43-05:00"
 }
