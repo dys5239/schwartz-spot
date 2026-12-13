@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Army outduels Navy in 27-24 thriller",
+          "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
+        },
+        {
           "headline": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
           "summary": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Community honors volunteer security guard killed in attack at Islamic center",
@@ -54,22 +66,10 @@
           "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098"
         },
         {
-          "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-          "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
           "summary": "The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
-        },
-        {
-          "headline": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
-          "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2131919636086276278",
+          "created_at": "2026-12-13T01:10:25.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "THE HEISMAN TROPHY GOES TO JEREMIAH SMITH https://t.co/A4kMNzMqqL",
+          "url": "https://x.com/Outkick/status/2131919636086276278",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131917384864981487",
+          "created_at": "2026-12-13T01:01:28.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️His error is assuming that demonstrating a causal dependency establishes the ultimate origin of a phenomenon.\n\nAnesthesia disrupts the brain’s ability to sustain ordinary conscious experience. This is consistent with two fundamentally different models of reality:\n\n1. The brain https://t.co/ada2xZaZ3m",
+          "url": "https://x.com/_The_Prophet__/status/2131917384864981487",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131916994371047814",
+          "created_at": "2026-12-13T00:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "HONOREES CLAIM KENNEDY CENTER HONORS, GLOBES UNVEIL NOMINEES | RAM LIVE https://t.co/eIaE3NBwW0",
+          "url": "https://x.com/RealAmVoice/status/2131916994371047814",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131915023274684792",
+          "created_at": "2026-12-13T00:52:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Chamath Palihapitiya thinks the AI problem has moved from the stock chart to the balance sheet\n\n\"Too much of the US economy is hitched to AI and too much of AI is hitched to creaky balance sheets\"\n\n\"Right now what's giving is the equity, but the debt could also give\"\n\nHis chain https://t.co/AYSGxy6FRy",
+          "url": "https://x.com/_Investinq/status/2131915023274684792",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131914629094019165",
+          "created_at": "2026-12-13T00:50:31.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Imagine a superintelligence rendering decades of intercepted military communications readable overnight.\n\nThe governments that transmitted them have no idea.\n\nBanks continue settling transactions. Embassies exchange classified information. Military commanders transmit orders.",
+          "url": "https://x.com/_The_Prophet__/status/2131914629094019165",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2131914498860863922",
+          "created_at": "2026-12-13T00:50:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@theBeauDavidson hosts RAM Live covering major entertainment and culture stories. Tune in every Saturday at 9PM ET. https://t.co/K2oQXxRnQd",
+          "url": "https://x.com/RealAmVoice/status/2131914498860863922",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2131914455181066540",
+          "created_at": "2026-12-13T00:49:49.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🎄 Come INSIDE the White House Christmas party with @taymitchell_tv!\n\nFrom First Lady Melania Trump's stunning Christmas decorations and beautiful Nativity scene to an incredible holiday feast and special remarks from President Trump, Real America's Voice is taking you behind the https://t.co/QP1FKP00G2",
+          "url": "https://x.com/RealAmVoice/status/2131914455181066540",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2131910554000445857",
           "created_at": "2026-12-13T00:34:19.000Z",
@@ -279,26 +349,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131885232303526280",
-          "created_at": "2026-12-12T22:53:42.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@nickshirleyy stops and chats with @POTUS at the big game today! https://t.co/TTsDFdhagn",
-          "url": "https://x.com/RealAmVoice/status/2131885232303526280",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2131883884384227340",
-          "created_at": "2026-12-12T22:48:21.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Army-Navy turning into a Big 12 shootout 😳 https://t.co/xjuBe4oBXH",
-          "url": "https://x.com/Outkick/status/2131883884384227340",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131881296691609626",
           "created_at": "2026-12-12T22:38:04.000Z",
           "author_name": "StockMarket.News",
@@ -339,16 +389,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131869644525052290",
-          "created_at": "2026-12-12T21:51:46.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TEXAS IS TAKING A STAND AGAINST SHARIA LAW\n\nThere are East County TX resolutions being actively pursued right now. Where congressional efforts are addressing concerns surrounding religious legal systems. @ChrisSBurgard explains. https://t.co/UnW739iIxd",
-          "url": "https://x.com/RealAmVoice/status/2131869644525052290",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2131869061621453293",
           "created_at": "2026-12-12T21:49:27.000Z",
           "author_name": "Laura Loomer",
@@ -357,16 +397,6 @@
           "url": "https://x.com/LauraLoomer/status/2131869061621453293",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2131867310499811367",
-          "created_at": "2026-12-12T21:42:29.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MASKED ANTIFA THUGS VIOLENTLY ASSAULT ASIAN MAN IN NYC\n\nAs people gathered for the Jacky Liang rally, another attack occurred. INSANITY.\n\nAnd where is Mamdani plus other leaders in NYC?\n-silence-\n\nhttps://t.co/dlgNf6lutL",
-          "url": "https://x.com/RealAmVoice/status/2131867310499811367",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2131862502220730372",
@@ -619,26 +649,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2131738748790735317",
-          "created_at": "2026-12-12T13:11:38.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "We cover what actually matters in the market, as it happens.\n\nJoin the free trading Discord and stay a step ahead.\n\nhttps://t.co/NiZftVhowO",
-          "url": "https://x.com/_Investinq/status/2131738748790735317",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2131553474039218629",
-          "created_at": "2026-12-12T00:55:25.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️This is the construct. \n\nIt's our loading program. \n\nWe can load anything, from clothing, to equipment, weapons, training simulations. \n\nAnything we need.",
-          "url": "https://x.com/_The_Prophet__/status/2131553474039218629",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131553332745613777",
           "created_at": "2026-12-12T00:54:51.000Z",
           "author_name": "Glenn Beck",
@@ -807,16 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Spencer and Coward each score 25 as the Grizzlies beat the Bucks 136-103",
-          "summary": "MEMPHIS, Tenn. (AP) — Cam Spencer and Cedric Coward scored 25 points apiece to lead the Memphis Grizzlies to a 136-103 victory over the Milwaukee Bucks on Saturday.",
+          "headline": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
+          "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft. Rattler eventually joined the NFL in the 2024 draft, as a fifth-round pick of the Saints.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/spencer-coward-score-25-grizzlies-003936372.html"
+          "url": "https://sports.yahoo.com/nfl/articles/spencer-rattler-one-brink-being-010046702.html"
         },
         {
-          "headline": "Syracuse men’s basketball: takeaways from the win over Mercyhurst",
-          "summary": "Dec 12, 2026; Syracuse, New York, USA; Syracuse Orange guard Ryan Moesch (0) drives against Mercyhurst Lakers forward Deraje Agbaosi (23) during the second half at the JMA Wireless Dome. Mandatory Credit: Rich Barnes-Imagn Images | IMAGN IMAGES via Reuters Connect The Syracuse Orange men’s basketball team continues to roll as non-conference play is close…",
+          "headline": "Seton Hall basketball stuns Rutgers at buzzer with clutch game-winner",
+          "summary": "Credit: Wendell Cruz-Imagn Images Seton Hall basketball stuns Rutgers at buzzer with clutch game-winner appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-men-basketball-takeaways-win-003639080.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/seton-hall-basketball-stuns-rutgers-005436333.html"
         },
         {
           "headline": "Johnson, Basinger lead South Dakota State to 33-23 win, advance to a FCS playoff semifinal",
@@ -831,10 +841,10 @@
           "url": "https://abcnews.com/Sports/wireStory/schrewsberry-scores-career-high-31-smith-clutch-late-138878089"
         },
         {
-          "headline": "Rutgers Men’s Basketball Falls To Seton Hall 67-64 on Buzzer-Beating Three",
-          "summary": "PISCATAWAY, NEW JERSEY - DECEMBER 12: Jamichael Davis #1 of the Rutgers Scarlet Knights dribbles the ball during the first half of a college basketball game against the Seton Hall Pirates at Jersey Mike's Arena on December 12, 2026 in Piscataway, New Jersey. (Photo by Porter Binks/Getty Images) | Getty Images Rutgers men’s basketball narrowly fell to…",
+          "headline": "Jamari Phillips posts double-double to power Washington State to 72-66 victory over UNLV",
+          "summary": "HENDERSON, Nev. (AP) — Jamari Phillips finished with 23 points and 11 rebounds to propel Washington State to a 72-66 victory over UNLV on Saturday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-men-basketball-falls-seton-003237275.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/jamari-phillips-posts-double-double-005130308.html"
         }
       ]
     },
@@ -983,5 +993,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T19:45:52-05:00"
+  "updatedAt": "2026-12-12T20:15:11-05:00"
 }
