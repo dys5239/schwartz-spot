@@ -170,6 +170,11 @@ FEEDS: list[dict] = [
     },
     {"url": "https://variety.com/v/biz/feed/", "source": "Variety", "section": "media"},
     {"url": "https://deadline.com/v/business/feed/", "source": "Deadline", "section": "media"},
+    # Editor (Dec 13): the three trade business feeds go quiet on weekends (0
+    # fresh items Sat+Sun Dec 12-13; Media showed the same 5 stories for 57
+    # straight runs). Semafor's all-desk feed carries its Media desk (published
+    # mostly Sun/Mon); only items whose RSS category is exactly "Media" are used.
+    {"url": "https://www.semafor.com/rss.xml", "source": "Semafor", "section": "media", "category": "Media"},
     # Music
     {"url": "https://feeds.npr.org/1039/rss.xml", "source": "NPR", "section": "music"},
     {"url": "https://www.billboard.com/feed/", "source": "Billboard", "section": "music"},
@@ -399,6 +404,25 @@ WATCH_GUIDE_RE = re.compile(r"\b(where|how) to (watch|stream)\b", re.I)
 # (Schumer retirement 9 runs, Waltz press secretary 24 runs on Dec 6; John Wayne forest
 # 22 runs Dec 5). In Media such items rank after media-business stories (demoted, not dropped).
 MEDIA_DEMOTE_CATEGORY_RE = re.compile(r"^Politics$", re.I)
+# Editor (Dec 13): Economy items with no business/economy word in headline or
+# summary rank after all on-topic ones (demoted, not dropped). ABC's Business
+# wire feed and CBS MoneyWatch carry general news: "Rewriting the rules: How a
+# self-published author's novel became a NYT bestseller" (21 runs Dec 13),
+# Carney at the G20, UN climate talks, NPR's poetry interview (Dec 12).
+ECON_TERMS_RE = re.compile(
+    r"\b(econom\w*|markets?|stocks?|shares?|wall street|dow|nasdaq|s&p|invest\w*|fed|federal reserve|inflation"
+    r"|pric\w+|rates?|interest|tax\w*|tariffs?|trade|trading|jobs?|unemployment|labor|wages?|pay|paid|salar\w*"
+    r"|bank\w*|earnings|profits?|revenue|sales|retail\w*|consumers?|shoppers?|shopping|spending|budget|debt|deficit"
+    r"|loans?|mortgages?|credit|crypto\w*|bitcoin|compan(y|ies)|business\w*|ceos?|mergers?|acquir\w*|acquisition"
+    r"|deals?|billions?|millions?|industry|industries|startups?|ipo|layoffs?|workers?|strikes?|oil|gas|energy"
+    r"|housing|homebuyers?|rent|insurance|insurers?|401\(k\)|retire\w*|social security|medicaid|gdp|recession"
+    r"|supply|shipping|airlines?|flights?|automakers?|recalls?|recalling|chains?|restaurants?|brands?|retailers?"
+    r"|tesla|amazon|apple|google|nvidia|walmart|boeing|chips?|chipmakers?|data cent\w*|funding|fund|funds"
+    r"|money|dollars?|yen|euro|exports?|imports?|kalshi|polymarket|subscri\w*|streaming|sanctions?"
+    r"|factory|factories|manufactur\w*|demand|financ\w*|bills?|fees?|wealth\w*|gold|products?|employ\w*|hiring"
+    r"|penny|consumption)\b|\$\d",
+    re.I,
+)
 SPONSORED_BYLINE_RE = re.compile(r"^(partner content|sponsored( content| post)?|paid (content|post)|brand ?studio|presented by\b.*)$", re.I)
 TAG_RE = re.compile(r"<[^>]+>", re.S)
 WS_RE = re.compile(r"\s+")
@@ -875,11 +899,61 @@ def headline_figures(story: dict) -> frozenset:
 
 def near_duplicate(a: frozenset, b: frozenset) -> bool:
     """Editor (Nov 21): same story, lightly reworded headline (e.g. CBS vs ABC wire)."""
+    # Editor (Dec 13): "!event:place" tokens from headline_events — the same
+    # disaster in the same place is one story however it is worded.
+    if any(t.startswith("!") for t in a & b):
+        return True
+    a = frozenset(t for t in a if not t.startswith("!"))
+    b = frozenset(t for t in b if not t.startswith("!"))
     small = min(len(a), len(b))
     if small < 4:
         return False
     shared = len(a & b)
     return shared / small >= 0.8 or (shared >= 5 and shared / small >= 0.4)
+
+
+# Editor (Dec 13): CBS "Earthquake in northwestern China kills more than 3 dozen
+# people" and BBC "39 dead in earthquake in north-west China - state media"
+# share only two words, so word overlap missed them and both would sit in News.
+DISASTER_FAMILIES = (
+    ("quake", re.compile(r"\b(earthquakes?|quakes?|aftershocks?|tremors?)\b", re.I)),
+    ("storm", re.compile(r"\b(hurricanes?|typhoons?|cyclones?|tornado(e?s)?|blizzards?)\b", re.I)),
+    ("fire", re.compile(r"\b(wildfires?|bushfires?|forest fires?)\b", re.I)),
+    ("flood", re.compile(r"\b(floods?|flooding|landslides?|mudslides?)\b", re.I)),
+    ("tsunami", re.compile(r"\btsunamis?\b", re.I)),
+    ("volcano", re.compile(r"\b(volcan\w*|eruptions?)\b", re.I)),
+    ("explosion", re.compile(r"\bexplosions?\b", re.I)),
+)
+DISASTER_WORD_RE = re.compile(
+    r"^(earthquakes?|quakes?|aftershocks?|tremors?|hurricanes?|typhoons?|cyclones?|tornado(e?s)?|blizzards?"
+    r"|wildfires?|bushfires?|forest|fires?|floods?|flooding|landslides?|mudslides?|tsunamis?|volcan\w*|eruptions?"
+    r"|explosions?|dead|deaths?|killed|kills|toll|strong|deadly|magnitude|massive|state|media|officials?)$"
+)
+
+
+# Capitalized "Hurricanes" (NHL / Miami teams) and "Blizzard" (the game studio)
+# are not weather.
+DISASTER_NOT_RE = re.compile(r"\bHurricanes\b|\bBlizzard(?!s)\b")
+# Words the candidate pool also uses in lowercase (set by build_sections), so a
+# title-case headline's ordinary words ("Sets", "Area") are not places.
+EVENT_VOCAB: set[str] = set()
+
+
+def headline_events(story: dict) -> frozenset:
+    """Editor (Dec 13): "!family:place" tokens for disaster headlines (see above)."""
+    head = DISASTER_NOT_RE.sub(" ", story.get("headline") or "")
+    fams = [name for name, rx in DISASTER_FAMILIES if rx.search(head)]
+    if not fams:
+        return frozenset()
+    places = set()
+    for m in ENTITY_RE.finditer(head):
+        tok = _norm_entity(m.group(0))
+        if len(tok) < 3 or tok.isdigit() or tok in EVENT_VOCAB or tok in HEADLINE_WORD_STOP:
+            continue
+        if DISASTER_WORD_RE.match(tok):
+            continue
+        places.add(tok)
+    return frozenset(f"!{f}:{p}" for f in fams for p in places)
 
 
 def is_stale(story: dict, now: datetime | None = None) -> bool:
@@ -1208,6 +1282,8 @@ def collect_candidates(feed: dict, items: list[dict]) -> list[dict]:
             continue
         if ai_only and not looks_like_ai(story):
             continue
+        if feed.get("category") and feed["category"] not in story["categories"]:
+            continue
         if off_rules(story, feed["section"]):
             continue
         chosen.append(story)
@@ -1260,7 +1336,7 @@ def pick_section(
         hkey = headline_key(story)
         if not key or key in seen or key in used or hkey in seen or hkey in used:
             return
-        words = headline_words(story) | headline_figures(story)
+        words = headline_words(story) | headline_figures(story) | headline_events(story)
         if any(near_duplicate(words, w) for w in seen_words + used_words):
             return
         if per_source.get(story.get("source") or "", 0) >= cap[0]:
@@ -1307,6 +1383,10 @@ def pick_section(
         political = [s for s in fresh + stale if any(MEDIA_DEMOTE_CATEGORY_RE.search(c) for c in s.get("categories") or [])]
         fresh = [s for s in fresh if s not in political]
         stale = [s for s in stale if s not in political] + political
+    if section_id == "economy":
+        off_topic = [s for s in fresh + stale if not ECON_TERMS_RE.search(f"{s.get('headline') or ''} {s.get('summary') or ''}")]
+        fresh = [s for s in fresh if s not in off_topic]
+        stale = [s for s in stale if s not in off_topic] + off_topic
     passes = ((fresh, False), (fresh, True), (stale, False), (stale, True))
     if section_id == "sports":
         # Editor (Nov 23): games (results, previews, stakes, on-field news) from
@@ -1346,7 +1426,7 @@ def pick_section(
     picked = picked[:MAX_PER_SECTION]
     used.update(story_key(s) for s in picked)
     used.update(headline_key(s) for s in picked)
-    used_words.extend(headline_words(s) | headline_figures(s) for s in picked)
+    used_words.extend(headline_words(s) | headline_figures(s) | headline_events(s) for s in picked)
     return picked
 
 
@@ -1357,6 +1437,8 @@ def build_sections(day: dict, by_section: dict[str, list[dict]], verified: set[s
     used_words: list[frozenset] = []
     pool = [st for sec in STORY_SECTIONS for st in (by_section.get(sec) or []) + existing_stories(day, sec)]
     vocab = lowercase_vocab(pool)
+    EVENT_VOCAB.clear()
+    EVENT_VOCAB.update(vocab)
     hot = hot_subjects(pool, vocab)
     topics = TopicBudget(hot, superseded_keys(pool, hot, vocab), vocab)
     if hot:
