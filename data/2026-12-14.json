@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
+          "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+          "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        },
+        {
+          "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+        },
+        {
+          "headline": "A fresh wave of AI-led hacks hit dozens of US government websites",
           "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
-        },
-        {
-          "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-          "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
         },
         {
           "headline": "Stack Overflow’s boss insists it isn’t dying",
@@ -28,12 +34,6 @@
           "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
           "source": "Wired",
           "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/"
-        },
-        {
-          "headline": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-          "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+          "summary": "Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Canadian pilot who dropped leaflets over Cuba arrested in Florida",
+          "summary": "Steven Mylrea flew a small plane over the Cuban capital on Dec. 4​, dropping leaflets calling for free elections and free speech on the island.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/canadian-pilot-leaflets-cuba-arrested-florida/"
+        },
+        {
+          "headline": "Eisenkot to meet with Trump after new prime minister announces probe on Oct. 7 security failures",
+          "summary": "New Israeli Prime Minister Gadi Eisenkot has launched an investigation into potential security failures before the Oct. 7, 2023, Hamas attacks.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/eisenkot-to-meet-with-trump-after-new-prime-minister-announces-probe-on-oct-7-security-failures/"
+        },
+        {
+          "headline": "WATCH: Teens’ use of energy drinks continues to rise",
+          "summary": "ABC News' Dr. Tara Narula breaks down the findings of a new report and what parents need to know.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/138902267/"
+        },
+        {
           "headline": "Two men guilty of killing teenage girl in row over boy",
           "summary": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trump hosting leaders, including Xi Jinping, for G20 summit at his Florida resort",
-          "summary": "President Trump is welcoming global leaders -- including Chinese President Xi Jinping -- to his luxury resort in Miami on Tuesday for the G20 Leaders’ Summit.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
-        },
-        {
-          "headline": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang",
-          "summary": "The three teenage suspects arrested in connection with the death of Jie Cai \"Jacky\" Liang are back in court Monday as calls for justice grow.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
-        },
-        {
-          "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Why tangible assets are becoming more appealing to investors",
-          "summary": "Physical assets are drawing renewed interest from investors looking to protect and diversify their wealth, but why?",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/why-tangible-assets-becoming-more-appealing-investors/"
         }
       ]
     },
@@ -79,14 +79,124 @@
       "stories": [],
       "posts": [
         {
-          "id": "2132515957171953862",
-          "created_at": "2026-12-14T16:39:59.000Z",
+          "id": "2132523984952688669",
+          "created_at": "2026-12-14T17:11:53.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JAPANS LEADER THROWS FULL SUPPORT BEHIND @POTUS AT G20\n\nPM TAKAICHI: \"I support the U.S. policy of bringing the G20's role BACK to its original role and focusing the discussion on global economic growth.\"\n\n https://t.co/m1cbFJGkO7",
+          "url": "https://x.com/RealAmVoice/status/2132523984952688669",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132523934792720880",
+          "created_at": "2026-12-14T17:11:41.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "\"Protectionism cannot protect or nurture new industries or new jobs. It cannot make any of us more competitive.\"\n\nXi Jinping at the G20",
-          "url": "https://x.com/Osint613/status/2132515957171953862",
+          "text": "Trump to MBS: \"Be safe. We're with you\" https://t.co/pp0KIVDUsX",
+          "url": "https://x.com/Osint613/status/2132523934792720880",
           "verified": true,
           "verified_type": "blue"
+        },
+        {
+          "id": "2132523816886652949",
+          "created_at": "2026-12-14T17:11:12.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UK Prime Minister Burnham: \"On Ukraine, I want to make clear that the United Kingdom condemns the illegal invasion of Ukraine unreservedly, and we will stand by Ukraine as long as it takes ... there is one person who could end the killing and bring out a permanent ceasefire, and",
+          "url": "https://x.com/Osint613/status/2132523816886652949",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132523288324653448",
+          "created_at": "2026-12-14T17:09:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Lula: A balanced G20 cannot accept the absence of a founding country like South Africa https://t.co/cU13DXEGpN",
+          "url": "https://x.com/Osint613/status/2132523288324653448",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132521024709161288",
+          "created_at": "2026-12-14T17:00:07.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Interesting https://t.co/R7CZi2umLQ",
+          "url": "https://x.com/elonmusk/status/2132521024709161288",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132520956656755000",
+          "created_at": "2026-12-14T16:59:51.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Putin: We have to prevent an uncontrollable event of AI in the military field",
+          "url": "https://x.com/Osint613/status/2132520956656755000",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132520903133290965",
+          "created_at": "2026-12-14T16:59:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "HAPPENING NOW: @FLOTUS welcomes spouses of G20 world leaders. They will be participating in FLOTUS' Fostering the Future Together initiative discussion soon.\n\nhttps://t.co/KOINpEmaOe",
+          "url": "https://x.com/RealAmVoice/status/2132520903133290965",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132520773025665338",
+          "created_at": "2026-12-14T16:59:07.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Putin appearing online at G20: \n\"According to the IMF, our country confidently ranks fourth in the world as far as the GDP based on PPP Is concerned.\" https://t.co/sIvm5eFPx3",
+          "url": "https://x.com/Osint613/status/2132520773025665338",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132519998505513122",
+          "created_at": "2026-12-14T16:56:02.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "President Trump tells the 14 additional world leaders invited to the G20 that he hopes they'll be quiet so the original 20 countries can work... https://t.co/UihnjFAlSn",
+          "url": "https://x.com/RealAmVoice/status/2132519998505513122",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132519223503020097",
+          "created_at": "2026-12-14T16:52:57.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US household holdings of equities fell -$1.0 trillion in Q3 2026, to $74.9 trillion, marking the 2nd quarterly decline this year.\n\nThis comes despite gains of +2.0% in the S&amp;P 500 and Nasdaq 100 over the same period.\n\nThis also follows a +$12.1 trillion surge in Q2 https://t.co/r0YIMfpf5e",
+          "url": "https://x.com/KobeissiLetter/status/2132519223503020097",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132518779011907729",
+          "created_at": "2026-12-14T16:51:11.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "This attorney just OWNES Don Lemon on his own show. https://t.co/fTaEY6bo7K",
+          "url": "https://x.com/RealAmVoice/status/2132518779011907729",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132516707076075577",
+          "created_at": "2026-12-14T16:42:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JUST IN: 17 year old accused of murdering Jacky Liang has pleaded NOT GUILTY to second degree murder and manslaughter. Prosecutors are fighting to keep his case in adult court. \n\nhttps://t.co/2PHzzw5iA5",
+          "url": "https://x.com/RealAmVoice/status/2132516707076075577",
+          "verified": true,
+          "verified_type": "business"
         },
         {
           "id": "2132514981962813623",
@@ -99,16 +209,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132514955572503045",
-          "created_at": "2026-12-14T16:36:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WORKING TIRELESSLY TO SOLVE THE RUSSIA-UKRAINE WAR\n\n25k people a month are dying in the Russia-Ukraine war with 32k last month alone. @POTUS explains the recent ceasefire agreement. \"I think these are two countries...want to make a deal. We will be discussing that.\" https://t.co/QmqlGkGwi3",
-          "url": "https://x.com/RealAmVoice/status/2132514955572503045",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132514709077369136",
           "created_at": "2026-12-14T16:35:01.000Z",
           "author_name": "StockMarket.News",
@@ -117,76 +217,6 @@
           "url": "https://x.com/_Investinq/status/2132514709077369136",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132513279440290179",
-          "created_at": "2026-12-14T16:29:20.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump:\n\nWe're doing very well with respect to Iran.\n\nThe philosophy is very simple: Iran cannot have a nuclear weapon.",
-          "url": "https://x.com/Osint613/status/2132513279440290179",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132513260842946659",
-          "created_at": "2026-12-14T16:29:16.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "G20 LEADERS ON NOTICE: IRAN CAN NEVER HAVE A NUCLEAR WEAPON\n\n\"At this table...maybe someone thinks it is fine, BUT IT IS NOT. They can never have a nuclear weapon.\" @POTUS https://t.co/GOrLl1JCNT",
-          "url": "https://x.com/RealAmVoice/status/2132513260842946659",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132511961908994484",
-          "created_at": "2026-12-14T16:24:06.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@POTUS TAKING A JAB AT THE FED DURING THE G20 SUMMIT\n\n\"US economy...4.4% GDP. Frankly, if the Fed reserve ever cut the interest rate we'd be at numbers at nobody has seen before. They are not doing a proper job, THEY STIFLE GROWTH.\" https://t.co/iznjxo3WGA",
-          "url": "https://x.com/RealAmVoice/status/2132511961908994484",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132511918988403061",
-          "created_at": "2026-12-14T16:23:56.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "🇺🇸 🇺🇸🇺🇸 https://t.co/w1dLmp5XUA",
-          "url": "https://x.com/Osint613/status/2132511918988403061",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132511770908803328",
-          "created_at": "2026-12-14T16:23:20.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump at G20: If the Federal Reserve ever cut the interest rate, we would be at numbers that nobody's ever seen before. They are not doing the proper job. They stifle growth https://t.co/Qh8c1DNMIM",
-          "url": "https://x.com/Osint613/status/2132511770908803328",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132511475696886044",
-          "created_at": "2026-12-14T16:22:10.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Via @atrupar",
-          "url": "https://x.com/Osint613/status/2132511475696886044",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132511031259983893",
-          "created_at": "2026-12-14T16:20:24.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: @POTUS WELCOMES LEADERS TO THE G20 IN MIAMI, FL\n\n\"We do have great friendships. A lot of respect being paid. This is a time of incredible opportunity...mostly peace I hope.\" https://t.co/GZguqdyWuX",
-          "url": "https://x.com/RealAmVoice/status/2132511031259983893",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132509530835583257",
@@ -217,16 +247,6 @@
           "url": "https://x.com/SportNState/status/2132507192393642196",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132505807212142898",
-          "created_at": "2026-12-14T15:59:39.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: World leaders gather on the steps of Trump Doral in Miami for an epic photo. https://t.co/1aoNGJJilr",
-          "url": "https://x.com/RealAmVoice/status/2132505807212142898",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132504403114606811",
@@ -539,16 +559,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132333253755609523",
-          "created_at": "2026-12-14T04:33:59.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Great game https://t.co/r3wF3Gv7Ag",
-          "url": "https://x.com/elonmusk/status/2132333253755609523",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132332547166384200",
           "created_at": "2026-12-14T04:31:10.000Z",
           "author_name": "Laura Loomer",
@@ -627,16 +637,6 @@
           "url": "https://x.com/ClayTravis/status/2132289370602528819",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132284436448506056",
-          "created_at": "2026-12-14T01:20:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Market leadership has dramatically shifted over the last 2 months:\n\nTechnology stocks have driven ~76% of the S&amp;P 500’s +11% gain since March 30th.\n\nApple, $AAPL, has contributed the most to this gain, accounting for ~22% of the S&amp;P 500's increase, or +2.4 percentage points. https://t.co/3ESiY6QLdS",
-          "url": "https://x.com/KobeissiLetter/status/2132284436448506056",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132264320407105951",
@@ -739,16 +739,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132156138401730636",
-          "created_at": "2026-12-13T16:50:11.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "This is a “news editor” at Townhall fabricating a completely made up defamatory story out of thin air. Hey @townhallcom, is this how you guys do business? https://t.co/516yQ1x5y5",
-          "url": "https://x.com/MattWalshBlog/status/2132156138401730636",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2131553332745613777",
           "created_at": "2026-12-12T00:54:51.000Z",
           "author_name": "Glenn Beck",
@@ -785,6 +775,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
+          "summary": "The Georgia secretary of state who resisted President Donald Trump's push to overturn the 2020 election is launching an organization to recruit and train conservative leaders",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/raffensperger-stood-trump-after-2020-election-work-recruit-138910803"
+        },
+        {
           "headline": "Supreme Court rejects cases over Ten Commandments in schools",
           "summary": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
           "source": "CBS News",
@@ -803,12 +799,6 @@
           "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
         },
         {
-          "headline": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
-          "summary": "The U.S. Department of Education’s announcement that it is dropping federal recognition of the American Bar Association’s accrediting arm angered Democratic lawmakers, although law schools said students are likely to see few immediate changes",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/despite-trumps-move-law-schools-predict-american-bar-138897611"
-        },
-        {
           "headline": "Democrats choose Philadelphia to host 2028 national convention",
           "summary": "The 2028 Democratic National Convention will take place in Philadelphia, the party announced Sunday.",
           "source": "NBC News",
@@ -821,22 +811,22 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Jim Cramer says these are two stocks to buy for your kids",
-          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+          "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+          "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html"
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "headline": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+          "summary": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
         },
         {
           "headline": "Warren Buffett's will sets aside money for all longtime employees",
           "summary": "Warren Buffett’s will spells out that his wife will receive $100 million and his three kids will each get $20 million, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/billionaire-warren-buffetts-sets-aside-money-longtime-employees-138909265"
-        },
-        {
-          "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-          "summary": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html"
         },
         {
           "headline": "World shares mostly gain after AI stocks steady on Wall Street",
@@ -857,6 +847,18 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "#23 Virginia Tech Hokie Women’s Basketball Overpowers Cambell: 98-54",
+          "summary": "The Lady Hokies are 12-0 for the first time in 8 seasons with a big win over Campbell. | John Schneider - SB Nation The Lady Hokies remain undefeated at 12-0 with an emphatic December win over the Campbell Lady Camels.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/23-virginia-tech-hokie-women-170000478.html"
+        },
+        {
+          "headline": "College Cup and Season Recap",
+          "summary": "Dec 13, 2026; Cary, NC, USA; Vanderbilt Commodores forward/midfielder Olivia Stafford (27) celebrates with midfielder Lydia Ungashick (14) after scoring a goal in the first half at First Horizon Stadium. Mandatory Credit: Bob Donnan-Imagn Images | IMAGN IMAGES via Reuters Connect A dream season had a heart wrenching conclusion.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-sports/articles/college-cup-season-recap-170000325.html"
+        },
+        {
           "headline": "2026 College Football Playoff odds: Ranking the first-round games that provide the most upset potential",
           "summary": "Will we have multiple first-round upsets for the second straight season?",
           "source": "CBS Sports",
@@ -873,18 +875,6 @@
           "summary": "Cruz Azul defeated Chivas 5–4 in a penalty shootout to win the 2026 Apertura, becoming back-to-back champions of Mexican soccer",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/cruz-azul-clinch-back-back-titles-shootout-thriller-138898136"
-        },
-        {
-          "headline": "No. 14 LSU leans on its big men and takes down Houston for first win over a No. 1 in 20 years",
-          "summary": "Will Wade raised his arms into the air, pumping his fists as fans draped in purple and gold rained down LSU chants inside the Toyota Center on Sunday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/14-lsu-leans-big-men-takes-houston-win-138893873"
-        },
-        {
-          "headline": "Perry scores career-high 31, No. 12 UCLA rolls past Washington 91-78",
-          "summary": "Trent Perry scored a career-high 31 points and No. 12 UCLA rode a red-hot first half to a 91-78 win over Washington on Saturday in its first road Big Ten Conference test of the season",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/perry-scores-career-high-31-12-ucla-rolls-138896239"
         }
       ]
     },
@@ -893,16 +883,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Alan Cumming Named PETA Person of the Year With Naked New York City Billboard (EXCLUSIVE)",
-          "summary": "Alan Cumming has been named PETA’s 2026 Person of the Year. PETA is marking the the occasion by debuting a billboard in New York City on Monday that features the “Avengers: Doomsday” star and “The Traitors” host in his 2023 ad for the animal rights group.",
+          "headline": "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
+          "summary": "Prepare to return to Middle-earth as Warner Bros. has released the first trailer for “The Lord of the Rings: The Hunt for Gollum.” The film follows the search for the titular corrupted Hobbit in the years leading up to the “Lord of the Rings” trilogy’s first installment, “The Fellowship of the Ring.” In addition to […]",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/columns/alan-cumming-peta-person-of-the-year-avengers-doomsday-traitors-1236973827/"
+          "url": "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/"
         },
         {
-          "headline": "‘The Mean One 2: Jingle All The Slay’ Set: Grinch Parody Slasher Has ‘Terrifier’ Star David Howard Thornton Returning as Murderous Green Grump (EXCLUSIVE)",
-          "summary": "Close up your chimneys! Variety can exclusively reveal that the unauthorized parody holiday slasher “The Mean One 2: Jingle All The Slay” has wrapped production in Georgia.",
+          "headline": "Sundance 2027 Short Film Lineup: Sinister Stepdads, Horrors Hiding in Man-Made Lakes, Mysterious Garbage Bags and More",
+          "summary": "The Sundance Film Festival has unveiled its 2027 short film lineup. 65 titles, hailing from 30 countries and territories, were selected from 10,512 submissions.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/the-mean-one-2-jingle-all-the-slay-grinch-parody-slasher-1236971455/"
+          "url": "https://variety.com/2026/film/news/sundance-2027-short-film-lineup-1236972880/"
         },
         {
           "headline": "AMC Theatres Hits $100 Million In “Dunesday” Advance Sales As Box Office Hype Builds",
@@ -929,6 +919,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Billionaire Dynasty Drama Series ‘Fortunate Son’ In The Works From ‘Queen Sugar’s Shaz Bennett & Curiosity Entertainment",
+          "summary": "EXCLUSIVE: Shaz Bennett, who served as showrunner on the final season of Ava DuVernay’s Queen Sugar, has teamed up with Curiosity Entertainment to develop a new show about billionaire dynasties. Fortunate Son explores the dynasties behind Asia’s most powerful billionaire families, from India to Southeast Asia.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/fortunate-son-shaz-bennett-curiosity-entertainment-1237248804/"
+        },
+        {
           "headline": "Taye Diggs, Rumer Willis and Joey Lawrence Among ‘The Voice: Celebrity’ Cast",
           "summary": "The show's first celeb edition will premiere in February.",
           "source": "The Hollywood Reporter",
@@ -951,12 +947,6 @@
           "summary": "Rosie O’Donnell, who announced last year she had moved to Ireland because of Donald Trump, has returned home to the U.S. “I’m back, and I’m staying,” she said in a 10-minute TikTok video on Monday.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/global/rosie-odonnell-moves-back-us-ireland-trump-1236973809/"
-        },
-        {
-          "headline": "CAA Signs ‘Pour Minds’ Podcasters Drea Nicole & Lex P",
-          "summary": "EXCLUSIVE: CAA has signed Drea Nicole and Lex P, the podcasters behind Pour Minds. The content creating-pair, whose podcast has amassed more than 400 episodes since 2018, have appeared on TV shows such as BET docu-series Travel Queens and will now have CAA repping them.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/caa-signs-drea-nicole-lex-p-pour-minds-podcast-1237249370/"
         }
       ]
     },
@@ -1001,22 +991,22 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "‘We Needed to Lift It Back Up’: How The Womack Sisters Went From Day Jobs to Rekindling the Family’s Musical Spark",
+          "summary": "Just three months after The Womack Sisters released their earthy self-titled debut album, the soul group celebrated another first: two Grammy nominations. Only the fifth all-women trio to be nominated for best new artist, Zeimani, Zekkujcha (who goes by “Kucha”) and Zekuumba Womack (“BG”) will also contend for best traditional R&B performance with “If I…",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/"
+        },
+        {
+          "headline": "Belle Frantz Talks Working With Reba and Wynonna, Blending Country & Gospel on Debut Album: ‘Many of My Heroes Have Done Gospel Albums’",
+          "summary": "Country singer Belle Frantz never intended for her recent project, the Nov. 6-released Hymns From a Barstool , to be a full-fledged album — until she met Country Music Hall of Famer Wynonna.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/country/belle-frantz-billboard-country-up-and-comer-december-1236402239/"
+        },
+        {
           "headline": "Rosalía ‘Lux’ Concert Film to Premiere on Amazon Prime",
           "summary": "The concert footage was captured at Rosalía’s sold-out Sept. 16 show at Miami’s Kaseya Center",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/rosalia-lux-concert-film-amazon-prime-1235675575/"
-        },
-        {
-          "headline": "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-          "summary": "NBC announced the all-star lineup for the upcoming debut of The Voice : Celebrity on Monday morning (Dec. 14).",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/culture/tv-film/the-voice-celebrity-edition-eclectic-cast-1236405833/"
-        },
-        {
-          "headline": "Olivia Rodrigo On Why Her 2026 Was ‘Defined By Daisy Chain Fields’",
-          "summary": "Amid a huge 2026 that featured her biggest No. 1 album debut, multiple top 10 smashes and an arena run, Olivia Rodrigo also launched Daisy Chain Fields, a one-day festival benefiting women and girls’ organizations and showcasing women artists across genres and generations.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/olivia-rodrigo-daisy-chain-fields-festival-interview-1236402152/"
         },
         {
           "headline": "David Bowie to Receive U.N.’s Inaugural Global Limelight Award",
@@ -1033,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T11:41:56-05:00"
+  "updatedAt": "2026-12-14T12:14:33-05:00"
 }
