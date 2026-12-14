@@ -680,6 +680,20 @@ NEWS_GAME_SCORE_RE = re.compile(
 )
 
 
+# Editor (Dec 14): ABC filed an AP NFL feature under /Politics/wireStory/ with no
+# league word and an ambiguous nickname in the headline ("Glenn again defends
+# Jets' all-out blitz call but understands criticism of the failed play").
+# Football-only play vocabulary, News/Politics guard only (never applied to
+# Sports). Advertising/media "blitz" is not matched.
+NEWS_FOOTBALL_PLAY_RE = re.compile(
+    r"\b(all-out blitz|(safety|corner(back)?|defensive|zone|fire[- ]zone) blitz|"
+    r"blitz(ed|es|ing)? (call|package|pickup|the quarterback)|"
+    r"(defensive|offensive) play[- ]call(er|ing)?s?|play[- ]calling|snap counts?|"
+    r"(third|fourth)[- ]and[- ](inches|\d+))\b",
+    re.I,
+)
+
+
 def is_sports_item(story: dict) -> bool:
     if SPORTS_URL_RE.search(story.get("url") or ""):
         return True
@@ -688,6 +702,8 @@ def is_sports_item(story: dict) -> bool:
     if NEWS_TEAM_HEAD_RE.search(head) and NEWS_GAME_CONTEXT_RE.search(blob):
         return True
     if NEWS_GAME_SCORE_RE.search(head):
+        return True
+    if NEWS_FOOTBALL_PLAY_RE.search(blob):
         return True
     return bool(SPORTS_TERMS_RE.search(blob))
 
