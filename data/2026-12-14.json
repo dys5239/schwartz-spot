@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+          "summary": "Perplexity's pivot to enterprise AI is working.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        },
+        {
           "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
           "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
         },
         {
-          "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+          "headline": "Apple’s iOS 27.3 update expands Siri AI",
+          "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
         },
         {
           "headline": "Google Takes on Meta’s Muse With Gemini Agent",
@@ -28,12 +34,6 @@
           "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
           "source": "Wired",
           "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/"
-        },
-        {
-          "headline": "AI agents are inventing their own languages. Should humans worry?",
-          "summary": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+          "summary": "A judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996"
+        },
+        {
+          "headline": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+          "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+        },
+        {
+          "headline": "Principal 401(k) users can access accounts again after disruption",
+          "summary": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/"
+        },
+        {
           "headline": "Massachusetts court blocks Kalshi from offering sports betting in the state",
           "summary": "Massachusetts' highest court has blocked Kalshi from offering sports betting in the state, deciding the prediction market is skirting regulations.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306"
         },
         {
-          "headline": "Maps and charts show record number of measles cases in U.S. this year",
-          "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/"
-        },
-        {
           "headline": "Some UK defence capabilities will soon be at lowest point, military chief warns",
           "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "What the new hemp ban means for THC-infused products",
-          "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2132583383171805584",
+          "created_at": "2026-12-14T21:07:54.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings.\n\nThe company posted an +80% jump in cloud revenue. https://t.co/FZPztU1iPC",
+          "url": "https://x.com/KobeissiLetter/status/2132583383171805584",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132582850536821184",
+          "created_at": "2026-12-14T21:05:47.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The S&amp;P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight.\n\nUS stocks lost -$800 billion worth of market cap today. https://t.co/yotGXWrEYp",
+          "url": "https://x.com/KobeissiLetter/status/2132582850536821184",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132581406014620086",
+          "created_at": "2026-12-14T21:00:03.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Sorry Mamdani, you can’t claim that right-wing rhetoric is “feeding” attacks like the Milwaukee mosque shooting when you just said that billionaires should be “terrified” of your administration.\n\nOr when the left has called Trump and his supporters Nazis for 10 years, which has https://t.co/ZaZLje4fsG",
+          "url": "https://x.com/glennbeck/status/2132581406014620086",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132581334728200503",
+          "created_at": "2026-12-14T20:59:46.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TRUMP NAVIGATES GLOBAL DIPLOMACY AS NEW POLITICAL BATTLE LOOMS AT HOME\n\nAs President Trump hosts world leaders at the G20 summit, the White House is reportedly preparing for a wave of Democratic-led congressional investigations and subpoenas come January.\n\nRAV’s @taymitchell_tv https://t.co/ogxMUktwXU",
+          "url": "https://x.com/RealAmVoice/status/2132581334728200503",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132580079414948138",
+          "created_at": "2026-12-14T20:54:47.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NYT SAYS BIDEN SPOKE TO PRESIDENT TRUMP RECENTLY: FALSE\n\n\"I don't want to embarrass him — really, I don't — but I haven't spoken to him in a long time.\" @POTUS https://t.co/uZ3Y6jO1nf",
+          "url": "https://x.com/RealAmVoice/status/2132580079414948138",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132579222791360968",
+          "created_at": "2026-12-14T20:51:22.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Chuck Clark has been suspended for one game by the NFL after his crashout yesterday against the Titans  https://t.co/1It84IMT8l",
+          "url": "https://x.com/Outkick/status/2132579222791360968",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132578462963732755",
+          "created_at": "2026-12-14T20:48:21.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@POTUS CONFIRMS ELON MUSK IN ATTENDANCE FOR G20 DINNER TONIGHT\n\nPress also asks if Jensen Huang will be in attendance: \"I would have to check that out.\"\n\n@ElonMusk https://t.co/pZGGt8Q91O",
+          "url": "https://x.com/RealAmVoice/status/2132578462963732755",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132577618847289504",
+          "created_at": "2026-12-14T20:45:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Titans, do not overthink this. If Jeremiah Smith is available at No. 2 in the NFL Draft, take him. Pair him with Carnell Tate and we'll find out definitively in year three whether Cam Ward is the guy. https://t.co/bHgtZNeZrU",
+          "url": "https://x.com/ClayTravis/status/2132577618847289504",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132577287992439098",
+          "created_at": "2026-12-14T20:43:41.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "\"BIG DEAL\": @POTUS AND VIETNAM SIGN HISTORIC TRADE DEAL\n\n-Tariffs on almost all US exports, and slash non-tariff barriers on US goods including meat and vehicles ELIMINATED\n-$2.6B+ of American agriculture products will be purchased by Vietnam\n-20+ Boeing 777s will be bought by a https://t.co/33cvzDcxY0",
+          "url": "https://x.com/RealAmVoice/status/2132577287992439098",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132576785300938802",
+          "created_at": "2026-12-14T20:41:41.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The transfer of a designated Palestinian police force to Egypt for training has been approved. The decision follows heavy pressure on Israel from President Trump's Board of Peace to move forward with the Gaza roadmap. According to the Eisenkot government, the move was approved by",
+          "url": "https://x.com/Osint613/status/2132576785300938802",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2132576299067867401",
           "created_at": "2026-12-14T20:39:45.000Z",
@@ -149,16 +249,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132573495053955141",
-          "created_at": "2026-12-14T20:28:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "According to Western intelligence cited by the Jerusalem Post, Iran remains at least a year from an economic crisis that could threaten the survival of the regime.",
-          "url": "https://x.com/Osint613/status/2132573495053955141",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132570068995526944",
           "created_at": "2026-12-14T20:15:00.000Z",
           "author_name": "Clay Travis",
@@ -209,16 +299,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2132567614215864365",
-          "created_at": "2026-12-14T20:05:15.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CLAVICULAR GOES OFF ON HASAN PIKER, CALLS FOR HIS DEPORTATION!\n\nThe looksmaxing influencer invokes Christianity, takes a swipe at Hasan’s IQ and calls him “the antichrist” in a wild response.\n\n“For these reasons, you should be deported.”\n\nWell, that escalated quickly. https://t.co/3LZWhOM9H0",
-          "url": "https://x.com/RealAmVoice/status/2132567614215864365",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132567072680919382",
           "created_at": "2026-12-14T20:03:05.000Z",
           "author_name": "Laura Loomer",
@@ -227,16 +307,6 @@
           "url": "https://x.com/LauraLoomer/status/2132567072680919382",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132567048936960168",
-          "created_at": "2026-12-14T20:03:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TRUMP VS MAMDANI: MENU PRICE SHOWDOWN\n\nHere is a look at what @POTUS is serving up at the G20 summit...looks reasonable! Unlike Mayor Mamdani's $16 POPCORN...\n\nFor those who say billionaires are greedy...take another look at socialist agendas. https://t.co/3fLeT1Buhr",
-          "url": "https://x.com/RealAmVoice/status/2132567048936960168",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132566314501730457",
@@ -269,16 +339,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132564640265830828",
-          "created_at": "2026-12-14T19:53:26.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "POTUS PUSHED GLOBALISTS OUT AT G20: SOMETHING WE HAVE NOT SEEN\n\n\"We have a President that understands economic sovereignty... important because it is a NATIONAL THREAT. The fact that the bankers are not invited...you're going to have REAL conversations.\"\n\n@AllegianceGold https://t.co/8EtHFlLils",
-          "url": "https://x.com/RealAmVoice/status/2132564640265830828",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132564157090476036",
           "created_at": "2026-12-14T19:51:30.000Z",
           "author_name": "Glenn Beck",
@@ -297,16 +357,6 @@
           "url": "https://x.com/LauraLoomer/status/2132563051614208078",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132561809899241473",
-          "created_at": "2026-12-14T19:42:11.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TOO FUNNY! @POTUS SAYS SOME G20 LEADERS TOOK TOO LONG 😆\n\n\"This was a very interesting session. However, it went a little bit longer than we thought. Some of you spoke a little bit too long. You know who you are\".\n\nSame, Mr. President...same!\n\nhttps://t.co/DpgpSvxHp8",
-          "url": "https://x.com/RealAmVoice/status/2132561809899241473",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132552449521054039",
@@ -369,16 +419,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2132546730449109493",
-          "created_at": "2026-12-14T18:42:15.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "I thought this was a big deal until I realized they put Don Lemon in front of me.",
-          "url": "https://x.com/ClayTravis/status/2132546730449109493",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132544101979664398",
           "created_at": "2026-12-14T18:31:49.000Z",
           "author_name": "Elon Musk",
@@ -429,16 +469,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2132529204940120085",
-          "created_at": "2026-12-14T17:32:37.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Nick Saban is a FRAUD. 🤡\n\n@dandakich goes OFF on Saban and his college football proposal. https://t.co/H00pugV3xE",
-          "url": "https://x.com/Outkick/status/2132529204940120085",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132527040276639877",
           "created_at": "2026-12-14T17:24:01.000Z",
           "author_name": "StockMarket.News",
@@ -449,16 +479,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132524953811722734",
-          "created_at": "2026-12-14T17:15:44.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The S&amp;P 500 erases gains and turns negative on the day as investors await Oracle's, $ORCL, earnings. https://t.co/VMcpq06ojh",
-          "url": "https://x.com/KobeissiLetter/status/2132524953811722734",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132521024709161288",
           "created_at": "2026-12-14T17:00:07.000Z",
           "author_name": "Elon Musk",
@@ -467,16 +487,6 @@
           "url": "https://x.com/elonmusk/status/2132521024709161288",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132519223503020097",
-          "created_at": "2026-12-14T16:52:57.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US household holdings of equities fell -$1.0 trillion in Q3 2026, to $74.9 trillion, marking the 2nd quarterly decline this year.\n\nThis comes despite gains of +2.0% in the S&amp;P 500 and Nasdaq 100 over the same period.\n\nThis also follows a +$12.1 trillion surge in Q2 https://t.co/r0YIMfpf5e",
-          "url": "https://x.com/KobeissiLetter/status/2132519223503020097",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132514981962813623",
@@ -747,16 +757,6 @@
           "url": "https://x.com/_The_Prophet__/status/2132223635515724202",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132219014390981102",
-          "created_at": "2026-12-13T21:00:02.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "The average person is hiding 13 secrets right now, including 5 they’ve never told another person, according to research from Columbia University.\n\nCarrying those secrets around can do an immense amount of damage. I know, because I’ve carried them myself.\n\nThen comes the worst https://t.co/5MlCe9XBFh",
-          "url": "https://x.com/glennbeck/status/2132219014390981102",
-          "verified": true,
-          "verified_type": "blue"
         }
       ]
     },
@@ -764,6 +764,12 @@
       "id": "politics",
       "title": "Politics",
       "stories": [
+        {
+          "headline": "Judge dismisses DOJ's latest attempt to charge James Comey",
+          "summary": "A federal judge on Monday dismissed the Justice Department's third attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long since passed.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
+        },
         {
           "headline": "Glenn again defends Jets' all-out blitz call but understands criticism of the failed play",
           "summary": "The New York Jets' all-out blitz against the Denver Broncos ended in disappointment Sunday",
@@ -783,16 +789,10 @@
           "url": "https://abcnews.com/Politics/wireStory/raffensperger-stood-trump-after-2020-election-work-recruit-138910803"
         },
         {
-          "headline": "Supreme Court rejects cases over Ten Commandments in schools",
-          "summary": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/"
-        },
-        {
-          "headline": "Democrats choose Philadelphia to host 2028 national convention",
-          "summary": "The 2028 Democratic National Convention will take place in Philadelphia, the party announced Sunday.",
+          "headline": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+          "summary": "The Supreme Court declined to hear challenges to laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms.",
           "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390"
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
         }
       ]
     },
@@ -801,28 +801,28 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+          "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
           "headline": "Principal says customers can view accounts after outage, but full functionality not yet restored",
           "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html"
         },
         {
-          "headline": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-          "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html"
+          "headline": "What the new hemp ban means for THC-infused products",
+          "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/"
         },
         {
           "headline": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
           "summary": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/"
-        },
-        {
-          "headline": "Repaying student loans? You have until year-end for a rate cut.",
-          "summary": "Savings will vary depending on the size of a borrower's loan, the repayment timeline and the original interest rate.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/"
         },
         {
           "headline": "Warren Buffett's will sets aside money for all longtime employees",
@@ -836,6 +836,12 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
+        {
+          "headline": "Ranking the 25 Greatest Winnipeg Jets of the 2.0 Era: 25-21",
+          "summary": "There’s something to be said about how separating the two eras of Winnipeg Jets hockey can lead to people forgetting what made the team’s return possible in the first place. The history of the original Jets and the generations of Manitobans who grew up watching them should never be overlooked.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/ranking-25-greatest-winnipeg-jets-210000504.html"
+        },
         {
           "headline": "College basketball rankings: Illinois is the new No. 1 in AP Top 25 poll, LSU jumps after upset of Houston",
           "summary": "Florida, Houston and now Illinois have been ranked No. 1 this season.",
@@ -859,12 +865,6 @@
           "summary": "Cruz Azul defeated Chivas 5–4 in a penalty shootout to win the 2026 Apertura, becoming back-to-back champions of Mexican soccer",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/cruz-azul-clinch-back-back-titles-shootout-thriller-138898136"
-        },
-        {
-          "headline": "Atlanta Dream 2027 WNBA schedule: Full list of games, dates and key matchups",
-          "summary": "The Atlanta Dream fell just short of making franchise history in 2026, losing to the Golden State Valkyries in a seven-game WNBA Finals series . After reaching the championship round for the first time since 2013, Atlanta will enter the new season determined to take the final step.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/wnba/articles/atlanta-dream-2027-wnba-schedule-203204725.html"
         }
       ]
     },
@@ -873,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Emma Stone’s ‘The Catch’ Removed From Universal Calendar as ‘How to Train Your Dragon 2’ Takes Slot",
+          "summary": "Dean DeBlois' live-action remake of his 2014 animated sequel will now hit theaters in early summer 2027.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/emma-stone-the-catch-universal-removed-train-your-dragon-2-1236776260/"
+        },
+        {
+          "headline": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
+          "summary": "Studios and awards strategists are about to get the season’s first progress report. On Tuesday, Dec.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/"
+        },
+        {
           "headline": "‘Spider-Verse’ Star Shameik Moore Signs with IAG, Untitled (Exclusive)",
           "summary": "He'll wrap the role of Mile Morales with next year's 'Beyond the Spider-Verse.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-verse-star-shameik-moore-signs-with-iag-untitled-1236776220/"
         },
         {
-          "headline": "‘How to Train Your Dragon 2’ Moves Up 2027 Release Date, Emma Stone Rom-Com ‘The Catch’ Removed From Universal’s Schedule",
-          "summary": "Universal’s “How to Train Your Dragon 2” will land in theaters a few weeks earlier than expected. The live-action sequel was set for June 11, 2027 and will now premiere on May 21.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/"
-        },
-        {
           "headline": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
           "summary": "The cast of “Avengers: Doomsday” shared their thoughts about joining Kai Cenat’s livestream on Saturday during a recent conversation with Pop Base. When asked if it was “the most unique stop” on their global press tour, Wyatt Russell, who plays John Walker, described the stream as “the most unique stop of my life.” “You know […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/"
-        },
-        {
-          "headline": "Gore Verbinski to Direct ‘The Saint’ Reboot at Paramount",
-          "summary": "Patrick Aison is writing the script for the film, based on the classic novels about a \"debonair gentleman crook.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130/"
         },
         {
           "headline": "'Misty Green' actor Rosalind Eleazar never expected to land a leading role",
@@ -909,34 +909,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Ghosts’ Star Danielle Pinnock Brings Viral Mrs. Claus Series to YouTube",
-          "summary": "Pinnock has booked some guest stars to join her, like Chlöe Bailey, Gabourey Sidibe, Danielle Brooks, Jenifer Lewis, Bevy Smith, Dulce Sloan, Tareasa \"Reesa Teesa\" Johnson, Gail Bean, X Mayo and more.",
+          "headline": "‘Survivor 51’ Castaway Blames “Survivor Paralysis” for Failed Attempt to Shake Up the Game",
+          "summary": "The latest castaway voted out also reveals a secret alliance, a fake idol they considered playing and a tribal divide viewers never saw.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/ghosts-cbs-danielle-pinnock-mrs-claus-series-youtube-1236770195/"
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-51-thien-an-exit-interview-1236773527/"
+        },
+        {
+          "headline": "‘Walking Dead: Dead City’ Not Returning for Season 4 — But a Negan Spinoff Is in the Works",
+          "summary": "The AMC series is ending after three seasons, with Jeffrey Dean Morgan set to lead a new show in development.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/walking-dead-dead-city-no-season-4-negan-spinoff-1236776222/"
+        },
+        {
+          "headline": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
+          "summary": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video US brand. Golihew had been on leave since May and opted not to return to the streamer.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/"
+        },
+        {
+          "headline": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
+          "summary": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/"
         },
         {
           "headline": "‘High Potential’ Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars",
           "summary": "“High Potential” has added 10 guest stars to the cast of its third season: Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. Kaitlin Olson stars in “High Potential” as Morgan Gillory, “a single mom with an exceptional mind, whose unconventional knack for […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/"
-        },
-        {
-          "headline": "CNN Going Big For New Year’s Eve as Anderson Cooper and Andy Cohen Celebrate 10 Years Hosting",
-          "summary": "The channel will have live reports from Abu Dhabi, Paris, Hong Kong and Miami, with performances from Ashe, Tim McGraw and Ricky Martin.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/cnn-new-years-eve-2027-anderson-cooper-andy-cohen-lineup-1236776110/"
-        },
-        {
-          "headline": "‘Walking Dead: Dead City’ Will Not Return for Season 4 at AMC, Negan Spinoff in the Works",
-          "summary": "“The Walking Dead: Dead City” is officially done at AMC after three seasons. Variety has confirmed that the “Walking Dead” spinoff starring Lauren Cohan and Jeffrey Dean Morgan will not be back for a fourth season.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/"
-        },
-        {
-          "headline": "Ms. Pat Sets Second Netflix Stand-Up Special ‘Matriarch’",
-          "summary": "EXCLUSIVE: After taking to Netflix in 2022 to debut her first hour stand-up special, Y’all Wanna Hear Something Crazy, comedian Patricia “Ms. Pat” Williams-Lee is set to return to the streamer with her second hour, Matriarch, exec produced by fellow stand-up Ali Siddiq, on January 19.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/ms-pat-new-netflix-special-matriarch-premiering-january-1237248790/"
         }
       ]
     },
@@ -944,6 +944,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "UFC And Zuffa Boxing To Hold First Matches In Kazakhstan",
+          "summary": "The UFC and Zuffa Boxing will hold their first matches in the Republic of Kazakhstan in 2027 under a new partnership forged by corporate parent TKO Group Holdings. TKO and tourism officials from the Central Asian country announced the multi-year agreement Monday.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/ufc-zuffa-boxing-tko-kazakhstan-1237249883/"
+        },
         {
           "headline": "Caroline Hirsch On 40+ Years Of Comedy: Inflated Ticket Prices, Memories Of Late Icons & The Special Every Young Comic Should Watch – Comedy Means Business Podcast",
           "summary": "In a career spanning more than four decades, Caroline Hirsch has made an impact on the New York comedy scene that no one could match through the formation of two institutions. First, there was Carolines, an iconic comedy club that provided an early platform to generations of iconic stand-ups — everyone from Jay Leno and […]",
@@ -963,12 +969,6 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/how-to-reserve-topgolf-bay-time-golfnow-verant-partnership-1236776006/"
         },
         {
-          "headline": "CAA Signs ‘Baylen Out Loud’s Baylen Dupree-Dooley",
-          "summary": "EXCLUSIVE: CAA has signed Baylen Dupree-Dooley, the star of TLC’s hit unscripted series Baylen Out Loud, for representation. A television personality, digital creator and disability advocate, Dupree-Dooley’s series chronicles her life as a young woman living with Tourette syndrome as she navigates adulthood, relationships and independence.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/baylen-dupree-dooley-signs-caa-1237248779/"
-        },
-        {
           "headline": "Troy Aikman Reunites With Former Agent Josh Pyatt as His TV Future Remains Unclear",
           "summary": "Aikman will be co-represented by Pyatt's WIN and CAA moving forward, with the apparent end of his ESPN career looming after the Super Bowl.",
           "source": "The Hollywood Reporter",
@@ -981,16 +981,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Watch Snoop Dogg Show Off His Gold Card at McDonald’s: ‘I’m Paying for Everybody’s Food Tonight’",
+          "summary": "Ain’t no fun if the homies can’t have none. Snoop Dogg proved to be a man of the people when he whipped out his McDonald’s Gold Card and paid for everyone’s meals during a recent trip to the fast-food giant.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-gold-card-mcdonalds-1236406127/"
+        },
+        {
           "headline": "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
           "summary": "Wham! ’s “Last Christmas” snowballs to a fifth week at No.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-all-holiday-1236406273/"
-        },
-        {
-          "headline": "Walt Disney Still Holds These 5 Oscar Records, 60 Years After His Death",
-          "summary": "Before Disney was a brand – one that Billboard saluted with this list of The 100 Greatest Disneyverse Songs of All Time – Walt Disney was a man, one of the most successful entrepreneurs in entertainment history. 60 years after his death on Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/walt-disney-still-holds-these-5-oscar-records-nearly-60-years-after-his-death/"
         },
         {
           "headline": "Shygirl Lands First Film Score",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T15:40:45-05:00"
+  "updatedAt": "2026-12-14T16:12:29-05:00"
 }
