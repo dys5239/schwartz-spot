@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
+          "summary": "Lyria 4, the latest version of Google's music-making AI , will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+        },
+        {
           "headline": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
           "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
           "source": "TechCrunch",
@@ -16,12 +22,6 @@
           "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-        },
-        {
-          "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-          "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
         },
         {
           "headline": "Nvidia reportedly pauses AI chip shipments to China",
@@ -48,10 +48,16 @@
           "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "headline": "Mother and children's arson deaths probably preventable, says coroner",
+          "summary": "Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Prisoner swap begins between Russia and Ukraine",
+          "summary": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
         },
         {
           "headline": "Trump touts relationship with Chinese President Xi on 2nd day of G20",
@@ -64,12 +70,6 @@
           "summary": "Turkey has been banned from the F-35 program since 2019.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
-        },
-        {
-          "headline": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
-          "summary": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2132900999014559840",
+          "created_at": "2026-12-15T18:10:00.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Clay Travis drops eight bold CFP first-round picks, backing Indiana, Tennessee, Texas and a Miami-Texas Tech shootout as his \"blood bank\" lock on @HardRockBet \nhttps://t.co/IkrBHFaLN5",
+          "url": "https://x.com/SportNState/status/2132900999014559840",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132899774974353592",
+          "created_at": "2026-12-15T18:05:08.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The college football picks are on fire. And lucky for you I’ve got winners for the first round of the playoff up @SportNState with @HardRockBet. Get rich, kids: https://t.co/bhtoIuQ5QX",
+          "url": "https://x.com/ClayTravis/status/2132899774974353592",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132898810045108499",
+          "created_at": "2026-12-15T18:01:18.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "All of Ukraine's Donbas will be taken by June, Putin told aides.",
+          "url": "https://x.com/Osint613/status/2132898810045108499",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132898522793971839",
+          "created_at": "2026-12-15T18:00:09.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "I wouldn’t expect an atheist liberal like yourself to know much about American history, James, but the retarded commie poem was added to the Statue of Liberty years after the fact. Removing it would be restoring the statue to its original state, not “defacing” it. https://t.co/k6RZyghUfn",
+          "url": "https://x.com/MattWalshBlog/status/2132898522793971839",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132898288948965532",
+          "created_at": "2026-12-15T17:59:14.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "SEN. BERNIE MORENO WARNS THAT THE UNATTAINABLE AMERICAN DREAM IS DRIVING GEN Z TOWARD SOCIALISM!\n\nSen. @berniemoreno pushes back against the narrative that young Americans are simply lazy, arguing that decades of prioritizing big business over American workers have left an entire https://t.co/9UT0EXiPw9",
+          "url": "https://x.com/RealAmVoice/status/2132898288948965532",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132896120653357199",
+          "created_at": "2026-12-15T17:50:37.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Halal isn’t the same as kosher. Halal is much more barbaric.\n\nBut, honestly, I oppose all cruelty to animals. \n\nI want all livestock to be stunned before they are slaughtered.\n\nWe don’t live in the Middle East. \n\nThis is America. Animals have rights too. \n\nI don’t discriminate. https://t.co/qaMJFfwuzo",
+          "url": "https://x.com/LauraLoomer/status/2132896120653357199",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132896035202552103",
+          "created_at": "2026-12-15T17:50:16.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The Protect College Sports Act is back in the House with new amendments attached. One I love: a cap of 20% on international student athlete scholarships. We need this. Many of our colleges have almost entirely foreign teams taking up all the scholarships. Lunacy.",
+          "url": "https://x.com/ClayTravis/status/2132896035202552103",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132895513838248173",
+          "created_at": "2026-12-15T17:48:12.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A licensed gun owner shot two suspected robbers in Flushing, a heavily Chinese neighborhood in Queens, NYC, Monday evening, killing one, after three men allegedly tried to rob him and two others, police sources said. https://t.co/as27IgiI96",
+          "url": "https://x.com/RealAmVoice/status/2132895513838248173",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2132895159570551107",
           "created_at": "2026-12-15T17:46:47.000Z",
@@ -229,16 +309,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132880524519628803",
-          "created_at": "2026-12-15T16:48:38.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump to G20 leaders:\n\nI thought we would serve the lunch here. We can talk, we can work. Does anybody do that? \n\nYou have your lunch and you work at the same time. I do it all the time. It's not good for your digestive system, but that's okay. \n\nWe don't care about that.",
-          "url": "https://x.com/Osint613/status/2132880524519628803",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132878110747926898",
           "created_at": "2026-12-15T16:39:03.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -275,36 +345,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Monthly stablecoin card spending surged to a record $1.48 billion in November, up +157% since January.\n\nMonthly spending has now nearly tripled over the last 11 months and has risen in every single month over this period.\n\nAt the current pace, annualized stablecoin card https://t.co/zgfeLgs0uE",
           "url": "https://x.com/KobeissiLetter/status/2132875877155234014",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132874501096378759",
-          "created_at": "2026-12-15T16:24:42.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "“GO BACK TO YOUR COUNTRY!” — NATIONAL GUARD MEMBER ALLEGEDLY ATTACKED IN BOSTON\n\nDisturbing footage shows a man confronting an off-duty National Guard member and his fiancée at Boston’s Ruggles station before the encounter turns physical.\n\nThe Massachusetts National Guard",
-          "url": "https://x.com/RealAmVoice/status/2132874501096378759",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132873826555789492",
-          "created_at": "2026-12-15T16:22:01.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "SCOOP:\n\nA senior DHS official told me they personally banned Andrew LaBruna from all federal DHS buildings last year for improper behavior. \n\nThe official told me, \n\n“Andrew is a dishonest broker who attempts to take money from companies without providing any value.  He is the https://t.co/Uy2j2YlZdJ https://t.co/hTcpKo92Q8",
-          "url": "https://x.com/LauraLoomer/status/2132873826555789492",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132872125073465770",
-          "created_at": "2026-12-15T16:15:16.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "ALL EYES ON TRUMP AND XI AT THE G20 SUMMIT!\n\nPresident Trump takes his seat alongside Chinese President Xi Jinping after greeting Japanese Prime Minister Sanae Takaichi and other world leaders.\n\n“If they weren’t great leaders, they wouldn’t be at this table.”\n\nTrump is set to https://t.co/neVnBSlAou",
-          "url": "https://x.com/RealAmVoice/status/2132872125073465770",
           "verified": true,
           "verified_type": "business"
         },
@@ -609,42 +649,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132607817185980710",
-          "created_at": "2026-12-14T22:45:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Jemele Hill says she doesn't recall anyone claiming the COVID vaccine would prevent people from getting COVID. Were we living through the same pandemic? This is why it's so important to pay attention to arguments outside of your own political bubble. https://t.co/WfU9dU9k2c",
-          "url": "https://x.com/ClayTravis/status/2132607817185980710",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132604042618740876",
           "created_at": "2026-12-14T22:30:00.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "The Bionic Man passed away this weekend. To many in my generation, Lee Majors was how we envisioned the future. And in many ways, he lived to see The Six Million Dollar Man become reality.\n\nSteve Austin was a fantasy because he got up and walked in an era where injuries like his https://t.co/l0EYNF3OzA",
           "url": "https://x.com/glennbeck/status/2132604042618740876",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132601593552093291",
-          "created_at": "2026-12-14T22:20:16.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Millions of voters in Colorado and Washington state overwhelmingly voted to end boys in girls sports. Judges in both states immediately overturned the voters. So much for No Kings and democracy. https://t.co/HldJtrefuz",
-          "url": "https://x.com/ClayTravis/status/2132601593552093291",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132592418419507338",
-          "created_at": "2026-12-14T21:43:48.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Stephen A. Smith and Clay Travis don't share many takes. \n\nThey do share a place on Mediaite's most influential news media list for 2026.\n\n✍️: @markjburns88\nhttps://t.co/bqKPESPDNd",
-          "url": "https://x.com/SportNState/status/2132592418419507338",
           "verified": true,
           "verified_type": "blue"
         },
@@ -699,16 +709,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2132501388223558054",
-          "created_at": "2026-12-14T15:42:05.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Two other thoughts on the film: \n\nI was surprised that despite how bleak and clinical it is, it still manages to be darkly (very darkly) funny in some ways. The atheist neighbor with the dysfunctional out of control daughter worrying that the religious neighbors with obedient and",
-          "url": "https://x.com/MattWalshBlog/status/2132501388223558054",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132472493109588240",
           "created_at": "2026-12-14T13:47:16.000Z",
           "author_name": "SpaceX",
@@ -727,26 +727,6 @@
           "url": "https://x.com/SpaceX/status/2132379375354232869",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2132339953057112323",
-          "created_at": "2026-12-14T05:00:36.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "When I say the movie is conservative, I mean that it is explicitly and politically conservative. Like in the kind of way that you usually see with \"faith based\" films. Except so much better and more artistically sophisticated than those films. And yet, as I said, the filmmaker is",
-          "url": "https://x.com/MattWalshBlog/status/2132339953057112323",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132338004148490455",
-          "created_at": "2026-12-14T04:52:51.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Just finished watching the movie Fjord. I am stunned not only that this movie exists but that it was so widely acclaimed by critics. As a Christian father of six, I found it to be the most terrifying horror film I’ve ever seen, far more disturbing and difficult to watch than any",
-          "url": "https://x.com/MattWalshBlog/status/2132338004148490455",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2132299574609957351",
@@ -811,16 +791,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-          "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+          "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+          "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html"
+          "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
         },
         {
-          "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-          "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair.",
+          "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+          "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html"
+          "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
         },
         {
           "headline": "Senators press airlines over refunds for canceled flights",
@@ -847,10 +827,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jaguars' Oluokun, Meyers join elite company in win over Steelers",
-          "summary": "The Jacksonville Jaguars improved to 9-4 with their 27-9 victory over the Pittsburgh Steelers on Monday Night Football, and two of Jacksonville's most reliable veterans joined some exclusive company in the process. Linebacker Foyesade Oluokun became just the second player in franchise history to register 700 tackles as a Jaguar, joining former…",
+          "headline": "Jazz rookie Darryn Peterson expected to miss 1-2 weeks due to strained groin",
+          "summary": "Tim MacMahon: Jazz rookie guard Darryn Peterson is expected to miss 1-2 weeks due to a strained groin, sources told ESPN. He was injured during Monday’s loss to the Timberwolves.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/jaguars-oluokun-meyers-join-elite-173050066.html"
+          "url": "https://sports.yahoo.com/nba/articles/jazz-rookie-darryn-peterson-expected-180024107.html"
+        },
+        {
+          "headline": "Eagles make Joe Milton announcement after 27-0 loss to Colts",
+          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/eagles-joe-milton-announcement-27-175633802.html"
         },
         {
           "headline": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton's win streak",
@@ -869,12 +855,6 @@
           "summary": "Cruz Azul defeated Chivas 5–4 in a penalty shootout to win the 2026 Apertura, becoming back-to-back champions of Mexican soccer",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/cruz-azul-clinch-back-back-titles-shootout-thriller-138898136"
-        },
-        {
-          "headline": "USA vs. World All-Star Game returns, but 2011 is calling with nostalgic NBA All-Star Weekend change",
-          "summary": "Brad Penner-Imagn Images USA vs. World All-Star Game returns, but 2011 is calling with nostalgic NBA All-Star Weekend change appeared first on ClutchPoints .",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/usa-vs-world-star-game-173516229.html"
         }
       ]
     },
@@ -882,6 +862,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
+          "summary": "Cinema operators are bracing for the biggest holiday season in box office history. Festivities will kick off this weekend with “DunesDay,” the nickname for the simultaneous release of Disney and Marvel’s “Avengers: Doomsday” and Warner Bros.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/"
+        },
         {
           "headline": "Hollywood Tax Credit Reflects Trump’s ‘Schizophrenia’ on Support for Culture",
           "summary": "President Donald Trump has not been a fan of federal support for the arts. He has repeatedly tried to defund the National Endowments for the Arts and the Humanities, eliminated federal funding for public broadcasting, and has waged war on Washington, D.C., cultural institutions.",
@@ -893,12 +879,6 @@
           "summary": "Writing 'The Private Correspondence' novella and upcoming sequel film releasing in February, the author found their characters had aged right alongside them, and that there was still a story left to tell.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/red-white-royal-blue-author-interview-sequel-novella-1236769915/"
-        },
-        {
-          "headline": "‘Digger’ Director Alejandro González Iñárritu on How His Climate Change Script Evolved Over a Decade: ‘Reality Was Chasing Us’",
-          "summary": "Director Alejandro González Iñárritu spent over a decade bringing his latest feature “Digger” to audiences. Iñárritu, who also wrote the screenplay, explains the first script was very different from the final version and that its evolution was a challenge.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/artisans/features/alejandro-gonzalez-inarritu-digger-script-1236974621/"
         },
         {
           "headline": "Europe Is Making More Films Than Ever. So Where Have All the Blockbusters Gone?",
@@ -919,34 +899,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Sarah Pigeon, Paul Anthony Kelly and More on How ‘Love Story’ Stripped Back Our “Deity-Like” View of JFK Jr. and Carolyn Bessette",
-          "summary": "Constance Zimmer and Grace Gummer also joined a special FX panel on how the cast worked together to craft intimate depictions of public figures they couldn’t fully know but who embodied “pure, unbridled, honest love”: “It is a very human story.”",
+          "headline": "‘Mayor Of Kingstown’ Final Season Trailer: Jeremy Renner Is Pushed To The Brink",
+          "summary": "Paramount+ has dropped the official trailer for the fifth and final season of Mayor of Kingstown ahead of its January 15 premiere. The final chapter finds Mike’s (Jeremy Renner) peace-brokering role pushed to the brink.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/mayor-of-kingstown-final-season-trailer-jeremy-renner-1237250824/"
+        },
+        {
+          "headline": "Donald Trump Scheduled to Be Deposed in $10 Billion BBC Defamation Lawsuit Over Jan. 6 Documentary",
+          "summary": "President Donald Trump has agreed to sit for a deposition in the $10 billion defamation lawsuit he filed against the BBC, alleging the U.K. broadcaster aired a documentary that falsely depicted him urging a crowd to engage in violence on Jan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/donald-trump-deposition-bbc-lawsuit-jan-6-documentary-1236975287/"
+        },
+        {
+          "headline": "‘RHONJ’ Season 15 Trailer: Teresa Giudice, Melissa Gorga & Dolores Catania Return To Bravo With A New Group Of Friends",
+          "summary": "The Real Housewives of New Jersey returns to Bravo on January 19 at 8 p.m. ET/PT, and the Season 15 trailer just dropped.",
+          "source": "Deadline",
+          "url": "https://deadline.com/gallery/rhonj-season-15-trailer-video-bravo/"
+        },
+        {
+          "headline": "‘Lost Records: Bloom & Rage’ TV Series in the Works at Warner Bros. From Lee Toland Krieger, Story Kitchen (EXCLUSIVE)",
+          "summary": "A TV adaptation of the video game “Lost Records: Bloom & Rage” is in early development, Variety has learned exclusively. The project is being produced by Lee Toland Krieger’s 72nd Street Productions and Story Kitchen, with Warner Bros.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/lost-records-bloom-rage-tv-series-lee-toland-krieger-wbtv-1236975166/"
+        },
+        {
+          "headline": "‘SWAT Exiles’ Season 2 a Go at Starz",
+          "summary": "The premium outlet has picked up a second run of the spinoff starring Shemar Moore from producer Sony.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/sarah-pigeon-paul-anthony-kelly-jfk-jr-carolyn-bessette-1236773001/"
-        },
-        {
-          "headline": "‘Wonka’s The Golden Ticket’ Renewed For Season 2 At Netflix",
-          "summary": "Netflix is to take another cruise around the chocolate river after renewing unscripted competition series Wonka’s The Golden Ticket for a second season. The streamer has picked up a second season of the Eureka Productions show.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/wonkas-the-golden-ticket-renewed-season-2-netflix-1237248731/"
-        },
-        {
-          "headline": "‘UFOs Undisclosed: A Vice News Investigation’ to Tackle Debate Over Unidentified Aerial Phenomena in 6-Part Series (EXCLUSIVE)",
-          "summary": "Vice Media is tackling the questions of unidentified aerial phenomena (UAP) and UFOs via the new six-episode docuseries “UFOs Undisclosed: A Vice News Investigation.” The program, which is led by Vice News editor-in-chief Shane Smith and produced by Vice Studios, premieres Jan. 13, 2027, at 9 p.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/ufos-undisclosed-vice-news-unidentified-aerial-phenomena-1236975132/"
-        },
-        {
-          "headline": "L.A. Lakers Accuse Charter of ‘Theft’ in Dispute Over Spectrum SportsNet TV Deal",
-          "summary": "The Los Angeles Lakers are coming out swinging against Charter Communications after the media company told the team that it planned to fold its Spectrum SportsNet and not pay its license fee to carry Lakers games — but still broadcast those games through the season. In a strongly worded letter to Charter, which Variety has […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/lakers-charter-spectrum-sportsnet-theft-dispute-tv-deal-1236975177/"
-        },
-        {
-          "headline": "Whoopi Goldberg Says Legal Employee “Disappeared” After Deportation: “My Guy Was Not A Criminal”",
-          "summary": "Whoopi Goldberg says a man who works for her legally was picked up apparently by ICE several weeks ago and “disappeared.” During a discussion about ICE detentions and immigrants on today’s episode of ABC’s The View, Goldberg seemed to surprise her cohosts with the revelation. “I’m going to tell you, I have a gentleman who […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/whoopi-goldberg-employee-disappeared-ice-1237250689/"
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/swat-exiles-season-2-starz-1236777206/"
         }
       ]
     },
@@ -955,34 +935,34 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Colman Domingo to Receive Creative Impact in Acting Award at Palm Springs International Film Festival",
+          "summary": "Variety will honor two-time Oscar nominee and Emmy winner Colman Domingo with the Creative Impact in Acting Award at the 2027 Palm Springs International Film Festival, recognizing his career as an actor and producer. The award will be presented at Variety’s annual 10 Directors to Watch and Creative Impact Awards brunch on January 8.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/colman-domingo-honored-palm-springs-film-festival-1236974646/"
+        },
+        {
+          "headline": "Aoife Hinds Signs With CAA",
+          "summary": "EXCLUSIVE: CAA has signed Aoife Hinds, the British actress recently seen in Alejandro G. Iñárritu’s Digger, for representation.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/aoife-hinds-signs-caa-1237250672/"
+        },
+        {
           "headline": "Isabel May Signs With Brillstein Entertainment Partners",
           "summary": "EXCLUSIVE: Actress Isabel May has signed with Brillstein Entertainment Partners for representation in all areas. May broke out as Elsa Dutton, the narrator and central character of Taylor Sheridan’s Paramount+ Western 1883, subsequently reprising the role in his series 1923.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/isabel-may-signs-brillstein-entertainment-partners-1237249781/"
         },
         {
+          "headline": "Lakers Go Nuclear on Charter Over Spectrum SportsNet Closure Threat: “Amounts to Theft”",
+          "summary": "The NBA team wrote in a letter obtained by THR that litigation over the future of its media rights are \"anticipated.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/lakers-respond-charter-specrum-sportsnet-closure-theft-1236777176/"
+        },
+        {
           "headline": "Former Liberty Media CEO’s F1-Style Horse Racing League Teams With Carbone Restaurant Owner for Inaugural Season (EXCLUSIVE)",
           "summary": "The soon-to-be-launched Formula 1-inspired Horse Racing League (HRL) is teaming up with Carbone and Torrisi restaurant owner Major Food Group ahead of the new sports league’s inaugural 2027 season. MFG, the company behind Carbone, Torrisi, ZZ’s Club, and Sadelle’s, is set as the official luxury hospitality partner for the Greg Maffei (former CEO of…",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/horse-racing-league-carbone-major-food-group-1236975146/"
-        },
-        {
-          "headline": "TFC Management Signs ‘The Hunger Games: Sunrise On The Reaping’s Molly McCann",
-          "summary": "EXCLUSIVE: Molly McCann, one of the young stars of The Hunger Games: Sunrise on the Reaping, has signed with TFC Management for representation in all areas. In the new Hunger Games film, released November 20, which has grossed over $555 million worldwide, McCann plays Louella McCoy, brave District 12 tribute and friend to Joseph Zada’s […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/molly-mccann-hunger-games-signs-tfc-management-1237250655/"
-        },
-        {
-          "headline": "Variety’s Directors on Directors Returns With Olivia Wilde, Denis Villeneuve, Greta Gerwig, Curry Barker and More",
-          "summary": "Variety’s Directors on Directors returns on Dec. 16 with the visionaries behind this year’s biggest awards contenders.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/directors-on-directors-olivia-wilde-denis-villenueve-1236974567/"
-        },
-        {
-          "headline": "Netflix Taps Kieran Culkin for “Unhinged” Holiday Marketing Campaign",
-          "summary": "The 'Succession' star will guide viewers toward ... unexpected ...",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/digital/netflix-kieran-culkin-unhinged-holiday-ad-campaign-1236774307/"
         }
       ]
     },
@@ -991,37 +971,37 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "The 40 Biggest Co-Headline Tours of All Time",
+          "summary": "Seeing your favorite artist on tour can be transcendent. Seeing two of your favorite artists on the same night?",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/top-tours-co-headliners-all-time/"
+        },
+        {
+          "headline": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+          "summary": "It started as a hobby for two bandmates in San Francisco. Seth Forsgren and Hayk Martiros always had a passion for writing songs and gigged around the Bay Area for the last decade, but when generative AI started gaining traction, the two began to experiment with what it could do with sound.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/meet-google-flow-music-interview/"
+        },
+        {
+          "headline": "Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas",
+          "summary": "The band debuted eight new covers over their two annual holiday shows, including classics by Eurythmics, Blue Öyster Cult, Pixies, and Steve Miller Band",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/"
+        },
+        {
           "headline": "Billy Joel Returns to the Stage to Perform Classics in Rare Performance",
           "summary": "The Piano Man also answered fans’ questions during his appearance on Monday at Florida Atlantic University",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/billy-joel-rare-performance-florida-atlantic-university-1235676328/"
         },
         {
-          "headline": "Georgia Gov.-Elect Keisha Lance Bottoms Shares How Her Dad Opened for The Beatles & Gave Elton John His Start",
-          "summary": "Keisha Lance Bottoms is making political history in Georgia after her father made music history in the U.K. decades ago, with the governor-elect recalling on Jimmy Kimmel Live!",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/culture/tv-film/keisha-lance-bottoms-dad-beatles-elton-john-legacies-kimmel-1236406862/"
-        },
-        {
-          "headline": "10 Steps to Stardom: Inside ADÉLA’s Breakout Year",
-          "summary": "ADÉLA has been training her whole life for the breakout success she saw in 2026. After studying American pop stars from her childhood bedroom in Slovakia and training to become a professional ballerina while learning English through nighttime language classes as a child, the 23-year-old sensation has officially climbed her way to the upper echelon of…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/adela-breakout-year-nicole-kidman-aint-in-la-prima/"
-        },
-        {
           "headline": "Modest Mouse’s Isaac Brock Announces Solo Tour With Kevin Morby",
           "summary": "Mr. Brock will hit theaters across the U.S.",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/modest-mouses-isaac-brock-announces-solo-tour-with-kevin-morby/"
-        },
-        {
-          "headline": "Alabama Shakes Line Up 2027 Tour",
-          "summary": "Their jaunt across the American South comes with support from Riley Downing",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-15T12:47:44-05:00"
+  "updatedAt": "2026-12-15T13:13:52-05:00"
 }
