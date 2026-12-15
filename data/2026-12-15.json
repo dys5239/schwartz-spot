@@ -6,10 +6,16 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "The New York Times reaches AI licensing deal with Google",
-          "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap .",
+          "headline": "Government faces rash of cyberattacks fueled by \"dirt cheap\" AI",
+          "summary": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/"
+        },
+        {
+          "headline": "Gemini’s computer use is now free on Mac",
+          "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in…",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
         },
         {
           "headline": "A new kind of cyberattack is targeting coding agents",
@@ -28,12 +34,6 @@
           "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-        },
-        {
-          "headline": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
-          "summary": "OpenAI says the company's top executives will be in Washington to outline their ideas for a new U.S. government agency to help regulate artificial intelligence technology",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/openais-leaders-pushing-new-federal-agency-regulate-ai-138941939"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
-          "summary": "Iranian forces have continued to claim attacks on shipping in the Strait of Hormuz.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
-        },
-        {
-          "headline": "1 dead, 3 injured in shooting at Charleston shopping mall",
-          "summary": "Police in Charleston, South Carolina, are looking into a Tuesday shooting at a shopping mall.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/1-dead-shooting-charleston-shopping-mall/story?id=138951661"
-        },
-        {
-          "headline": "Early details on murder charges for Border Patrol agent in Alex Pretti death",
-          "summary": "A Border Patrol agent was charged Tuesday with murder for the January shooting death of protester Alex Pretti. Lindsey Reiser anchors special coverage for CBS News.",
+          "headline": "Medicaid recipients fear losing coverage as work requirement looms",
+          "summary": "As states prepare to implement new Medicaid eligibility rules, critics say administrative hurdles could leave Americans without health insurance.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/details-on-murder-charges-for-border-patrol-agent-in-alex-pretti-death/"
+          "url": "https://www.cbsnews.com/news/medicaid-work-requirements-paperwork-coverage-risks/"
         },
         {
-          "headline": "Pre-Christmas Tube strikes called off after talks",
-          "summary": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
+          "headline": "Grand jury rejects James Comey indictment",
+          "summary": "This was the fourth move by the Justice Department to criminally charge former FBI Director James Comey.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/"
+        },
+        {
+          "headline": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+          "summary": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
-          "summary": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/"
+          "headline": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+          "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "LIVE: President Trump speaks after 2nd day of G20: ABC News Live",
+          "summary": "24/7 coverage of breaking news and live events",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/"
         }
       ]
     },
@@ -79,14 +79,94 @@
       "stories": [],
       "posts": [
         {
-          "id": "2132953619045789921",
-          "created_at": "2026-12-15T21:39:05.000Z",
+          "id": "2132962921160348083",
+          "created_at": "2026-12-15T22:16:03.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "BREAKING: Hennepin County Attorney Mary Moriarty says she is considering criminal charges against former Border Patrol Commander Greg Bovino.\n\nThe potential charges could set up another legal showdown between Minnesota authorities and the Trump administration over federal",
-          "url": "https://x.com/RealAmVoice/status/2132953619045789921",
+          "text": "TRUMP PUSHES FOR LOWER INTEREST RATES\n\n@POTUS renews his push for lower interest rates, arguing that the United States should have the lowest rates in the world.\n\n“We should be the lowest interest rate anywhere in the world because we make some of these so-called elite countries https://t.co/PUf0jghoYl",
+          "url": "https://x.com/RealAmVoice/status/2132962921160348083",
           "verified": true,
           "verified_type": "business"
+        },
+        {
+          "id": "2132960960184832348",
+          "created_at": "2026-12-15T22:08:16.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Tucker Qatarlson just praised ISIS while on a podcast with neo-Nazi and Holocaust revisionist Darryl Cooper @martyrmade, whom Tucker has described as his “favorite historian”.\n\n“I will say for ISIS... That's how dignified people behave. They're straightforward about what they're",
+          "url": "https://x.com/LauraLoomer/status/2132960960184832348",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132960803061907704",
+          "created_at": "2026-12-15T22:07:38.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "PRESIDENT TRUMP TOUTS ‘HISTORICALLY SUCCESSFUL’ G20 SUMMIT\n\n@POTUS recognizes the team behind the G20 Summit in Doral, Florida, highlighting weeks of preparation and the participation of representatives from 106 countries.\n\n“We’ve had tremendous success at this summit, and we’ve https://t.co/WQfuzdvo7o",
+          "url": "https://x.com/RealAmVoice/status/2132960803061907704",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132960091275989060",
+          "created_at": "2026-12-15T22:04:48.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Of course he is. Both of them will be in Arizona next week with Fuentes and Tucker Carlson just interviewed McEntee today. \n\nI’ve been telling you all for a while now that the conflict between Fuentes and Tucker is all fake. \n\nBoth of them endorsed Fishback and both of them are https://t.co/q2xpUQjTbR",
+          "url": "https://x.com/LauraLoomer/status/2132960091275989060",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132959060207010091",
+          "created_at": "2026-12-15T22:00:43.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "ALEX JONES: ‘WE NEED TO RECHARGE THE POPULISM’\n\n@RealAlexJones weighs in on the future of the Republican Party, praising Florida Governor Ron DeSantis while discussing JD Vance and what Republicans need to do heading into 2028.\n\n“People love the rebel Trump. They love the Trump https://t.co/1pvMRjIuuc",
+          "url": "https://x.com/RealAmVoice/status/2132959060207010091",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132958894469095471",
+          "created_at": "2026-12-15T22:00:03.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Elizabeth Robinson, 31, a nurse and mother of two, died after an inmate already serving life for murder and aggravated child abuse allegedly stabbed her multiple times while out of his cell at a Tennessee prison. Prosecutors plan to seek the death penalty. https://t.co/qa4b3t7ufe",
+          "url": "https://x.com/RealAmVoice/status/2132958894469095471",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132958863767065037",
+          "created_at": "2026-12-15T21:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WAR ROOM WITH STEVE BANNON PM EDITION https://t.co/7pQ6qDutnG",
+          "url": "https://x.com/RealAmVoice/status/2132958863767065037",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132956615649435985",
+          "created_at": "2026-12-15T21:51:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "College football players used to sue for the right to enter the NFL early. Now they're suing to stay in college and turning down the NFL for massive NIL paydays. I'm all for college athletes getting paid, but this is a sign of a broken system. https://t.co/eJdoDz70Sm",
+          "url": "https://x.com/ClayTravis/status/2132956615649435985",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132956208038355331",
+          "created_at": "2026-12-15T21:49:23.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "NEW: The Nasdaq has officially erased all of its 2026 gains, closing down 0.6% for the year.",
+          "url": "https://x.com/Osint613/status/2132956208038355331",
+          "verified": true,
+          "verified_type": "blue"
         },
         {
           "id": "2132953553325134158",
@@ -107,16 +187,6 @@
           "url": "https://x.com/Osint613/status/2132951886411997265",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132951333720527198",
-          "created_at": "2026-12-15T21:30:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "During a school Christmas concert, a little girl notices that the boy beside her has forgotten the motions to their song and gently helps him along.\n\nSuch a beautiful example of kindness and compassion. ❤️ https://t.co/vyNcAnEWZG",
-          "url": "https://x.com/RealAmVoice/status/2132951333720527198",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132950443055559069",
@@ -149,16 +219,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132947331557265596",
-          "created_at": "2026-12-15T21:14:06.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "As part of its \"anti-racist\" push, London police are being told that their authority, even when \"necessary and lawful,\" can \"feel threatening or unsafe\" to LGBT, Black, Gypsy, and Irish Traveler communities. \n\nA Met source says officers are told \"to go easier on some groups than https://t.co/FhMXzaBw08",
-          "url": "https://x.com/RealAmVoice/status/2132947331557265596",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132945877719515155",
           "created_at": "2026-12-15T21:08:20.000Z",
           "author_name": "OutKick",
@@ -187,16 +247,6 @@
           "url": "https://x.com/elonmusk/status/2132945397379375451",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132944534288167051",
-          "created_at": "2026-12-15T21:02:59.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "OUTRAGE IN TEXAS: San Angelo ISD mother Amber Hull says school district staff dressed her nonverbal son in a bright pink, ruffled girls’ romper WITHOUT her knowledge or consent.\n\n“Your own investigation established that your staff FAILED my son.”\n\nHull says she is prepared to",
-          "url": "https://x.com/RealAmVoice/status/2132944534288167051",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132943792294563959",
@@ -235,16 +285,6 @@
           "author_handle": "KobeissiLetter",
           "text": "As competition among Al models intensifies, a major beneficiary will be the platforms that consolidate these models into a single ecosystem.\n\nAl is getting cheaper at a faster rate than arguably any other technology in history:\n\nSince 2023, the cost of achieving the same level of https://t.co/MGjqAcEkAy https://t.co/e4vzGtyT1p",
           "url": "https://x.com/KobeissiLetter/status/2132939565081965009",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132938585460363668",
-          "created_at": "2026-12-15T20:39:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "The Border Patrol agent who shot anti-ICE agitator Alex Pretti has reportedly been charged with murder in Minnesota. \n\nHennepin County prosecutors filed two counts of second-degree murder. https://t.co/wGhhlBUOVW",
-          "url": "https://x.com/RealAmVoice/status/2132938585460363668",
           "verified": true,
           "verified_type": "business"
         },
@@ -309,16 +349,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132932655956267279",
-          "created_at": "2026-12-15T20:15:47.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The FAA is investigating after an El Al Boeing 787-9 (Flight LY8/LY008 to Tel Aviv) and an Endeavor Air-operated Delta Connection CRJ-900 (Flight DL5264 to Buffalo) made tail-to-tail contact on the ground at JFK around 12:10–12:11 a.m. ET on Tuesday, resulting in three https://t.co/yiPMWowRM5",
-          "url": "https://x.com/Osint613/status/2132932655956267279",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132930722490953756",
           "created_at": "2026-12-15T20:08:06.000Z",
           "author_name": "The Kobeissi Letter",
@@ -327,26 +357,6 @@
           "url": "https://x.com/KobeissiLetter/status/2132930722490953756",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2132930342659277057",
-          "created_at": "2026-12-15T20:06:36.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "All roads lead to DOHA!",
-          "url": "https://x.com/LauraLoomer/status/2132930342659277057",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132929977490297092",
-          "created_at": "2026-12-15T20:05:09.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Tucker Qatarlson just interviewed John McEntee. \n\nMcEntee has spent the last several months attacking @JDVance and building a coalition with groypers for a 2028 Presidential campaign. Over the last few years, McEntee has been consulting with Nick Fuentes. There’s videos of them https://t.co/hhUy9PH9Z0 https://t.co/6ArVpgn7oY",
-          "url": "https://x.com/LauraLoomer/status/2132929977490297092",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2132928702421876820",
@@ -467,16 +477,6 @@
           "url": "https://x.com/Outkick/status/2132906094892618204",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2132902801558929410",
-          "created_at": "2026-12-15T18:17:09.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Of course. https://t.co/1WhxRaXUSi",
-          "url": "https://x.com/ClayTravis/status/2132902801558929410",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2132900999014559840",
@@ -765,16 +765,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Trump holds press conference following G20",
+          "summary": "President Trump is holding a press conference at the conclusion of the G20 summit of world leaders in Miami.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+        },
+        {
+          "headline": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+          "summary": "The U.S. House has passed a bi-partisan Farm Bill that will fund everything from crop insurance to range conservation.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability"
+        },
+        {
           "headline": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
           "summary": "Pennsylvania Gov. Josh Shapiro said Tuesday that he would direct his state to opt in to a controversial federal scholarship program, breaking with several of his fellow Democratic governors.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770"
-        },
-        {
-          "headline": "Trump set to hold press conference following G20",
-          "summary": "President Trump is set to hold a press conference at the conclusion of the G20 summit of world leaders in Miami.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
         },
         {
           "headline": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
@@ -787,12 +793,6 @@
           "summary": "The Justice Department is arguing in court papers that President Donald Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.”",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713"
-        },
-        {
-          "headline": "The next Congress inherits a looming Social Security crisis. And the clock is ticking",
-          "summary": "The next class of congressional lawmakers faces a big challenge: fixing Social Security before its trust fund reserves run out in 2032",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/congress-inherits-looming-social-security-crisis-clock-ticking-138935422"
         }
       ]
     },
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-          "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+          "headline": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+          "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
+          "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
         },
         {
-          "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-          "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+          "headline": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+          "summary": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+          "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html"
         },
         {
           "headline": "Mazda recalls 142,000 vehicles over airbag issue",
@@ -819,16 +819,16 @@
           "url": "https://www.cbsnews.com/news/mazda-recall-takata-airbag-rupture-nhtsa/"
         },
         {
-          "headline": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
-          "summary": "Canadian Prime Minister Mark Carney says trade talks with the United States made no progress at President Donald Trump’s Group of 20 summit, with Canada facing the threat of higher auto tariffs in January",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/carney-rules-bad-trade-deal-trump-warns-ai-138949327"
-        },
-        {
           "headline": "Senators press airlines over refunds for canceled flights",
           "summary": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/"
+        },
+        {
+          "headline": "Producer prices dropped 0.1% last month, but inflation remains high",
+          "summary": "U.S. wholesale prices fell last month as energy prices dropped sharply",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/producer-prices-dropped-01-month-plunging-energy-prices-138937782"
         }
       ]
     },
@@ -837,28 +837,28 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "NFL playoff scenarios: Which teams can clinch in Week 15",
-          "summary": "The NFL playoff picture is becoming clearer and more interesting as Week 15 approaches. Several teams will battle for a playoff berth or try to secure a division title.",
+          "headline": "Konsta Helenius Strikes In OT To Lead Sabres Past Senators For 4-3 Victory",
+          "summary": "Oct 24, 2026; Washington, District of Columbia, USA; Buffalo Sabres center Konsta Helenius (94) holds Washington Capitals right wing Ryan Leonard (9) while chasing a loose puck during the third period at Capital One Arena. Mandatory Credit: Geoff Burke-Imagn Images The Buffalo Sabres refused to let a lead slip away on Monday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-scenarios-teams-clinch-213328218.html"
+          "url": "https://sports.yahoo.com/nhl/articles/konsta-helenius-strikes-ot-lead-220055591.html"
         },
         {
-          "headline": "Mike McCarthy: We're preparing Mason Rudolph to go beat Baltimore",
-          "summary": "The Steelers offense had a rough night in Jacksonville on Monday, but that hasn't caused head coach Mike McCarthy to rethink anything about his quarterback plans. Mason Rudolph was 19-of-30 for 231 yards and an interception while failing to lead the team to a touchdown in a 27-9 loss to the Jaguars.",
+          "headline": "Man City thrash Bradford to reach League Cup semi-finals",
+          "summary": "Manchester City's Antoine Semenyo (L) and Rayan Cherki (R) celebrate in the win against Bradford (PETER POWELL) Manchester City eased into the League Cup semi-finals with a 5-0 rout of 10-man Bradford on Tuesday as they won for the first time in four matches. Enzo Maresca's side ran riot in a quarter-final mismatch at the Etihad Stadium and remain on…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-were-preparing-mason-212740335.html"
+          "url": "https://sports.yahoo.com/soccer/articles/man-city-thrash-bradford-reach-220044934.html"
+        },
+        {
+          "headline": "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios",
+          "summary": "Only one NFL team has clinched a playoff berth so far, but that could change dramatically in Week 15 with seven more teams in position to punch their tickets",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-15-2026/"
         },
         {
           "headline": "LSU vacates win over UL Monroe amid RJ Luis Jr. fallout: Tigers move up in NET despite self-imposed penalty",
           "summary": "Despite the self-imposed penalty, LSU jumped from No. 9 to No.",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-basketball/news/lsu-vacates-win-over-ul-monroe-amid-rj-luis-jr-fallout/"
-        },
-        {
-          "headline": "Could we see Heisman winner Jeremiah Smith's 'dream come true' by playing with his cousin, Geno, in New York?",
-          "summary": "The Jets have the draft capital to make a significant trade up to get the star wide receiver",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/heisman-jeremiah-smiths-dream-come-true-playing-cousin-geno-new-york/"
         },
         {
           "headline": "Dylan Guenther scores in OT to give the Mammoth a 3-2 victory over the Avalanche",
@@ -873,28 +873,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Oscar Shortlists Analysis: What the First Results From Academy Members Tell Us (and Don’t)",
+          "summary": "The Hollywood Reporter's executive editor of awards coverage dissects all 12 shortlists.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/oscar-shortlists-analysis-results-academy-members-tell-us-dont-1236777301/"
+        },
+        {
+          "headline": "Oscar Predictions: The State of the Race After Shortlists in All 24 Categories",
+          "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not…",
+          "source": "Variety",
+          "url": "https://variety.com/lists/2027-oscars-predictions/"
+        },
+        {
           "headline": "‘Galileo’ Musical to Close After Five Weeks on Broadway",
           "summary": "“Galileo,” a rock musical about the late astronomer, will close after a shockingly short run on Broadway. The show, which began previews on Nov.",
           "source": "Variety",
           "url": "https://variety.com/2026/legit/news/broadways-galileo-musical-closing-five-weeks-1236975845/"
         },
         {
-          "headline": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) — Film News in Brief",
-          "summary": "The Princess Grace Foundation-USA will honor John Travolta with the Prince Rainier III Award, recognizing his contributions to the arts. Across his career, which spans more than five decades, Travolta has starred in films including “Pulp Fiction,” “Saturday Night Fever,” “Grease,” “Urban Cowboy” and “Hairspray.” He also co-founded The Jett Travolta…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/"
-        },
-        {
           "headline": "Karan Johar Celebrates 25 Years of ‘Kabhi Khushi Kabhie Gham’ With Startling Honesty: “I Don’t Know the Person Who Made This Movie”",
           "summary": "At the launch of a 'K3G' experience in London's Madame Tussauds wax sculpture museum, the Bollywood auteur gets candid about social media noise, expectations and Indian cinema's record-breaking year at the British box office.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/karan-johar-k3g-madame-tussauds-indian-cinema-uk-interview-1236777097/"
-        },
-        {
-          "headline": "Oscars 2027: Rwanda, Philippines Earn First-Ever International Feature Shortlist Spots",
-          "summary": "The pool of contenders has been narrowed from 104 to 15, including some countries' debuts on the shortlist.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/oscars-2027-first-international-feature-shortlist-rwanda-1236774838/"
         },
         {
           "headline": "'Misty Green' actor Rosalind Eleazar never expected to land a leading role",
@@ -908,6 +908,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Survivor 51’: Jeff Probst on What the ‘Open Era’ Really Means, Lewis’ Coin Flip Controversy and Why ‘Women Are Voting Women Out’",
+          "summary": "The first installment of the “Open Era” will come to an end on Wednesday night. The “Survivor 51” finale will see the final five — Mike Pinsky, Angelica “Jelly” Loblack, Sharonda Cox, Eric Macksoud and Devin Way — battle it out one last time for the $1 million prize.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/survivor-51-jeff-probst-finale-open-era-coin-flip-controversy-1236974654/"
+        },
         {
           "headline": "Hulu’s ‘Overkill: What Happened to Todd Stermer?’ Director on Shocking Epilogue: “This Was a First”",
           "summary": "With principal photography already wrapped, Dani Sloane found herself having to tackle what happened to Trenton Stermer too.",
@@ -931,12 +937,6 @@
           "summary": "Shawn Hatosy has joined the upcoming Peacock limited series “The Break-In,” Variety has learned. Hatosy will star alongside previously announced lead Elisabeth Moss.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603/"
-        },
-        {
-          "headline": "Skydance Finds ‘60 Minutes’ Ratings Declines Tied in Part to Audience’s View on CBS News Management",
-          "summary": "Audiences still like CBS News’ “60 Minutes.” They are, however, wary in some cases of the people setting the show’s signature stopwatch. Research conducted by CBS’ corporate parent, Skydance, found that around 9% of people who watched the venerable newsmagazine last season loyally were not watching the program’s current cycle, citing reasons that…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/"
         }
       ]
     },
@@ -957,10 +957,10 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/additional-companies-join-battle-fin-syn-1236777229/"
         },
         {
-          "headline": "Variety Announces Inaugural ‘Strictly Business: LIVE’ Podcast Studio at CES",
-          "summary": "Variety returns to CES this year with its inaugural “Strictly Business: LIVE” Podcast Studio, presented by EY, spotlighting leading voices from Skydance, Disney, NBCUniversal and more. Running Wednesday, Jan.",
+          "headline": "Variety Announces Inaugural ‘Strictly Business’ Podcast Studio at CES",
+          "summary": "Variety returns to CES this year with its inaugural “Strictly Business” Podcast Studio, presented by EY, spotlighting leading voices from Skydance, Disney, NBCUniversal and more. Running Wednesday, Jan.",
           "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/strictly-business-live-podcast-studio-ces-1236975192/"
+          "url": "https://variety.com/2026/biz/news/strictly-business-podcast-studio-ces-1236975192/"
         },
         {
           "headline": "Safehouse Pictures’ Joby Harold & Tory Tunnell Sign With WME",
@@ -981,10 +981,10 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Tinashe Says She ‘Looks at Someone Differently’ If They Use AI in the Studio: ‘The Whole Point Is to Be Creative’",
-          "summary": "She’s a pop star without AI. Tinashe slammed the use of AI in her Rolling Stone cover story on Tuesday (Dec.",
+          "headline": "Zach John King Gets Positive Creative Results From a Double Negative With ‘How to Not’: ‘I Have This Other Side to Me That I’m Proud Of’",
+          "summary": "When Zach John King reached No. 1 on Billboard’s Country Airplay chart dated Nov.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/"
+          "url": "https://www.billboard.com/music/country/zach-john-king-how-to-not-makin-tracks-1236407394/"
         },
         {
           "headline": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T16:43:28-05:00"
+  "updatedAt": "2026-12-15T17:16:56-05:00"
 }
