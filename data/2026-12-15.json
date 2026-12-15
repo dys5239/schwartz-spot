@@ -6,10 +6,16 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "summary": "Lyria 4, the latest version of Google's music-making AI , will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics…",
+          "headline": "AI is getting smarter — and better at hiding what it’s up to",
+          "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+        },
+        {
+          "headline": "Muse AI now has a Windows app",
+          "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September .",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
         },
         {
           "headline": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
@@ -24,12 +30,6 @@
           "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
         },
         {
-          "headline": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-          "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-        },
-        {
           "headline": "Nvidia reportedly pauses AI chip shipments to China",
           "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
           "source": "TechCrunch",
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "DC 'totally vulnerable to attack' without Trump’s arch, Justice Department says",
-          "summary": "“This is a Military and National Security Emergency,” the Justice Department brief declares.",
+          "headline": "Pre-Christmas Tube strikes called off after talks",
+          "summary": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Banned Nvidia chips now powering some Chinese defense projects",
+          "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+        },
+        {
+          "headline": "Dave's Killer Bread, other brands recalled over aluminum concerns",
+          "summary": "The recalled bread products may contain pieces of aluminum.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/dc-totally-vulnerable-attack-trumps-arch-justice-department/story?id=138943004"
+          "url": "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333"
         },
         {
-          "headline": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-          "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
-          "summary": "\"I think that we'll let the politicians make the political statements,\" Jared Kushner said Tuesday.",
+          "headline": "New York's Hochul announces $350 million in subway safety funds amid Jacky Liang's death",
+          "summary": "New York Gov. Kathy Hochul on Tuesday announced $350 million in subway safety funding in the wake of the deadly beating of 42-year-old Brooklyn chef Jacky Liang.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/"
+          "url": "https://www.cbsnews.com/video/new-yorks-hochul-announces-massive-subway-safety-fund-amid-jacky-liangs-death/"
         },
         {
-          "headline": "Investigators reveal how a dog helped lead to a cold case arrest",
-          "summary": "Adrean Capers was reported missing on March 28, 2020, and her remains were found in June.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/dog-cold-case-police-adrean-capers-murder-arrest/"
-        },
-        {
-          "headline": "Mother and children's arson deaths probably preventable, says coroner",
-          "summary": "Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.",
+          "headline": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+          "summary": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2132915297405596109",
+          "created_at": "2026-12-15T19:06:49.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Former NFL cornerback Tay Gowan took to social media to express regret over getting the COVID vaccine, saying he believed he'd be cut if he didn't get the shot.\n\nImagine feeling like your NFL career was on the line over a personal medical decision. https://t.co/84qTKpyaw9",
+          "url": "https://x.com/Outkick/status/2132915297405596109",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132913839209431043",
+          "created_at": "2026-12-15T19:01:01.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Here’s your Daily dose of Human Events with @JackPosobiec. Tune in every M-F at 2PM ET. @HumanEventsLive https://t.co/hBhMcRCoWk",
+          "url": "https://x.com/RealAmVoice/status/2132913839209431043",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132913520517767587",
+          "created_at": "2026-12-15T18:59:45.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Private companies will keep running 9 prisons and detention centers that the Trump administration bought for more than $3.9 billion, the Associated Press reports. The purchases are intended to expand immigrant detention capacity across the U.S. The arrangement has raised concerns",
+          "url": "https://x.com/Osint613/status/2132913520517767587",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132911846218703110",
+          "created_at": "2026-12-15T18:53:06.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "So much of the protest world is total BS. Check this out. People being paid to protest and handed signs! https://t.co/36Gc3soDG0",
+          "url": "https://x.com/ClayTravis/status/2132911846218703110",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2132910649848082868",
+          "created_at": "2026-12-15T18:48:21.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The Dow Jones Industrial Average extends losses to nearly -700 points on the day, now down -13% from its record high. https://t.co/MIcLBVHjkx",
+          "url": "https://x.com/KobeissiLetter/status/2132910649848082868",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2132910348093063530",
+          "created_at": "2026-12-15T18:47:09.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "GRAPHIC: Prosecutors have released court exhibit video of the fatal assault on Jie Cai Liang, a 42-year-old Chinese chef, at the Fort Hamilton Parkway subway station in Brooklyn. The footage shows youths punching and kicking Liang until he was unconscious, then stomping on his https://t.co/x0mqHhsbUC",
+          "url": "https://x.com/Osint613/status/2132910348093063530",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2132908805931344173",
           "created_at": "2026-12-15T18:41:01.000Z",
@@ -279,32 +339,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132886266664407163",
-          "created_at": "2026-12-15T17:11:27.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Lavrov: \"As President Putin said yesterday, Russia has never reneged on any of its agreements\" https://t.co/eW8ILy1rua",
-          "url": "https://x.com/Osint613/status/2132886266664407163",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132886230622712171",
           "created_at": "2026-12-15T17:11:19.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "BREAKING:\n\nThe Muslim owner of the Halal slaughter house in Orlando, Florida that I helped expose and report to authorities has just been arrested by US authorities after returning to the US. \n\nThis comes after multiple Muslim illegal aliens were arrested at Ali Meats where https://t.co/3lfkSA8rGa",
           "url": "https://x.com/LauraLoomer/status/2132886230622712171",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132885671656477035",
-          "created_at": "2026-12-15T17:09:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Footage: President Trump to G20 leaders:\n\nNobody at this table can want Iran to have a nuclear weapon.\n\nI'd almost say raise your hand, but I'm sort of nervous about doing that, because somebody might raise their hand. https://t.co/PcvNAehq6H https://t.co/4Mt67N4vj4",
-          "url": "https://x.com/Osint613/status/2132885671656477035",
           "verified": true,
           "verified_type": "blue"
         },
@@ -347,16 +387,6 @@
           "url": "https://x.com/Timcast/status/2132880693310988366",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2132878110747926898",
-          "created_at": "2026-12-15T16:39:03.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "😂 TRUMP TO G20 LEADERS: “OK, LET’S GO HOME!”\n\nAfter President Trump opens the floor for questions and is met with complete silence, he delivers a classic one-liner.\n\n“We can go home. Nobody has any. This is great. Worked out much better than I thought.”\n\nThen he turns to the https://t.co/NqDpl4S0zU",
-          "url": "https://x.com/RealAmVoice/status/2132878110747926898",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2132878095392620860",
@@ -509,26 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132850286960189655",
-          "created_at": "2026-12-15T14:48:29.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Travis got the last laugh!\nhttps://t.co/npafBm8ryJ",
-          "url": "https://x.com/Outkick/status/2132850286960189655",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2132848819171713424",
-          "created_at": "2026-12-15T14:42:39.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Global physical gold-backed ETFs recorded +4.0 tonnes in gold inflows last week, following +20 tonnes the week prior.\n\nDemand was led by European funds, which attracted +3.5 tonnes, followed by US funds, at +0.5 tonnes.\n\nGold ETFs are now on track for their 5th monthly https://t.co/Y3tzJp5M8Y",
-          "url": "https://x.com/KobeissiLetter/status/2132848819171713424",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132848239275565509",
           "created_at": "2026-12-15T14:40:21.000Z",
           "author_name": "Sport & State",
@@ -635,16 +645,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️We have the luxury of encountering the greatest stories of conviction already knowing how they end.\n\nWe encounter Noah knowing the flood will come.\n\nWe encounter David knowing the giant will fall.\n\nWe encounter Joan of Arc knowing a peasant girl will lead an army.\n\nNow return",
           "url": "https://x.com/_The_Prophet__/status/2132632015480774664",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132626697732166137",
-          "created_at": "2026-12-15T00:00:01.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "I've got the Jags -6.5 &amp; this SGP on @HardRockBet, the official sports betting partner of the Jaguars, for MNF. I like Jacksonville to bounce back from last week's collapse in Chicago, but I think the Steelers keep putting up points without Rodgers. Get this boosted on the app. https://t.co/R1o97PRrYU",
-          "url": "https://x.com/ClayTravis/status/2132626697732166137",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,16 +765,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
+          "summary": "\"I think that we'll let the politicians make the political statements,\" Jared Kushner said Tuesday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/"
+        },
+        {
           "headline": "Johnson says he leaves with \"no regrets\" in final speech as speaker",
           "summary": "Rep. Mike Johnson delivered his final address as House speaker on Tuesday, capping his time leading the chamber through what he called \"more than three of the most consequential years of our nation's history.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/mike-johnson-no-regrets-final-speech-house-speaker/"
-        },
-        {
-          "headline": "U.S. agrees to sell Turkey F-35s, Trump says",
-          "summary": "Turkey has been banned from the F-35 program since 2019.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
         },
         {
           "headline": "Trump puts himself at the center of G20 in Miami",
@@ -801,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-          "summary": "Longer-dated Treasury yields rose slightly following the latest producer price inflation report.",
+          "headline": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+          "summary": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+          "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html"
         },
         {
-          "headline": "Oracle pops 10% as analysts applaud earnings momentum",
-          "summary": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
+          "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+          "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+          "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
         },
         {
           "headline": "Senators press airlines over refunds for canceled flights",
@@ -837,34 +837,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Dylan Guenther scores in OT to give the Mammoth a 3-2 victory over the Avalanche",
-          "summary": "Dylan Guenther scored at 1:39 of overtime and the Utah Mammoth beat the Colorado Avalanche 3-2",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/dylan-guenther-scores-ot-give-mammoth-3-2-138931782"
-        },
-        {
-          "headline": "Nick Townsend drops 22 points in Stanford's 92-80 win over Northern Colorado",
-          "summary": "Nick Townsend scored 22 points and Julius Price added 21 to guide Stanford to a 92-80 win over Northern Colorado",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/nick-townsend-drops-22-points-stanfords-92-80-138931874"
-        },
-        {
-          "headline": "Austin Reaves scores 31, Lakers hold off Pelicans 111-103 without Luka Doncic",
-          "summary": "Austin Reaves had 31 points and 10 assists, Quentin Grimes added 19 points and the Los Angeles Lakers overcame Luka Doncic’s latest injury absence for a 111-103 victory over the New Orleans Pelicans",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/austin-reaves-scores-31-lakers-hold-off-pelicans-138932240"
-        },
-        {
-          "headline": "Browns' playoff odds per ESPN are over 60% after back-to-back Shedeur Sanders' wins",
-          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
+          "headline": "“They’re Prioritizing Their Disdain for Jake Dickert”: Former Heisman Winner Weighs in on Wake Forest’s CFP Coaching Decision",
+          "summary": "Wake Forest head coach Jake Dickert © Instagram (@/wakefootball) Jake Dickert has become public enemy No. 1 at Winston-Salem, after he decided to accept an offer to be Michigan’s next head coach.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/browns-playoff-odds-per-espn-183358169.html"
+          "url": "https://sports.yahoo.com/college-football/articles/prioritizing-disdain-jake-dickert-former-185817894.html"
         },
         {
-          "headline": "Multiple Sixers discuss possible Jaylen Brown return vs. Mavericks",
-          "summary": "ORLANDO, Fla. -- The Philadelphia 76ers dropped their fourth straight game as they fell to the Orlando Magic on Monday, but reinforcements could be on the way as star forward Jaylen Brown is targeting Thursday's matchup with the Dallas Mavericks as his return date.",
+          "headline": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton's win streak",
+          "summary": "Dylan Larkin scored in his fourth straight game and added two assists as the Montreal Canadiens downed Edmonton 4-1 to snap the Oilers’ seven-game winning streak Monday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/larkin-points-canadiens-top-oilers-4-1-snap-138930281"
+        },
+        {
+          "headline": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+          "summary": "Mikal Bridges scored a season-high 30 points and the New York Knicks held on for a 113-107 win over the Houston Rockets",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/mikal-bridges-scores-season-best-30-points-knicks-138931054"
+        },
+        {
+          "headline": "Lady Vols-Alabama A&M basketball game score prediction",
+          "summary": "Tennessee (10-3) will return to Food City Center on Tuesday for a nonconference basketball matchup against Alabama A&M (4-6). Tipoff between the Lady Vols and Bulldogs is scheduled for 7 p.m.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/multiple-sixers-discuss-possible-jaylen-182227647.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/lady-vols-alabama-m-basketball-190051810.html"
+        },
+        {
+          "headline": "Building a dream Rookies vs. Sophomores game for NBA All-Star Weekend: Cooper Flagg, Dylan Harper, more",
+          "summary": "Rookies vs. Sophomores will return as the format for the Rising Stars event at All-Star Weekend",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-rising-stars-rookies-vs-sophomores-game-cooper-flagg-dylan-harper/"
         }
       ]
     },
@@ -873,34 +873,34 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "2027 Oscars Shortlists Revealed",
+          "summary": "The Academy has announced contenders across 12 categories, including best original song and documentary and international feature.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-oscars-shortlists-1236777296/"
+        },
+        {
+          "headline": "Oscars Shortlists Announced in 12 Categories: ‘The Odyssey’ and ‘La Bola Negra’ Dominate",
+          "summary": "The Academy of Motion Picture Arts and Sciences has unveiled its shortlists in 12 categories for the 99th Oscars, offering the first official look at which films are still standing as awards season heads into the holidays. The lists narrow the field in animated short film, casting, cinematography, documentary feature, documentary short, international…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/"
+        },
+        {
+          "headline": "A Dinner With Inde Navarrette and Curry Barker: ‘Obsession’ Breakouts Talk ‘X-Men’ and the $1 Billion Ending He Got Wrong",
+          "summary": "Inde Navarrette shows up to dinner without eyebrows. Curry Barker notices right away.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/awards/inde-navarrette-curry-barker-obsession-ending-x-men-1236975381/"
+        },
+        {
           "headline": "AI-Realized Faith-Based Film Heading to Theaters in Industry First as ‘Mr. Unknown’ Lands Distribution (Exclusive)",
           "summary": "Lion Heart Distribution has acquired the TGA Productions film that features AI performers and environments, while the direction, writing and score were the product of human hands.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/"
         },
         {
-          "headline": "Ian McKellen Jokes About Not Understanding the Plot of ‘Avengers: Doomsday’; Russo Brothers Say He Loves ‘Poking Fun at the Process’",
-          "summary": "Ian McKellen is having some fun with reports that he doesn’t quite understand the plot of his newest movie, “Avengers: Doomsday.” The legendary actor is playing Magneto for the sixth time in the upcoming superhero sequel. In a recent interview, his fellow actor Channing Tatum talked about working with McKellen, saying, “We were about to […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/"
-        },
-        {
-          "headline": "“We Cannot Say Goodbye to Each Other”: Casey McQuiston Returns to ‘Red, White & Royal Blue’ With a Novella and Sequel Film",
-          "summary": "Writing 'The Private Correspondence' novella and upcoming sequel film releasing in February, the author found their characters had aged right alongside them, and that there was still a story left to tell.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/red-white-royal-blue-author-interview-sequel-novella-1236769915/"
-        },
-        {
           "headline": "'Misty Green' actor Rosalind Eleazar never expected to land a leading role",
           "summary": "Eleazar plays Louisa in the spy series Slow Horses , and the title character in Misty Green. \"I did have a notion that when I left drama school, that I can rule out getting the lead parts,\" she says.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/14/nx-s1-6078173/misty-green-actor-rosalind-eleazar-never-expected-to-land-a-leading-role"
-        },
-        {
-          "headline": "Europe Is Making More Films Than Ever. So Where Have All the Blockbusters Gone?",
-          "summary": "Europe had more than 3,500 theatrical releases last year but big hits, like Spain's 'La Bola Negra,' are rare.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/europe-making-more-films-but-fewer-la-bola-negra-level-hits-1236777116/"
         }
       ]
     },
@@ -909,16 +909,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "William DeSena & Tucker Bliss Developing Crime Drama ‘The Shore Of’ At FX",
+          "summary": "EXCLUSIVE: William DeSena and Tucker Bliss (Monster Factory) are developing the new crime drama The Shore Of at FX, sources close to production tell Deadline. DeSena and Bliss will serve as writers and executive producers of the project.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/fx-developing-tv-series-the-shore-of-1237247094/"
+        },
+        {
           "headline": "From ‘One Piece’ To ‘JoJo’s Bizarre Adventure’: The Broad Museum To Celebrate The Art Of Manga With Landmark Los Angeles Exhibition",
           "summary": "The Broad in downtown Los Angeles will host the Southern California debut of Art of Manga, the first large-scale exhibition in the Americas dedicated to exploring the Japanese art form and its global cultural influence, opening May 22 and running through October 10, 2027. The exhibition, which premiered at the de Young Museum in San […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/the-broad-art-of-manga-exhibition-los-angeles-2027-1237250935/"
-        },
-        {
-          "headline": "‘Harry Potter’ Premiere: HBO Urges Fans To Stay Away From London Event",
-          "summary": "Harry Potter fans will not be handed the keys to Hogwarts at the show’s London premiere. HBO has urged admirers of J.K.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-premiere-hbo-urges-fans-to-stay-away-1237250918/"
         },
         {
           "headline": "Dropout’s ‘Dimension 20’ Sets ‘Heroless’ Season: Mainly First-Timer Cast, Trailer and Release Date Revealed (EXCLUSIVE)",
@@ -981,16 +981,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Charli xcx Sends Fans Into a Frenzy With 2-Word Post As Beloved Project Turns 9",
-          "summary": "It seems Charli xcx just popped onto social media to wreak havoc on her fanbase with two simple words, with the British pop star appearing to tease a sequel to one of her most beloved projects nearly 10 years after it first came out. Related Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie…",
+          "headline": "Queen Latifah Returns to Host 2027 American Music Awards",
+          "summary": "Queen Latifah is set to host the 2027 American Music Awards. The show will air live coast to coast from the MGM Grand Garden Arena in Las Vegas on Sunday, May 30, at 8 p.m.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/charli-xcx-tease-pop-3-pop-2-turns-9-1236406956/"
+          "url": "https://www.billboard.com/music/awards/queen-latifah-host-2027-american-music-awards-1236407079/"
         },
         {
-          "headline": "The 40 Biggest Co-Headline Tours of All Time",
-          "summary": "Seeing your favorite artist on tour can be transcendent. Seeing two of your favorite artists on the same night?",
+          "headline": "Alanis Morissette Lawsuit Called ‘Ironic’ as Ex-Tour Manager Says Singer Owned Drugs in Gucci Bag",
+          "summary": "Alanis Morissette ’s former tour manager is hitting back hard against the singer for allegedly leveling “false accusations to selfishly protect her own phony public image.” Morissette sued Keren Urinov this past September, claiming the ex-tour manager was an “incompetent blackmailer” who had been threatening to report the artist for drug trafficking…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/top-tours-co-headliners-all-time/"
+          "url": "https://www.billboard.com/pro/alanis-morissette-lawsuit-response-tour-manager/"
         },
         {
           "headline": "Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T13:42:30-05:00"
+  "updatedAt": "2026-12-15T14:11:04-05:00"
 }
