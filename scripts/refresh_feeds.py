@@ -112,7 +112,7 @@ FEEDS: list[dict] = [
     {"url": "https://sports.yahoo.com/rss/", "source": "Yahoo Sports", "section": "sports"},
     {"url": "https://abcnews.go.com/abcnews/sportsheadlines", "source": "ABC News", "section": "sports"},
     {"url": "https://feeds.npr.org/1008/rss.xml", "source": "NPR", "section": "sports"},
-    {"url": "https://www.cbsnews.com/latest/rss/sports", "source": "CBS News", "section": "sports"},
+    # Editor (Dec 14): CBS News sports dropped (0 fresh items Sun Dec 13 and Mon Dec 14; newest Sat 7:55 PM).
     # Editor (Dec 7): BBC Sport's feed also carries a few bbc.co.uk/news/ and iPlayer
     # items ("I'm A Celebrity winner crowned ... featuring Rooney" held Sports 6 runs).
     # Prefer /sport/ articles (falls back to all items only if fewer than 2 match).
@@ -331,7 +331,7 @@ SPORTS_TEMPLATE_RE = re.compile(
     r"(?:[4-9]\d|1\d\d)-(?:[4-9]\d|1\d\d)( in [\w -]+)?$|"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+, [^,]+ lead [^,]+ to (an? )?"
     r"(?:[4-9]\d|1\d\d)-(?:[4-9]\d|1\d\d) (\S+ )?(win|victory) over [^,]+$|"
-    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? (first career |season-high |career-high )?(double-double|triple-double) "
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? ((first|1st) career |season-high |career-high )?(double-double|triple-double) "
     r"(help|helps|lead|leads|lift|lifts|power|powers|carry|carries|sends?) [^,]+ \d+-\d+|"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (has|had|scores|posts|totals) \d+ points, \d+ (rebounds|assists)"
     r"( and \d+ \w+)? (to (lead|help|lift|power|carry|guide|propel)|in|as|and) [^,]+ \d+-\d+|"
@@ -409,6 +409,7 @@ MEDIA_DEMOTE_CATEGORY_RE = re.compile(r"^Politics$", re.I)
 # wire feed and CBS MoneyWatch carry general news: "Rewriting the rules: How a
 # self-published author's novel became a NYT bestseller" (21 runs Dec 13),
 # Carney at the G20, UN climate talks, NPR's poetry interview (Dec 12).
+NEWS_CLIP_RE = re.compile(r"^watch:", re.I)  # Editor (Dec 14): News video-clip demotion
 ECON_TERMS_RE = re.compile(
     r"\b(econom\w*|markets?|stocks?|shares?|wall street|dow|nasdaq|s&p|invest\w*|fed|federal reserve|inflation"
     r"|pric\w+|rates?|interest|tax\w*|tariffs?|trade|trading|jobs?|unemployment|labor|wages?|pay|paid|salar\w*"
@@ -694,6 +695,46 @@ NEWS_FOOTBALL_PLAY_RE = re.compile(
 )
 
 
+# Editor (Dec 14, night): AP NFL features under ABC /Politics/wireStory/ kept
+# slipping past the nickname guard ("Injuries are growing concern for Bears
+# heading into a matchup with the Bills", "Ravens keep finding new ways to
+# lose in the same fashion"). AP summaries name the full team ("The Chicago
+# Bears", "the Baltimore Ravens"), so a full city + nickname name in headline
+# or summary marks a sports item. Politics guard only: in News the replay hit
+# real stories (athlete obituaries, a pitch-rigging verdict, a food-bank piece).
+_NFL_FULL = (
+    "Arizona Cardinals|Atlanta Falcons|Baltimore Ravens|Buffalo Bills|Carolina Panthers|Chicago Bears|"
+    "Cincinnati Bengals|Cleveland Browns|Dallas Cowboys|Denver Broncos|Detroit Lions|Green Bay Packers|"
+    "Houston Texans|Indianapolis Colts|Jacksonville Jaguars|Kansas City Chiefs|Las Vegas Raiders|"
+    "Los Angeles Chargers|Los Angeles Rams|Miami Dolphins|Minnesota Vikings|New England Patriots|"
+    "New Orleans Saints|New York Giants|New York Jets|Philadelphia Eagles|Pittsburgh Steelers|"
+    "San Francisco 49ers|Seattle Seahawks|Tampa Bay Buccaneers|Tennessee Titans|Washington Commanders"
+)
+_NBA_FULL = (
+    "Atlanta Hawks|Boston Celtics|Brooklyn Nets|Charlotte Hornets|Chicago Bulls|Cleveland Cavaliers|"
+    "Dallas Mavericks|Denver Nuggets|Detroit Pistons|Golden State Warriors|Houston Rockets|Indiana Pacers|"
+    "Los Angeles Clippers|Los Angeles Lakers|Memphis Grizzlies|Miami Heat|Milwaukee Bucks|"
+    "Minnesota Timberwolves|New Orleans Pelicans|New York Knicks|Oklahoma City Thunder|Orlando Magic|"
+    "Philadelphia 76ers|Phoenix Suns|Portland Trail Blazers|Sacramento Kings|San Antonio Spurs|"
+    "Toronto Raptors|Utah Jazz|Washington Wizards"
+)
+_NHL_MLB_FULL = (
+    "Anaheim Ducks|Boston Bruins|Buffalo Sabres|Calgary Flames|Carolina Hurricanes|Chicago Blackhawks|"
+    "Colorado Avalanche|Columbus Blue Jackets|Dallas Stars|Detroit Red Wings|Edmonton Oilers|Florida Panthers|"
+    "Minnesota Wild|Montreal Canadiens|Nashville Predators|New Jersey Devils|New York Islanders|"
+    "New York Rangers|Ottawa Senators|Philadelphia Flyers|Pittsburgh Penguins|San Jose Sharks|"
+    "Seattle Kraken|St\\. Louis Blues|Tampa Bay Lightning|Toronto Maple Leafs|Utah Mammoth|"
+    "Vancouver Canucks|Vegas Golden Knights|Washington Capitals|Winnipeg Jets|"
+    "Baltimore Orioles|Boston Red Sox|New York Yankees|Tampa Bay Rays|Toronto Blue Jays|Chicago White Sox|"
+    "Cleveland Guardians|Detroit Tigers|Kansas City Royals|Minnesota Twins|Houston Astros|Los Angeles Angels|"
+    "Seattle Mariners|Texas Rangers|Atlanta Braves|Miami Marlins|New York Mets|Philadelphia Phillies|"
+    "Washington Nationals|Chicago Cubs|Cincinnati Reds|Milwaukee Brewers|Pittsburgh Pirates|"
+    "St\\. Louis Cardinals|Arizona Diamondbacks|Colorado Rockies|Los Angeles Dodgers|San Diego Padres|"
+    "San Francisco Giants"
+)
+NEWS_FULL_TEAM_RE = re.compile(r"\b(" + _NFL_FULL + "|" + _NBA_FULL + "|" + _NHL_MLB_FULL + r")\b")
+
+
 def is_sports_item(story: dict) -> bool:
     if SPORTS_URL_RE.search(story.get("url") or ""):
         return True
@@ -789,6 +830,8 @@ def off_rules(story: dict, section: str) -> bool:
     if is_junk(story):
         return True
     if section == "news" and JUNK_NEWS_RE.search(head):
+        return True
+    if section == "politics" and NEWS_FULL_TEAM_RE.search(f"{story.get('headline') or ''} {story.get('summary') or ''}"):
         return True
     if section in ("news", "politics") and is_sports_item(story):
         return True
@@ -1399,6 +1442,12 @@ def pick_section(
         political = [s for s in fresh + stale if any(MEDIA_DEMOTE_CATEGORY_RE.search(c) for c in s.get("categories") or [])]
         fresh = [s for s in fresh if s not in political]
         stale = [s for s in stale if s not in political] + political
+    if section_id == "news":
+        # Editor (Dec 14): "WATCH:" video clips (mostly soft ABC features: viral
+        # moments, premieres, makeovers) rank after written news (demoted, not dropped).
+        clips = [s for s in fresh + stale if NEWS_CLIP_RE.search(s.get("headline") or "")]
+        fresh = [s for s in fresh if s not in clips]
+        stale = [s for s in stale if s not in clips] + clips
     if section_id == "economy":
         off_topic = [s for s in fresh + stale if not ECON_TERMS_RE.search(f"{s.get('headline') or ''} {s.get('summary') or ''}")]
         fresh = [s for s in fresh if s not in off_topic]
