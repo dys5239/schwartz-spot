@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        },
+        {
+          "headline": "Democrats want to tax AI data centers as utility bills climb",
+          "summary": "New legislation would tax data centers based on their energy use, potentially raising hundreds of millions of dollars.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/"
+        },
+        {
           "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
           "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
           "source": "TechCrunch",
@@ -22,18 +34,6 @@
           "summary": "The Trump administration has launched a new initiative to monitor how artificial intelligence is reshaping the U.S. economy",
           "source": "ABC News",
           "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
-        },
-        {
-          "headline": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-        },
-        {
-          "headline": "Photoshop and Lightroom will let you disable generative AI",
-          "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
         }
       ]
     },
@@ -48,28 +48,28 @@
           "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC"
         },
         {
-          "headline": "Florida couple charged after pet raccoon kills baby at nursery",
-          "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+          "headline": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
-          "summary": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/"
-        },
-        {
-          "headline": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
-          "summary": "The White House has not released its own readout of the Trump-Xi meeting.",
+          "headline": "$200M in stolen Nvidia chips recovered in California, police say",
+          "summary": "Two men were arrested in connection with the alleged theft, police said.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+          "url": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436"
         },
         {
-          "headline": "Police find over 200 pounds of cocaine hidden in fake onions",
-          "summary": "The cocaine was transported ​alongside real onions from Barcelona's port to ​the province of ​Valencia by a logistics company.",
+          "headline": "Supreme Court won't intervene in fight over transgender athlete policy",
+          "summary": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/fake-onions-cocaine-spain-barcelona-valencia/"
+          "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/"
+        },
+        {
+          "headline": "Soldier on trial for Polymarket bets concedes he received classified information",
+          "summary": "Gannon Van Dyke, on trial after betting on Polymarket about the operation that ousted Nicolas Maduro, conceded that he received classified information about the raid.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/soldier-trial-polymarket-bets-concedes-received-classified-information/story?id=138975859"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133264056345878737",
+          "created_at": "2026-12-16T18:12:39.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Neuralink https://t.co/KznPBG9xpC",
+          "url": "https://x.com/elonmusk/status/2133264056345878737",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133262547189199070",
+          "created_at": "2026-12-16T18:06:40.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Big news for Utah. Dampier should have won the Heisman Trophy this year. https://t.co/c0EYgBeHts",
+          "url": "https://x.com/ClayTravis/status/2133262547189199070",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133261739789865164",
+          "created_at": "2026-12-16T18:03:27.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli Prime Minister Gadi Eisenkot held a phone call with French President Emmanuel Macron.\n\nOn Lebanon, Eisenkot stressed the need to disarm Hezbollah. He thanked France for helping create an opportunity for a new future in Lebanon.\n\nThe two also covered Israel and France",
+          "url": "https://x.com/Osint613/status/2133261739789865164",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133261507857461515",
+          "created_at": "2026-12-16T18:02:32.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NOW: FBI AND FED PROSECUTORS IN NY BRINGING FED CHARGES AGAINST TWO MEN FOR VIOLENT SUBWAY ATTACK\n\nNBC is reporting that both men are criminals and charges are coming.\n\nIt is about time NYC stand up to crime and Mamdani.\n\nhttps://t.co/rCUoGOnopN",
+          "url": "https://x.com/RealAmVoice/status/2133261507857461515",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133261374096552263",
+          "created_at": "2026-12-16T18:02:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: MicroStrategy stock, $MSTR, extends losses to -9% on the day, now trading at its lowest level since February 2024.\n\nThe stock is now down -65% this year and -90% from its record high.\n\nThe company’s Bitcoin position is now down nearly -$27 billion. https://t.co/9AsF5oasBl",
+          "url": "https://x.com/KobeissiLetter/status/2133261374096552263",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133261160518738018",
+          "created_at": "2026-12-16T18:01:09.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "The SNL sketch that never happened 😂\nhttps://t.co/cyo2lKKr4o",
+          "url": "https://x.com/elonmusk/status/2133261160518738018",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133260514931220574",
+          "created_at": "2026-12-16T17:58:35.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "\"Why would I not come back to this place?\" \n\nHeisman runner-up Devon Dampier is running it back at Utah in 2027. @StephOtey caught up with the Utes QB on his loyalty to Salt Lake City, his coach, and chasing a title in the CFP:\nhttps://t.co/qUd0wq4R6Z",
+          "url": "https://x.com/SportNState/status/2133260514931220574",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133258880209874966",
+          "created_at": "2026-12-16T17:52:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "\"The Fed does not have a pump your bags mandate\"\n\nRenaissance Macro's Neil Dutta says the bigger emergency for the Fed is inflation drifting further from target, not a stock market that's down about 10%\n\nHis path is a hike in January, then a \"hawkish hike\" in March with a few https://t.co/6k01mJTaYX",
+          "url": "https://x.com/_Investinq/status/2133258880209874966",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133258047455728051",
+          "created_at": "2026-12-16T17:48:47.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "@StephOtey MORE:\n\nhttps://t.co/qUd0wq4R6Z",
+          "url": "https://x.com/SportNState/status/2133258047455728051",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133257927477666218",
+          "created_at": "2026-12-16T17:48:18.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "SPIDA IS COMING BACK 🕸️\n\n“Why would I not come back to this place?” he said. “It’s been amazing to me. They’ve done everything right in my two years here,\" Devon Dampier tells @StephOtey https://t.co/b0caGkT2Ke",
+          "url": "https://x.com/SportNState/status/2133257927477666218",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2133257002264740287",
           "created_at": "2026-12-16T17:44:37.000Z",
@@ -259,16 +359,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133243030740029451",
-          "created_at": "2026-12-16T16:49:06.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Low-flying Russian Geran-5 hit by a Ukrainian SAM over Zaporizhia Oblast. https://t.co/NvlBXgMEuE",
-          "url": "https://x.com/Osint613/status/2133243030740029451",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133242870366703932",
           "created_at": "2026-12-16T16:48:28.000Z",
           "author_name": "Clay Travis",
@@ -315,16 +405,6 @@
           "author_handle": "RealAmVoice",
           "text": "BREAKING: BANKS DENYING AMERICANS SERVICE BASED ON PERSONAL BELIEFS FOUND!\n\n“Americans do not need a bank’s permission to hold political views or religious beliefs.  ABUSE OF POWER.\"\n\n@USAttyPirro \n\nhttps://t.co/7e3JQHWi3V",
           "url": "https://x.com/RealAmVoice/status/2133240566825762840",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133239357909909641",
-          "created_at": "2026-12-16T16:34:31.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "YOU THOUGHT RUSSIAGATE WAS RULED OUT BY A JUDGE? WRONG! \"FRESH BRAND NEW CASE\"\n\n\"The 2016 leak is out the window, statue has expired. But if there is FRESH evidence of a leak, which THERE IS that occurred in 2017, and you can tie James Comey to it, you can bring a conspiracy case https://t.co/wKEsv6PQdA",
-          "url": "https://x.com/RealAmVoice/status/2133239357909909641",
           "verified": true,
           "verified_type": "business"
         },
@@ -399,36 +479,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133231427001167943",
-          "created_at": "2026-12-16T16:03:00.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "True https://t.co/YkAnfZKf7v",
-          "url": "https://x.com/elonmusk/status/2133231427001167943",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133230873373774111",
-          "created_at": "2026-12-16T16:00:48.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Neyland Stadium is the loudest stadium in the country. Good read on what that’s like. With a great defense, I think Neyland is worth ten points for the Vols this year. https://t.co/8BG0EBFCM9",
-          "url": "https://x.com/ClayTravis/status/2133230873373774111",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133230161286049800",
-          "created_at": "2026-12-16T15:57:58.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Agents will drive communication bandwidth requirements up by &gt;1000X. Bodes well for Starlink. https://t.co/1bnFz4N4fd",
-          "url": "https://x.com/elonmusk/status/2133230161286049800",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133227840934146224",
           "created_at": "2026-12-16T15:48:45.000Z",
           "author_name": "OutKick",
@@ -455,16 +505,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Market expectations for Bitcoin to fall below $40,000 by the end of 2026 rise to a 65% chance.\n\nMarkets now expect Bitcoin below $40,000 within the next 16 days. https://t.co/dZ7DaIRjC1",
           "url": "https://x.com/KobeissiLetter/status/2133227144968884731",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133223468124753966",
-          "created_at": "2026-12-16T15:31:22.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Bitcoin falls below $43,000 and ETH nears $1,300 as selling pressure continues in crypto markets.\n\nBitcoin is now officially down over -50% in 2026. https://t.co/OnkXqZNPG2",
-          "url": "https://x.com/KobeissiLetter/status/2133223468124753966",
           "verified": true,
           "verified_type": "business"
         },
@@ -529,16 +569,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133212613873967125",
-          "created_at": "2026-12-16T14:48:14.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Pat McAfee called Vols-Hawkeyes the “dirtiest Internet war” he’s ever seen. \n\nThe online rivalry has emerged with a $600+ price tag, making it the most-expensive first-round matchup in the CFP.\n\n✍️: @markjburns88 \nhttps://t.co/gXZTMxUcfH",
-          "url": "https://x.com/SportNState/status/2133212613873967125",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133205316401615030",
           "created_at": "2026-12-16T14:19:15.000Z",
           "author_name": "Matt Walsh",
@@ -565,16 +595,6 @@
           "author_handle": "glennbeck",
           "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/16/26 https://t.co/IRLKCFZwVq",
           "url": "https://x.com/glennbeck/status/2133199951425679425",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133197709901479944",
-          "created_at": "2026-12-16T13:49:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Headline retail sales were flat in November, but that's almost entirely a gas-price story. Gasoline station sales fell 5.3%, while everything outside autos and gas rose 0.7%. The control group that feeds GDP also rose 0.7%, beating the 0.4% consensus. A week after the Fed hiked, https://t.co/XSzSK9o8Sb",
-          "url": "https://x.com/_Investinq/status/2133197709901479944",
           "verified": true,
           "verified_type": "blue"
         },
@@ -709,32 +729,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132970523483414944",
-          "created_at": "2026-12-15T22:46:16.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Texas Tech’s CFP hopes may now depend on what happens in a courtroom.\n\nStarting QB Thomas Castellanos has been ruled ineligible just four days before the Red Raiders face Miami, and his legal team is already pursuing emergency relief in Texas.\n\n@ByGusWilson on the latest",
-          "url": "https://x.com/SportNState/status/2132970523483414944",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132953553325134158",
           "created_at": "2026-12-15T21:38:50.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "Barack Obama is now arguing that much of the “social cohesion” we remember in America was built by excluding voices that didn’t belong.\n\nWait... isn’t that exactly what his party and administration tried to do? I don’t remember feeling like my voice was “included” during Obama’s https://t.co/f7JGW1jJYS",
           "url": "https://x.com/glennbeck/status/2132953553325134158",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132945622957273107",
-          "created_at": "2026-12-15T21:07:19.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Thomas Castellanos Eligibility has @OnTiltShow ON TILT 🤯\n\nJoin the crew as they breakdown how the Red Raiders’ QB not being able to play would affect the CFP First Round:  https://t.co/kgOn3mlVZC",
-          "url": "https://x.com/SportNState/status/2132945622957273107",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
+          "summary": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/"
+        },
+        {
           "headline": "Supreme Court tosses finding that Alabama map was discriminatory",
           "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
           "source": "CBS News",
@@ -797,22 +803,16 @@
           "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
         },
         {
-          "headline": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-          "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
-        },
-        {
           "headline": "Supreme Court formally ends bitter Alabama redistricting fight",
           "summary": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715"
         },
         {
-          "headline": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
-          "summary": "The House passed a revised version of a college sports bill late Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules governing athlete compensation and transfers.",
+          "headline": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
+          "summary": "The Supreme Court on Wednesday took up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll.",
           "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-passes-college-sports-bill-international-athletes-coach-buyouts-rcna614888"
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230"
         }
       ]
     },
@@ -827,10 +827,10 @@
           "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
         },
         {
-          "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-          "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+          "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+          "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+          "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html"
         },
         {
           "headline": "Holiday boost for indie bookstores as James Patterson awards 600 stores with $500",
@@ -857,6 +857,18 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+          "summary": "Pape Thiaw was sacked by Senegal after their last-32 exit from the 2026 World Cup, when the Teranga Lions led Belgium 2-0 after 85 minutes but lost 3-2 after extra time [Getty Images] Pape Thiaw says he took his Senegal side off the pitch during the 2025 Africa Cup of Nations (Afcon) final because of both \"injustice\" and the need to protect his players…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/injustice-safety-behind-senegals-afcon-180352378.html"
+        },
+        {
+          "headline": "Best Padres Players By Jersey Number: 0-10",
+          "summary": "Sep 21, 2024; San Diego, California, USA; San Diego Padres shortstop Xander Bogaerts (2) rounds the bases after hitting a two-run home run against the Chicago White Sox during the second inning at Petco Park. Mandatory Credit: Orlando Ramirez… | Source: Lastwordonsports.com - Evan Mazza, Site Editor With no end in sight to MLB’s lockout, it feels like as…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/best-padres-players-jersey-number-180003041.html"
+        },
+        {
           "headline": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
           "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
           "source": "BBC Sport",
@@ -873,18 +885,6 @@
           "summary": "Katerina Mrazova scored twice in the shootout to lead the Ottawa Charge to a 3-2 win over the San Jose Sea Lions",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/mrazova-scores-shootout-charge-beat-sea-lions-3-138963639"
-        },
-        {
-          "headline": "Tage Thompson scores on a breakaway in OT and Sabres beat Flames 4-3 after blowing late lead",
-          "summary": "Tage Thompson scored on a breakaway with 1:56 left in overtime, lifting the Buffalo Sabres to a 4-3 win over the Calgary Flames",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/tage-thompson-scores-breakaway-ot-sabres-beat-flames-138963296"
-        },
-        {
-          "headline": "Texas Tech, Indiana finalizing nonconference matchups in 2028 and 2029",
-          "summary": "Curt Cignetti has drawn criticism over soft schedules in the past, but the Hoosiers' nonconference schedule is about to get much tougher",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-tech-indiana-nonconference-2028-2029/"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Colombia Named Country of Honor for 2027 Annecy Animation Festival",
+          "summary": "The South American country will showcase its emerging animation talent and growing production industry at the 2027 festival and MIFA market.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/colombia-2027-annecy-animation-festival-1236778336/"
+        },
         {
           "headline": "Making ‘Michael’: “You’ll Never Find the Guy to Play Him”",
           "summary": "Jaafar Jackson, who had zero acting experience, practiced dancing for months and slept in his pop-star uncle’s bed to bring about the highest grossing biopic of all time.",
@@ -911,12 +917,6 @@
           "url": "https://variety.com/2026/film/features/olivia-wilde-los-javis-the-invite-la-bola-negra-1236975797/"
         },
         {
-          "headline": "Nina Gold, Lynn Nottage, Nina Jacobson Among 2027 Artios Awards Honorees",
-          "summary": "Bob the Drag Queen, Jeff Hiller and Nick Mohammed will host the Los Angeles, New York and London Ceremonies held by the Casting Society, which has named 'Being Heumann,' 'Club Kid' and 'Michael' among its film nominees.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-csa-artios-awards-nominees-1236777568/"
-        },
-        {
           "headline": "Mike Leigh offers a master class in compassion in 'Tender Loving Care'",
           "summary": "Tender Loving Care. '/> Leigh's latest — and likely last — film centers on two London social workers who look after those in need while confronting their own family issues.",
           "source": "NPR",
@@ -929,34 +929,34 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Maxton Hall’ Season 3 Stars Harriet Herbig-Matten and Damian Hardung Unpack That Emotional Lake Scene",
+          "summary": "The Prime Video series' co-stars talk about shooting Ruby's fear-conquering moment in their first week of production, plus the apartment fight that put the couple's future to the test.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/maxton-hall-season-3-lake-apartment-scenes-interview-1236778310/"
+        },
+        {
+          "headline": "Fox Creator Studios Launches Five Digital-First Shows Featuring Top Brands Positioned as ‘Co-Stars’",
+          "summary": "Fox Creator Studios and Fox Advertising are about to level up the concept of brand integration in content. The Fox Corp.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/fox-creator-studios-food-theorists-josh-richards-1236973958/"
+        },
+        {
+          "headline": "Judith Light Joins ‘The Retrievals’ Series at Netflix (EXCLUSIVE)",
+          "summary": "Judith Light has been cast in the upcoming Netflix series adaptation of “The Retrievals” podcast, Variety has learned exclusively. Light joins an expansive cast that includes Jessica Chastain, Emilia Jones, Amy Ryan, Fabien Frankel, Arian Moayed, Will Harrison, Adepero Oduye, Liam Oh, and Story Walker.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/judith-light-the-retrievals-series-netflix-1236976730/"
+        },
+        {
           "headline": "‘Shrinking’ Star Christa Miller Signs With UTA",
           "summary": "EXCLUSIVE: United Talent Agency has signed actress Christa Miller for representation in all areas. She was previously repped by IAG.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/shrinking-star-christa-miller-signs-with-uta-1237251933/"
         },
         {
-          "headline": "Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere",
-          "summary": "Author J.K. Rowling isn't in attendance, but that hasn't stopped a group from gathering outside what HBO hopes will still be a spellbinding event in London's Leicester Square.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-protestors-harry-potter-world-premiere-1236778185/"
-        },
-        {
-          "headline": "Society of Composers & Lyricists Lays Down 2027 SCL Awards Nominations",
-          "summary": "We have the nominees for the Society of Composers & Lyricists’ eighth annual SCL Awards, which will be handed out in February. See the full list of seven categories spanning film and TV below.",
+          "headline": "Trans Rights Protest Bubbles Up Next To Red Carpet For ‘Harry Potter’ Series Premiere; See Videos",
+          "summary": "A small protest has bubbled up ahead of the London premiere of HBO’s Harry Potter and the Philosopher’s Stone series. Around a dozen trans rights protesters have positioned themselves near the entrance to the Leicester Square red carpet with placards and a megaphone.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/scl-awards-2027-nominations-list-1237252158/"
-        },
-        {
-          "headline": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC",
-          "summary": "Miranda Cosgrove has been cast in “Happy Jack,” AMC’s upcoming multi-cam sitcom starring Charlie Sheen and Martin Sheen. Cosgrove will play Kate Chambers, Jack’s (Charlie) youngest daughter.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/"
-        },
-        {
-          "headline": "CAA Signs NASCAR Racer, Model Toni Breidinger",
-          "summary": "CAA has signed Toni Briedinger, a pioneering NASCAR racer and model, in a new representation pact. Breidinger, 27 years old, has been racing since she was nine, starting off in go-karts before moving to open-wheel competition and, subsequently, NASCAR, by age 21.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/caa-nascar-racer-model-toni-breidinger-1236973765/"
+          "url": "https://deadline.com/2026/12/harry-potter-series-premiere-red-carpet-trans-protest-1237252212/"
         }
       ]
     },
@@ -1001,16 +1001,22 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "15 MF DOOM Songs for Your ‘Avengers: Doomsday’ Playlist",
-          "summary": "MF DOOM has been keeping Doctor Doom’s name and likeness at the top of mind of rap fans since he decided to put on the mask in 1999. Once known as Zev Love X, he was in the rap group KMD when his brother, DJ Subroc, was hit by a car in 1993.",
+          "headline": "BTS Storm the Stage, ARMY Goes Nuts in Electric Preview of ‘BTS World Tour ARIRANG in New Jersey’: Watch",
+          "summary": "BTS are in their high-energy mode in the electric teaser for BTS World Tour ‘ARIRANG’ in New Jersey . The one-minute preview of the video chronicles the septet’s two-night stand at MetLife Stadium in East Rutherford, N.J.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/mf-doom-songs-avengers-doomsday-playlist/"
+          "url": "https://www.billboard.com/music/pop/bts-preview-world-tour-arirang-in-new-jersey-watch-1236407871/"
         },
         {
-          "headline": "Bruno Mars, Olivia Dean, Bad Bunny & More Power the Year-End Movement Mix: See the Playlist",
-          "summary": "From the early morning rush of New York City to the sun-soaked streets of Los Angeles, movement takes on a different rhythm across America. It’s the familiar chorus that carries you through the final stretch, the bass line that makes you pick up the pace and the song you’ve had on repeat all year.",
+          "headline": "50 Cent Teases Eminem’s ‘New Album Is Crazy’: ‘You Are Gonna Bug Out’",
+          "summary": "50 Cent wants people to remember the name — and that name is, of course, Eminem . Related Eminem Surpasses 400 Million RIAA Certified Units, Including 7 Diamond Records 50 Cent Says Eminem Has a New Album on the Way: ‘He’s Preparing His Presentation’ 50 Cent Tells Travis Kelce That Eminem Is Still His ‘Favorite White Boy’ The “In Da Club” rapper reminded…",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/features/the-year-end-movement-mix-see-the-playlist-1236407783/"
+          "url": "https://www.billboard.com/music/rb-hip-hop/50-cent-teases-eminem-new-album-is-crazy-1236408004/"
+        },
+        {
+          "headline": "Mdou Moctar Sets Solo U.S. Tour Dates",
+          "summary": "Shows in the South and Midwest kick off in February",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/"
         },
         {
           "headline": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
@@ -1023,15 +1029,9 @@
           "summary": "Capitol Records has also issued a statement: “Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms”",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/"
-        },
-        {
-          "headline": "Sex Pistols Guitarist Steve Jones Hospitalized",
-          "summary": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-16T12:47:56-05:00"
+  "updatedAt": "2026-12-16T13:14:11-05:00"
 }
