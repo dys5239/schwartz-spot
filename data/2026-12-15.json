@@ -42,10 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-          "summary": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+          "headline": "2 hurt after hammer attack in NYC subway station, police say",
+          "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/"
+        },
+        {
+          "headline": "Trump closes G20 summit by defending relationship with Putin",
+          "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
@@ -60,12 +66,6 @@
           "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
         },
         {
-          "headline": "A look back at the moments that defined AI in 2026",
-          "summary": "CBS News contributor Patrick McGee looks back at the moments that shaped AI in 2026, from the Nvidia scandal to backlash against OpenAI for its approach to safety.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/a-look-back-at-the-moments-that-defined-ai-policy-in-2026/"
-        },
-        {
           "headline": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
           "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
           "source": "BBC News",
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133036766990856511",
+          "created_at": "2026-12-16T03:09:29.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Final hand\n\nAmazing good fun\n\nGood playing with everybody https://t.co/LtZa9lFVPh",
+          "url": "https://x.com/Timcast/status/2133036766990856511",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133036722326061065",
+          "created_at": "2026-12-16T03:09:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Six people were killed in a house explosion and fire in Acton, Maine earlier today. https://t.co/XgoGPVpEpc",
+          "url": "https://x.com/Osint613/status/2133036722326061065",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133034360563724646",
+          "created_at": "2026-12-16T02:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TURNING POINT TONIGHT https://t.co/xRUw7lpYVF",
+          "url": "https://x.com/RealAmVoice/status/2133034360563724646",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133033438274015277",
+          "created_at": "2026-12-16T02:56:16.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "JAHIEM WHITE 80 YARDS ✌️\n\nIdc what anyone says, bowl games are the best  https://t.co/nYgPLZMRbI",
+          "url": "https://x.com/Outkick/status/2133033438274015277",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133031374647148721",
+          "created_at": "2026-12-16T02:48:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The market's favorite \"safe\" trade might be the actual bubble\n\nEvercore's Julian Emanuel says consumer staples are trading at 45, 50 and 55 times earnings while tech trades below the S&amp;P 500 for only the second time in 30 years\n\nAsked if the bubble is in $WMT going into 2027, his https://t.co/H9nSFK9gwX",
+          "url": "https://x.com/_Investinq/status/2133031374647148721",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133030688261603799",
+          "created_at": "2026-12-16T02:45:20.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Cashed 22nd in the WSOP Paradise Collosus for $24,500\n\nNot bad for one day of work https://t.co/Mng3ziDafO",
+          "url": "https://x.com/Timcast/status/2133030688261603799",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133030635078049834",
+          "created_at": "2026-12-16T02:45:07.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A fire was reported at SpaceX’s Massey Outpost testing facility in Starbase, Texas, near Ship 45, which began cryogenic testing on Monday. https://t.co/YgQNqwBrNO",
+          "url": "https://x.com/Osint613/status/2133030635078049834",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2133028833892639079",
           "created_at": "2026-12-16T02:37:58.000Z",
@@ -219,16 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133008494789812343",
-          "created_at": "2026-12-16T01:17:09.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: “Zero A.D.” takes the No. 1 spot at the weekend box office with a $14 million debut, marking Angel Studios’ first-ever film to top the box office.\n\nA major milestone for faith-based filmmaking. https://t.co/A9cdzZuhoH",
-          "url": "https://x.com/RealAmVoice/status/2133008494789812343",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133005923287502916",
           "created_at": "2026-12-16T01:06:56.000Z",
           "author_name": "SightBringer",
@@ -359,16 +419,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132987333607587869",
-          "created_at": "2026-12-15T23:53:03.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Texas Tech QB Thomas Castellanos has lost his eligibility following a Kentucky appeals court ruling, just days before they face Miami in the College Football Playoff.\n\nNow, the Red Raiders are racing against the clock to get their starting quarterback back on the field.\n\n✍️:",
-          "url": "https://x.com/Outkick/status/2132987333607587869",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2132987272383594608",
           "created_at": "2026-12-15T23:52:49.000Z",
           "author_name": "Laura Loomer",
@@ -465,16 +515,6 @@
           "author_handle": "elonmusk",
           "text": "Electricity generation is a good proxy for industrial might https://t.co/n5sFv32sHh",
           "url": "https://x.com/elonmusk/status/2132976188541022464",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132975889935733128",
-          "created_at": "2026-12-15T23:07:35.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Crazy https://t.co/bk4nh9FE1U",
-          "url": "https://x.com/Timcast/status/2132975889935733128",
           "verified": true,
           "verified_type": "blue"
         },
@@ -599,42 +639,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132956208038355331",
-          "created_at": "2026-12-15T21:49:23.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: The Nasdaq has officially erased all of its 2026 gains, closing down 0.6% for the year.",
-          "url": "https://x.com/Osint613/status/2132956208038355331",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132953553325134158",
           "created_at": "2026-12-15T21:38:50.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "Barack Obama is now arguing that much of the “social cohesion” we remember in America was built by excluding voices that didn’t belong.\n\nWait... isn’t that exactly what his party and administration tried to do? I don’t remember feeling like my voice was “included” during Obama’s https://t.co/f7JGW1jJYS",
           "url": "https://x.com/glennbeck/status/2132953553325134158",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132951886411997265",
-          "created_at": "2026-12-15T21:32:12.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "At least one person is dead and three others injured following a shooting at a shopping center in Charleston, South Carolina, according to WCBD. https://t.co/PeSd68eJC8",
-          "url": "https://x.com/Osint613/status/2132951886411997265",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132950443055559069",
-          "created_at": "2026-12-15T21:26:28.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "POLE SHIFT FEARS, New Report Says Magnetosphere WEAKENING https://t.co/pnciyiRWIF",
-          "url": "https://x.com/Timcast/status/2132950443055559069",
           "verified": true,
           "verified_type": "blue"
         },
@@ -647,16 +657,6 @@
           "url": "https://x.com/KobeissiLetter/status/2132950054239613319",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2132948064625418702",
-          "created_at": "2026-12-15T21:17:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Foreign investors were net sellers of US long-term securities in October, a net $29.1B, and private buyers alone shed $20.3B of Treasury notes and bonds, per Treasury's TIC report out this afternoon. The slower-moving number is the one I'd watch: private foreign net buying of US https://t.co/JivfzmO2CN",
-          "url": "https://x.com/_Investinq/status/2132948064625418702",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2132945622957273107",
@@ -821,6 +821,12 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+          "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+        },
+        {
           "headline": "Here's how big a pay hike most U.S. workers can expect in 2027",
           "summary": "Pay raises in 2027 are likely to be similar to this year's merit increases, according to a recent survey of employers' compensation plans.",
           "source": "CBS News",
@@ -831,12 +837,6 @@
           "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
-        },
-        {
-          "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-          "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
         },
         {
           "headline": "Brazil, Canada and Mexico agree to deepen trade ties and fight organized crime",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Baye Ndongo, Naithan George propel Pittsburgh to 93-67 victory over Drexel",
-          "summary": "PITTSBURGH (AP) — Baye Ndongo scored 28 points and joined Naithan George with a double-double to help Pittsburgh pull away for a 93-67 victory over Drexel on Tuesday night. Ndongo made 12 of 16 shots with a 3-pointer and 3 of 4 free throws, adding 11 rebounds and four blocked shots on the way to his sixth double-double this season.",
+          "headline": "Recap: OKC Blue have meltdown in 96-92 loss to Laketown Squadron",
+          "summary": "The OKC Blue suffered a heartbreaker in their 96-92 loss to the Laketown Squadron on Tuesday. The road defeat dropped their record to 4-10 in the 2026-27 G League regular season.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/baye-ndongo-naithan-george-propel-023642600.html"
+          "url": "https://sports.yahoo.com/nba/articles/recap-okc-blue-meltdown-96-030222903.html"
         },
         {
-          "headline": "No. 16 UConn men’s basketball stings Delaware State, 97-54",
-          "summary": "HARTFORD, CONNECTICUT - DECEMBER 15: Braylon Mullins #24 of the Connecticut Huskies is defended by Joshua Obiora #24 of the Delaware State Hornets during the first half of the NCAA men's basketball game at PeoplesBank Arena on December 15, 2026 in Hartford, Connecticut. (Photo by Joe Buglewicz/Getty Images) | Getty Images The No.",
+          "headline": "Erik Karlsson scores early empty-netter as Penguins beat Lightning 5-2 to sweep home-and-home set",
+          "summary": "PITTSBURGH (AP) — Erik Karlsson had a goal and an assist, with the goal coming on perhaps one of the earliest empty-net scores in recent memory, as the Pittsburgh Penguins breezed past the Tampa Bay Lightning 6-2 on Tuesday night. Karlsson's fourth goal of the season came 52 seconds into the third period when Tampa Bay — somewhat bizarrely — opted to…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-16-uconn-men-basketball-022625427.html"
+          "url": "https://sports.yahoo.com/nhl/articles/erik-karlsson-scores-early-empty-025920233.html"
         },
         {
           "headline": "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T21:42:06-05:00"
+  "updatedAt": "2026-12-15T22:10:19-05:00"
 }
