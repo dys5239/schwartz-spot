@@ -42,10 +42,10 @@
       "title": "News",
       "stories": [
         {
-          "headline": "2 hurt after hammer attack in NYC subway station, police say",
-          "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/"
+          "headline": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+          "summary": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
         },
         {
           "headline": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
@@ -54,10 +54,10 @@
           "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713"
         },
         {
-          "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+          "headline": "2 hurt after hammer attack in NYC subway station, police say",
+          "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/"
         },
         {
           "headline": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133058151599735144",
+          "created_at": "2026-12-16T04:34:28.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Your boy who swears he’s not drunk  https://t.co/6rulyJLzN1",
+          "url": "https://x.com/Outkick/status/2133058151599735144",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133049632443822343",
           "created_at": "2026-12-16T04:00:37.000Z",
@@ -245,16 +255,6 @@
           "author_handle": "RealAmVoice",
           "text": "VINCE BUTTA TAKES AIM AT THE RENEWED PUSH FOR REPARATIONS\n\nVince Butta and @lfs6b react to Michigan’s Abdul El-Sayed backing reparations, questioning the political motivations behind the proposal and its potential cost to American taxpayers.\n\n“Who's going to pay for reparations? https://t.co/JCkYubZuG0",
           "url": "https://x.com/RealAmVoice/status/2133018345058234736",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133018207938093292",
-          "created_at": "2026-12-16T01:55:44.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "TULSA!\n\nBowl season is off to a HOT start https://t.co/zdofiX7M7c",
-          "url": "https://x.com/Outkick/status/2133018207938093292",
           "verified": true,
           "verified_type": "business"
         },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Bruce Branch III scores career-high 24 points to help No. 24 BYU beat Weber State 106-57",
-          "summary": "PROVO, Utah (AP) — Bruce Branch III scored 20 of his career-high 24 points in the first half to lead No. 24 BYU to a 106-57 victory over Weber State on Tuesday night.",
+          "headline": "Clemson beats South Carolina 66-57 behind Liutauras Lelevicius' 20 points",
+          "summary": "COLUMBIA, S.C. (AP) — Liutauras Lelevicius scored 20 points to lead Clemson to a 66-57 victory over South Carolina on Tuesday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/bruce-branch-iii-scores-career-041100076.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/clemson-beats-south-carolina-66-043138993.html"
         },
         {
-          "headline": "Matt Able scores career-high 28 against ex-teammates and North Carolina edges NC State 86-84",
-          "summary": "GREENSBORO, N.C. (AP) — Sophomore Matt Able scored a career-high 28 points against his former teammates and North Carolina held on for an 86-84 victory over N.C.",
+          "headline": "Sophomore Ian Inman has career night for Colorado in 99-79 victory over Cal Poly",
+          "summary": "BOULDER, Colo. (AP) — Sophomore Ian Inman came off the bench to sink eight 3-pointers and score 32 — both career highs — and Colorado went on to beat Cal Poly 99-79 on Tuesday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/matt-able-scores-career-high-041012788.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/sophomore-ian-inman-career-night-043118367.html"
         },
         {
           "headline": "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios",
@@ -875,16 +875,16 @@
           "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-15-2026/"
         },
         {
-          "headline": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton's win streak",
-          "summary": "Dylan Larkin scored in his fourth straight game and added two assists as the Montreal Canadiens downed Edmonton 4-1 to snap the Oilers’ seven-game winning streak Monday night",
+          "headline": "Dylan Guenther scores in OT to give the Mammoth a 3-2 victory over the Avalanche",
+          "summary": "Dylan Guenther scored at 1:39 of overtime and the Utah Mammoth beat the Colorado Avalanche 3-2",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/larkin-points-canadiens-top-oilers-4-1-snap-138930281"
+          "url": "https://abcnews.com/Sports/wireStory/dylan-guenther-scores-ot-give-mammoth-3-2-138931782"
         },
         {
-          "headline": "Coward scores career-high 44 as Grizzlies overcome Curry's 40 and beat Warriors 135-129",
-          "summary": "Cedric Coward scored a career-high 44 points and the Memphis Grizzlies overcame a 40-point night from Stephen Curry to beat the Golden State Warriors 135-129",
+          "headline": "Nick Townsend drops 22 points in Stanford's 92-80 win over Northern Colorado",
+          "summary": "Nick Townsend scored 22 points and Julius Price added 21 to guide Stanford to a 92-80 win over Northern Colorado",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/coward-scores-career-high-44-grizzlies-overcome-currys-138930779"
+          "url": "https://abcnews.com/Sports/wireStory/nick-townsend-drops-22-points-stanfords-92-80-138931874"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T23:18:38-05:00"
+  "updatedAt": "2026-12-15T23:45:18-05:00"
 }
