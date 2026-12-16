@@ -107,7 +107,7 @@ FEEDS: list[dict] = [
     {"url": "https://abcnews.go.com/abcnews/businessheadlines", "source": "ABC News", "section": "economy"},
     {"url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "source": "CNBC", "section": "economy"},
     # Sports (ESPN and official FOX Sports/FS1 RSS did not work from this box)
-    {"url": "https://feeds.foxnews.com/foxnews/sports", "source": "FOX News Sports", "section": "sports"},
+    # Editor (Dec 15): FOX News Sports dropped (0 fresh items Dec 14 and Dec 15).
     {"url": "https://www.cbssports.com/rss/headlines/", "source": "CBS Sports", "section": "sports"},
     {"url": "https://sports.yahoo.com/rss/", "source": "Yahoo Sports", "section": "sports"},
     {"url": "https://abcnews.go.com/abcnews/sportsheadlines", "source": "ABC News", "section": "sports"},
@@ -351,7 +351,9 @@ SPORTS_TEMPLATE_RE = re.compile(
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ never trailed (and|as|in) [^,]+ \d+-\d+|"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b).+ (each |both )?score \d+ (points )?and [^,]+ \d+-\d+$|"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|posts|totals|has) \d+ (points )?off (the )?bench to (help|lead|lift|power|carry|guide|propel|push|steer|spark) |"
-    r"\bpredicting upsets\b|^(nfl|nba|nhl|college football|cfb|week \d+) predictions\b|^[^:]+ vs\.? [^:]+ odds:|^[mw]bb recap:",
+    r"\bpredicting upsets\b|^(nfl|nba|nhl|college football|cfb|week \d+) predictions\b|^[^:]+ vs\.? [^:]+ odds:|^[mw]bb recap:|"
+    # Editor (Dec 15): Yahoo fan-site "Recap: OKC Blue have meltdown in 96-92 loss ..." (G League).
+    r"^recap: ",
     re.I,
 )
 # Editor (Nov 25): Billboard's "Duran Duran's Biggest Billboard Hits" list took the
@@ -428,6 +430,20 @@ SPONSORED_BYLINE_RE = re.compile(r"^(partner content|sponsored( content| post)?|
 TAG_RE = re.compile(r"<[^>]+>", re.S)
 WS_RE = re.compile(r"\s+")
 SENTENCE_RE = re.compile(r"(?<=[.!?])\s+")
+
+
+
+# Editor (Dec 15): AP auto score lines that end on a 30+ point margin with no ranked or
+# pro team ("South Dakota State beats Buena Vista 93-39", "... Brown downs Johnson &
+# Wales 98-52"). Close games, upsets and football scores (loser under 30) still pass.
+BLOWOUT_SCORE_RE = re.compile(r"\b(\d{2,3})-(\d{2,3})$")
+
+
+def is_blowout_template(head: str) -> bool:
+    m = BLOWOUT_SCORE_RE.search(head.strip())
+    if not m or min(int(m.group(1)), int(m.group(2))) < 30 or re.search(r"\bNo\. \d|#\d", head) or re.search(r"\b(" + PRO_NICKNAMES + r")\b", head, re.I):
+        return False
+    return abs(int(m.group(1)) - int(m.group(2))) >= 30
 
 
 def fail(message: str, code: int = 1) -> None:
@@ -837,6 +853,7 @@ def off_rules(story: dict, section: str) -> bool:
         return True
     if section == "sports" and (
         is_philly(story) or SPORTS_TEMPLATE_RE.search(head) or SPORTS_BETTING_RE.search(head)
+        or is_blowout_template(head)
     ):
         return True
     if section == "tv" and TV_OFF_RE.search(f"{story.get('url') or ''} {head}"):
