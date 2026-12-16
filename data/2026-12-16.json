@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
           "headline": "OpenAI thinks AI agents need to get simpler",
           "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and…",
           "source": "The Verge",
@@ -18,7 +24,7 @@
           "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
         },
         {
-          "headline": "Ramp’s valuation nearly doubles in six months with $3B raise",
+          "headline": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
           "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
@@ -28,12 +34,6 @@
           "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency…",
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-        },
-        {
-          "headline": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-          "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
         }
       ]
     },
@@ -48,28 +48,28 @@
           "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC"
         },
         {
-          "headline": "Former MP guilty of sexually assaulting staff member",
-          "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
+          "headline": "Florida couple charged after pet raccoon kills baby at nursery",
+          "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Supreme Court tosses finding that Alabama map was discriminatory",
-          "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
+          "headline": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
+          "summary": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/"
+          "url": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/"
         },
         {
-          "headline": "What can a Democrat-controlled Congress do with Trump in the White House?",
-          "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+          "headline": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+          "summary": "The White House has not released its own readout of the Trump-Xi meeting.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
         },
         {
-          "headline": "4 states sue AI companies to halt \"high-risk AI models\"",
-          "summary": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
+          "headline": "Police find over 200 pounds of cocaine hidden in fake onions",
+          "summary": "The cocaine was transported ​alongside real onions from Barcelona's port to ​the province of ​Valencia by a logistics company.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+          "url": "https://www.cbsnews.com/news/fake-onions-cocaine-spain-barcelona-valencia/"
         }
       ]
     },
@@ -78,6 +78,116 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133257002264740287",
+          "created_at": "2026-12-16T17:44:37.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Grok @Bot upgrades https://t.co/UVBTBNcNwS",
+          "url": "https://x.com/elonmusk/status/2133257002264740287",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133256984476692746",
+          "created_at": "2026-12-16T17:44:33.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "MORE: https://t.co/5pjX07ZUCv",
+          "url": "https://x.com/SportNState/status/2133256984476692746",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133256982132117906",
+          "created_at": "2026-12-16T17:44:33.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "BREAKING: Utah QB Devon Dampier will RETURN to Salt Lake City for the 2027 Season, he tells @StephOtey for Sport &amp; State 🕸️🤯\n\n\"There is no way I wouldn't want to come back.\"\n\nDampier has combined for 4,125 total yards and 45 touchdowns this season en route to a CFP bid: https://t.co/BryBYTIHju",
+          "url": "https://x.com/SportNState/status/2133256982132117906",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133255945283359150",
+          "created_at": "2026-12-16T17:40:25.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Cody Campbell says Texas Tech will play Castellanos no matter what court rulings are. Buckle up. This is what happens when there are no rules in college sports. https://t.co/6lXn0jCZ7f",
+          "url": "https://x.com/ClayTravis/status/2133255945283359150",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133253091499647222",
+          "created_at": "2026-12-16T17:29:05.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A tanker is sinking off Djibouti after an unknown projectile hit it. Multiple casualties aboard.\n\nUKMTO https://t.co/pOoKALiagn",
+          "url": "https://x.com/Osint613/status/2133253091499647222",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133252911908176265",
+          "created_at": "2026-12-16T17:28:22.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING NOW: MASSIVE AI POWERED CYBERATTACK ON US JUSTICE DEPT\n\n\"Exploiting a major vulnerability in Microsoft software per Forbes. Hackers reportedly accessed emergency communication system containing fed law enforcement phone numbers.\"\n\n@AndrewKolvet https://t.co/81MBCzdcuy",
+          "url": "https://x.com/RealAmVoice/status/2133252911908176265",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133251917434548568",
+          "created_at": "2026-12-16T17:24:25.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "\"He's going to play either way... at this point We’re \nleft with no choice\"\n\nTexas Tech booster Cody Campbell says Thomas Castellanos is going to play against Miami regardless of his eligibility ruling https://t.co/4u0zG2PZjx",
+          "url": "https://x.com/Outkick/status/2133251917434548568",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133251237038506287",
+          "created_at": "2026-12-16T17:21:43.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli Prime Minister Gadi Eisenkot and U.S. Ambassador Mike Huckabee discussed Eisenkot's upcoming meeting with President Donald Trump during talks today in Jerusalem. Regional security challenges and recent Middle East developments were also covered, according to the Prime https://t.co/UOgiapuIK2",
+          "url": "https://x.com/Osint613/status/2133251237038506287",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133251222199275728",
+          "created_at": "2026-12-16T17:21:39.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad https://t.co/Wz8Ad3wmxy",
+          "url": "https://x.com/SpaceX/status/2133251222199275728",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133250306645643503",
+          "created_at": "2026-12-16T17:18:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Homebuilder confidence just fell to its lowest level since April 2012\n\nThe NAHB/Wells Fargo index slipped to 24 in December, and anything under 50 means more builders see conditions as poor than good\n\nBuyer traffic sits at 16, tied for the weakest reading in 15 years outside the https://t.co/0gDw6VPBYl",
+          "url": "https://x.com/_Investinq/status/2133250306645643503",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133250116064850229",
+          "created_at": "2026-12-16T17:17:16.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JUST IN: DHS IS ENDING TEMPORARY protected status for SUDAN after 29 years \n\n@SecMullinDHS: TPS was designed to be temporary, but has instead come to be used as a de facto amnesty program. The Trump Administration is returning TPS to its original intent, which is temporary. In",
+          "url": "https://x.com/RealAmVoice/status/2133250116064850229",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133249914637602843",
           "created_at": "2026-12-16T17:16:28.000Z",
@@ -179,26 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133241768351289534",
-          "created_at": "2026-12-16T16:44:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "EshTech, an Israeli defense startup, plans to field its Drone Light laser with troops on at least two continents in the first half of 2027, CEO Erez Riahi told The Jerusalem Post. The system fires short, high-energy pulses that puncture hostile drones instead of holding a",
-          "url": "https://x.com/Osint613/status/2133241768351289534",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133240862750466472",
-          "created_at": "2026-12-16T16:40:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Fujairah Anchorage: new footage of one of the tankers hit there today. https://t.co/atEhYdUFOY https://t.co/sKcDufi61d",
-          "url": "https://x.com/Osint613/status/2133240862750466472",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133240800100089907",
           "created_at": "2026-12-16T16:40:15.000Z",
           "author_name": "Tim Pool",
@@ -255,26 +345,6 @@
           "author_handle": "Outkick",
           "text": "“When did we become a society that doesn’t protect our youngest, our most vulnerable, our children?”\n\n@dandakich reacts after the Supreme Court denied emergency relief to a Washington high school wrestler who alleges she was sexually assaulted by a transgender opponent. https://t.co/1DrplvvrIN",
           "url": "https://x.com/Outkick/status/2133237473404662004",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133237431172481424",
-          "created_at": "2026-12-16T16:26:51.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "George Washington just requested a fact-check.",
-          "url": "https://x.com/RealAmVoice/status/2133237431172481424",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133236665284182207",
-          "created_at": "2026-12-16T16:23:49.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: @JackPosobiec on the ground as \"Ukrainian POWs returning home after release brokered by Trump’s envoys for Christmas\" https://t.co/xMocutOZ24",
-          "url": "https://x.com/RealAmVoice/status/2133236665284182207",
           "verified": true,
           "verified_type": "business"
         },
@@ -359,16 +429,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133228421266522448",
-          "created_at": "2026-12-16T15:51:03.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Cool https://t.co/Us1sx1R4nw",
-          "url": "https://x.com/elonmusk/status/2133228421266522448",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133227840934146224",
           "created_at": "2026-12-16T15:48:45.000Z",
           "author_name": "OutKick",
@@ -397,16 +457,6 @@
           "url": "https://x.com/KobeissiLetter/status/2133227144968884731",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2133226305269141550",
-          "created_at": "2026-12-16T15:42:39.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Read this. American college athletic scholarships should go to American kids. https://t.co/FLSffhyF3H",
-          "url": "https://x.com/ClayTravis/status/2133226305269141550",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2133223468124753966",
@@ -529,16 +579,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133192424667410884",
-          "created_at": "2026-12-16T13:28:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Trump told Xi the US is willing to export more chips to China, according to China's own readout of their dinner at Doral\n\n\"The two sides agreed to work together on chips to the benefit of both sides,\" per China's foreign ministry and Xinhua\n\nThere's no detail on which chips, or https://t.co/cae9ghCxjV",
-          "url": "https://x.com/_Investinq/status/2133192424667410884",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133185452035145764",
           "created_at": "2026-12-16T13:00:19.000Z",
           "author_name": "Tim Pool",
@@ -547,16 +587,6 @@
           "url": "https://x.com/Timcast/status/2133185452035145764",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2133185375552328073",
-          "created_at": "2026-12-16T13:00:00.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Coaches gambled on players getting an extra year of eligibility through the courts. Now that gamble is backfiring.\n\nDan Hurley sounded off last night after a Kentucky appeals court ruled in favor of the NCAA. https://t.co/SFjOWmdo94",
-          "url": "https://x.com/Outkick/status/2133185375552328073",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2133183634068664783",
@@ -709,26 +739,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2132937489673232645",
-          "created_at": "2026-12-15T20:35:00.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Was LeBron's first hole-in-one legitimate, or did he pull off an elaborate hoax with the help of Grant Hill and Usher?\n\nIn the interest of journalistic integrity, we followed the evidence. The King may need to put @mattyfoles on his payroll for this one…\nhttps://t.co/zJxfkUCwE4",
-          "url": "https://x.com/SportNState/status/2132937489673232645",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2132932857932738579",
-          "created_at": "2026-12-15T20:16:35.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Curt Cignetti has spent much of 2026 arguing that Indiana and the Big Ten are being treated unfairly.\n\nNow he’s questioning ESPN’s influence on the CFP, claiming committee members are paid by the network and defending a schedule Indiana has actively worked to soften.",
-          "url": "https://x.com/SportNState/status/2132932857932738579",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2132551060375933140",
           "created_at": "2026-12-14T18:59:28.000Z",
           "author_name": "SpaceX",
@@ -767,16 +777,6 @@
           "url": "https://x.com/SpaceX/status/2132299574609957351",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2132297500321051126",
-          "created_at": "2026-12-14T02:11:54.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Liftoff! https://t.co/8VFcDWPOgv",
-          "url": "https://x.com/SpaceX/status/2132297500321051126",
-          "verified": true,
-          "verified_type": "business"
         }
       ]
     },
@@ -785,16 +785,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Supreme Court tosses finding that Alabama map was discriminatory",
+          "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/"
+        },
+        {
+          "headline": "What can a Democrat-controlled Congress do with Trump in the White House?",
+          "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+        },
+        {
           "headline": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
           "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
-        },
-        {
-          "headline": "Supreme Court to decide whether states can ban large gun magazines",
-          "summary": "The Supreme Court will weigh whether the Second Amendment prohibits states from restricting gun magazines that can hold more than 10 rounds of ammunition.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-new-jersey-large-capacity-magazines-10-rounds/"
         },
         {
           "headline": "Supreme Court formally ends bitter Alabama redistricting fight",
@@ -807,12 +813,6 @@
           "summary": "The House passed a revised version of a college sports bill late Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules governing athlete compensation and transfers.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/house-passes-college-sports-bill-international-athletes-coach-buyouts-rcna614888"
-        },
-        {
-          "headline": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-          "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top. (Image credit: Jacquelyn Martin)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine"
         }
       ]
     },
@@ -821,34 +821,34 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+          "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+        },
+        {
+          "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+        },
+        {
           "headline": "Holiday boost for indie bookstores as James Patterson awards 600 stores with $500",
           "summary": "Author James Patterson has awarded 600 independent U.S. bookstores with $500 each",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/holiday-boost-indie-bookstores-james-patterson-awards-600-138976098"
         },
         {
-          "headline": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-          "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html"
-        },
-        {
-          "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-          "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html"
+          "headline": "4 states sue AI companies to halt \"high-risk AI models\"",
+          "summary": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
         },
         {
           "headline": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
           "summary": "Nvidia and other AI chip stocks are helping to lift Wall Street",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/nvidia-leads-wall-street-higher-us-stock-market-138964575"
-        },
-        {
-          "headline": "Outlet shopping 101: How to tell if you're really getting a deal",
-          "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/"
         }
       ]
     },
@@ -861,12 +861,6 @@
           "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "NFL Week 15 upset picks: While Shedeur Sanders stays hot, Bills, Broncos could be in trouble",
-          "summary": "The Bills, Broncos and Rams headline five Week 15 favorites who could be vulnerable as several dangerous underdogs look to shake up the NFL playoff picture",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-upset-picks-while-shedeur-sanders-bills-broncos/"
         },
         {
           "headline": "Matt Able scores career-high 28 against ex-teammates and North Carolina edges NC State 86-84",
@@ -885,6 +879,12 @@
           "summary": "Tage Thompson scored on a breakaway with 1:56 left in overtime, lifting the Buffalo Sabres to a 4-3 win over the Calgary Flames",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/tage-thompson-scores-breakaway-ot-sabres-beat-flames-138963296"
+        },
+        {
+          "headline": "Texas Tech, Indiana finalizing nonconference matchups in 2028 and 2029",
+          "summary": "Curt Cignetti has drawn criticism over soft schedules in the past, but the Hoosiers' nonconference schedule is about to get much tougher",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/texas-tech-indiana-nonconference-2028-2029/"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Making ‘Michael’: “You’ll Never Find the Guy to Play Him”",
+          "summary": "Jaafar Jackson, who had zero acting experience, practiced dancing for months and slept in his pop-star uncle’s bed to bring about the highest grossing biopic of all time.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/michael-jackson-biopic-making-of-movie-1236777335/"
+        },
         {
           "headline": "Bisan Owda’s Sundance Gaza Doc ‘The Storyteller’ Boarded by Dogwoof (EXCLUSIVE)",
           "summary": "Dogwoof has acquired sales rights for Watermelon Pictures’ “The Storyteller,” the feature directorial debut of Peabody and Emmy Award-winning Palestinian journalist, filmmaker and activist Bisan Owda. The film will screen in the World Cinema Documentary section at the Sundance Film Festival.",
@@ -915,12 +921,6 @@
           "summary": "Tender Loving Care. '/> Leigh's latest — and likely last — film centers on two London social workers who look after those in need while confronting their own family issues.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/16/nx-s1-6079949/tender-loving-care-mike-leigh-review"
-        },
-        {
-          "headline": "Ahead of ‘Avengers: Doomsday,’ Pharrell’s Joopiter Is Betting Big on Comics Memorabilia",
-          "summary": "From a comic book that introduced Doctor Doom to a Frank Frazetta painting with a $6 million opening bid, a trio of auctions tests art collectors’ appetite for pop culture.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-pharrell-joopiter-comics-memorabilia-1236777211/"
         }
       ]
     },
@@ -929,13 +929,19 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Shrinking’ Star Christa Miller Signs With UTA",
+          "summary": "EXCLUSIVE: United Talent Agency has signed actress Christa Miller for representation in all areas. She was previously repped by IAG.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/shrinking-star-christa-miller-signs-with-uta-1237251933/"
+        },
+        {
           "headline": "Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere",
           "summary": "Author J.K. Rowling isn't in attendance, but that hasn't stopped a group from gathering outside what HBO hopes will still be a spellbinding event in London's Leicester Square.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-protestors-harry-potter-world-premiere-1236778185/"
         },
         {
-          "headline": "Society of Composers & Lyricists Lays Down SCL Awards Nominations",
+          "headline": "Society of Composers & Lyricists Lays Down 2027 SCL Awards Nominations",
           "summary": "We have the nominees for the Society of Composers & Lyricists’ eighth annual SCL Awards, which will be handed out in February. See the full list of seven categories spanning film and TV below.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/scl-awards-2027-nominations-list-1237252158/"
@@ -945,12 +951,6 @@
           "summary": "Miranda Cosgrove has been cast in “Happy Jack,” AMC’s upcoming multi-cam sitcom starring Charlie Sheen and Martin Sheen. Cosgrove will play Kate Chambers, Jack’s (Charlie) youngest daughter.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/"
-        },
-        {
-          "headline": "Five Things We Learned From BBC White Paper: Little Gain From Household Levy, Leaving London & Transforming iPlayer",
-          "summary": "In the end it all felt a bit rushed. The UK government’s White Paper setting out the BBC’s 10-year charter from Jan 2028 is here and the headline is that the BBC licence fee will be scrapped after more than 100 years, replaced by a universal £150 ($191) household levy.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/bbc-white-paper-analysis-household-levy-iplayer-relocation-1237251997/"
         },
         {
           "headline": "CAA Signs NASCAR Racer, Model Toni Breidinger",
@@ -964,6 +964,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "South Asian Nonprofit 1497 Launches Executive Fellowship, Music and Journalism Arms (EXCLUSIVE)",
+          "summary": "1497, the nonprofit organization, is expanding beyond its TV and film initiatives. The organization is launching the 1497 Executive Fellowship in partnership with Lilly Singh’s Unicorn Island and Culture House, The Booth: 1497 Music Accelerator hosted in collaboration with Amazon Music and with mentorship from Grammy-Award winning artist Arooj Aftab; and…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/biz/news/south-asian-nonprofit-1497-launches-executive-fellowship-1236976757/"
+        },
         {
           "headline": "‘Dune: Part Three’ Filming Hub Hungary Reassures Hollywood With Tax Incentive Pledge",
           "summary": "Europe's second largest film and TV production hub has set aside $192 million in tax incentives for 2027.",
@@ -987,12 +993,6 @@
           "summary": "EXCLUSIVE: UTA has signed award-winning stand-up comedian, writer and actor Olga Koch for representation in all areas. Koch is an Edinburgh Fringe veteran who is bringing her sixth show Fat Tom Cruise, directed by Jet Vevers, to the SoHo Playhouse in New York City from January 5–31, 2027.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/olga-koch-signs-uta-1237251163/"
-        },
-        {
-          "headline": "NBCUniversal Unveils Ad Innovations Focused On Fandom And Live Events, Touts YouTube Team-Up",
-          "summary": "Heading into next month’s CES, now a major venue for advertising negotiations, NBCUniversal is introducing a set of ad innovations touching on live programming, viral events and fandom. At a press briefing Tuesday, Mark Marshall, Chairman, Global Advertising & Partnerships, NBCUniversal, also highlighted the company’s landmark partnership with YouTube.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/nbcuniversal-ad-innovations-fandom-live-events-youtube-1237250610/"
         }
       ]
     },
@@ -1001,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Taylor Swift, Ludwig Göransson & More Oscar Front-Runners Nominated for 2027 SCL Awards: Full List",
-          "summary": "The Society of Composers & Lyricists has announced the nominations for the eighth Annual SCL Awards. The awards will be held on Feb.",
+          "headline": "15 MF DOOM Songs for Your ‘Avengers: Doomsday’ Playlist",
+          "summary": "MF DOOM has been keeping Doctor Doom’s name and likeness at the top of mind of rap fans since he decided to put on the mask in 1999. Once known as Zev Love X, he was in the rap group KMD when his brother, DJ Subroc, was hit by a car in 1993.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/scl-awards-2027-nominees-list-taylor-swift-ludwig-goransson-1236407864/"
+          "url": "https://www.billboard.com/lists/mf-doom-songs-avengers-doomsday-playlist/"
         },
         {
-          "headline": "Reservoir Investors Wesbild, Richmond Hill to Take Indie Publisher Private",
-          "summary": "Reservoir Media, the first standalone publishing company to trade on a U.S. stock market, said on Wednesday (Dec.",
+          "headline": "Bruno Mars, Olivia Dean, Bad Bunny & More Power the Year-End Movement Mix: See the Playlist",
+          "summary": "From the early morning rush of New York City to the sun-soaked streets of Los Angeles, movement takes on a different rhythm across America. It’s the familiar chorus that carries you through the final stretch, the bass line that makes you pick up the pace and the song you’ve had on repeat all year.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/reservoir-investors-to-take-indie-publisher-private/"
+          "url": "https://www.billboard.com/music/features/the-year-end-movement-mix-see-the-playlist-1236407783/"
         },
         {
           "headline": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
@@ -1019,8 +1019,8 @@
           "url": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/"
         },
         {
-          "headline": "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
-          "summary": "Capitol Records has also issued a statement: 'Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms'",
+          "headline": "Doechii’s Label TDE Responds to Gotye Lawsuit, Says It Didn’t Know Payments Weren’t Made",
+          "summary": "Capitol Records has also issued a statement: “Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms”",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/"
         },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T12:17:37-05:00"
+  "updatedAt": "2026-12-16T12:47:56-05:00"
 }
