@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "AI solved an Epstein files mystery — and maybe killed a privacy tool",
+          "summary": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
+        },
+        {
           "headline": "Why Do Feds Care About AI Researchers’ Sex Lives?",
           "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
           "source": "Wired",
@@ -28,12 +34,6 @@
           "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a…",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
-        },
-        {
-          "headline": "Lovable now lets you vibe-code native iOS and Android apps",
-          "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "ICE reviews case of detained nurse Ann Lawani amid mounting calls for her release",
-          "summary": "As nurse Ann Lawani spends more than ninety days in ICE detention, her family is hoping that the San Francisco University nursing professor could be released this week.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/ice-reviews-case-detained-nurse-ann-lawani-amid/story?id=139013026"
-        },
-        {
-          "headline": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
-          "summary": "The State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
-        },
-        {
-          "headline": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "15-year-old charged in Jacky Liang's killing to be released from custody",
           "summary": "A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/"
         },
         {
-          "headline": "A timeline of the Karen Read case",
-          "summary": "Here's a look at how events have unfolded in the Karen Read case.",
+          "headline": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+          "summary": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/"
+          "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/"
+        },
+        {
+          "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "summary": "The 15-year-old girl was one of three teenagers charged in connection with the fatal beating of chef Jacky Liang aboard a New York City subway train.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "'He follows orders' defense tells jury at trial of soldier who bet on Maduro raid",
+          "summary": "Gannon Van Dyke misused classified information about the U.S. raid to oust Nicolas Maduro for his own profit, prosecutors told a jury during closing arguments.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/common-sense-prosecutor-tells-jury-trial-soldier-bet/story?id=139005851"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133686570171740451",
+          "created_at": "2026-12-17T22:11:34.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "An Israeli honeypot spy called “the hottest woman you have ever seen” was caught trying to “influence” a White House aide per @nypost. I’m gonna need to see photos to confirm this story is legit. Maybe Congressional hearings too. https://t.co/FEnEeOoC1I",
+          "url": "https://x.com/ClayTravis/status/2133686570171740451",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133685350325440599",
+          "created_at": "2026-12-17T22:06:44.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "What would C.S. Lewis say about Meryl Streep’s portrayal of Aslan? I won’t be so bold as to pretend I can speak for him. But I think one of his finest essays, “First and Second Things,” might give us an idea of how he would respond. https://t.co/ixFMAiraKS",
+          "url": "https://x.com/glennbeck/status/2133685350325440599",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133685218829816002",
+          "created_at": "2026-12-17T22:06:12.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "No matter your politics, open Trump Accounts for your kids. Super easy to do, takes five minutes, and can help encourage them to invest for life. You can do it from your phone. I just did it for my two youngest sons. Link here: https://t.co/IgI07KNo16",
+          "url": "https://x.com/ClayTravis/status/2133685218829816002",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133684915916955819",
+          "created_at": "2026-12-17T22:05:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Michelle Obama is now sharing stories about getting vibrator advice from her daughters and their friends. I don't even know what to say. How does this makes it past the cutting room floor? Every time Michelle talks she makes Barack Obama look worse. https://t.co/I2qkK2mUWT",
+          "url": "https://x.com/ClayTravis/status/2133684915916955819",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133684907495100726",
+          "created_at": "2026-12-17T22:04:58.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING — MAJOR WIN FOR ICE: Judge James Boasberg has DENIED the ACLU’s attempt to block U.S. Attorney Jeanine Pirro and federal investigators from obtaining the identities of anonymous social media users accused of threatening ICE agents.\n\nBoasberg rejected the emergency",
+          "url": "https://x.com/RealAmVoice/status/2133684907495100726",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133684290148057589",
+          "created_at": "2026-12-17T22:02:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BANNON REVEALS HE WAS A “HARD NO” ON HOWARD LUTNICK\n\n“My recommendation was a hard no.”\n\n@Bannons_WarRoom reveals to @ericbolling that he opposed Howard Lutnick’s appointment from the beginning and strongly backed Scott Bessent for Treasury Secretary.\n\nBannon questions Lutnick’s https://t.co/O7njr8By5Y",
+          "url": "https://x.com/RealAmVoice/status/2133684290148057589",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133683642182545579",
+          "created_at": "2026-12-17T21:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WAR ROOM WITH STEVE BANNON PM EDITION https://t.co/hmaNtvPUON",
+          "url": "https://x.com/RealAmVoice/status/2133683642182545579",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133682643984158740",
+          "created_at": "2026-12-17T21:55:58.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BOLLING DEMANDS ANSWERS: WHAT IS THE ENDGAME IN IRAN?\n\n“I'm pro Trump. I'm pro U.S. military, and I don't know what the hell we're doing there.”\n\n@ericbolling presses retired Vice Admiral Robert Harward for clarity on America’s mission in Iran, questioning how much longer the https://t.co/XlNMtDvSz6",
+          "url": "https://x.com/RealAmVoice/status/2133682643984158740",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133680384911249897",
           "created_at": "2026-12-17T21:47:00.000Z",
@@ -119,26 +199,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133675815032193111",
-          "created_at": "2026-12-17T21:28:50.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Pre-save NOW: https://t.co/MUd6KPFCy7",
-          "url": "https://x.com/RealAmVoice/status/2133675815032193111",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133675735868961148",
-          "created_at": "2026-12-17T21:28:31.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AMERICA’S NEXT PATRIOTIC ANTHEM DROPS TOMORROW! 🇺🇸\n\nAfter topping the charts with “May God Bless America,” RAV artist @JasonBellard26 is back with his brand-new single, “Red, White, and Blue Collar,” dropping on December 18!\n\nLet’s send a message to the music industry and make https://t.co/e0q2nnp4oX",
-          "url": "https://x.com/RealAmVoice/status/2133675735868961148",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133674846479589546",
           "created_at": "2026-12-17T21:24:59.000Z",
           "author_name": "The Kobeissi Letter",
@@ -165,16 +225,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.\n\nIn other words, Micron just increased buybacks by more than 2.5 times the total quarterly revenue they were doing last year at this time.\n\nAnother sign the AI",
           "url": "https://x.com/KobeissiLetter/status/2133672094290571607",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133671327563190713",
-          "created_at": "2026-12-17T21:11:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: A New York judge has ordered the RELEASE of the 15-year-old girl charged in connection with the deadly subway attack on chef Jacky Liang.\n\nBrooklyn Family Court Judge Raymi Ramseur-Usher granted her release on parole after just 15 days in custody.\n\nThis comes DESPITE",
-          "url": "https://x.com/RealAmVoice/status/2133671327563190713",
           "verified": true,
           "verified_type": "business"
         },
@@ -225,16 +275,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: The S&amp;P 500 closes the day up +3.2%, officially adding over +$2 trillion in market cap today.\n\nThis marks the S&amp;P 500’s largest daily gain since November 23rd. https://t.co/LqEBO3q5Z6",
           "url": "https://x.com/KobeissiLetter/status/2133668712972763486",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133668691523063846",
-          "created_at": "2026-12-17T21:00:32.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "VIETNAM VETERAN'S FUNERAL GATHERS 400 STRANGERS\n\nJohn Bernard Taylor passed away at the age of 94 and had no next of kin to contact. While the funeral services were expected to be just two people, the final response was a LARGE OUTCOME...\n\n@stervegrubershow https://t.co/tqV7S2kR95",
-          "url": "https://x.com/RealAmVoice/status/2133668691523063846",
           "verified": true,
           "verified_type": "business"
         },
@@ -299,16 +339,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133654597885423665",
-          "created_at": "2026-12-17T20:04:32.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Texas Tech QB Eligibility Battle, Avengers Doomsday, and Viral X Eulogy https://t.co/ZRkW8RHufK",
-          "url": "https://x.com/ClayTravis/status/2133654597885423665",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133654366544621902",
           "created_at": "2026-12-17T20:03:37.000Z",
           "author_name": "OutKick",
@@ -365,16 +395,6 @@
           "author_handle": "Timcast",
           "text": "Haha oh god what\n\nBackfill is over\n\n1.5m jobs erased https://t.co/HqVpuYJcT8",
           "url": "https://x.com/Timcast/status/2133630332490465562",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133624660550156366",
-          "created_at": "2026-12-17T18:05:34.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "LeAnne is awesome and a huge Tennessee fan. Great choice. https://t.co/WFpehC5HgH",
-          "url": "https://x.com/ClayTravis/status/2133624660550156366",
           "verified": true,
           "verified_type": "blue"
         },
@@ -437,16 +457,6 @@
           "url": "https://x.com/Outkick/status/2133611801787134296",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2133609249427071418",
-          "created_at": "2026-12-17T17:04:20.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Easily over a trillion dollars of our tax dollars are fraud. And it’s probably closer to $2 trillion. Watch this. https://t.co/YLA99mGMSC",
-          "url": "https://x.com/ClayTravis/status/2133609249427071418",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2133608703165071666",
@@ -709,16 +719,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133326301830484406",
-          "created_at": "2026-12-16T22:20:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Yes, we should call out Greta Gerwig for casting Meryl Streep as Aslan. We should call out politicians like James Talarico for twisting Scripture. Those things matter.\n\nBut playing defense all the time is a losing game. If all we’re doing is reacting to what Hollywood and https://t.co/syTjHIUpXZ",
-          "url": "https://x.com/glennbeck/status/2133326301830484406",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133322412762464688",
           "created_at": "2026-12-16T22:04:33.000Z",
           "author_name": "Matt Walsh",
@@ -735,6 +735,26 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️The people who stand to benefit most from the next generation of extraordinary investment opportunities are the people whose governments allow them to remain exposed to those opportunities for the longest period of time.\n\nThink about how extraordinary wealth is actually https://t.co/KLn4E86B4q",
           "url": "https://x.com/_The_Prophet__/status/2133290445979746775",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133290443055960155",
+          "created_at": "2026-12-16T19:57:30.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Some have pointed out that the proposed policy would not technically apply to Michelle Obama. I’m taking this under advisement as we craft the policy language.",
+          "url": "https://x.com/MattWalshBlog/status/2133290443055960155",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133288896008200668",
+          "created_at": "2026-12-16T19:51:22.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "I am calling for a total and complete shutdown of women on podcasts until we figure out what the hell is going on https://t.co/Syd5FL0ACg",
+          "url": "https://x.com/MattWalshBlog/status/2133288896008200668",
           "verified": true,
           "verified_type": "blue"
         },
@@ -765,16 +785,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
+          "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/"
+        },
+        {
           "headline": "House panel refers GOP Rep. Ogles to DOJ for alleged FEC violations",
           "summary": "The House Ethics Committee on Thursday found \"substantial evidence\" that Republican Rep. Andy Ogles violated campaign finance laws by falsely claiming to lend his campaign hundreds of thousands of dollars.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/house-ethics-committee-refers-gop-rep-andy-ogles-doj/"
         },
         {
-          "headline": "House and Senate override Trump's veto of bill to release more Epstein files",
-          "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+          "headline": "Sen. Cortez-Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+          "summary": "NPR's Ailsa Chang talks with Sen. Catherine Cortez-Masto, D-Nev., about her biggest takeaways from Secretary of Commerce Howard Lutnick's testimony to the Senate Banking Committee.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws"
         },
         {
           "headline": "5 charged in massive scheme to sell access to U.S. national security clearances",
@@ -787,12 +813,6 @@
           "summary": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/tearful-farewells-echo-senate-republicans-brace-life-minority-138996756"
-        },
-        {
-          "headline": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-          "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director"
         }
       ]
     },
@@ -801,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
           "headline": "Nike misses earnings and revenue estimates as sales drop in all key markets",
           "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
-        },
-        {
-          "headline": "NYC Council passes delivery bill that targets Amazon’s package network",
-          "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
         },
         {
           "headline": "Average US 30-year mortgage rate eased to 7.15%, the lowest level since mid-November",
@@ -837,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Predicting Boise State vs. Texas CFP winner: How each team can advance",
-          "summary": "The first round of the College Football Playoff is this weekend and the second game of the day on Saturday will be Boise State at Texas. The game will follow Iowa vs.",
+          "headline": "PLAYER RATINGS | Monaco 6-0 Lincoln Red Imps: Folarin Balogun and Matthis Abline on target in win that ensures Monégasques finish top in Conference League",
+          "summary": "UEFA Conference League, Matchday 6, 17/12/26 AS Monaco finished top of the UEFA Conference League thanks to the most comfortable of wins against Gibraltan side Lincoln Red Imps (6-0). The Principality club advance to the Round of 16.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/predicting-boise-state-vs-texas-213353575.html"
+          "url": "https://sports.yahoo.com/soccer/articles/player-ratings-monaco-6-0-215900306.html"
         },
         {
-          "headline": "Bills edge Greg Rousseau’s official injury status for Bears game",
-          "summary": "Gregory Fisher-Imagn Images Bills edge Greg Rousseau’s official injury status for Bears game appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
+          "headline": "Real Madrid beat semi-pro Avila to reach last 16",
+          "summary": "Spanish Copa Del Rey Real Ávila 1 - 3 Real Madrid FT Avila have the 78th best record of the 90 teams in the regionalised fourth tier [Getty Images] Real Madrid survived several early scares before beating semi-professional side Real Avila to reach the last 16 of the Copa del Rey. Goals from Denzel Dumfries, Carlos Espi and Vinicius Jr were enough to…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-edge-greg-rousseau-official-212925032.html"
+          "url": "https://sports.yahoo.com/soccer/articles/real-madrid-beat-semi-pro-215534063.html"
         },
         {
           "headline": "2027 SEC football schedule takeaways: LSU has favorable draw; Georgia finally visits Texas A&M",
@@ -873,10 +893,10 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Welcome to 'Dunesday.' It's not quite Barbenheimer",
-          "summary": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\"",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6066488/welcome-to-dunesday-its-not-quite-barbenheimer"
+          "headline": "Letitia Wright Says ‘Hella Fight Scenes Were Cut’ From ‘Avengers: Doomsday’ and Tells Upset Fan to ‘Talk to the Studio’",
+          "summary": "“Black Panther” star Letitia Wright is returning as the Wakandan hero in “Avengers: Doomsday,” but she has a much smaller role than she did in her original 2018 film and the 2022 sequel. On Instagram, she claimed that multiple fight scenes were cut, leading to her reduced part onscreen.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/letitia-wright-avengers-doomsday-fight-scenes-cut-1236978417/"
         },
         {
           "headline": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
@@ -909,34 +929,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos",
-          "summary": "Netflix has unveiled the Season 2 trailer for Free Bert ahead of its January 28 premiere. The streamer also released some first-look photos for the upcoming season, which you can see below.",
+          "headline": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments",
+          "summary": "Netflix and FIFA have confirmed the streaming giant’s exclusive deal for rights to the 2030 and 2034 World Cup soccer tournaments in both English and Spanish in the U.S. The agreement, previously estimated by sources to be in the range of $3.5 billion to $4 billion, is a milestone for the nearly 100-year-old tournament, which […]",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/free-bert-netflix-season-2-trailer-photos-release-date-1237253554/"
+          "url": "https://deadline.com/2026/12/netflix-fifa-world-cup-rights-2030-2034-1237253586/"
         },
         {
-          "headline": "Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez and Loki Olin Cast in Prime Video’s ‘Rally’",
-          "summary": "The drama series, set at an elite tennis academy, hails from YA darling Julie Plec and Universal Television in association with Entertainment 360 and Amazon MGM Studios.",
+          "headline": "‘Survivor’ Season 51 Winner on the Art of Hiding in Plain Sight",
+          "summary": "The unanimous champion explains how she earned her tribemates’ trust and used Hidden Figures to illustrate her strategy at Final Tribal Council.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/prime-video-rally-casts-six-actors-julie-plec-tennis-1236779541/"
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/"
         },
         {
-          "headline": "Ethan Hawke, Betty Gilpin and Sterlin Harjo Explain How ‘The Lowdown’ Avoided the Sophomore Slump “Season Two Is a Jump Off a High Dive”",
-          "summary": "At a tequila-fueled Q&A, the stars and creator of FX’s acclaimed Tulsa noir break down the actors’ galvanizing chemistry: “It’s jazz, in a way.”",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-videos/ethan-hawke-betty-gilpin-sterlin-harjo-lowdown-season-2-1236776639/"
+          "headline": "‘Who’s In The Band?’: Louis Tomlinson, Mel B, Ray Daniels & Savan Kotecha Set As Judges For ABC Music Competition Series",
+          "summary": "EXCLUSIVE: ABC has lined up a star-studded panel of judges for its upcoming music competition series Who’s In The Band? One Direction’s Louis Tomlinson, Spice Girl Mel B, music executive Ray Daniels, who has managed the likes of Theron Thomas, and songwriter Savan Kotecha, who co-created the show with Richard Bacon and Simon Cowell.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/whos-in-the-band-louis-tomlinson-mel-b-ray-daniels-1237253307/"
         },
         {
-          "headline": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)",
-          "summary": "“Elsbeth” has added a few more suspects in Season 4. Ben Platt, Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars.",
+          "headline": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
+          "summary": "Madhuri Shekar, a playwright who wrote on Netflix’s “3 Body Problem,” had a puzzle on her hands. She had signed on to adapt Jhumpa Lahiri’s “Unaccustomed Earth,” a 2008 collection of self-contained short stories by the Pulitzer Prize-winning author, and she had no intention of making an anthology.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089/"
+          "url": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/"
         },
         {
-          "headline": "Former Endeavor, WWE & ESPN Exec Will Staeger To Lead Live TV Production For X Games League",
-          "summary": "Will Staeger, a veteran producer and executive who has held key posts at Endeavor Streaming, the WWE and ESPN, will oversee live TV production for the next phase of evolution for the X Games. Earlier this year, the extreme sports mainstay, created by ESPN in 1995 and now owned by private investors, formed the MoonPay […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/x-games-league-img-wwe-espn-will-staeger-live-tv-production-1237253411/"
+          "headline": "Australia’s $1.7 Billion Drama Production Spend Is Second-Highest on Record as International Shoots Climb",
+          "summary": "Drama production in Australia generated AUD2.7 billion ($1.73 billion) in spending across 146 titles in the 2025-26 financial year, the second-best result on record, according to the annual Drama Report from federal screen agency Screen Australia. The total was 10% lower than in 2024-25 but 16% higher than the five-year average.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963/"
         }
       ]
     },
@@ -949,6 +969,12 @@
           "summary": "Asian Pacific cultural institution Gold House has surpassed $10 million in funding via Gold House Labs, including direct grants, investments, paid work opportunities and program value across the entertainment industry. Founded in 2021, Gold House Labs is dedicated to funding, developing and championing artists within the creative industries.",
           "source": "Variety",
           "url": "https://variety.com/2026/biz/news/gold-house-10-million-deployment-goal-1236978117/"
+        },
+        {
+          "headline": "Former Endeavor, WWE & ESPN Exec Will Staeger To Lead Live TV Production For X Games League",
+          "summary": "Will Staeger, a veteran producer and executive who has held key posts at Endeavor Streaming, the WWE and ESPN, will oversee live TV production for the next phase of evolution for the X Games. Earlier this year, the extreme sports mainstay, created by ESPN in 1995 and now owned by private investors, formed the MoonPay […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/x-games-league-img-wwe-espn-will-staeger-live-tv-production-1237253411/"
         },
         {
           "headline": "Variety Announces Additional Programming for 2027 Entertainment Summit at CES",
@@ -967,12 +993,6 @@
           "summary": "Some advocates are now looking toward the next U.S. Congress after an aggressive push in the latter half of 2026.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/hollywood-federal-film-and-tv-tax-credit-1236777749/"
-        },
-        {
-          "headline": "BBC Fee Cut Draws “Poll Tax” Charge: What the New Funding Model Means for the U.K. Broadcaster and Streaming-Only Homes",
-          "summary": "Prime Minister Andy Burnham says 94 percent of Brits use the public broadcaster, but only 80 percent pay, and the government has ruled out what has been dubbed a \"Netflix tax\" on streamers.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/bbc-fee-drop-but-uk-homes-only-streaming-netflix-must-pay-1236778089/"
         }
       ]
     },
@@ -981,28 +1001,28 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "50 Cent Sued by Floyd Mayweather Over Instagram Post: ‘Crossed the Line from Trolling’",
-          "summary": "Floyd Mayweather is suing 50 Cent over a recent Instagram post mocking the boxer’s ongoing financial troubles. Mayweather alleges in a Wednesday (Dec.",
+          "headline": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+          "summary": "Cecil Holmes , a co-founder of Casablanca Records whose estimable career also included executive tenures with Chocolate City Records, Mercury Records and Columbia/CBS Records, died of heart failure at his home in Southern California on Dec. 9.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/50-cent-lawsuit-floyd-mayweather-instagram-trolling/"
+          "url": "https://www.billboard.com/pro/cecil-holmes-death-casablanca-records-co-founder-dead-89/"
         },
         {
-          "headline": "The Deals: Miles Davis Archive Acquired by NY Performing Arts Library; Make Wake Launches Sports Management Division",
-          "summary": "The New York Public Library for the Performing Arts acquired a collection of historical archival material from the Miles Davis estate . Once they’re processed, the materials will be accessible to the public for free for the first time.",
+          "headline": "5 Things We Learned From Drake’s Christmas Stake Livestream",
+          "summary": "With the holiday season here, Drake is continuing his tradition of giveaways. He teamed up with Stake for a Christmas livestream on Wednesday night (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/miles-davis-archive-acquired-ny-public-library-music-deals/"
+          "url": "https://www.billboard.com/lists/drake-christmas-stream-future/"
+        },
+        {
+          "headline": "Olivia Rodrigo Announces Third Man Records Live Album",
+          "summary": "Singer also shares moving \"The Book of Love\" video with footage shot by children living in war zones across Gaza, Sudan, Ukraine, and Yemen",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/"
         },
         {
           "headline": "Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website",
           "summary": "The former R.E.M. singer says he's still adding to his debut solo album and cancels a New Year's Eve single release",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/"
-        },
-        {
-          "headline": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
-          "summary": "\"We are so grateful that no one was injured,\" singer-songwriter wrote Thursday. \"What felt like such a loss is also a gift and a blessing\"",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/"
         },
         {
           "headline": "Musical gifts for Christmas present, inspired by Christmases past",
@@ -1013,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T16:47:53-05:00"
+  "updatedAt": "2026-12-17T17:15:13-05:00"
 }
