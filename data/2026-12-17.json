@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "The Halide camera app is now faster at capturing photos",
+          "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday . Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update doubles the speed of capturing photos to…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"
+        },
+        {
           "headline": "Frontier labs aren’t opening up AI chatbots for user safety testing",
           "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "Google is allowing educators and parents to turn off its AI features for children. Meg Oliver has more on this.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/google-allows-parents-schools-to-opt-out-of-ai-for-kids/"
-        },
-        {
-          "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "US population sees sharp decline in growth as more leave country than enter",
-          "summary": "The revelation comes in new US Census Bureau data released on Thursday, which covers the 12 months to July 2026.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "A look inside HBO's new \"Harry Potter\" series",
-          "summary": "CBS News caught up with the young actors stepping into beloved roles and the people bringing the wizarding world back to life.",
+          "headline": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
+          "summary": "Commerce Secretary Howard Lutnick is defending himself under skeptical questioning from both Democrats and Republicans. Follow live updates.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/hbo-new-harry-potter-series-new-generation-stars-magical-world-rebuilt/"
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
         },
         {
-          "headline": "Lutnick testimony live updates: Lutnick suggests Alice Huang to be indicted 'soon'",
-          "summary": "Lutnick is testifying before the Senate Banking Committee.",
+          "headline": "Pilot of missing NH plane believed to have left country",
+          "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/"
+        },
+        {
+          "headline": "House votes to override Trump veto of 2nd Epstein Files Transparency Act",
+          "summary": "Trump's veto came shortly before the measure was set to become law.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         },
         {
-          "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
-          "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+          "headline": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+          "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access. (Image credit: Soumyabrata Roy)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
+        },
+        {
+          "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Ukraine turns drone strikes against Russia into points. Here's how it works.",
-          "summary": "Some of Ukraine's most elite drone pilots use advanced technology to strike Russian targets from hundreds of miles away. CBS News' Aidan Stretch takes us inside the command center of Lasar's Group of the National Guard of Ukraine to explain how a points-based system rewards successful strikes based on battlefield priorities and helps Ukraine improve its…",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/ukraine-drone-strikes-against-russia-points-how-it-works/"
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -79,6 +79,116 @@
       "stories": [],
       "posts": [
         {
+          "id": "2133595586792161314",
+          "created_at": "2026-12-17T16:10:02.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Quite possibly, the most beautiful eulogy I have ever read. https://t.co/q7cmDIu3eX",
+          "url": "https://x.com/ClayTravis/status/2133595586792161314",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133594687600570695",
+          "created_at": "2026-12-17T16:06:28.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Out tonight here: https://t.co/klBWKw59ED",
+          "url": "https://x.com/Osint613/status/2133594687600570695",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133593914326024430",
+          "created_at": "2026-12-17T16:03:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Operation Midnight Hammer. Out tonight on our YouTube 🎬 https://t.co/OhC2EW4ajO",
+          "url": "https://x.com/Osint613/status/2133593914326024430",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133592627417116988",
+          "created_at": "2026-12-17T15:58:17.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The Trump administration has opened F-35 sales to Saudi Arabia and Turkey, ending a decade of Israeli exclusivity, per Israel Hayom.\n\nRiyadh signed a letter of offer and acceptance, the last formal step before the production contract with Lockheed Martin and RTX. The package https://t.co/9AgS55HC3o",
+          "url": "https://x.com/Osint613/status/2133592627417116988",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133592254275322329",
+          "created_at": "2026-12-17T15:56:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING 🚨 New York Congresswoman Alexander Ocasio Cortez says she will NOT attend Jacky Liang's funeral.   \n\nShe says she has to \"review the footage\" \n\nhttps://t.co/sq1qt4iqLC",
+          "url": "https://x.com/RealAmVoice/status/2133592254275322329",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133591930357616722",
+          "created_at": "2026-12-17T15:55:31.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Iran’s Revolutionary Guards fired at least 42 cruise missiles at commercial ships in the Strait of Hormuz and Persian Gulf  today. \n\nReuters reports Iran hit at least 8 oil tankers in the past 24 hours. \n\nHighly possible that number is higher now.",
+          "url": "https://x.com/Osint613/status/2133591930357616722",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133591907980997110",
+          "created_at": "2026-12-17T15:55:25.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: In a 415-5 vote, the US House of Representatives has voted to override President Trump's veto of the Epstein Files Transparency Act II.\n\nThe Senate, which initially passed the bill by unanimous consent on December 2nd, is now set to vote on overriding Trump's veto.",
+          "url": "https://x.com/KobeissiLetter/status/2133591907980997110",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133590682749292988",
+          "created_at": "2026-12-17T15:50:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The U.S. House of Representatives voted to override President Donald Trump's veto of the Epstein 2 bill. https://t.co/JAgMkTiYHd",
+          "url": "https://x.com/Osint613/status/2133590682749292988",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133590665913139540",
+          "created_at": "2026-12-17T15:50:29.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: HOUSE OVERRIDES TRUMP’S EPSTEIN BILL VETO IN OVERWHELMING 415-5 VOTE! https://t.co/YJdN4kSSva",
+          "url": "https://x.com/RealAmVoice/status/2133590665913139540",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133590367689691529",
+          "created_at": "2026-12-17T15:49:18.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "SEN. JOHN KENNEDY GRILLS LUTNICK OVER CHINA’S ACCESS TO ADVANCED NVIDIA CHIPS!\n\nCommerce Secretary Howard Lutnick blamed Biden-era export policies for allowing China to acquire advanced AI chips, but Kennedy fired back, pressing Lutnick on his own decision to repeal a Biden-era https://t.co/fx7ppGCWsQ",
+          "url": "https://x.com/RealAmVoice/status/2133590367689691529",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133589472994549814",
+          "created_at": "2026-12-17T15:45:45.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Michelle Obama says she gets vibrator recommendations from her daughters. I don’t know who told her that doing a podcast was a good idea, but she should fire them. And quit the podcast. https://t.co/nFbrQbAvpL",
+          "url": "https://x.com/ClayTravis/status/2133589472994549814",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2133586686277976096",
           "created_at": "2026-12-17T15:34:40.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -87,16 +197,6 @@
           "url": "https://x.com/RealAmVoice/status/2133586686277976096",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2133586368781484318",
-          "created_at": "2026-12-17T15:33:25.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "F-35 jets sold to Saudi Arabia and Turkey would be downgraded variants without top-tier missiles such as the AIM-260, advanced electronic warfare systems or access to open-source code, according to Israel Hayom. Pilots of those jets would fly with Israeli-made Elbit helmets. https://t.co/f6WsYrDIFW",
-          "url": "https://x.com/Osint613/status/2133586368781484318",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2133585495468748887",
@@ -159,52 +259,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2133581262560592345",
-          "created_at": "2026-12-17T15:13:07.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "What Are Your Thoughts On President Trump's VETO Of The 'Epstein Bill'? 🤔",
-          "url": "https://x.com/RealAmVoice/status/2133581262560592345",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133580494352646498",
-          "created_at": "2026-12-17T15:10:04.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The United Nations Secretary-General strongly condemned the killing of peacekeepers in Syria. https://t.co/56s1XiVgvJ",
-          "url": "https://x.com/Osint613/status/2133580494352646498",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133580101593845760",
-          "created_at": "2026-12-17T15:08:30.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TRUMP DEFENDS EPSTEIN BILL VETO: “THIS BILL, AS WRITTEN, IS AN UNCONSTITUTIONAL DISASTER!”\n\nPresident Trump argues the legislation would open the door for politically motivated state and local prosecutors to target federal officials, including members of Congress, simply for https://t.co/kk57XWv46M",
-          "url": "https://x.com/RealAmVoice/status/2133580101593845760",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133580033897926937",
           "created_at": "2026-12-17T15:08:14.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: US Commerce Secretary Lutnick says he expects Alice Huang, the woman Nvidia CEO Jensen Huang had an affair with, to be indicted \"very, very soon.\" https://t.co/okIrkyrXV9",
           "url": "https://x.com/KobeissiLetter/status/2133580033897926937",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133579771233661216",
-          "created_at": "2026-12-17T15:07:12.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HAPPENING NOW: Rep. Nancy Mace is vowing to override President Trump's Epstein Files veto:  \n\n\"We are here this morning, today, Republican and Democrat alike, to burn this veto down!\" https://t.co/PkF1iwNQis",
-          "url": "https://x.com/RealAmVoice/status/2133579771233661216",
           "verified": true,
           "verified_type": "business"
         },
@@ -249,26 +309,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133573163665739965",
-          "created_at": "2026-12-17T14:40:56.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Hebron's municipal workers' union has suspended all operations in protest after an unidentified gunman opened fire on Palestinian Electric Company crews in the city, according to Arabic media. The crews were working to stop electricity theft and maintain the network. https://t.co/iRMrpRy1Cv",
-          "url": "https://x.com/Osint613/status/2133573163665739965",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133572603977629964",
-          "created_at": "2026-12-17T14:38:43.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nvidia stock, $NVDA, surges nearly +9% as US Commerce Secretary Lutnick testifies before the Senate Banking Committee.\n\nThe stock has now added +$300 billion in market cap today. https://t.co/nsmnO8zlod",
-          "url": "https://x.com/KobeissiLetter/status/2133572603977629964",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133572594754552131",
           "created_at": "2026-12-17T14:38:41.000Z",
           "author_name": "SpaceX",
@@ -295,16 +335,6 @@
           "author_handle": "LauraLoomer",
           "text": "During his hearing today, Commerce Secretary @howardlutnick said he believes Alice Huang, the suspected alleged Chinese spy who had an affair with @nvidia CEO Jensen Huang, will be indicted.",
           "url": "https://x.com/LauraLoomer/status/2133571165104836863",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133567881417760978",
-          "created_at": "2026-12-17T14:19:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Low-altitude drones and infiltrations by air, sea and land were among the threats simulated in a first of its kind exercise in northern Israel and the southern Lebanon buffer zone.\n\nThe 91st Galilee Division led the drill alongside the Air Force. It wrapped up today after https://t.co/vE1XMKkwTm",
-          "url": "https://x.com/Osint613/status/2133567881417760978",
           "verified": true,
           "verified_type": "blue"
         },
@@ -345,16 +375,6 @@
           "author_handle": "LauraLoomer",
           "text": "More big tech censorship. https://t.co/99c6pXSMvf",
           "url": "https://x.com/LauraLoomer/status/2133556295223345302",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133556052503273510",
-          "created_at": "2026-12-17T13:32:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The Epstein bill is \"unconstitutional,\" President Trump said, adding that he would veto it \"again and again if it is resubmitted.\" https://t.co/fR8gWZCiKH",
-          "url": "https://x.com/Osint613/status/2133556052503273510",
           "verified": true,
           "verified_type": "blue"
         },
@@ -569,32 +589,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133357701488910764",
-          "created_at": "2026-12-17T00:24:46.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "It’s very disappointing the Supreme Court didn’t take up the case of a girl wrestler in Washington who says boys pretending to be girls have been sexually assaulting her during the wrestling matches. Outrageous, honestly.  https://t.co/L4SIEjzjtl",
-          "url": "https://x.com/ClayTravis/status/2133357701488910764",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133355804833231063",
           "created_at": "2026-12-17T00:17:14.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "We’re continuing our 12 Gifts of Christmas and today’s gift is one that we often forget goes both ways: Forgiveness.\n\nGod didn't only offer forgiveness to us. He offered us the ability to forgive others.\n\nThere’s a difference between forgiving someone and then trusting them https://t.co/kfIuZwultV",
           "url": "https://x.com/glennbeck/status/2133355804833231063",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133346434967548211",
-          "created_at": "2026-12-16T23:40:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Hollywood's woke Narnia adaptation might make woke Snow White look like a blockbuster. Great stories don't need to be changed. Why can't Hollywood figure this out? https://t.co/DHlpXaiagn",
-          "url": "https://x.com/ClayTravis/status/2133346434967548211",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,10 +785,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
-          "summary": "Both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+          "headline": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+          "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
         },
         {
           "headline": "Trump expected to meet with new Israeli prime minister, sources say",
@@ -803,16 +803,16 @@
           "url": "https://abcnews.com/Politics/wireStory/tearful-farewells-echo-senate-republicans-brace-life-minority-138996756"
         },
         {
+          "headline": "Lutnick in hot seat for allegedly turning blind eye to Nvidia warnings",
+          "summary": "Lawmakers are pressing Commerce Secretary Howard Lutnick to answer questions about export restriction enforcement after Nvidia's AI chips were smuggled to China.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/lutnick-in-hot-seat-for-allegedly-turning-blind-eye-to-nvidia-warnings/"
+        },
+        {
           "headline": "Federal prisons are at a breaking point. The head of the system says he has a plan",
           "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director"
-        },
-        {
-          "headline": "House approves short-term extension of divisive national security surveillance measure",
-          "summary": "The Republican-controlled House has approved a short-term reauthorization of a divisive national security surveillance tool that the United States has relied on to prevent terrorism and catch spies",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/house-approves-short-term-extension-divisive-national-security-138994399"
         }
       ]
     },
@@ -821,10 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-          "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+          "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+        },
+        {
+          "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
         },
         {
           "headline": "Beware holiday financial scams",
@@ -833,22 +839,16 @@
           "url": "https://www.cbsnews.com/video/beware-holiday-financial-scams/"
         },
         {
-          "headline": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-          "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
-        },
-        {
-          "headline": "Nvidia and other AI stocks lead Wall Street higher again",
-          "summary": "Nvidia and other stocks tied to the AI boom are leading Wall Street higher, at least for now",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-led-tech-stocks-after-wall-138996982"
-        },
-        {
           "headline": "Google to pay $1 billion over kids' privacy, offer AI-free search",
           "summary": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+        },
+        {
+          "headline": "In surprise decision, Bank of England opts to keep interest rates on hold",
+          "summary": "The Bank of England is keeping its main interest rate on hold at 4% after falling energy prices eased some inflation concerns",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/bank-england-expected-raise-interest-rates-decision-set-138997358"
         }
       ]
     },
@@ -857,10 +857,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 16 Duke WBB stuns No. 10 UCLA, ends Bruins' 41-game win streak",
-          "summary": "Duke women’s basketball shocked defending national champion No. 10 UCLA 65-56 in the Scripps Women’s Basketball Showcase in Phoenix, Arizona, snapping the Bruins’ 41-game win streak.",
+          "headline": "Northwestern shows its true colors in overtime victory over Mercyhurst",
+          "summary": "It’s hard to make sense of what happened Wednesday night. ​It’s hard to make sense of what went wrong in the final 16 minutes of the game.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-16-duke-wbb-stuns-153036972.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/northwestern-shows-true-colors-overtime-155937156.html"
         },
         {
           "headline": "Russo scores hat-trick as Arsenal thrash Inter",
@@ -881,10 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/anderson-scores-18-ul-monroe-defeats-louisiana-58-138997946"
         },
         {
-          "headline": "Jalen Duren Sends Confident Message After Pistons Return Ends in Loss",
-          "summary": "Detroit Pistons center Jalen Duren was back in uniform Wednesday night for the first time since Oct. 23, and after the 120-108 loss to the Phoenix Suns , he kept his message short and confident.",
+          "headline": "49ers vs. Chargers predictions: How many experts picked San Francisco?",
+          "summary": "The San Francisco 49ers are hitting the road in Week 15, as they'll take on Justin Herbert and the Los Angeles Chargers at SoFi Stadium on Thursday night. These two teams have almost had the opposite seasons, as the 49ers are 12-1 and the Chargers are 2-11, but Los Angeles is coming off a win over the Las Vegas Raiders after firing offensive coordinator…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/jalen-duren-sends-confident-message-154000828.html"
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-vs-chargers-predictions-many-160532472.html"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "‘Jumanji: Open World’ Sets Dual Fortnite-Roblox Tie-In Events With ‘Steal a Brainrot’ Game Creator (EXCLUSIVE)",
+          "summary": "Sony’s “Jumanji: Open World” is launching a tie-in video game integration on both Fortnite and Roblox in partnership with the popular “Steal a Brainrot” franchise. The activation, which will debut across both platforms Saturday (Dec.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/jumanji-open-world-fortnite-roblox-steal-a-brainrot-1236976895/"
+        },
         {
           "headline": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
           "summary": "When comedy writer Simon Rich first sounded the alarm about an AI apocalypse, everyone thought he was nuts. Now that the world is listening, he’s worried it may be too late.",
@@ -911,12 +917,6 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-features/director-roundtable-curry-barker-denis-villeneuve-watch-1236777332/"
         },
         {
-          "headline": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
-          "summary": "Leonardo DiCaprio is narrating a doc about Chief Raoni Metukire, the iconic Kayapó indigenous leader and Amazon conservation advocate who died on Dec. 14 in Peixoto de Azevedo, Mato Grosso, at an estimated age of 94.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/"
-        },
-        {
           "headline": "The best movies and TV of the year, picked for you by NPR critics",
           "summary": "Whether you plan to head to a cinema or binge from your couch — feasting on ancient myths, unconventional docs, or streamable passions — we've got you covered.",
           "source": "NPR",
@@ -928,6 +928,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Spartacus: House Of Ashur’ Saved By MGM+: Steven S. DeKnight Series Second Season Ordered With Nick E. Tarabay & Graham McTavish Returning",
+          "summary": "Steven S. DeKnight’s Spartacus: House of Ashur has found a new home at MGM+, with stars Nick E.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/spartacus-house-of-ashur-season-2-mgm-plus-1237252596/"
+        },
         {
           "headline": "Cable Operator Optimum Files for Chapter 11 Bankruptcy, Says Customers ‘Will Not Experience Changes’ to Service or Pricing",
           "summary": "Optimum Communications, the cable and telecom company that serves about 4.4 million customers across the U.S., has filed for Chapter 11 bankruptcy protection — a move it says will cut its debt load by nearly $18 billion and put it on a “sustainable” long-term financial path. Under the restructuring plan announced late Wednesday, the Long […]",
@@ -947,12 +953,6 @@
           "url": "https://deadline.com/2026/12/netflix-tax-never-government-policy-bbc-culture-minister-1237253091/"
         },
         {
-          "headline": "Telemundo Hits Ratings Marker For First Time Ever",
-          "summary": "The World Cup was a huge success in the U.S. and its ratings bonanza helped Spanish-language broadcaster Telemundo break ratings records.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/telemundo-ratings-2026-1237252929/"
-        },
-        {
           "headline": "Jimmy Kimmel Thanks Trump for His Show Renewal: “Without You, I Would Be at Home Enjoying My Life”",
           "summary": "ABC renewed 'Jimmy Kimmel Live!' through next season, though budget cuts, including the elimination of summer episodes, could change the feel of it.",
           "source": "The Hollywood Reporter",
@@ -965,16 +965,16 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "“We Ran Out of Time”: Hollywood’s Federal Film and TV Tax Credit Hopes Dashed This Year",
+          "summary": "Some advocates are now looking toward the next U.S. Congress after an aggressive push in the latter half of 2026.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/hollywood-federal-film-and-tv-tax-credit-1236777749/"
+        },
+        {
           "headline": "BBC Fee Cut Draws “Poll Tax” Charge: What the New Funding Model Means for the U.K. Broadcaster and Streaming-Only Homes",
           "summary": "Prime Minister Andy Burnham says 94 percent of Brits use the public broadcaster, but only 80 percent pay, and the government has ruled out what has been dubbed a \"Netflix tax\" on streamers.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/bbc-fee-drop-but-uk-homes-only-streaming-netflix-must-pay-1236778089/"
-        },
-        {
-          "headline": "TikTok Hit With Record $2B-Plus EU Fine, Must Scrap “Addictive” Features: “The App Functions Like a Slot Machine”",
-          "summary": "The EU Commission, the 27-nation community's executive arm, said its probe found that TikTok neglected to look at the \"serious risks\" that its platform's design poses, particularly for minors and vulnerable adults.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/digital/tiktok-record-eu-fine-scrap-addictive-features-slot-machine-1236779177/"
         },
         {
           "headline": "Former CNN And MS Now Anchor Ana Cabrera Joins Tegna’s Denver NBC Affiliate KUSA-TV",
@@ -1001,22 +1001,22 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs",
+          "summary": "Taylor Swift joined her fellow Kansas City Chiefs ladies in celebrating the holidays at Brittany Mahomes’ Christmas party. Related Taylor Swift Reunites With Karlie Kloss & More O.G.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/taylor-swift-brittany-mahomes-christmas-party-chiefs-wags-1236409084/"
+        },
+        {
+          "headline": "TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’",
+          "summary": "TikTok has been hit with a record €1.9 billion ($2.03 billion) fine by the European Commission for its “addictive design” and received orders to make changes to the app. The European Union’s executive body said that the social media app had neglected the harmful impact of its design on users, in particular minors and vulnerable adults.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/tiktok-european-commission-fine/"
+        },
+        {
           "headline": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
           "summary": "After guitarist's \"health issue\" forced cancelation of two of final four shows with Frank Carter, punk band will play tour's last two gigs in London this weekend",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/"
-        },
-        {
-          "headline": "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards",
-          "summary": "RAYE , Brandi Carlile , MUNA , Sarah Aarons , Suzy Shinn, Shirley Halperin, Margo XS, Carrie K, Shani Gandhi, Lucy Kalantari, Eva Reistad and Kellie McGrew are the first group of honorees to be announced for the 2027 Resonator Awards, which will be held Feb. 2 at Hollywood Palladium in Los Angeles.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/2027-resonator-awards-honorees-presenters-list-raye-1236408402/"
-        },
-        {
-          "headline": "International Dance Music Awards Announce New Categories, Advisory Board & Nomination Process",
-          "summary": "On Thursday (Dec. 17), the International Dance Music Awards unveiled 2027 categories, a new advisory board of more than 140 dance music industry professionals, and an expanded nomination and voting process.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/awards/international-dance-music-awards-2027-new-categories-board-1236408696/"
         },
         {
           "headline": "How did music get political in 2026?",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T10:45:13-05:00"
+  "updatedAt": "2026-12-17T11:14:51-05:00"
 }
