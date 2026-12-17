@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "House renews controversial spy authority for 6 months",
+          "summary": "The authority, known as FISA Section 702, lapsed this summer. National security officials are urging its immediate renewal to allow time for a judicial review before a March deadline.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/"
+        },
+        {
+          "headline": "Former Air Force secretary, 10 former intel officials sue Trump administration",
+          "summary": "The filing claims the administration's actions violate the First Amendment, the Fifth Amendment and the Administrative Procedure Act.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/former-air-force-secretary-10-former-intel-officials/story?id=138991559"
+        },
+        {
           "headline": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
           "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
           "source": "BBC News",
@@ -54,22 +66,10 @@
           "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/"
         },
         {
-          "headline": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
-          "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
-        },
-        {
-          "headline": "'I panic at parties': How to cope with social anxiety at Christmas",
-          "summary": "While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.",
+          "headline": "Former Bachelor Australia star pleads guilty to strangling wife",
+          "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
-          "summary": "The White House has not released its own readout of the Trump-Xi meeting.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133404939775029257",
+          "created_at": "2026-12-17T03:32:29.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The NBA is doing way too much with Luka. 🥱 https://t.co/OG7WhTJQcm",
+          "url": "https://x.com/Outkick/status/2133404939775029257",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133401218366029947",
+          "created_at": "2026-12-17T03:17:41.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "FRESNO STATE is cooking 🔥 https://t.co/ozc0qvRA9C",
+          "url": "https://x.com/Outkick/status/2133401218366029947",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133399350877540394",
           "created_at": "2026-12-17T03:10:16.000Z",
@@ -229,16 +249,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133369855021838561",
-          "created_at": "2026-12-17T01:13:04.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "College football has officially arrived in Puerto Rico. 🇵🇷 https://t.co/tJYqYWLHIx",
-          "url": "https://x.com/Outkick/status/2133369855021838561",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133368621178970522",
           "created_at": "2026-12-17T01:08:10.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -277,16 +287,6 @@
           "url": "https://x.com/Timcast/status/2133366547741880392",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2133365713691910330",
-          "created_at": "2026-12-17T00:56:36.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Fresno State strikes first in Puerto Rico. 🔥 https://t.co/QERSsWsYvQ",
-          "url": "https://x.com/Outkick/status/2133365713691910330",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2133363037746966872",
@@ -785,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
+          "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
+        },
+        {
           "headline": "Push to ban lawmakers and president from buying stocks stalls in Senate",
           "summary": "WASHINGTON — The House overwhelmingly passed a bill last week banning members of Congress, the president, vice president and Supreme Court justices from buying individual stocks.",
           "source": "NBC News",
@@ -795,12 +801,6 @@
           "summary": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian invasion. Aidan Stretch is there.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/"
-        },
-        {
-          "headline": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
-          "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
         },
         {
           "headline": "McConnell's official portrait unveiled in a final Senate farewell",
@@ -822,15 +822,15 @@
       "stories": [
         {
           "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
-          "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+          "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html"
         },
         {
-          "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-          "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+          "headline": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
+          "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
         },
         {
           "headline": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "The Greatest Dodgers by Uniform Number: 6-10",
-          "summary": "Oct 8, 2025; Los Angeles, California, USA; Steve Garvey walks to the mound to throw the ceremonial first pitch before the game between the Philadelphia Phillies and Los Angeles Dodgers during game three of the NLDS round for the 2025 MLB… | Source: Lastwordonsports.com - Augustus Oswald, Site Editor The Los Angeles Dodgers have a rich and storied…",
+          "headline": "Thunder beats the Kings 113-102 for their 3rd straight victory",
+          "summary": "OKLAHOMA CITY (AP) — Shai Gilgeous-Alexander scored 27 points in three quarters and the Oklahoma City Thunder pulled away in the second half to beat the Sacramento Kings 113-102 on Wednesday night. Rookie Aday Mara had 21 points, eight rebounds and five blocks for Oklahoma City (14-12), which won its third straight game.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/greatest-dodgers-uniform-number-6-024819735.html"
+          "url": "https://sports.yahoo.com/nba/articles/thunder-beats-kings-113-102-033638745.html"
         },
         {
-          "headline": "No. 17 Ohio State women survive in-state scare from Miami (OH), 79-68",
-          "summary": "Wednesday was the final home non-conference game for No. 17 Ohio State women’s basketball.",
+          "headline": "Abby Newhook's third-period goal lifts Fleet to 3-2 victory over Victoire in PWHL",
+          "summary": "BOSTON (AP) — Abby Newhook scored the go-ahead goal early in the third period, Aerin Frankel made it hold up with eight third-period saves and the Boston Fleet defeated the Montreal Victoire 3-2 on Wednesday night. In a matchup of national team goalies, Team USA's Frankel made 24 saves for Boston and Team Canada's Ann-Renée Desbiens stopped 40 shots for…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-17-ohio-state-women-024754209.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/abby-newhooks-third-period-goal-033201499.html"
         },
         {
           "headline": "Klara Buhl leads Bayern to surprise 4-2 win over Barcelona to close league phase of Women's Champions League",
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown",
+          "summary": "An improbable immunity win upended the endgame before three finalists with vastly different approaches to gameplay made their case for $1 million.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/"
+        },
+        {
           "headline": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him",
           "summary": "Purists peeved by a colorized Casablanca might have a new bêtte noire: An AI regenerated Clark Gable. According to Entertainment Weekly, Microdrama platform Shortical is working on a series “starring” the Gone with the Wind great titled The King of Hollywood.",
           "source": "Deadline",
@@ -951,12 +957,6 @@
           "summary": "The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on “ER.” The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over “The Pitt,” which the estate alleges is an unauthorized knockoff of “ER.” The […]",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/"
-        },
-        {
-          "headline": "Netflix Greenlights Adaptation of Ana Huang’s Romance Novel ‘Twisted Love’",
-          "summary": "The book is the first in the author's 'Twisted' series, a favorite in the world of BookTok.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T22:15:29-05:00"
+  "updatedAt": "2026-12-16T22:45:57-05:00"
 }
