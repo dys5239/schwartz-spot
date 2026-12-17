@@ -227,7 +227,11 @@ LOCAL_OUTLET_RE = re.compile(
 # held a Media slot.
 # Editor (Nov 24): Variety ran a BOTOX(R) ad ("Medication Guide, Boxed Warning")
 # in Media for 14 runs; Billboard's evergreen "Music Industry Events Calendar".
-JUNK_URL_RE = re.compile(r"/product-recommendations/|/shopping/|/gift-guide|-strictly-\d+/?$|/betting/|/up-first-newsletter|/biz/lifestyle/|events-calendar|/gallery/[^/]*(deaths|obituar|in-memoriam)", re.I)
+# Editor (Dec 16): BBC iPlayer/Sounds programme links and BBC display-ad promos
+# ("First look: A fairy-tale comedy ..." trailer with a Christmas Day pubDate held
+# News all 28 runs on Dec 16; earlier: "Match of the Day", "Listen: The Monday
+# Night Club" live streams). History since Oct 1: 7 hits in 9,578 URLs, all promos.
+JUNK_URL_RE = re.compile(r"bbc\.co\.uk/(iplayer|sounds)/|at_medium=display_ad|/product-recommendations/|/shopping/|/gift-guide|-strictly-\d+/?$|/betting/|/up-first-newsletter|/biz/lifestyle/|events-calendar|/gallery/[^/]*(deaths|obituar|in-memoriam)", re.I)
 JUNK_HEAD_RE = re.compile(
     # Editor (Nov 26): only Black Friday / Cyber Monday DEAL posts, not retail news
     # ("Necessities join gifts in Black Friday shopping carts", scam warnings).
@@ -1041,6 +1045,10 @@ def is_stale(story: dict, now: datetime | None = None) -> bool:
     except ValueError:
         return False
     now = now or datetime.now(ET_ZONE)
+    # Editor (Dec 16): a pubDate more than 6 hours in the future (BBC promo dated
+    # its Christmas air date) would sort first all day; treat it as unusable.
+    if (when - now).total_seconds() > 6 * 3600:
+        return True
     return (now - when).total_seconds() > FRESH_HOURS * 3600
 
 
