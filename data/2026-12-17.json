@@ -30,10 +30,10 @@
           "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
         },
         {
-          "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+          "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+          "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "USS George H.W. Bush's deployment extended amid Iran war",
+          "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
+        },
         {
           "headline": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
           "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
@@ -52,12 +58,6 @@
           "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "USS George H.W. Bush's deployment extended amid Iran war",
-          "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
         },
         {
           "headline": "Officials to reboot investigation into deadly campsite shooting",
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133760400495698299",
+          "created_at": "2026-12-18T03:04:57.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "BREAKING:\n\nJacob Helberg @jacobhelberg announced tonight that he is stepping down from his role as Under Secretary of State for Economic Affairs to “spend more time with his family”. \n\nThe timing of this is very interesting. It comes less than one week after I broke my https://t.co/iW6r67D7Cf https://t.co/YoyIFS2Gt7",
+          "url": "https://x.com/LauraLoomer/status/2133760400495698299",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133759641406292070",
+          "created_at": "2026-12-18T03:01:56.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "My biggest takeaway is they totally blew it by giving away Robert Downey, Jr. as playing Dr. Doom. The final battle with Thor had a pinprick of the impact as if you hadn’t known. And I thought Doom was lazily created as a villain in this movie. I think that’s because there are so",
+          "url": "https://x.com/ClayTravis/status/2133759641406292070",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133758797248131452",
+          "created_at": "2026-12-18T02:58:35.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I don’t want to spoil anything because it just came out tonight, but I’m curious for your reviews if you saw Doomsday. I’ll give you mine in the next tweet.",
+          "url": "https://x.com/ClayTravis/status/2133758797248131452",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133757581931753884",
+          "created_at": "2026-12-18T02:53:45.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@DennisPrager: \"There isn't a minute a day that I define myself as a victim.\" He refused the label and dared the room to do the same. https://t.co/mmdHZS1tH5",
+          "url": "https://x.com/RealAmVoice/status/2133757581931753884",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133755824321249608",
+          "created_at": "2026-12-18T02:46:46.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": ".@DennisPrager: \"You can have all the surgeries you want. You cannot become the other sex.\" https://t.co/vPGhlUQ18Z",
+          "url": "https://x.com/RealAmVoice/status/2133755824321249608",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133754729247412617",
           "created_at": "2026-12-18T02:42:25.000Z",
@@ -207,26 +257,6 @@
           "url": "https://x.com/elonmusk/status/2133743338071212488",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2133742845198500280",
-          "created_at": "2026-12-18T01:55:11.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AMERICA FIRST CAN’T BACK DOWN NOW\n\n“We came back because we fought for it.”\n\n@DonaldJTrumpJr takes the stage at AmFest 2026, reminding conservatives how the America First movement repeatedly defied the odds and why it cannot afford to become complacent.\n\nTrump Jr. highlights the https://t.co/m3b9esWG5s",
-          "url": "https://x.com/RealAmVoice/status/2133742845198500280",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133739948356309271",
-          "created_at": "2026-12-18T01:43:41.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "SEAN DUFFY SETTLES THE AIRPORT PAJAMA DEBATE\n\n“If you're two and a half years old and you're woken up by a mom and dad and brought to the airport, you can wear slippers and PJs.”\n\n@SecDuffy doubles down on his call for Americans to dress more appropriately at airports during a https://t.co/AasE0gqIVz",
-          "url": "https://x.com/RealAmVoice/status/2133739948356309271",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2133739698099228948",
@@ -429,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133701272364605478",
-          "created_at": "2026-12-17T23:10:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Iowa is walking into an absolute Thunderdome on Saturday. I've been to just about every major college football stadium in the country, and Neyland Stadium is the loudest. I think the crowd noise and Tennessee's elite defense will be too much for Iowa. https://t.co/17uMaSuriv",
-          "url": "https://x.com/ClayTravis/status/2133701272364605478",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133700426721816650",
           "created_at": "2026-12-17T23:06:38.000Z",
           "author_name": "Open Source Intel",
@@ -479,16 +499,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133693722932162889",
-          "created_at": "2026-12-17T22:40:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "As ridiculous as I think Curt Cignetti’s CFP complaints are, I like Indiana to beat BYU outright. Bear Bachmeier has been too loose with the football, and the Hoosiers have played in three overtime games this season. In what I expect to be a close game, give me Indiana. https://t.co/aGXQLcpCAd",
-          "url": "https://x.com/ClayTravis/status/2133693722932162889",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133688695387779180",
           "created_at": "2026-12-17T22:20:01.000Z",
           "author_name": "StockMarket.News",
@@ -517,16 +527,6 @@
           "url": "https://x.com/KobeissiLetter/status/2133680384911249897",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2133680133248536594",
-          "created_at": "2026-12-17T21:46:00.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "And like clockwork, after I exposed the Qatari homosexual honeypot operation targeting Trump admin officials out of the Qatari embassy in DC, an evasive story with zero pics, zero sources, and zero evidence came out about an “Israeli honeypot” operation. \n\nThe Qataris are https://t.co/A8uoSTQTqy",
-          "url": "https://x.com/LauraLoomer/status/2133680133248536594",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2133674846479589546",
@@ -811,7 +811,7 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+          "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
           "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Frager scores 28 and No. 21 Nebraska sets school record for 3s in 105-47 win over Mount St. Mary’s",
-          "summary": "LINCOLN, Neb. (AP) — Braden Frager scored 22 of his career-high 28 points in the first half and No.",
+          "headline": "Matthew Knies scores in OT as Blue Jackets beat Kraken 4-3",
+          "summary": "COLUMBUS, Ohio (AP) — Matthew Knies scored with 1:05 remaining in overtime on a backhander and the Columbus Blue Jackets beat the Seattle Kraken 4-3 on Thursday to snap a three-game losing streak. Knies skated into the slot after getting pass from Kent Johnson and beat Seattle goaltender Philipp Grubauer for his 10th goal of the season.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/frager-scores-28-no-21-023432738.html"
+          "url": "https://sports.yahoo.com/nhl/articles/matthew-knies-scores-ot-blue-025952806.html"
         },
         {
-          "headline": "Mackenzie Mgbako has a season-high 30 points to help No. 23 Texas A&M beat Holy Cross 86-70",
-          "summary": "COLLEGE STATION, Texas — Mackenzie Mgbako had a season-high 30 points on 10-for-13 shooting and 10 rebounds to help No. 23 Texas A&M beat Holy Cross 86-70 on Thursday night for its fifth consecutive win.",
+          "headline": "Tigers dominate the paint and glass in 79-63 win over Jacksonville State",
+          "summary": "Missouri didn’t shoot well from deep Thursday night. It didn’t need to.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/mackenzie-mgbako-season-high-30-023230431.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/tigers-dominate-paint-glass-79-025748896.html"
         },
         {
           "headline": "Russo scores hat-trick as Arsenal thrash Inter",
@@ -865,16 +865,16 @@
           "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Catchings scores 24, leads finishing run to give Georgia 90-71 win over West Georgia",
-          "summary": "Kanon Catchings scored 24 points and led a late charge that helped preserve Georgia’s 90-71 victory over West Georgia",
+          "headline": "Anderson scores 18, UL Monroe defeats Louisiana 58-56 in OT",
+          "summary": "Led by Dayjaun Anderson's 18 points, the UL Monroe Warhawks defeated the Louisiana Ragin' Cajuns 58-56 in overtime on Wednesday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/catchings-scores-24-leads-finishing-run-give-georgia-138991546"
+          "url": "https://abcnews.com/Sports/wireStory/anderson-scores-18-ul-monroe-defeats-louisiana-58-138997946"
         },
         {
-          "headline": "Tariq Frances and Jamichael Davis lead Rutgers to 85-67 win over Saint Peter's",
-          "summary": "Tariq Frances and Jamichael Davis each scored 17 points and Rutgers cruised to an 85-67 win over Saint Peter’s on Wednesday night",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/tariq-frances-jamichael-davis-lead-rutgers-85-67-138992039"
+          "headline": "Penguins/Kings Recap: Murashov holds Pens in game, they still lose in OT",
+          "summary": "PITTSBURGH, PA - DECEMBER 17: Pittsburgh Penguins goaltender Sergei Murashov (1) makes a pad save on Los Angeles Kings left wing Trevor Moore (12) in front during the first period in the NHL game between the Pittsburgh Penguins and the Los Angeles Kings on December 17, 2026, at PPG Paints Arena in Pittsburgh, PA. (Photo by Jeanine Leech/Icon Sportswire…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/penguins-kings-recap-murashov-holds-025651971.html"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T21:44:23-05:00"
+  "updatedAt": "2026-12-17T22:10:16-05:00"
 }
