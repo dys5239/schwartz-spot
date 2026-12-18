@@ -30,10 +30,10 @@
           "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
         },
         {
-          "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-          "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+          "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+          "summary": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686"
+        },
         {
           "headline": "USS George H.W. Bush's deployment extended amid Iran war",
           "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S.",
@@ -64,12 +70,6 @@
           "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old college student.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/"
-        },
-        {
-          "headline": "Major last-mile shipper abruptly suspends US shipments amid holiday peak",
-          "summary": "A last-mile shipping company called UniUni has temporarily suspended new U.S. shipments until further notice, according to a notice to retailers.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627"
         }
       ]
     },
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Matthew Knies scores in OT as Blue Jackets beat Kraken 4-3",
-          "summary": "COLUMBUS, Ohio (AP) — Matthew Knies scored with 1:05 remaining in overtime on a backhander and the Columbus Blue Jackets beat the Seattle Kraken 4-3 on Thursday to snap a three-game losing streak. Knies skated into the slot after getting pass from Kent Johnson and beat Seattle goaltender Philipp Grubauer for his 10th goal of the season.",
+          "headline": "Mason McTavish scores twice and Blues stop 4-game slide with 5-3 win over Bruins",
+          "summary": "BOSTON (AP) — Mason McTavish scored twice and the St. Louis Blues snapped a four-game losing streak with a 5-3 win over the Boston Bruins on Thursday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/matthew-knies-scores-ot-blue-025952806.html"
+          "url": "https://sports.yahoo.com/nhl/articles/mason-mctavish-scores-twice-blues-030813174.html"
         },
         {
-          "headline": "Tigers dominate the paint and glass in 79-63 win over Jacksonville State",
-          "summary": "Missouri didn’t shoot well from deep Thursday night. It didn’t need to.",
+          "headline": "Brock Purdy's third touchdown pass gives 49ers 28-7 lead over Chargers",
+          "summary": "Whatever rhythm the 49ers lost in the second quarter, they found it to start the third. Brock Purdy has now thrown his third touchdown, hitting fullback Kyle Juszczyk for a 6-yard score to put the 49ers up 28-7.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/tigers-dominate-paint-glass-79-025748896.html"
+          "url": "https://sports.yahoo.com/nfl/articles/brock-purdys-third-touchdown-pass-030813936.html"
         },
         {
           "headline": "Russo scores hat-trick as Arsenal thrash Inter",
@@ -865,16 +865,16 @@
           "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Anderson scores 18, UL Monroe defeats Louisiana 58-56 in OT",
-          "summary": "Led by Dayjaun Anderson's 18 points, the UL Monroe Warhawks defeated the Louisiana Ragin' Cajuns 58-56 in overtime on Wednesday",
+          "headline": "Miles Sadler has 21 points and 10 assists in No. 22 West Virginia's 82-65 win over Northern Arizona",
+          "summary": "Freshman Miles Sadler had 21 points and 10 assists for his first double-double to lead No. 22 West Virginia to an 82-65 victory over Northern Arizona",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/anderson-scores-18-ul-monroe-defeats-louisiana-58-138997946"
+          "url": "https://abcnews.com/Sports/wireStory/miles-sadler-21-points-10-assists-22-west-138992765"
         },
         {
-          "headline": "Penguins/Kings Recap: Murashov holds Pens in game, they still lose in OT",
-          "summary": "PITTSBURGH, PA - DECEMBER 17: Pittsburgh Penguins goaltender Sergei Murashov (1) makes a pad save on Los Angeles Kings left wing Trevor Moore (12) in front during the first period in the NHL game between the Pittsburgh Penguins and the Los Angeles Kings on December 17, 2026, at PPG Paints Arena in Pittsburgh, PA. (Photo by Jeanine Leech/Icon Sportswire…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/penguins-kings-recap-murashov-holds-025651971.html"
+          "headline": "Tatum scores 36 including the go-ahead 3-pointer as the Celtics beat the Wizards 119-114",
+          "summary": "Jayson Tatum hit a go-ahead 3-pointer with 22.7 seconds left, sparking a game-ending 7-0 run as the Boston Celtics beat the Washington Wizards 119-114",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/tatum-scores-36-including-ahead-3-pointer-celtics-138994024"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T22:10:16-05:00"
+  "updatedAt": "2026-12-17T22:15:43-05:00"
 }

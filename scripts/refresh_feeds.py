@@ -279,6 +279,11 @@ SPORTS_TEMPLATE_RE = re.compile(
     r"\b(secures|earns) (an? )?\d+-\d+ (win|victory) (over|against)\b|\bdefeats [^,]+ \d+-\d+$|"
     # Editor (Dec 11): also "Campbell scores 17 off the bench, Liberty downs Kentucky Christian 118-47".
     r"^[^,]+ (scores|puts up|has|posts|totals) \d+( off (the )?bench)?, [^,]+ \d+-\d+$|"
+    # Editor (Dec 17): unranked/non-pro OT endings for defeats / "scores N, ..." ("Anderson scores 18,
+    # UL Monroe defeats Louisiana 58-56 in OT" 11 runs, "Oral Roberts defeats Louisiana 68-67 in OT") and
+    # "Catchings scores 24, leads finishing run to give Georgia 90-71 win over West Georgia" (7 runs).
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)(?:.*\bdefeats [^,]+ \d+-\d+|[^,]+ (scores|puts up|has|posts|totals) \d+( off (the )?bench)?, [^,]+ \d+-\d+) in (OT|overtime|2OT|3OT|double overtime|triple overtime)$|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|has|posts|totals) \d+, leads [^,]+ \d+-\d+ (win|victory) over [^,]+$|"
     r"^[^,\s]+[’']s? \d+ (help|helps|lead|leads|lift|lifts|power|powers|carry|carries) [^,]+ \d+-\d+$|"
     # Editor (Nov 23): AP small-college "Name scores 28 to help Utah Valley hold off ..." template.
     r"^[^,]+ (scores|puts up|posts|totals|has) \d+ (points )?to (help|lead|lift|power|carry) |"
@@ -333,7 +338,8 @@ SPORTS_TEMPLATE_RE = re.compile(
     # State" (9 runs), and "Georgia Tech ends two-game skid with 71-62 victory over The Citadel".
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+, [^,]+ lead [^,]+ (past|over) [^,]+ "
     r"(?:[4-9]\d|1\d\d)-(?:[4-9]\d|1\d\d)( in [\w -]+)?$|"
-    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+, [^,]+ lead [^,]+ to (an? )?"
+    # Editor (Dec 17): also "and" pair ("Tariq Frances and Jamichael Davis lead Rutgers to 85-67 win over Saint Peter's").
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+(?:,| and) [^,]+ lead [^,]+ to (an? )?"
     r"(?:[4-9]\d|1\d\d)-(?:[4-9]\d|1\d\d) (\S+ )?(win|victory) over [^,]+$|"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+[’']s? ((first|1st) career |season-high |career-high )?(double-double|triple-double) "
     r"(help|helps|lead|leads|lift|lifts|power|powers|carry|carries|sends?) [^,]+ \d+-\d+|"
