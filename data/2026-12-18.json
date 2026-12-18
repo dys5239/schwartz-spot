@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        },
+        {
+          "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        },
+        {
           "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
           "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-        },
-        {
-          "headline": "OpenAI adds live video chat to ChatGPT",
-          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
         },
         {
           "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -24,16 +30,10 @@
           "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
         },
         {
-          "headline": "Floating data center will operate off Norway to show how offshore wind could power AI",
-          "summary": "A floating data center powered by a wind turbine will operate off Norway’s coast to try to show how offshore wind can help meet a surging demand for electricity from artificial intelligence",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/floating-data-center-operate-off-norway-show-offshore-139036834"
-        },
-        {
-          "headline": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-          "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day"
+          "headline": "AI solved an Epstein files mystery, and maybe killed a privacy tool",
+          "summary": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
-          "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
-        },
-        {
-          "headline": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-          "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/"
-        },
-        {
           "headline": "Manhunt underway for murder suspect who escaped from hospital in scrubs: Police",
           "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008"
         },
         {
+          "headline": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud",
+          "summary": "The U.S. special forces soldier who was accused of using classified information about the Maduro raid to win $400,000 on Polymarket was convicted of wire fraud.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648"
+        },
+        {
+          "headline": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+          "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+        },
+        {
+          "headline": "Appeals court overturns Richard Allen's convictions in Delphi murders",
+          "summary": "An Indiana appeals court has overturned Richard Allen's convictions for the 2017 murders of Libby German and Abby Williams in Delphi.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/"
+        },
+        {
           "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
-          "summary": "The committee says its investigation \"revealed significant misconduct\" by Mills.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2134057141648703596",
+          "created_at": "2026-12-18T22:44:06.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Broadening inflation is making the Fed sound hawkish again, yet former Dallas Fed President Rob Kaplan thinks policymakers are misreading what is actually driving prices higher.\n\n\"The initial oil and particularly diesel shock has gone on long enough that it has spread to 50 or 60 https://t.co/FtO0Iw4cLK",
+          "url": "https://x.com/_Investinq/status/2134057141648703596",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134056522712072322",
+          "created_at": "2026-12-18T22:41:38.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Since it’s our last show of the year, I thought it’d be fun to bring a little Christmas joy to your timeline… by reviewing the most absurdly dangerous, completely unhinged toys ever to hit the market.\n\nSome of these I’m still not sure are real, but there’s one I KNOW is, because https://t.co/2jnWekpJF6",
+          "url": "https://x.com/glennbeck/status/2134056522712072322",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134054864523051380",
+          "created_at": "2026-12-18T22:35:03.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world https://t.co/f04KPBqqwr",
+          "url": "https://x.com/elonmusk/status/2134054864523051380",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134054600663834964",
+          "created_at": "2026-12-18T22:34:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Sophie Cunningham isn't convinced the Indiana Fever could score a single point in the first half against an NBA team. She's absolutely right. I love that she's willing to acknowledge the physical differences between male and female athletes. https://t.co/NUWTNXnT8L",
+          "url": "https://x.com/ClayTravis/status/2134054600663834964",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134053648552308927",
+          "created_at": "2026-12-18T22:30:13.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "EXCLUSIVE PHOTO:\n\nSource at the Treasury Department tells me there is a prayer room on the first floor of the @USTreasury building in Washington, DC that looks more like an Islamic prayer room than a “multi-faith” prayer room. \n\nThe room, which is very small, has about 7 Islamic https://t.co/x7wnpWetL7",
+          "url": "https://x.com/LauraLoomer/status/2134053648552308927",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134051418437018077",
+          "created_at": "2026-12-18T22:21:21.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "OUTKICK CIVIL WAR 🍿\n\n@craigcartonlive came for the entire state of Indiana and @dandakich wasn't about to let that slide.\n\nWhose side are you on? 👇 https://t.co/EBy1qkYazC",
+          "url": "https://x.com/Outkick/status/2134051418437018077",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2134049819530322142",
+          "created_at": "2026-12-18T22:15:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Tim Walz claims he's the only one who has taken responsibility for fraud, insists Minnesota is the most secure state in the nation, and criticizes Republicans for talking about it.\n\nMeanwhile, Minnesota is facing allegations of up to $9 BILLION in fraud.\n\nAnd somehow, Republicans",
+          "url": "https://x.com/RealAmVoice/status/2134049819530322142",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2134048566977142967",
           "created_at": "2026-12-18T22:10:01.000Z",
@@ -165,16 +235,6 @@
           "author_handle": "RealAmVoice",
           "text": "BREAKING: LUIGI MANGIONE SENTENCED TO MORE THAN 35 YEARS IN PRISON\n\nLuigi Mangione has been sentenced to 35 years and five months in federal prison on stalking charges connected to the 2024 murder of UnitedHealthcare CEO Brian Thompson.\n\nHe will also serve five years of",
           "url": "https://x.com/RealAmVoice/status/2134042875759571151",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134042611228774906",
-          "created_at": "2026-12-18T21:46:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "JUST IN: TRUMP DEFENDS EPSTEIN FILES VETO: “I HAD TO PROTECT OUR CONSTITUTION”\n\nPresident Trump responds to Congress overriding his veto of the Epstein Files bill, revealing that several lawmakers privately called him to apologize.\n\n“Because what they did was constitutionally",
-          "url": "https://x.com/RealAmVoice/status/2134042611228774906",
           "verified": true,
           "verified_type": "business"
         },
@@ -285,16 +345,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡Time to come up with something new. https://t.co/3qKYhkTOAE",
           "url": "https://x.com/_The_Prophet__/status/2134028372825264280",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134028264863928534",
-          "created_at": "2026-12-18T20:49:21.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "65% of American college tennis scholarships are going to foreign athletes. 35% are going to foreign golfers. Why should US taxpayer subsidized schools be giving foreigners this many athletic scholarships? It’s insane. Give American kids American athletic scholarships. No brainer.",
-          "url": "https://x.com/ClayTravis/status/2134028264863928534",
           "verified": true,
           "verified_type": "blue"
         },
@@ -419,16 +469,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133998577311502687",
-          "created_at": "2026-12-18T18:51:23.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "FAU finally gets on the board! 😂 https://t.co/ekTjOURjUz",
-          "url": "https://x.com/Outkick/status/2133998577311502687",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133995501670592889",
           "created_at": "2026-12-18T18:39:09.000Z",
           "author_name": "SpaceX",
@@ -479,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133988744906821984",
-          "created_at": "2026-12-18T18:12:19.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Louder for the people in the back! https://t.co/aAbxvyaQ9p",
-          "url": "https://x.com/LauraLoomer/status/2133988744906821984",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133985650705899959",
           "created_at": "2026-12-18T18:00:01.000Z",
           "author_name": "Sport & State",
@@ -529,16 +559,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133976209784766717",
-          "created_at": "2026-12-18T17:22:30.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "This is the right way to view it https://t.co/pCO5VzpIBt",
-          "url": "https://x.com/elonmusk/status/2133976209784766717",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133974284707959002",
           "created_at": "2026-12-18T17:14:51.000Z",
           "author_name": "Tim Pool",
@@ -565,16 +585,6 @@
           "author_handle": "SportNState",
           "text": "The Anonymous Mailbag is here, as @claytravis answers your questions on:\n\n• Women watching sports\n• Embracing musical talent (like the flute)\n• Vols v. Hawkeyes\n\nAnd much more!\nhttps://t.co/I8KQNdXXOD",
           "url": "https://x.com/SportNState/status/2133964532225659141",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133963013422293180",
-          "created_at": "2026-12-18T16:30:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Nomura Chief Investment Strategist Andrew Goldberg says semiconductor stocks are trading at their lowest P/E relative to the S&amp;P 500 in 30 years.\n\n\"For the market to be right right now, you'd have to see cuts in earnings per share for semis of 30% to 40%, which we don't think is https://t.co/aEHJ8FIXTW",
-          "url": "https://x.com/_Investinq/status/2133963013422293180",
           "verified": true,
           "verified_type": "blue"
         },
@@ -801,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+          "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+        },
+        {
           "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
           "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-        },
-        {
-          "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-          "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
         },
         {
           "headline": "Missing this year-end retirement deadline can cost you thousands",
@@ -837,34 +847,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "The 49ers get positive injury news on Evans and Samuel after a win over the Chargers",
-          "summary": "SANTA CLARA, Calif. (AP) — The San Francisco 49ers left SoFi Stadium with a seventh straight win and hopes of returning to their home away from home in two months for the Super Bowl.",
+          "headline": "Barella brace aids Inter in 5-1 thrashing of Lecce as Lazio win again",
+          "summary": "Inter Milan responded to the challenge set them by Serie A leaders Lazio earlier on Friday by hammering Lecce 5-1 away to move back to within five points of the top. Cristian Chivu’s side had been at risk at letting the surprise league leaders pull away from them after the Romans beat Frosinone 6-2.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-positive-injury-news-evans-220147445.html"
+          "url": "https://sports.yahoo.com/soccer/articles/barella-brace-aids-inter-5-223333159.html"
         },
         {
-          "headline": "Debutant Coates, 20, beats two-time winner Wright",
-          "summary": "Peter Wright (right) won the PDC World Championship in 2020 and 2022 [Press Association] On Wednesday, Henry Coates made 1,000 burgers in his job as a part-time butcher. On Friday, he beat a two-time world darts champion at Alexandra Palace.",
+          "headline": "Bayern Munich’s Dayot Upamecano named Man of the Match in 2-0 win over Werder Bremen",
+          "summary": "(Photo by Alexander Hassenstein/Getty Images) | Getty Images Bayern Munich cruised to a relatively straightforward 2-0 win over Werder Bremen in the final game of the calendar year. Both teams have been ravaged by injuries over the past month but Bayern was able to field enough of their world class players to outlast Die Grün-Weißen .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-dayot-upamecano-named-223037671.html"
+        },
+        {
+          "headline": "Chicoine has 16 kills, Louisville women sweep Penn State 25-21, 26-24, 29-27 in NCAA semis",
+          "summary": "Chloe Chicoine had 16 kills and 10 digs and Louisville rallied from a five-point third-set deficit to sweep Penn State 25-21, 26-24, 29-27 in the semifinals of the NCAA Tournament",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/chicoine-16-kills-louisville-women-sweep-penn-state-139025407"
+        },
+        {
+          "headline": "Mackenzie Mgbako has a season-high 30 points to help No. 23 Texas A&M beat Holy Cross 86-70",
+          "summary": "Mackenzie Mgbako had a season-high 30 points on 10-for-13 shooting and 10 rebounds to help No. 23 Texas A&M beat Holy Cross 86-70 for its fifth consecutive win",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/mackenzie-mgbako-season-high-30-points-23-texas-139025938"
+        },
+        {
+          "headline": "Van Gerwen through and Coates beats Wright",
+          "summary": "Michael van Gerwen last won the PDC World Championship in 2019 [Press Association] Three-time champion Michael van Gerwen was made to work hard by Portugal's Jose Marques but progressed to the second round of the PDC World Championship. The Dutchman won 3-0 but was taken to final-leg deciders in the first two sets, with Van Gerwen taking out a brilliant…",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/general/articles/debutant-coates-20-beats-two-163302918.html"
-        },
-        {
-          "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
-          "summary": "Nico Hischier and Connor Brown scored, Connor Hellebuyck made 20 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-connor-brown-score-devils-beat-maple-139027117"
-        },
-        {
-          "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
-          "summary": "John Blackwell scored 18 points to lead six Duke players in double figures as the sixth-ranked Blue Devils beat Grambling State 99-64",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/john-blackwell-leads-6-double-figures-6-duke-139027377"
-        },
-        {
-          "headline": "Bayern back to winning ways as Díaz helps beat Bremen",
-          "summary": "Bayern Munich's Luis Diaz celebrates scoring his side's first goal during the German Bundesliga soccer match between Bayern Munich and Werder Bremen at Allianz Arena. (is associated with: «Bayern back to winning ways as Díaz helps beat Bremen») Peter Kneffel/dpa Bayern Munich ended a run of two defeats after a classy Luis Díaz goal helped secure a 2-0…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/bayern-back-winning-ways-d-214836435.html"
         }
       ]
     },
@@ -909,10 +919,22 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
-          "summary": "“Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were significant conditions contributing to his death, but didn’t result in the underlying cause.",
+          "headline": "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed",
+          "summary": "The cause of death for Chi McBride has been determined. The actor who had featured roles in Boston Public, Pushing Daisies and, most prominently, the 2010 reboot of Hawaii Five-0, died of arteriosclerotic cardiovascular disease, according to his death certificate obtained by People.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/"
+        },
+        {
+          "headline": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+          "summary": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/"
+          "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/"
+        },
+        {
+          "headline": "Former Bravo Star Preston Mitchum Explains Why It’s Not Always Realistic for Reality Stars to Keep Pre-TV Jobs",
+          "summary": "Bravo host-producer Andy Cohen has cautioned unscripted talent to “not give up on their jobs” for television, but the 'Summer House: Martha’s Vineyard' star argues how filming a reality show can pull people away from their everyday lives.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/bravo-preston-mitchum-andy-cohen-reality-tv-stars-day-job-1236779108/"
         },
         {
           "headline": "College Football Playoff Kicks Off After A 10% Regular-Season TV Ratings Slide",
@@ -921,22 +943,10 @@
           "url": "https://deadline.com/2026/12/college-football-tv-ratings-cfp-schedule-1237254272/"
         },
         {
-          "headline": "‘Emily In Paris’ Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report",
-          "summary": "Lily Collins dropped out of an Emily in Paris event after learning U.S. Vice President JD Vance would attend.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/emily-in-paris-lily-collins-dropped-out-jd-vance-1237254628/"
-        },
-        {
           "headline": "The Best Streaming Deals on Sling TV for College Football Playoffs and Beyond",
           "summary": "Plus, a breakdown of the streaming service's core plans and add-ons.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/best-sling-tv-streaming-pricing-1236091936/"
-        },
-        {
-          "headline": "How ‘The Altruists’ Showrunner Divided Blame Between Sam Bankman-Fried and Caroline Ellison",
-          "summary": "Graham Moore tells The Hollywood Reporter the (extremely detailed) story behind star Julia Garner perfecting her character's unique voice — and laugh.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/the-altruists-caroline-ellison-v-sbf-who-to-blame-ftx-1236778885/"
         }
       ]
     },
@@ -944,6 +954,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "SAG-AFTRA Communications Chief Transitions to Advisory Role",
+          "summary": "Pamela Greenwalt, who has spent nearly two decades at the union, is becoming a senior strategic advisor in the new year.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/head-sag-aftra-communications-transitions-advisory-role-1236780442/"
+        },
         {
           "headline": "Gossip Goblin AI Film ‘Gods Don’t Give Gifts’ Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings",
           "summary": "EXCLUSIVE: Gods Don’t Give Gifts, poised to make history in January as the first full-AI feature film to get a moderate theatrical release, is preparing for its January debut with elements aimed at putting the sci-fi title on the cultural map. The film will debut Jan.",
@@ -967,12 +983,6 @@
           "summary": "The sequel to this year's '007 First Light' does not yet have a release date.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/digital/new-james-bond-007-first-light-video-game-coming-1236780043/"
-        },
-        {
-          "headline": "NBA Star Fred VanVleet Launching “House Money” Creative and Entertainment Agency",
-          "summary": "VanVleet, who is also president of the NBA Players Association, will develop content with athletes, entertainers, and brands.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/nba-star-fred-vanvleet-house-money-brand-content-agency-1236780029/"
         }
       ]
     },
@@ -981,16 +991,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
-          "summary": "EMPIRE is suing Create Music Group over streaming distribution rights to four albums by the rapper Lucki. The lawsuit, filed by EMPIRE on Thursday (Dec.",
+          "headline": "NEK! × SAIKI & KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’",
+          "summary": "Japan’s four-member girl band NEK! released a digital single called “GOLD” on Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/"
+          "url": "https://www.billboard.com/music/music-news/nek-saiki-kanami-band-maid-interview-gold-1236410557/"
         },
         {
-          "headline": "Christmas Returns to Top Gabb Music Songs Chart While Malcolm Todd Remains No. 1",
-          "summary": "Malcolm Todd ’s “Earrings” continues to rack up months at No. 1 on the Top Gabb Music Songs chart, but it’ll be a battle to get a fifth month atop the tally, because holiday music has landed on the November 2026 survey.",
+          "headline": "Eiichiro Oda’s ‘ONE PIECE’ Vol. 116 Holds at No. 1, ‘The Apothecary Diaries’ Titles Follow on Billboard Japan Book Hot 100",
+          "summary": "Eiichiro Oda’s ONE PIECE Vol. 116 stays atop the Billboard Japan Book Hot 100 for a second week, on the chart released Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/christmas-top-gabb-music-songs-chart-malcolm-todd-number-1-1236410480/"
+          "url": "https://www.billboard.com/music/chart-beat/eiichiro-oda-one-piece-116-billboard-japan-book-hot-100-1236410548/"
         },
         {
           "headline": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T17:10:43-05:00"
+  "updatedAt": "2026-12-18T17:45:24-05:00"
 }
