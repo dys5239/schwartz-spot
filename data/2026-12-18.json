@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+          "summary": "Artificial. '/> Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt"
+        },
+        {
+          "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
           "headline": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
           "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities.",
           "source": "The Verge",
@@ -22,18 +34,6 @@
           "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
           "source": "Wired",
           "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/"
-        },
-        {
-          "headline": "Major retailers pull AI chatbot toys after tests yield sex talk and dangerous advice",
-          "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045"
-        },
-        {
-          "headline": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
-          "summary": "This was a year people worried about, resisted and voted against Big Tech. There were protests against data centers and mass surveillance, jury verdicts against social media companies, as well as school bans on cellphones and student use of artificial ...",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/2026-year-people-stood-big-tech-pushed-back-139028946"
         }
       ]
     },
@@ -42,10 +42,10 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-          "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "German states back commission to assess possible AfD ban",
@@ -54,22 +54,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Funeral set for Jie Cai Liang amid national outrage over fatal subway beating",
-          "summary": "A funeral will be held in Brooklyn on Friday for Jie Cai \"Jacky\" Liang, the 42-year-old chef who was fatally beaten during a November 25 incident on the New York subway.",
+          "headline": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
+          "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/"
+        },
+        {
+          "headline": "'We didn't really get to the truth': Senators frustrated over Lutnick’s blame game",
+          "summary": "Warren told reporters that \"everything was a variation on 'not me.'\"",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262"
+          "url": "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696"
         },
         {
-          "headline": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
-          "summary": "Luigi Mangione will be sentenced in his federal case Friday after he pleaded guilty​ to stalking UnitedHealthcare CEO Brian Thompson, which led to his death in 2024.",
+          "headline": "Are pet wellness plans worth the extra money?",
+          "summary": "Pet wellness plans help cover routine vet costs, but whether they're worth paying for depends on a few factors.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
-        },
-        {
-          "headline": "14 migrants, including 6 children, dead in shipwreck off Italian island",
-          "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+          "url": "https://www.cbsnews.com/news/are-pet-wellness-plans-worth-extra-money/"
         }
       ]
     },
@@ -79,24 +79,234 @@
       "stories": [],
       "posts": [
         {
-          "id": "2133903695586771064",
-          "created_at": "2026-12-18T12:34:21.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Hezbollah under fire:  Kfar Tibnit, Jabal Amil, southern Lebanon. https://t.co/A3KRUzGhfY",
-          "url": "https://x.com/Osint613/status/2133903695586771064",
+          "id": "2133927955562963236",
+          "created_at": "2026-12-18T14:10:45.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "\"This can only be interpreted as an act of discrimination against athletes who have done nothing wrong.\"\n\nArizona’s Tommy Lloyd speaks out against the Protect College Sports Act. https://t.co/boBQEBlRly",
+          "url": "https://x.com/Outkick/status/2133927955562963236",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133927808019968277",
+          "created_at": "2026-12-18T14:10:10.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "WTF!!\n\nWhy is our entire government compromised by Qatar? It’s outrageous. I’ve never seen this much ass kissing for jihadists by our government and our military. \n\nI doubt @SecWar approved of this tweet wishing the Muslim Brotherhood a happy Qatar National Day. \n\nDisgusting. https://t.co/sYikuUfBCU",
+          "url": "https://x.com/LauraLoomer/status/2133927808019968277",
           "verified": true,
           "verified_type": "blue"
         },
         {
-          "id": "2133903275782963590",
-          "created_at": "2026-12-18T12:32:41.000Z",
+          "id": "2133927451545985494",
+          "created_at": "2026-12-18T14:08:45.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NOW: People are arriving for Chef Jacky Liang's funeral and HONORING the fallen father, bowing three times at the memorial altar\n\nhttps://t.co/qIpOZnsXhy",
+          "url": "https://x.com/RealAmVoice/status/2133927451545985494",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133926545978786240",
+          "created_at": "2026-12-18T14:05:09.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "For the first time in 12 years, the Iraqi army is in Jurf al-Sakhar.\n\nUnits entered the district center Friday morning after Kataib Hezbollah pulled out, per Fararu. https://t.co/nNpUeIwOcg",
-          "url": "https://x.com/Osint613/status/2133903275782963590",
+          "text": "Iran's PGSA: Vessels that crossed the Strait of Hormuz over the past five months without coordinating with the Persian Gulf Waterway Management Institution can have their violations forgiven if they settle by December 31, 2026. The institution tied the offer to the New Year. https://t.co/D4Tjy6m7AW",
+          "url": "https://x.com/Osint613/status/2133926545978786240",
           "verified": true,
           "verified_type": "blue"
+        },
+        {
+          "id": "2133924727563681947",
+          "created_at": "2026-12-18T13:57:56.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/18/26 https://t.co/dFWQDVjxZt",
+          "url": "https://x.com/glennbeck/status/2133924727563681947",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133924585007731135",
+          "created_at": "2026-12-18T13:57:22.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Bitcoin falls below $44,000 and ETH nears $1,400 as selling pressure returns to crypto. https://t.co/eLUlAqqJ2P",
+          "url": "https://x.com/KobeissiLetter/status/2133924585007731135",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133924567127339107",
+          "created_at": "2026-12-18T13:57:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "@JasonBellard26 DOWNLOAD NOW at https://t.co/MUd6KPGanF",
+          "url": "https://x.com/RealAmVoice/status/2133924567127339107",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133924348821922095",
+          "created_at": "2026-12-18T13:56:25.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FAITH, FAMILY AND HARD WORK: JASON BELLARD’S NEW ANTHEM HAS A BIGGER MISSION!\n\n@JasonBellard26 joins American Sunrise for a special live performance of “Red, White and Blue Collar” and shares the heart behind his music: reaching the next generation with the Gospel of Jesus https://t.co/KcC1b312eM",
+          "url": "https://x.com/RealAmVoice/status/2133924348821922095",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133923744133611973",
+          "created_at": "2026-12-18T13:54:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The world's largest insurance broker $MRSH just received 141 U.S. cyber insurance claims in a single week.\n\nThat is nearly 11 weeks' worth of claims in 7 days, compared with a weekly average of 13 last year, per the Financial Times.\n\nRival $AON logged 630 U.S. cyber claims in Q3, https://t.co/ugAy6qf6re",
+          "url": "https://x.com/_Investinq/status/2133923744133611973",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133921928905928907",
+          "created_at": "2026-12-18T13:46:48.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "IDF Chief of Staff Eyal Zamir halted artillery and mortar fire on every front until further notice.\n\nThe only exception: fire \"for operational purposes against a confirmed enemy.\"\n\nThe order follows an \"inadvertent\" Israeli artillery strike on a UN site in southern Syria.\n\nIDF",
+          "url": "https://x.com/Osint613/status/2133921928905928907",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133921288544817480",
+          "created_at": "2026-12-18T13:44:16.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "@JasonBellard26 DOWNLOAD NOW at https://t.co/MUd6KPGanF",
+          "url": "https://x.com/RealAmVoice/status/2133921288544817480",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133921169136910714",
+          "created_at": "2026-12-18T13:43:47.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "LET’S TAKE “RED, WHITE AND BLUE COLLAR” TO NUMBER ONE!\n\nAfter making waves with his chart-topping hit “May God Bless America,” @JasonBellard26 is back with a powerful new anthem celebrating faith, hard work, sacrifice and American pride.\n\nDOWNLOAD “Red, White and Blue Collar” at https://t.co/9Rlqj2mZF2",
+          "url": "https://x.com/RealAmVoice/status/2133921169136910714",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133920482139553859",
+          "created_at": "2026-12-18T13:41:03.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The office of Iraqi Prime Minister Zaidi announced that the government will advance legislation on the Popular Mobilisation Commission, aimed at safeguarding the rights of its fighters. https://t.co/GVjV2BC2Wf",
+          "url": "https://x.com/Osint613/status/2133920482139553859",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133919951345918024",
+          "created_at": "2026-12-18T13:38:57.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Iraqi PM Zaidi's office: All fighters will fall under Popular Mobilisation Forces authority. Armed factions no longer have a place. https://t.co/t1d3UPbj8Q",
+          "url": "https://x.com/Osint613/status/2133919951345918024",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133919020093198582",
+          "created_at": "2026-12-18T13:35:15.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "We don’t need to be wishing Qatar a happy National Day. \n\nWe need to be kicking their diplomats out of America. https://t.co/yKYhkok3KN",
+          "url": "https://x.com/LauraLoomer/status/2133919020093198582",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133918962580963568",
+          "created_at": "2026-12-18T13:35:01.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Captain missing after a Panama-flagged ship caught fire 6 nautical miles south of the Sulina Canal. Search underway.\n\nRomanian Naval Authority.",
+          "url": "https://x.com/Osint613/status/2133918962580963568",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133917294199783888",
+          "created_at": "2026-12-18T13:28:23.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Nvidia has rarely been this volatile:\n\nNvidia’s, $NVDA, 30-day realized volatility is up to 117, its highest since April 2020.\n\nThis figure has more than quadrupled since October.\n\nThis comes as the stock fell over -50% in 50 trading days to near its lowest level since May 2025. https://t.co/OozqqciNfW",
+          "url": "https://x.com/KobeissiLetter/status/2133917294199783888",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133914936040706144",
+          "created_at": "2026-12-18T13:19:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "BofA's Global Breadth Rule just flashed a contrarian buy signal after 91% of global equity indexes fell below their 50- and 200-day moving averages on Tuesday. Since 2001, it has hit 75% of the time for an average 4% to 5% four-week gain, yet the S&amp;P 500 ($SPY) already bounced https://t.co/V9IYfteZZQ",
+          "url": "https://x.com/_Investinq/status/2133914936040706144",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133910729069572408",
+          "created_at": "2026-12-18T13:02:18.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Hutton &amp; Withrow LIVE 🎙️\n\n🍊 Can Iowa handle Neyland?\n⚖️ Castellanos cleared vs. Miami\n〽️ Michigan introduces Dickert\n🐯 Kiffin addresses LSU departures\n🏈 CFP preview &amp; picks\n🎄 A Home Alone debate https://t.co/8mMbSTkmdA",
+          "url": "https://x.com/SportNState/status/2133910729069572408",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133910167599370259",
+          "created_at": "2026-12-18T13:00:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "An insane finish to force OT and an even better call from the booth 😂 https://t.co/zTRhCVVzxu",
+          "url": "https://x.com/Outkick/status/2133910167599370259",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133910156723266004",
+          "created_at": "2026-12-18T13:00:02.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Thomas Castellanos is back.\n\nAfter two days of legal chaos, the Texas Tech quarterback won a last-minute court battle and is once again eligible to play, setting up an expected offensive shootout with Miami in South Beach, writes @ByGusWilson:\nhttps://t.co/uw3l9mlxh5",
+          "url": "https://x.com/SportNState/status/2133910156723266004",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133908654503915840",
+          "created_at": "2026-12-18T12:54:03.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Insane https://t.co/YVJ9WUL7Az",
+          "url": "https://x.com/Timcast/status/2133908654503915840",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133905455978033323",
+          "created_at": "2026-12-18T12:41:21.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Little beef brewing ahead of the game tonight? 👀 https://t.co/uYmhq1Rozs",
+          "url": "https://x.com/Outkick/status/2133905455978033323",
+          "verified": true,
+          "verified_type": "business"
         },
         {
           "id": "2133902607278104845",
@@ -105,26 +315,6 @@
           "author_handle": "SportNState",
           "text": "A White House aide who traveled to Israel last year to address the ongoing conflict in Gaza reportedly found himself at the center of a national security scare after sitting down for drinks with a woman.\nhttps://t.co/2nxCAPnGYT",
           "url": "https://x.com/SportNState/status/2133902607278104845",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133902495147495868",
-          "created_at": "2026-12-18T12:29:35.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "New images show passenger jets at Tehran’s Mehrabad Airport coming under Israeli and U.S. strikes during the Iran war. - OnGeo https://t.co/F5uKhFg9fV",
-          "url": "https://x.com/Osint613/status/2133902495147495868",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133901515588849774",
-          "created_at": "2026-12-18T12:25:41.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Strait of Hormuz, Dec 15. \n\nUnknown vessel. Footage: Shin  https://t.co/SDSumQ645w",
-          "url": "https://x.com/Osint613/status/2133901515588849774",
           "verified": true,
           "verified_type": "blue"
         },
@@ -139,16 +329,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133898637725847860",
-          "created_at": "2026-12-18T12:14:15.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The Palestinian Authority has an active line of communication with Israel's new government, led on the PA side by Vice President Hussein al-Sheikh, according to PA Foreign Minister Varsen Aghabekian Shahin in an interview with Alhurra.",
-          "url": "https://x.com/Osint613/status/2133898637725847860",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133892003846840492",
           "created_at": "2026-12-18T11:47:54.000Z",
           "author_name": "Laura Loomer",
@@ -157,16 +337,6 @@
           "url": "https://x.com/LauraLoomer/status/2133892003846840492",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2133879932468261277",
-          "created_at": "2026-12-18T10:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "DAYBREAK WITH STEVE &amp; IVEY GRUBER https://t.co/A3M8nwCuUC",
-          "url": "https://x.com/RealAmVoice/status/2133879932468261277",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2133805963228639557",
@@ -229,16 +399,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133789335506006507",
-          "created_at": "2026-12-18T04:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT https://t.co/YpRlpIExgm",
-          "url": "https://x.com/RealAmVoice/status/2133789335506006507",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133786355117215864",
           "created_at": "2026-12-18T04:48:05.000Z",
           "author_name": "Laura Loomer",
@@ -299,32 +459,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133777919998583147",
-          "created_at": "2026-12-18T04:14:34.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "And just like clockwork, here comes Tulsi Gabbard attacking President Trump.\n\nShe’s getting ready for her 2028 Presidential campaign. https://t.co/CH8rQ1IoVo",
-          "url": "https://x.com/LauraLoomer/status/2133777919998583147",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133775275829903773",
           "created_at": "2026-12-18T04:04:04.000Z",
           "author_name": "OutKick",
           "author_handle": "Outkick",
           "text": "But actually read about it 😂👇\n\nhttps://t.co/7qXTMocSiL",
           "url": "https://x.com/Outkick/status/2133775275829903773",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133770788184657949",
-          "created_at": "2026-12-18T03:46:14.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "TLDR of the Thomas Castellanos story https://t.co/W56sAnvS1t",
-          "url": "https://x.com/Outkick/status/2133770788184657949",
           "verified": true,
           "verified_type": "business"
         },
@@ -359,82 +499,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133761589627277449",
-          "created_at": "2026-12-18T03:09:40.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "49ers own SoFi…\n\nListen to that crowd 😬 https://t.co/iS3r07awKy",
-          "url": "https://x.com/Outkick/status/2133761589627277449",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133760400495698299",
-          "created_at": "2026-12-18T03:04:57.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "BREAKING:\n\nJacob Helberg @jacobhelberg announced tonight that he is stepping down from his role as Under Secretary of State for Economic Affairs to “spend more time with his family”. \n\nThe timing of this is very interesting. It comes less than one week after I broke my https://t.co/iW6r67D7Cf https://t.co/YoyIFS2Gt7",
-          "url": "https://x.com/LauraLoomer/status/2133760400495698299",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133759641406292070",
           "created_at": "2026-12-18T03:01:56.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "My biggest takeaway is they totally blew it by giving away Robert Downey, Jr. as playing Dr. Doom. The final battle with Thor had a pinprick of the impact as if you hadn’t known. And I thought Doom was lazily created as a villain in this movie. I think that’s because there are so",
           "url": "https://x.com/ClayTravis/status/2133759641406292070",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133757581931753884",
-          "created_at": "2026-12-18T02:53:45.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@DennisPrager: \"There isn't a minute a day that I define myself as a victim.\" He refused the label and dared the room to do the same. https://t.co/mmdHZS1tH5",
-          "url": "https://x.com/RealAmVoice/status/2133757581931753884",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133755824321249608",
-          "created_at": "2026-12-18T02:46:46.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@DennisPrager: \"You can have all the surgeries you want. You cannot become the other sex.\" https://t.co/vPGhlUQ18Z",
-          "url": "https://x.com/RealAmVoice/status/2133755824321249608",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133753744156500105",
-          "created_at": "2026-12-18T02:38:30.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Try blaming this one on Mike McDaniel… https://t.co/qqALew2ezt",
-          "url": "https://x.com/Outkick/status/2133753744156500105",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133753619803455513",
-          "created_at": "2026-12-18T02:38:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@DennisPrager: \"Death, depression, or perseverance.\" He chose perseverance. https://t.co/9ArFdQwLbL",
-          "url": "https://x.com/RealAmVoice/status/2133753619803455513",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133749614230859914",
-          "created_at": "2026-12-18T02:22:05.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Consumer electronics prices were falling at a 4% annualized rate. Over the last three months they have been rising at a 15% annualized pace\n\nThat is the number Chicago Fed President Austan Goolsbee pointed to this morning when he said AI cost pressure is \"jumping out of its lane\" https://t.co/CnTgdk3bdo",
-          "url": "https://x.com/_Investinq/status/2133749614230859914",
           "verified": true,
           "verified_type": "blue"
         },
@@ -447,16 +517,6 @@
           "url": "https://x.com/SpaceX/status/2133734313174729170",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2133732502389096691",
-          "created_at": "2026-12-18T01:14:06.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "\"The biggest face rippers in the history of markets happen in bear markets\"\n\nHeritage Capital's Paul Schatz says the fuel for a big short squeeze is already in place, with short interest in staples and utilities near the top of its historical range\n\n\"You don't need a catalyst... https://t.co/4zj1EYzko3",
-          "url": "https://x.com/_Investinq/status/2133732502389096691",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2133730383401476141",
@@ -549,26 +609,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133680384911249897",
-          "created_at": "2026-12-17T21:47:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The New York City Council has passed the “Delivery Protection Act,” imposing new safety and operational requirements on third-party companies that deliver packages for Amazon, $AMZN.\n\nAmazon has stated that the legislation could increase costs for NYC customers by up to",
-          "url": "https://x.com/KobeissiLetter/status/2133680384911249897",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133674846479589546",
-          "created_at": "2026-12-17T21:24:59.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales.\n\nNike says sales declined in all of its major geographic markets.\n\nThe stock is now down -81% from its record high. https://t.co/Bz4oHvcSTI",
-          "url": "https://x.com/KobeissiLetter/status/2133674846479589546",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133669272950046828",
           "created_at": "2026-12-17T21:02:50.000Z",
           "author_name": "Sport & State",
@@ -629,36 +669,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133616722632732980",
-          "created_at": "2026-12-17T17:34:02.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "@HardRockBet Offered by the Seminole Tribe of Florida in FL. Offered by Seminole Hard Rock Digital, LLC, in all other states. Must be 21+ and physically present in AZ, CO, FL, IL, IN, MI, NJ, OH, TN or VA to play. Terms and conditions apply. Concerned about gambling? In FL, call",
-          "url": "https://x.com/SportNState/status/2133616722632732980",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133608703165071666",
-          "created_at": "2026-12-17T17:02:10.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "It's Snowing in Knoxville 🍊❄️\n\nWe're just 48 hours away from the first-ever College Football Playoff game inside Neyland Stadium, where Tennessee enters as a 4.5-point favorite over Iowa, according to @HardRockBet. https://t.co/k7oZ4ssibA",
-          "url": "https://x.com/SportNState/status/2133608703165071666",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133603914704453680",
-          "created_at": "2026-12-17T16:43:08.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "TOMS Shoes is the perfect example of unintended consequences. Dude started giving away free shoes for charity and ended up undermining the livelihoods of local shoemakers in Africa.\n\nEven the best intentions can lead to absolute disaster. https://t.co/7JxPyeUeiF",
-          "url": "https://x.com/Timcast/status/2133603914704453680",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133572594754552131",
           "created_at": "2026-12-17T14:38:41.000Z",
           "author_name": "SpaceX",
@@ -667,16 +677,6 @@
           "url": "https://x.com/SpaceX/status/2133572594754552131",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2133562337953206741",
-          "created_at": "2026-12-17T13:57:55.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "LIVE: The Glenn Beck Program | Hour 1 | 12/17/26 https://t.co/uGR6lSRGSY",
-          "url": "https://x.com/glennbeck/status/2133562337953206741",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2133342831444127789",
@@ -755,22 +755,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-          "summary": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.",
+          "headline": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+          "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318"
+        },
+        {
+          "headline": "The organization Charlie Kirk founded looks to a post-Trump future",
+          "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington. (Image credit: Jae C.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future"
         },
         {
           "headline": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
           "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce"
-        },
-        {
-          "headline": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-          "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318"
         },
         {
           "headline": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
@@ -791,28 +791,28 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "How managers can coach their teams as AI changes the job",
-          "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+          "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        },
+        {
+          "headline": "Our top 10 things to watch in the stock market Friday",
+          "summary": "Micron shares are falling after earnings didn't check all our boxes.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html"
+        },
+        {
+          "headline": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
+          "summary": "Natural gas is the most popular choice for home heating across the U.S., and the federal government expects most households will spend less to stay warm this winter",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/good-news-natural-gas-users-winter-fuels-outlook-139034607"
         },
         {
           "headline": "Germany hosts European and regional powers to discuss maritime security",
           "summary": "Germany's foreign minister is hosting talks to discuss freedom of navigation and maritime trade protection in the Middle East and Black Sea",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/germany-hosts-european-regional-powers-discuss-maritime-security-139032252"
-        },
-        {
-          "headline": "Medicaid recipients can volunteer to meet new work requirements. Millions could still lose coverage",
-          "summary": "New Medicaid work requirements take effect next month, allowing recipients to keep coverage by volunteering",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/medicaid-recipients-volunteer-meet-new-work-requirements-millions-139032694"
-        },
-        {
-          "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-          "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
         },
         {
           "headline": "Breaking down Lutnick's claims from testimony on chip scandal",
@@ -827,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "49ers fans take over SoFi Stadium in victory over Chargers",
-          "summary": "INGLEWOOD - The San Francisco 49ers were dominant both on and off the field at SoFi Stadium on Thursday, Dec. 17.",
+          "headline": "Rivals open formal talks to beat Arsenal to top defender",
+          "summary": "Jacobo Ramon is emerging as one of the players making an impression under Cesc Fabregas at Como, and his performances have attracted interest from Arsenal . The Gunners are keen to strengthen their squad by adding the young Spaniard while they have the opportunity, but they face competition from other clubs interested in securing his signature.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-fans-over-sofi-stadium-122007064.html"
+          "url": "https://sports.yahoo.com/soccer/articles/rivals-open-formal-talks-beat-140000200.html"
         },
         {
-          "headline": "“No Wonder We Lost 45-0”: Former Michigan LB Reveals Jake Dickert’s Words After Watching Practice Film Before Ohio State Thrashing",
-          "summary": "Michigan Head Coach Jake Dickert © Instagram (@/umichfootball) Kyle Whittingham’s tenure as Michigan head coach ended after a disastrous 45-0 outing against arch-rival Ohio State, and new coach Jake Dickert apparently knew exactly why. Former Michigan LB Jarrett Irons has claimed on Steady Droppin’ Dimes that Dickert reviewed practice film in the week…",
+          "headline": "Girgensons scores in overtime and Lightning rally from 2 goals down in 3rd for 4-3 win over Flames",
+          "summary": "Zemgus Girgensons scored 3:38 into overtime and the Tampa Bay Lightning rallied from two goals down in the third period for a 4-3 victory against the Calgary Flames",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/girgensons-scores-overtime-lightning-rally-2-goals-3rd-139027021"
+        },
+        {
+          "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
+          "summary": "Nico Hischier and Connor Brown scored, Connor Hellebuyck made 20 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-connor-brown-score-devils-beat-maple-139027117"
+        },
+        {
+          "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
+          "summary": "John Blackwell scored 18 points to lead six Duke players in double figures as the sixth-ranked Blue Devils beat Grambling State 99-64",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/john-blackwell-leads-6-double-figures-6-duke-139027377"
+        },
+        {
+          "headline": "3 areas Raiders QB Fernando Mendoza has to be better in vs. Broncos",
+          "summary": "The Las Vegas Raiders have their rematch with the Denver Broncos in Sunday's Week 15 contest . Rookie quarterback Fernando Mendoza made his second career start against the Broncos earlier this season.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/no-wonder-lost-45-0-121448320.html"
-        },
-        {
-          "headline": "Chicoine has 16 kills, Louisville women sweep Penn State 25-21, 26-24, 29-27 in NCAA semis",
-          "summary": "Chloe Chicoine had 16 kills and 10 digs and Louisville rallied from a five-point third-set deficit to sweep Penn State 25-21, 26-24, 29-27 in the semifinals of the NCAA Tournament",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/chicoine-16-kills-louisville-women-sweep-penn-state-139025407"
-        },
-        {
-          "headline": "Mackenzie Mgbako has a season-high 30 points to help No. 23 Texas A&M beat Holy Cross 86-70",
-          "summary": "Mackenzie Mgbako had a season-high 30 points on 10-for-13 shooting and 10 rebounds to help No. 23 Texas A&M beat Holy Cross 86-70 for its fifth consecutive win",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mackenzie-mgbako-season-high-30-points-23-texas-139025938"
-        },
-        {
-          "headline": "Russo scores hat-trick as Arsenal thrash Inter",
-          "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://sports.yahoo.com/nfl/articles/3-areas-raiders-qb-fernando-140158591.html"
         }
       ]
     },
@@ -863,10 +863,22 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Will Smith Opens Up on AI, “Sketchy Press” and Why Jada Pinkett Smith is “Greatest Partner” During Revealing 90-Minute Interview With His Brother",
-          "summary": "For 'The Creative Executive,' the Oscar winner dishes on fear, family, perfectionist tendencies and rising to box office challenges: \"I want a $200 million movie and it's only my face on the poster and it fails, I'm done. I love that.\"",
+          "headline": "‘Smallville’ Actor Michael Rosenbaum to Direct ‘Fletcher Lake’ Thriller (Exclusive)",
+          "summary": "Bob Yari’s Magenta Light Studios and Evoke Entertainment will finance and produce the supernatural horror flick set to shoot in Winnipeg, Manitoba in summer 2027.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/will-smith-interview-brother-harry-youtube-series-fear-family-1236779910/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/smallville-actor-michael-rosenbaum-1236779283/"
+        },
+        {
+          "headline": "‘Digger,’ ‘Avengers: Doomsday’ Score Costume Designers Guild Awards Nominations",
+          "summary": "Films like 'The Odyssey,' 'The Devil Wears Prada 2' and 'Dune: Part Three' also received nods.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/costume-designers-guild-awards-nominations-digger-avengers-1236779878/"
+        },
+        {
+          "headline": "Remembering artist, writer and filmmaker Frank Miller",
+          "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller"
         },
         {
           "headline": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
@@ -879,18 +891,6 @@
           "summary": "Yamada Yoji, the 95-year-old director of Japan’s long-running “Tora-san” film series, will have his latest feature, “Tokyo Taxi,” on the road across Britain early next year as part of the Japan Foundation’s largest touring film program to date. The 24th edition will run Feb.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/"
-        },
-        {
-          "headline": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
-          "summary": "'Doomsday' received the lowest ratings ever for an 'Avengers' film in China, but has also landed with a thud with critics in the U.K., France, Mexico and South Korea.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/"
-        },
-        {
-          "headline": "Carrie Coon: Acting is a 'great escape from my apocalypse rumination'",
-          "summary": "Coon says thinking about the end of the world comes naturally to her: \"I'm Catholic. … I was raised that way.\" She plays a Holocaust survivor who joins a cult in the film The Liberation.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6078299/carrie-coon-the-liberation-gilded-age"
         }
       ]
     },
@@ -899,28 +899,28 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Costume Designers Guild Sews Up Its 2027 CDGA Nominees: ‘Odyssey,’ ‘Dune 3,’ ‘Michael,’ ‘La Bola Negra’ & More",
+          "summary": "The Costume Designers Guild on Friday fitted the nominees for its 2027 CDG Awards in nine categories spanning movies and television. See the full list below.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/costume-designers-guild-awards-2027-nominations-list-1237253797/"
+        },
+        {
+          "headline": "Justin Timberlake Tells Apple TV Series He Was Sexually Abused As A Toddler",
+          "summary": "Justin Timberlake has alleged in his Apple TV documentary series that he was sexually abused as a three-year-old child. In an emotional interview in the third episode of Timberlake, the Trolls star did not detail the specifics of his experience at a Baptist church-operated day care center in Memphis, but recalled the impact it had […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/justin-timberlake-apple-tv-sexually-abused-as-toddler-1237254199/"
+        },
+        {
           "headline": "‘Big Brother’ is U.K.’s Most Complained About Show of 2026 Thanks to Contestants Omar and Rhianna’s ‘Toxic’ Relationship",
           "summary": "ITV2’s “Big Brother” has achieved the dubious honor of being the U.K.’s most complained about show of the year. An Oct.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/global/big-brother-uk-most-complained-2026-1236978690/"
         },
         {
-          "headline": "‘Big Brother’ “Controlling Behavior” Ep Is UK’s Most Complained About TV Of 2026",
-          "summary": "A Big Brother episode during which a contestant was accused of exhibiting “controlling behaviour” towards his partner was comfortably the most complained about ep of British TV in 2026, a year that saw overall complaints double. Regulator Ofcom’s annual rundown of top complaints had Big Brother’s October 19 episode at 20,276.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/ofcom-most-complained-2026-big-brother-controlling-behavior-1237254156/"
-        },
-        {
           "headline": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
           "summary": "Japanese anime contributed an estimated $5.04 billion to Netflix’s global streaming revenue in 2025, according to new figures from research firm Parrot Analytics. That sum is equivalent to 11.1% of the $45.18 billion the streamer reported for the year.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/"
-        },
-        {
-          "headline": "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”",
-          "summary": "Donnie Wahlberg is mourning a loss in the Blue Bloods family following the death of makeup artist Nicole Cerro. On Thursday, the Boston Blue star shared a photo of himself with his fellow New Kids on the Block and Cerro, following her brother Paul Cerro’s announcement that she died on Tuesday following a “battle with […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/"
         },
         {
           "headline": "David Letterman and Julia Roberts Reunite for First Time in Decade — and Dropped Paint Off Rooftop",
@@ -971,37 +971,37 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Will 21 Savage Match Frank Sinatra’s Grammy Feat?",
+          "summary": "The Recording Academy has added 21 Savage and Slawn as nominated art directors on 21 Savage’s What Happened to the Streets ? When the Grammy nominations for best album cover were announced last month, only Tina Ibañez was credited as an art director on the album, but in the academy’s ongoing adjustments to the nominations, these two names were added.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/awards/21-savage-2027-grammy-nod-best-album-cover-frank-sinatra-1236409861/"
+        },
+        {
+          "headline": "Inside Jingle Ball NYC With TXT, JYT & More | All Access",
+          "summary": "This is partner content. Billboard All Access heads to Madison Square Garden for Jingle Ball New York City!",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/inside-jingle-ball-nyc-with-txt-jyt-more/"
+        },
+        {
+          "headline": "Springsteen's label was about to drop him. Then came 'Born to Run'",
+          "summary": "Biographer Peter Ames Carlin describes the making of Born to Run as an \"existential moment\" for Springsteen. Carlin's book is Tonight in Jungleland.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run"
+        },
+        {
+          "headline": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+          "summary": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/"
+        },
+        {
           "headline": "If pop stardom is collapsing, these stars are taking the industry with them",
           "summary": "In 2026, a new kind of pop presentation took hold — one that pulls back the curtain on the music-biz apparatus that makes or breaks careers. (Image credit: Illustration by Jackie Lay)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6069942/tinashe-adela-charli-slayyyter-pop-stars"
-        },
-        {
-          "headline": "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’",
-          "summary": "Justice is served on the ARIA Albums Chart , as the French electronic music duo nab the week’s best debut with Grand Theft Auto VI . It’s new at No.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/"
-        },
-        {
-          "headline": "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
-          "summary": "Morgan Wallen and Ashton Kutcher are engaged in a friendly rivalry, and sick children will benefit from their good-natured feud. On Saturday (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/"
-        },
-        {
-          "headline": "Madonna Releases ‘School’ Remix With a Little Help From Kaytranada",
-          "summary": "The Confessions II single was teased as a \"taste of what’s to come\"",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/"
-        },
-        {
-          "headline": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
-          "summary": "Lizzo is being accused of using the hook from Freedia's 2003 song \"Gin in My System\" and her voice without permission",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-18T07:40:16-05:00"
+  "updatedAt": "2026-12-18T09:12:11-05:00"
 }
