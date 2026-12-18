@@ -42,6 +42,24 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+          "summary": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/"
+        },
+        {
+          "headline": "DC sues to block last-minute push to approve Trump projects before new Congress",
+          "summary": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733"
+        },
+        {
+          "headline": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
           "summary": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
           "source": "ABC News",
@@ -52,24 +70,6 @@
           "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
-        },
-        {
-          "headline": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-          "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Officials to reboot investigation into deadly campsite shooting",
-          "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old college student.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/"
         }
       ]
     },
@@ -78,6 +78,76 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133770788184657949",
+          "created_at": "2026-12-18T03:46:14.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "TLDR of the Thomas Castellanos story https://t.co/W56sAnvS1t",
+          "url": "https://x.com/Outkick/status/2133770788184657949",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133769119187218864",
+          "created_at": "2026-12-18T03:39:36.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The 49ers are unquestionably the best team in the NFL this year. Doesn’t mean they will win the Super Bowl — upsets and injuries happen — but they have been substantially better than everyone else.",
+          "url": "https://x.com/ClayTravis/status/2133769119187218864",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133766137359806804",
+          "created_at": "2026-12-18T03:27:45.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US Military is currently planning for a potential military operation in Cuba, per CNN.\n\nSenior US military officials reportedly met this week to discuss the operation.\n\nEarlier today, Cuba's National Assembly vowed to respond \"with all our strength\" to any US",
+          "url": "https://x.com/KobeissiLetter/status/2133766137359806804",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2133763973551931601",
+          "created_at": "2026-12-18T03:19:09.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "JUST IN: The Pentagon has again extended the USS George H.W. Bush aircraft carrier’s deployment, which has already exceeded eight months at sea, according to multiple U.S. media reports.\n\nContributed by @AZ_Intel_. https://t.co/QTLa0czONx",
+          "url": "https://x.com/Osint613/status/2133763973551931601",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133763730282536970",
+          "created_at": "2026-12-18T03:18:11.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "https://t.co/oT0uiPONQa",
+          "url": "https://x.com/elonmusk/status/2133763730282536970",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133763437138214929",
+          "created_at": "2026-12-18T03:17:01.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "A Lubbock, Texas judge has granted Thomas Castellanos a temporary restraining order to allow him to play against Miami on Saturday. I told y’all this is what would happen. Such a crazy, ridiculous sport.",
+          "url": "https://x.com/ClayTravis/status/2133763437138214929",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133761589627277449",
+          "created_at": "2026-12-18T03:09:40.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "49ers own SoFi…\n\nListen to that crowd 😬 https://t.co/iS3r07awKy",
+          "url": "https://x.com/Outkick/status/2133761589627277449",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133760400495698299",
           "created_at": "2026-12-18T03:04:57.000Z",
@@ -259,26 +329,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133739698099228948",
-          "created_at": "2026-12-18T01:42:41.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "How bad did Mike McDaniel break this man 😭\n\nJustin Herbert is back!  https://t.co/0yDhVaPvIi",
-          "url": "https://x.com/Outkick/status/2133739698099228948",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133737110633079243",
-          "created_at": "2026-12-18T01:32:24.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "I’ve never coached a defense before but putting some on Christian McCaffrey seems like a good idea  https://t.co/ZiV3nYBN88",
-          "url": "https://x.com/Outkick/status/2133737110633079243",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2133734313174729170",
           "created_at": "2026-12-18T01:21:17.000Z",
           "author_name": "SpaceX",
@@ -349,16 +399,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133723921476207029",
-          "created_at": "2026-12-18T00:40:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "A man posted a tribute to his dying wife of 51 years that has now generated 38 million views. The opening sentence is unlike anything I've ever read, and the replies might be even better. One of the wildest tweets of 2026. https://t.co/lsub9Vmo45",
-          "url": "https://x.com/ClayTravis/status/2133723921476207029",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133721405329957174",
           "created_at": "2026-12-18T00:30:00.000Z",
           "author_name": "Open Source Intel",
@@ -369,32 +409,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133719528102383956",
-          "created_at": "2026-12-18T00:22:32.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Yes https://t.co/aR9rbpfpTN",
-          "url": "https://x.com/elonmusk/status/2133719528102383956",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133713970934542691",
           "created_at": "2026-12-18T00:00:27.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "People will resign over Queertargate. \n\nYou’ll see. https://t.co/k1E0D3vuLV",
           "url": "https://x.com/LauraLoomer/status/2133713970934542691",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133709800454156327",
-          "created_at": "2026-12-17T23:43:53.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Netflix is reportedly taking the World Cup behind a paywall, and I think it's a disaster for sports fans and the growth of soccer in America. We're paying more and getting less, and it's only a matter of time before we get a pay-per-view Super Bowl. https://t.co/AQBwruERun",
-          "url": "https://x.com/ClayTravis/status/2133709800454156327",
           "verified": true,
           "verified_type": "blue"
         },
@@ -479,16 +499,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2133696716394185106",
-          "created_at": "2026-12-17T22:51:54.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The U.S. Air Force successfully blast tested a 3D printed concrete bunker that can shelter 12 troops from drone and missile attacks.\n\n5 days to build.  https://t.co/p1QCYiFXkd",
-          "url": "https://x.com/Osint613/status/2133696716394185106",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133695912400589176",
           "created_at": "2026-12-17T22:48:42.000Z",
           "author_name": "Laura Loomer",
@@ -535,16 +545,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales.\n\nNike says sales declined in all of its major geographic markets.\n\nThe stock is now down -81% from its record high. https://t.co/Bz4oHvcSTI",
           "url": "https://x.com/KobeissiLetter/status/2133674846479589546",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2133672094290571607",
-          "created_at": "2026-12-17T21:14:03.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.\n\nIn other words, Micron just increased buybacks by more than 2.5 times the total quarterly revenue they were doing last year at this time.\n\nAnother sign the AI",
-          "url": "https://x.com/KobeissiLetter/status/2133672094290571607",
           "verified": true,
           "verified_type": "business"
         },
@@ -787,6 +787,12 @@
           "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
         },
         {
+          "headline": "House and Senate override Trump's veto of bill to release more Epstein files",
+          "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        },
+        {
           "headline": "Judicial council reprimands judge and says her conduct may warrant impeachment",
           "summary": "A judicial council has reprimanded a federal judge in Texas for abandoning her duties",
           "source": "ABC News",
@@ -797,12 +803,6 @@
           "summary": "Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case"
-        },
-        {
-          "headline": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
-          "summary": "The House ethics panel says it has referred GOP Rep. Andy Ogles for possible prosecution after finding evidence of potential crimes",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/house-ethics-panel-refers-gop-rep-andy-ogles-139017961"
         }
       ]
     },
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Mason McTavish scores twice and Blues stop 4-game slide with 5-3 win over Bruins",
-          "summary": "BOSTON (AP) — Mason McTavish scored twice and the St. Louis Blues snapped a four-game losing streak with a 5-3 win over the Boston Bruins on Thursday night.",
+          "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
+          "summary": "NEWARK, N.J. (AP) — Nico Hischier and Connor Brown scored, Connor Hellebuyck made 19 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1 on Thursday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/mason-mctavish-scores-twice-blues-030813174.html"
+          "url": "https://sports.yahoo.com/nhl/articles/nico-hischier-connor-brown-score-033011127.html"
         },
         {
-          "headline": "Brock Purdy's third touchdown pass gives 49ers 28-7 lead over Chargers",
-          "summary": "Whatever rhythm the 49ers lost in the second quarter, they found it to start the third. Brock Purdy has now thrown his third touchdown, hitting fullback Kyle Juszczyk for a 6-yard score to put the 49ers up 28-7.",
+          "headline": "Girgensons scores in overtime and Lightning rally from 2 goals down in 3rd for 4-3 win over Flames",
+          "summary": "TAMPA, Fla. (AP) — Zemgus Girgensons scored 3:38 into overtime and the Tampa Bay Lightning rallied from two goals down in the third period for a 4-3 victory against the Calgary Flames on Thursday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/brock-purdys-third-touchdown-pass-030813936.html"
+          "url": "https://sports.yahoo.com/nhl/articles/girgensons-scores-overtime-lightning-rally-032953550.html"
         },
         {
           "headline": "Russo scores hat-trick as Arsenal thrash Inter",
@@ -865,16 +865,16 @@
           "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Miles Sadler has 21 points and 10 assists in No. 22 West Virginia's 82-65 win over Northern Arizona",
-          "summary": "Freshman Miles Sadler had 21 points and 10 assists for his first double-double to lead No. 22 West Virginia to an 82-65 victory over Northern Arizona",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/miles-sadler-21-points-10-assists-22-west-138992765"
+          "headline": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+          "summary": "Viewers have a tremendous weekend of college football ahead of them",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/"
         },
         {
-          "headline": "Tatum scores 36 including the go-ahead 3-pointer as the Celtics beat the Wizards 119-114",
-          "summary": "Jayson Tatum hit a go-ahead 3-pointer with 22.7 seconds left, sparking a game-ending 7-0 run as the Boston Celtics beat the Washington Wizards 119-114",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/tatum-scores-36-including-ahead-3-pointer-celtics-138994024"
+          "headline": "Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?",
+          "summary": "Justin Herbert looks to stay hot against the best team in the NFC.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/"
         }
       ]
     },
@@ -919,6 +919,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”",
+          "summary": "Donnie Wahlberg is mourning a loss in the Blue Bloods family following the death of makeup artist Nicole Cerro. On Thursday, the Boston Blue star shared a photo of himself with his fellow New Kids on the Block and Cerro, following her brother Paul Cerro’s announcement that she died on Tuesday following a “battle with […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/"
+        },
+        {
           "headline": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar",
           "summary": "Timothée Chalamet, it seems, is still bitter about losing the Best Actor Oscar to Michael B. Jordan earlier this year.",
           "source": "Deadline",
@@ -929,12 +935,6 @@
           "summary": "Roberts hatched the nostalgic idea to toss objects from the roof during her time with Letterman, and the result — a piece of splatter art — is being auctioned to support New Museum's education programs.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/david-letterman-julia-roberts-reunite-netflix-show-painting-1236779112/"
-        },
-        {
-          "headline": "Joy Behar Taking A Step Back From ‘The View’ Amid Shoulder Recovery: “I’ll Be Here Once In A While, But Not Every Day”",
-          "summary": "Joy Behar returned to The View on Thursday after missing a couple of days and announced she would step back from co-hosting. The ABC daytime talk show host is still recovering from a shoulder injury she sustained in September.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/joy-behar-step-back-the-view-shoulder-recovery-1237253813/"
         },
         {
           "headline": "Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T22:15:43-05:00"
+  "updatedAt": "2026-12-17T22:48:09-05:00"
 }
