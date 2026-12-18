@@ -6,6 +6,18 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        },
+        {
+          "headline": "ChatGPT’s Skydive voice control is now on Windows",
+          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        },
+        {
           "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
           "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required…",
           "source": "The Verge",
@@ -18,22 +30,10 @@
           "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
         },
         {
-          "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-        },
-        {
           "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
           "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
           "source": "Wired",
           "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
-        },
-        {
-          "headline": "AI solved an Epstein files mystery, and maybe killed a privacy tool",
-          "summary": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
         }
       ]
     },
@@ -42,22 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
-          "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+          "headline": "What happened in federal court as Luigi Mangione was sentenced",
+          "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
+          "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
         },
         {
-          "headline": "3 arrested in deadly Florida campsite shooting",
-          "summary": "Three people have been arrested, and a fourth person is wanted, in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
+          "headline": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+          "summary": "U.S. special forces soldier Gannon Ken Van Dyke was convicted of wire fraud, but acquitted on four other charges, including allegations that he used military secrets for personal gain.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/"
-        },
-        {
-          "headline": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud",
-          "summary": "The U.S. special forces soldier who was accused of using classified information about the Maduro raid to win $400,000 on Polymarket was convicted of wire fraud.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648"
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/"
         },
         {
           "headline": "Grooming gangs made victims 'dig their own graves', inquiry told",
@@ -70,6 +64,12 @@
           "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008"
+        },
+        {
+          "headline": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
+          "summary": "The committee says its investigation \"revealed significant misconduct\" by Mills.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2134072988169548003",
+          "created_at": "2026-12-18T23:47:04.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Scarv: \nTruth delivered with surgical precision, mythic clarity, and structural finality.",
+          "url": "https://x.com/_The_Prophet__/status/2134072988169548003",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134070641183654300",
+          "created_at": "2026-12-18T23:37:44.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: China's wholesale gold demand surged +71% YoY in November, to 144 tonnes, the highest November reading since 2021.\n\nThis also marks the 3rd consecutive monthly increase, and is slightly above its 10-year average.\n\nYear-to-date, China’s gold demand is up to 1,071 tonnes. https://t.co/zre1P3q58U",
+          "url": "https://x.com/KobeissiLetter/status/2134070641183654300",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2134069717962834060",
+          "created_at": "2026-12-18T23:34:04.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MARK LAMB TO REPUBLICANS: “WE GOT TO STOP BEING WIMPS”\n\nArizona Congressman-elect @sherifflamb1 lays out his priorities as he prepares to take office in January: defending the Second Amendment, cracking down on government fraud, securing the border, and putting the American https://t.co/yLOEPg16qa",
+          "url": "https://x.com/RealAmVoice/status/2134069717962834060",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2134069700174983562",
+          "created_at": "2026-12-18T23:34:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Nike went from Michael Jordan to Colin Kaepernick, canceled its Betsy Ross sneakers and featured Dylan Mulvaney in a sports bra. Meanwhile, its competitors were busy making better shoes. Nike lost sight of what made it great. https://t.co/fMDwHBFVty",
+          "url": "https://x.com/ClayTravis/status/2134069700174983562",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134069231717130344",
+          "created_at": "2026-12-18T23:32:08.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Military aid for Israel has already ended… \n\nCharlie’s legacy is really getting trashed at this event this year. \n\nNot trying to sound like a jerk, but I honestly haven’t seen a single impactful speech come out of AmFest yet this year.\n\nLots of mediocre speakers and grifters who https://t.co/GX2XGH7bdp",
+          "url": "https://x.com/LauraLoomer/status/2134069231717130344",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134065550967882195",
+          "created_at": "2026-12-18T23:17:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "CAUGHT ON CAMERA, NOW HE’S DENYING IT\n\nIgnasio Luna-Nava, 21, is denying accusations that he kicked an ICE officer in the face during a December 5 operation in South Los Angeles.\n\n“Did you not kick the ICE agent?”\n\n“No, what the f***?”\n\nViral footage appears to show Luna-Nava",
+          "url": "https://x.com/RealAmVoice/status/2134065550967882195",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2134064369629868510",
           "created_at": "2026-12-18T23:12:49.000Z",
@@ -107,16 +167,6 @@
           "url": "https://x.com/_The_Prophet__/status/2134064129707254019",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2134062855796191420",
-          "created_at": "2026-12-18T23:06:48.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "John Solomon and Amanda Head are joined by Rep. Josh Brecheen and Rep-Elect Mark Lamb to examine the major developments shaping Washington right now. https://t.co/gWg7EqB4MK",
-          "url": "https://x.com/RealAmVoice/status/2134062855796191420",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2134062494209433687",
@@ -187,16 +237,6 @@
           "url": "https://x.com/_The_Prophet__/status/2134058017738121311",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2134057368828985777",
-          "created_at": "2026-12-18T22:45:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Olivia Quinn’s husband claims she was “road-rage baited” into following an off-duty CBP officer, while the family’s attorney is now suggesting she was the victim of an “execution.”\n\nMeanwhile, dashcam footage appears to show Quinn repeatedly threatening to kill the officer before",
-          "url": "https://x.com/RealAmVoice/status/2134057368828985777",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2134057141648703596",
@@ -349,16 +389,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2134036897727144206",
-          "created_at": "2026-12-18T21:23:39.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Thomas Castellanos playing against Miami and Texas Tech losing is the best-case scenario for the NCAA and college football. If the Red Raiders win, this eligibility nightmare could drag on for another two weeks. https://t.co/DvyzujR1oK",
-          "url": "https://x.com/ClayTravis/status/2134036897727144206",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134034045109784760",
           "created_at": "2026-12-18T21:12:19.000Z",
           "author_name": "The Kobeissi Letter",
@@ -419,16 +449,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2134025607176716580",
-          "created_at": "2026-12-18T20:38:47.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡New tactical note out for Inner Ring subscribers.\n\nTwo days before the Fed, with bitcoin near 47,400, we said it would push toward 50,000 to 52,000. \n\nIt hit 51,000 on Fed day.\n\nWe also said the bitcoin:native  funds were likely to keep selling into rallies. Once the push https://t.co/r45sysXKC6",
-          "url": "https://x.com/_The_Prophet__/status/2134025607176716580",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134024501260333249",
           "created_at": "2026-12-18T20:34:24.000Z",
           "author_name": "The Kobeissi Letter",
@@ -459,16 +479,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134020160017309732",
-          "created_at": "2026-12-18T20:17:08.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low.\n\nThat’s +$670 billion in market cap since Tuesday’s low. https://t.co/fPhgSG6S4x",
-          "url": "https://x.com/KobeissiLetter/status/2134020160017309732",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2134012062091358567",
           "created_at": "2026-12-18T19:44:58.000Z",
           "author_name": "Glenn Beck",
@@ -485,16 +495,6 @@
           "author_handle": "LauraLoomer",
           "text": "NASA Administrator Jared Isaacman @rookisaacman @NASAAdmin is asking Congress to fund the supplemental NASA budget that the White House requested.\n\nHe says he has spoken personally with members on both sides of the aisle, and in his words, “I have no doubt that if Congress takes https://t.co/IlwyZaGwRI",
           "url": "https://x.com/LauraLoomer/status/2134009824593465349",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134004295003717657",
-          "created_at": "2026-12-18T19:14:06.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Death penalty for all animal abusers! https://t.co/jhD08lSxaX",
-          "url": "https://x.com/LauraLoomer/status/2134004295003717657",
           "verified": true,
           "verified_type": "blue"
         },
@@ -679,36 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2133705440144015742",
-          "created_at": "2026-12-17T23:26:33.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Avengers Doomsday is worth it just for Tobey Maguire\n\nAct 1 is epic\n\nPaul Rudd, epic scene, the most memorable in act 2\n\nExecution was weak, idea was there.\n\nSomeone tell Feige less is more\n\nBig ending reveal is amazing and cringe at the same time https://t.co/EWfn8ghRb5",
-          "url": "https://x.com/Timcast/status/2133705440144015742",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133703771071086809",
-          "created_at": "2026-12-17T23:19:55.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Doomsday\n\n6/10\n\nDespite this middling rating I say go see it.\n\nIt obviously had some missing scenes... yikes....\n\nBut its still the right move for the MCU and I had fun watching it.\n\nIts the worst Avengers movie but I still think if youre a fan you should see it",
-          "url": "https://x.com/Timcast/status/2133703771071086809",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133702588499705972",
-          "created_at": "2026-12-17T23:15:14.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "So here’s what I think is coming in 2027, and I think it’s going to happen a hell of a lot faster than people realize.\n\nYou’re going to stop using the internet.\n\nMaybe not fully. But for many tasks, AI agents will start doing them for you. They’re going to take care of all the https://t.co/ItJz70xLSs",
-          "url": "https://x.com/glennbeck/status/2133702588499705972",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133620207138586924",
           "created_at": "2026-12-17T17:47:52.000Z",
           "author_name": "SpaceX",
@@ -775,10 +745,10 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-          "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403"
+          "headline": "The Nvidia scandal is coming for the Trump administration",
+          "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration"
         },
         {
           "headline": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
@@ -799,10 +769,10 @@
           "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-future/"
         },
         {
-          "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-          "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. (Image credit: Finn Gomez)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+          "headline": "Gov. Wes Moore opts Maryland out of federal education tax credit",
+          "summary": "Maryland Gov. Wes Moore on Friday became the latest Democratic governor to opt his state out of a federal scholarship program created by President Donald Trump.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/politics-news/gov-wes-moore-opts-maryland-federal-education-tax-credit-rcna615391"
         }
       ]
     },
@@ -811,16 +781,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+          "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
+        },
+        {
           "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
           "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-        },
-        {
-          "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-          "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
         },
         {
           "headline": "Missing this year-end retirement deadline can cost you thousands",
@@ -847,34 +817,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "After missing playoff and requesting the Gasparilla Bowl, Alabama beats Cincinnati to finish 10-3",
-          "summary": "Alabama accomplished its two main objectives on Friday. It got its season over before Christmas and it ended that season with a win.",
+          "headline": "Bayern Munich stifles Werder Bremen in 2-0 victory",
+          "summary": "(Photo by Adam Pretty/Getty Images) | Getty Images Bayern Munich was in control. The numbers back it up.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/after-missing-playoff-and-requesting-the-gasparilla-bowl-alabama-beats-cincinnati-to-finish-10-3-230609148.html"
+          "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-stifles-werder-bremen-233513223.html"
         },
         {
-          "headline": "Thioune and starting debutant Wójcik react after Werder Bremen's defeat to FC Bayern",
-          "summary": "Werder Bremen were unable to end their losing streak before the end of the year as they lost to holders FC Bayern 2-0 on Friday evening. Head coach Daniel Thioune and center-back Oskar Wójcik reflect on the game after Bremen's third successive Bundesliga defeat.",
+          "headline": "Why win over Wizards showed how much the Boston Celtics have grown",
+          "summary": "On Wednesday, Dec. 16, the Boston Celtics overcame the Washington Wizards 119-114.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/thioune-starting-debutant-w-jcik-230000813.html"
+          "url": "https://sports.yahoo.com/nba/articles/why-win-over-wizards-showed-232927709.html"
         },
         {
-          "headline": "Chicoine has 16 kills, Louisville women sweep Penn State 25-21, 26-24, 29-27 in NCAA semis",
-          "summary": "Chloe Chicoine had 16 kills and 10 digs and Louisville rallied from a five-point third-set deficit to sweep Penn State 25-21, 26-24, 29-27 in the semifinals of the NCAA Tournament",
+          "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
+          "summary": "Nico Hischier and Connor Brown scored, Connor Hellebuyck made 20 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/chicoine-16-kills-louisville-women-sweep-penn-state-139025407"
+          "url": "https://abcnews.com/Sports/wireStory/nico-hischier-connor-brown-score-devils-beat-maple-139027117"
         },
         {
-          "headline": "Mackenzie Mgbako has a season-high 30 points to help No. 23 Texas A&M beat Holy Cross 86-70",
-          "summary": "Mackenzie Mgbako had a season-high 30 points on 10-for-13 shooting and 10 rebounds to help No. 23 Texas A&M beat Holy Cross 86-70 for its fifth consecutive win",
+          "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
+          "summary": "John Blackwell scored 18 points to lead six Duke players in double figures as the sixth-ranked Blue Devils beat Grambling State 99-64",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mackenzie-mgbako-season-high-30-points-23-texas-139025938"
+          "url": "https://abcnews.com/Sports/wireStory/john-blackwell-leads-6-double-figures-6-duke-139027377"
         },
         {
-          "headline": "Van Gerwen through and Coates beats Wright",
-          "summary": "Michael van Gerwen last won the PDC World Championship in 2019 [Press Association] Three-time champion Michael van Gerwen was made to work hard by Portugal's Jose Marques but progressed to the second round of the PDC World Championship. The Dutchman won 3-0 but was taken to final-leg deciders in the first two sets, with Van Gerwen taking out a brilliant…",
+          "headline": "Indiana vs. BYU: Who Does The Winner Play Next In The College Football Playoff?",
+          "summary": "Indiana Head Coach Curt Cignetti during the Indiana versus UCLA Big Ten Championship football game at Lucas Oil Stadium on Saturday, Dec. 5, 2026.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/debutant-coates-20-beats-two-163302918.html"
+          "url": "https://sports.yahoo.com/college-football/articles/indiana-vs-byu-does-winner-232819105.html"
         }
       ]
     },
@@ -991,22 +961,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Don Toliver goes to No. 1 on the Billboard albums chart",
-          "summary": "This week, the biggest album has nothing to do with the holidays — it's by the rapper and singer Don Toliver. His new album, Nitrous , is pulling the best first-week numbers of his career so far.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081164/don-toliver-goes-to-no-1-on-the-billboard-albums-chart"
+          "headline": "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
+          "summary": "Nick Cannon is giving fans an inside look at all of his relationships — he has 12 children with six women — including his co-parenting relationship with his ex-wife, Mariah Carey, with whom he shares 15-year-old twins Moroccan and Monroe Cannon. The Wild ‘n Out creator’s Raising the Cannons series arrived on Netflix on Friday (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/nick-cannon-mariah-carey-divorce-ego-split-raising-cannons-1236410521/"
         },
         {
           "headline": "Mexico’s President Announces Tribute to Los Tigres del Norte: ‘We Haven’t Recognized Them as They Deserve’",
           "summary": "Mexico’s President Claudia Sheinbaum announced Friday (Dec. 18) a national tribute to Los Tigres del Norte in 2027, when the legendary Mexican group will celebrate 50 years of their career.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/latin/mexicos-president-announces-tribute-to-los-tigres-del-norte-1236410503/"
-        },
-        {
-          "headline": "NEK! × SAIKI & KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’",
-          "summary": "Japan’s four-member girl band NEK! released a digital single called “GOLD” on Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/nek-saiki-kanami-band-maid-interview-gold-1236410557/"
         },
         {
           "headline": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
@@ -1019,9 +983,15 @@
           "summary": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector's Box arrived full of vinyl, some of which are signed and have never been pressed before",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/"
+        },
+        {
+          "headline": "Sex Pistols Cancel London Concerts Following Steve Jones’ Hospitalization",
+          "summary": "Guitarist’s “doctor has told him to rest for seven to 10 days, which means that he will now not be able to perform”",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-18T18:14:03-05:00"
+  "updatedAt": "2026-12-18T18:48:43-05:00"
 }
