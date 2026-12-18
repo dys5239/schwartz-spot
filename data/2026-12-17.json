@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
           "summary": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
           "source": "CBS News",
@@ -64,12 +70,6 @@
           "summary": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686"
-        },
-        {
-          "headline": "USS George H.W. Bush's deployment extended amid Iran war",
-          "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
         }
       ]
     },
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2133775275829903773",
+          "created_at": "2026-12-18T04:04:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "But actually read about it 😂👇\n\nhttps://t.co/7qXTMocSiL",
+          "url": "https://x.com/Outkick/status/2133775275829903773",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2133770788184657949",
           "created_at": "2026-12-18T03:46:14.000Z",
@@ -287,16 +297,6 @@
           "url": "https://x.com/LauraLoomer/status/2133747816535044504",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2133745991467823312",
-          "created_at": "2026-12-18T02:07:42.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Brock Purdy and George Kittle cookin’ 😮‍💨 https://t.co/OgTkNs4riY",
-          "url": "https://x.com/Outkick/status/2133745991467823312",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2133744848293236851",
@@ -775,6 +775,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "USS George H.W. Bush's deployment extended amid Iran war",
+          "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
+        },
+        {
           "headline": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
           "summary": "The attorney general for Washington, D.C., sued the Trump administration Thursday over a last-minute plan to vote on President Donald Trump’s proposed construction projects just days before Republicans lose power in Congress.",
           "source": "NBC News",
@@ -785,12 +791,6 @@
           "summary": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
-        },
-        {
-          "headline": "House and Senate override Trump's veto of bill to release more Epstein files",
-          "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
         },
         {
           "headline": "Judicial council reprimands judge and says her conduct may warrant impeachment",
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
-          "summary": "NEWARK, N.J. (AP) — Nico Hischier and Connor Brown scored, Connor Hellebuyck made 19 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1 on Thursday night.",
+          "headline": "Frager scores 28 and No. 21 Nebraska sets school record for 3s in win over Mount St. Mary’s",
+          "summary": "LINCOLN, Neb. (AP) — Braden Frager scored 22 of his career-high 28 points in the first half and No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/nico-hischier-connor-brown-score-033011127.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/frager-scores-28-no-21-040134197.html"
         },
         {
-          "headline": "Girgensons scores in overtime and Lightning rally from 2 goals down in 3rd for 4-3 win over Flames",
-          "summary": "TAMPA, Fla. (AP) — Zemgus Girgensons scored 3:38 into overtime and the Tampa Bay Lightning rallied from two goals down in the third period for a 4-3 victory against the Calgary Flames on Thursday night.",
+          "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
+          "summary": "DURHAM, N.C. (AP) — John Blackwell scored 18 points to lead six Duke players in double figures as the sixth-ranked Blue Devils beat Grambling State 99-64 on Thursday night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/girgensons-scores-overtime-lightning-rally-032953550.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/john-blackwell-leads-6-double-034708301.html"
         },
         {
           "headline": "Russo scores hat-trick as Arsenal thrash Inter",
@@ -865,16 +865,16 @@
           "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
-          "summary": "Viewers have a tremendous weekend of college football ahead of them",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/"
+          "headline": "Miles Sadler has 21 points and 10 assists in No. 22 West Virginia's 82-65 win over Northern Arizona",
+          "summary": "Freshman Miles Sadler had 21 points and 10 assists for his first double-double to lead No. 22 West Virginia to an 82-65 victory over Northern Arizona",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/miles-sadler-21-points-10-assists-22-west-138992765"
         },
         {
-          "headline": "Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?",
-          "summary": "Justin Herbert looks to stay hot against the best team in the NFC.",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/"
+          "headline": "Tatum scores 36 including the go-ahead 3-pointer as the Celtics beat the Wizards 119-114",
+          "summary": "Jayson Tatum hit a go-ahead 3-pointer with 22.7 seconds left, sparking a game-ending 7-0 run as the Boston Celtics beat the Washington Wizards 119-114",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/tatum-scores-36-including-ahead-3-pointer-celtics-138994024"
         }
       ]
     },
@@ -991,28 +991,28 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut",
+          "summary": "Alan Jackson ’s new live album, The Last Show: One More for the Road – The Finale (Live From Nashville) , makes a top 10 start on Billboard ’s Top Album Sales chart. On the ranking dated Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/"
+        },
+        {
+          "headline": "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
+          "summary": "The LOX continues to step up in giving back to the community. Jadakiss, Sheek Louch and Styles P reunited to spread some holiday cheer on Thursday afternoon (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/"
+        },
+        {
           "headline": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
           "summary": "Lizzo is being accused of using the hook from Freedia's 2003 song \"Gin in My System\" and the New Orleans artist's voice without permission",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/"
         },
         {
-          "headline": "7 Biggest Revelations From ‘Timberlake’ Episode 3",
-          "summary": "Did you hear that there’s a new Justin Timberlake docuseries on Apple TV? Of course you did, considering that the first two episodes of Timberlake set off a tidal wave of pop culture debate across social media last week, with much of the discussion focusing on three lightning-rod turn-of-the-millennium topics: Justin’s relationships with (and breakups…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/justin-timberlake-episode-3-recap-documentary-revelations/"
-        },
-        {
-          "headline": "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
-          "summary": "James Taylor is speaking out after a massive fire destroyed his family’s home in western Massachusetts earlier this month. Related James Taylor’s Massachusetts Home Destroyed By Massive Fire Watch James Taylor, Linda Ronstadt & More Laud Peter Asher in ‘Peter Asher: Everywhere Man’ Documentary Trailer James Taylor ‘Fire & Rain’ Jukebox Musical in…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/james-taylor-breaks-silence-after-fire-destroys-massachusetts-home-1236409768/"
-        },
-        {
-          "headline": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
-          "summary": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
+          "headline": "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
+          "summary": "\"This is something that we both agreed we'd never talk about,\" the musician said in the latest episode of Apple TV+ docuseries Timberlake",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/"
+          "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/"
         },
         {
           "headline": "Musical gifts for Christmas present, inspired by Christmases past",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T22:48:09-05:00"
+  "updatedAt": "2026-12-17T23:14:00-05:00"
 }
