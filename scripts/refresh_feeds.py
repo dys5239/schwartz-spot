@@ -239,7 +239,8 @@ JUNK_HEAD_RE = re.compile(
     r"\b(deals?|sales?|discounts?|percent off|savings)\b.*\b(black friday|cyber monday)|\bup to \d+% off|coupons?\b|discount codes?|what stores are open|store hours|what's open (and closed )?on|"
     r"gift guide|prime day|promo code|bonus code|"
     r"bonus(es)? (from|at|with) (betting|sportsbook)|"  # Editor (Nov 21)
-    r"^\d{1,2}/\d{1,2}(/\d{2,4})?: (CBS|Face the Nation)",  # Editor (Nov 26): full-episode videos ("11/26: CBS Evening News")
+    r"\b(best|top)\s+([\w-]+\s+){0,2}deals?\s+(on|for|at)\b|\bstreaming deals?\b|"  # Editor (Dec 18): affiliate/streaming deal roundups ("The Best Streaming Deals on Sling TV...")
+    r"^\d{1,2}/\d{1,2}(/\d{2,4})?: (CBS|Face the Nation|The Takeout)",  # Editor (Nov 26, Dec 18): full-episode videos ("11/26: CBS Evening News", "12/18: The Takeout with Major Garrett")
     re.I,
 )
 # Editor (Nov 23): Sports only — sportsbook / betting-app guides and promos
@@ -318,6 +319,9 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Dec 4): fan-blog community posts syndicated by Yahoo ("Bernie's Dugout Open
     # Thread: 12/4-12/10", "Game Thread: TCU Football vs. No. 2 Utah Utes"); 5 since Nov 15.
     r"\b(open|game) thread\b|"
+    # Editor (Dec 18): Yahoo fan-site uniform-number listicles ("The Greatest Dodgers by Uniform Number: 6-10",
+    # "Greatest Rockies Players To Wear Numbers 0-5").
+    r"\b(greatest|best)\b.*\b(by uniform number|to wear numbers?)\b|"
     # Editor (Dec 7): plural AP template "Olsen and King score 18 as Auburn defeats Eastern
     # Kentucky 95-60, ..." (17 runs) / "Ndjonga, Daughtry both score 15 to lead Stony Brook
     # to 74-69 victory over Delaware". Ranked and pro-team recaps ("Allen and Mitchell each
@@ -1332,9 +1336,17 @@ class TopicBudget:
             if len(ents & other) >= TOPIC_SHARED_ENTITIES:
                 return False
         words = headline_words(story)
+        figs = headline_figures(story)
         for other in section_counts.get("__words", []):
             if len(words & other) >= TOPIC_SHARED_HEADLINE_WORDS:
                 return False
+        # Editor (Dec 18): two headlines in the same section sharing a distinctive 3+ digit
+        # non-year figure (e.g. "$948") plus at least 2 content words are the same story
+        # (caught Billboard + Rolling Stone Beyoncé $948 Collector's Boxes pair in Music).
+        if figs:
+            for other_figs, other_words in section_counts.get("__figs", []):
+                if (figs & other_figs) and len(words & other_words) >= 2:
+                    return False
         return True
 
     def take(self, story: dict, section_counts: dict[str, int]) -> None:
@@ -1343,8 +1355,12 @@ class TopicBudget:
         for ent in self.subjects(story):
             section_counts[ent] = section_counts.get(ent, 0) + 1
             self.edition[ent] = self.edition.get(ent, 0) + 1
+        words = headline_words(story)
         section_counts.setdefault("__ents", []).append(story_entities(story, self.vocab))
-        section_counts.setdefault("__words", []).append(headline_words(story))
+        section_counts.setdefault("__words", []).append(words)
+        figs = headline_figures(story)
+        if figs:
+            section_counts.setdefault("__figs", []).append((figs, words))
 
 
 def story_key(story: dict) -> str:

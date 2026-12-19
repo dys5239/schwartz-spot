@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Cybersecurity leaders are not alright",
+          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+        },
+        {
           "headline": "Second Google engineer resigns publicly amid AI concerns",
           "summary": "A second Google engineer resigned this week because of concerns about artificial intelligence safety",
           "source": "ABC News",
@@ -28,12 +34,6 @@
           "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required…",
           "source": "The Verge",
           "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-        },
-        {
-          "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+        },
         {
           "headline": "3 inmates on work detail rescue family from burning home",
           "summary": "Three inmates were headed to a work detail in Russellville, Kentucky, when they saw heavy flames and smoke coming from a nearby home and jumped into action.",
@@ -58,12 +64,6 @@
           "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "'Check on your mates' - the parents calling for change after their son died on a night out",
-          "summary": "The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Soldier who bet on Maduro raid on Polymarket convicted of wire fraud in mixed verdict",
@@ -773,16 +773,16 @@
           "url": "https://abcnews.com/Politics/wireStory/judge-dubious-timing-dec-31-commission-hearing-trumps-139050654"
         },
         {
-          "headline": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+          "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
           "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. (Image credit: Kevin Dietsch)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
         },
         {
-          "headline": "12/18: The Takeout with Major Garrett",
-          "summary": "Luigi Mangione sentenced to 35 years and five months in federal case over Brian Thompson killing; President Trump says he wants South Korea to pay to have U.S. troops in its territory.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/"
+          "headline": "Trump administration claims Jack Smith needs DOJ permission to publish book",
+          "summary": "A top Trump administration official told former special counsel Jack Smith and his book publisher on Friday that he needs “pre-clearance” before publishing his book, and that he was “prohibited” from even sharing drafts with his publisher without Justice Department permission.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434"
         }
       ]
     },
@@ -827,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "AJ Dybantsa and Alex Sarr score 18 points each in win over Knicks",
-          "summary": "Jack Kauderer: What a win for the AD-less Wizards tonight against the defending champions. Snaps a 3-game skid.",
+          "headline": "Karlsson's 2nd goal gives Penguins a 5-4 victory over Kraken in overtime",
+          "summary": "PITTSBURGH (AP) — Erik Karlsson's second goal of the game was the winner in overtime as the Pittsburgh Penguins beat the Seattle Kraken 5-4 on Friday night. Karlsson, who also had an assist, took a pass from Ville Koivunen and sent a wrist shot past Joey Daccord at 1:52 of OT for the winning goal.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/aj-dybantsa-alex-sarr-score-023617190.html"
+          "url": "https://sports.yahoo.com/nhl/articles/karlssons-2nd-goal-gives-penguins-030051414.html"
         },
         {
-          "headline": "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win",
-          "summary": "CHARLOTTE, N.C. (AP) — Grayson Allen scored 28 points, Ryan Kalbrenner had 16 points and 13 rebounds off the bench and the Charlotte Hornets made a season-high 23 3-pointers to beat the Oklahoma City Thunder 121-109 on Friday night for their fourth straight win.",
+          "headline": "Raptors overcome injuries to beat Warriors behind Immanuel Quickley's best game of the season",
+          "summary": "Michael Grange: Impressive, much-needed win by short-handed Raptors as they outlast Curry and Warriors 115-112. Season-high 30 points & 6a from Immanuel Quickley , RJ Barrett w 19/8/6; Collin Murray-Boyles w 17/6/6/5s/3b, Ja’Kobe Walter w 16/8.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/hornets-hit-23-3-pointers-022659349.html"
+          "url": "https://sports.yahoo.com/nba/articles/raptors-overcome-injuries-beat-warriors-025940183.html"
         },
         {
-          "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
-          "summary": "John Blackwell scored 18 points to lead six Duke players in double figures as the sixth-ranked Blue Devils beat Grambling State 99-64",
+          "headline": "Chicoine has 16 kills, Louisville women sweep Penn State 25-21, 26-24, 29-27 in NCAA semis",
+          "summary": "Chloe Chicoine had 16 kills and 10 digs and Louisville rallied from a five-point third-set deficit to sweep Penn State 25-21, 26-24, 29-27 in the semifinals of the NCAA Tournament",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/john-blackwell-leads-6-double-figures-6-duke-139027377"
+          "url": "https://abcnews.com/Sports/wireStory/chicoine-16-kills-louisville-women-sweep-penn-state-139025407"
         },
         {
-          "headline": "McDavid, Draisaitl each score twice in the Oilers' 5-1 romp over the Stars",
-          "summary": "Leon Draisaitl scored twice and had two assists, Connor McDavid had two goals and an assist and the Edmonton Oilers beat the Dallas Stars 5-1 on Thursday night for their eighth victory in nine games",
+          "headline": "Mackenzie Mgbako has a season-high 30 points to help No. 23 Texas A&M beat Holy Cross 86-70",
+          "summary": "Mackenzie Mgbako had a season-high 30 points on 10-for-13 shooting and 10 rebounds to help No. 23 Texas A&M beat Holy Cross 86-70 for its fifth consecutive win",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mcdavid-draisaitl-score-oilers-5-1-romp-stars-139027660"
+          "url": "https://abcnews.com/Sports/wireStory/mackenzie-mgbako-season-high-30-points-23-texas-139025938"
         },
         {
-          "headline": "Guyton, Jackson help No. 18 Illinois women beat Western Illinois 85-43 to remain undefeated",
-          "summary": "CHAMPAIGN, Ill. (AP) — Aaliyah Guyton scored a season-high 19 points off the bench and Destiny Jackson finished with a double-double to help No.",
+          "headline": "Boston Celtics steamroll Utah Jazz from 3-point land in 144-129 win",
+          "summary": "BOSTON — Utah is known for its snow, but the Boston Celtics met the Jazz with a 3-point avalanche on Friday (Dec. 18) night.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/guyton-jackson-help-no-18-021614610.html"
+          "url": "https://sports.yahoo.com/nba/articles/boston-celtics-steamroll-utah-jazz-025725114.html"
         }
       ]
     },
@@ -862,6 +862,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
+          "summary": "Japanese filmmaker Miike Takashi (“Audition,” “13 Assassins”) takes a substantial acting role in Sato Sakichi’s “The Chain of Roses,” and he appears in a new promo clip that Variety is debuting exclusively. Barcelona-based Low Light Films has taken on worldwide sales of the film outside Japan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/"
+        },
         {
           "headline": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
           "summary": "While there is no creative team on the former, 'Warcraft' will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films, who have found success with 'Fallout.'",
@@ -879,12 +885,6 @@
           "summary": "'The Odyssey' star said the streamer generated scores for their performances in 'The Rip,' and he placed four points higher than Affleck.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/"
-        },
-        {
-          "headline": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-          "summary": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/"
         },
         {
           "headline": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
@@ -995,13 +995,13 @@
           "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/"
         },
         {
-          "headline": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
-          "summary": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector's Box arrived full of vinyl, some of which are signed and have never been pressed before",
+          "headline": "Sex Pistols Cancel London Concerts Following Steve Jones’ Hospitalization",
+          "summary": "Guitarist’s “doctor has told him to rest for seven to 10 days, which means that he will now not be able to perform”",
           "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/"
+          "url": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-18T21:43:49-05:00"
+  "updatedAt": "2026-12-18T22:10:54-05:00"
 }
