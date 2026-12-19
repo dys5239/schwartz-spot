@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Rubio says Somalis without permanent residence can be deported",
+          "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+        },
+        {
           "headline": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
           "summary": "Incoming White House press secretary Mike Waltz said the Trump administration's plans for Cuba are \"ultimately [Mr. Trump's] choice,\" but pointed to the operation to remove Nicolas Maduro from power in Venezuela as a success.",
           "source": "CBS News",
@@ -60,16 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "3 inmates on work detail rescue family from burning home",
-          "summary": "Three inmates were headed to a work detail in Russellville, Kentucky, when they saw heavy flames and smoke coming from a nearby home and jumped into action.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/"
-        },
-        {
-          "headline": "Soldier who bet on Maduro raid on Polymarket convicted of wire fraud in mixed verdict",
-          "summary": "The U.S. special forces soldier who was accused of using classified information about the Maduro raid to win $400,000 on Polymarket was convicted of wire fraud.",
+          "headline": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "summary": "With the override votes, the bill now becomes law.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648"
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2134136212667654529",
+          "created_at": "2026-12-19T03:58:18.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "TPUSA died the day Charlie was assassinated. \n\nA truth nobody wants to admit. https://t.co/nSXn1O9KlR",
+          "url": "https://x.com/LauraLoomer/status/2134136212667654529",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134134119064043796",
+          "created_at": "2026-12-19T03:49:58.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Going to my parents’ room to tell them I threw up  https://t.co/O7khJnjRuO",
+          "url": "https://x.com/Outkick/status/2134134119064043796",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2134129749052047738",
           "created_at": "2026-12-19T03:32:37.000Z",
@@ -145,16 +165,6 @@
           "author_handle": "Timcast",
           "text": "And then riots, right https://t.co/Ofm7oUUAb3",
           "url": "https://x.com/Timcast/status/2134120469481586781",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134120088773296616",
-          "created_at": "2026-12-19T02:54:13.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "The GOP is self immolating. \n\nTo deny this is to deny reality.",
-          "url": "https://x.com/LauraLoomer/status/2134120088773296616",
           "verified": true,
           "verified_type": "blue"
         },
@@ -287,16 +297,6 @@
           "url": "https://x.com/elonmusk/status/2134101343388229731",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2134101173624037670",
-          "created_at": "2026-12-19T01:39:04.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "BYU IS ROLLING\n\nCOUGARS LEAD 14-0 EARLY https://t.co/FtvLcKlKqS",
-          "url": "https://x.com/Outkick/status/2134101173624037670",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2134094308823159053",
@@ -783,16 +783,16 @@
           "url": "https://abcnews.com/Politics/wireStory/judge-dubious-timing-dec-31-commission-hearing-trumps-139050654"
         },
         {
+          "headline": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+          "summary": "U.S. special forces soldier Gannon Ken Van Dyke was convicted of wire fraud, but acquitted on four other charges, including allegations that he used military secrets for personal gain.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/"
+        },
+        {
           "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
           "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. (Image credit: Kevin Dietsch)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
-        },
-        {
-          "headline": "Trump administration claims Jack Smith needs DOJ permission to publish book",
-          "summary": "A top Trump administration official told former special counsel Jack Smith and his book publisher on Friday that he needs “pre-clearance” before publishing his book, and that he was “prohibited” from even sharing drafts with his publisher without Justice Department permission.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434"
         }
       ]
     },
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Benson scores in OT, Sabres beat Canadiens 4-3 for 4th straight win",
-          "summary": "BUFFALO, N.Y. (AP) — Zach Benson scored 13 seconds into overtime to give the Buffalo Sabres a 4-3 victory over the Montreal Canadiens on Friday night.",
+          "headline": "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans",
+          "summary": "NEW ORLEANS (AP) — Domantas Sabonis had 22 point and 18 rebounds, and Precious Achiuwa added 21 points and 11 boards as the Sacramento Kings beat the New Orleans Pelicans 123-112 on Friday night. Sabonis recorded his 17th double-double of the season and his fourth game of the season with at least 18 rebounds.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/benson-scores-ot-sabres-beat-033342095.html"
+          "url": "https://sports.yahoo.com/nba/articles/achiuwa-sabonis-double-doubles-power-035926786.html"
         },
         {
-          "headline": "Jalen Suggs scores a career-high 45 as the Magic beat the Nets 101-97",
-          "summary": "NEW YORK (AP) — Jalen Suggs scored a career-high 45 points including the go-ahead basket with 50 seconds to play and four free throws in the final 30 seconds, and the Orlando Magic held on for a 101-97 win over the Brooklyn Nets on Friday night. Desmond Bane and Tristan da Silva added 12 points each for the Magic, who have won six road games in a row.",
+          "headline": "Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak",
+          "summary": "SAN ANTONIO (AP) — Norman Powell scored 24 points including Chicago's final six as the Bulls held on to beat San Antonio 111-107 on Friday and snap the Spurs' six-game win streak. Chicago has won eight of 11 after starting the season 1-9.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-scores-career-high-032939447.html"
+          "url": "https://sports.yahoo.com/nba/articles/powells-24-points-helps-bulls-035843594.html"
         },
         {
           "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
@@ -861,10 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/mcdavid-draisaitl-score-oilers-5-1-romp-stars-139027660"
         },
         {
-          "headline": "Brock Vice scores 24 points, Kansas State beats Little Rock 88-76",
-          "summary": "MANHATTAN, Kan. (AP) — Brock Vice scored 24 points, Brandon Rechsteiner added 19 points, and Kansas State defeated Little Rock 88-76 on Friday night.",
+          "headline": "Utah Tech wins 97-93 in OT over UC Riverside",
+          "summary": "RIVERSIDE, Calif. (AP) — Ethan Potter's 22 points helped Utah Tech defeat UC Riverside 97-93 in overtime on Friday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/brock-vice-scores-24-points-032028902.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/utah-tech-wins-97-93-035704069.html"
         }
       ]
     },
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T22:48:37-05:00"
+  "updatedAt": "2026-12-18T23:11:55-05:00"
 }
