@@ -42,16 +42,16 @@
       "title": "News",
       "stories": [
         {
+          "headline": "When is the 2026 winter solstice, and what does it mean?",
+          "summary": "This year the winter solstice occurs on 21 December - but what does it mean?",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Serbia seeks international help to investigate factory explosion",
           "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Thousands of anti-government protesters rally in Tel Aviv",
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2134490498962170137",
+          "created_at": "2026-12-20T03:26:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "U.S. Southern Command:\n\n\"On December 19, under the direction of SOUTHCOM, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean. Confirmed intelligence revealed the vessel's",
+          "url": "https://x.com/Osint613/status/2134490498962170137",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134490367508828207",
+          "created_at": "2026-12-20T03:25:35.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Every time Tommy Castellanos scores a Lubbock County judge gets his wings https://t.co/OsrKPv2s4k",
+          "url": "https://x.com/Outkick/status/2134490367508828207",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2134489084274102718",
+          "created_at": "2026-12-20T03:20:29.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Bills Mafia experience\n\nIt’s beautiful 🥹 https://t.co/XCj6DVqHeA",
+          "url": "https://x.com/Outkick/status/2134489084274102718",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2134477091307446503",
           "created_at": "2026-12-20T02:32:49.000Z",
@@ -179,16 +209,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2134467625417871776",
-          "created_at": "2026-12-20T01:55:13.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Josh Allen just threw a laser beam to DJ Moore 😳\n\nGood Lord   https://t.co/JSqcyXlML7",
-          "url": "https://x.com/Outkick/status/2134467625417871776",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2134467507956404441",
           "created_at": "2026-12-20T01:54:45.000Z",
           "author_name": "SightBringer",
@@ -265,16 +285,6 @@
           "author_handle": "SpaceX",
           "text": "SpaceX Cape team has conducted the first propellant loading operation with Super Heavy Booster 24 on the Starship pad at LC-39A. The booster will now return to the Gigabay in Florida for engine installs ahead of a planned static fire in January https://t.co/13DVCL5V00",
           "url": "https://x.com/SpaceX/status/2134459230656864631",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134458920563621965",
-          "created_at": "2026-12-20T01:20:37.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Let’s ride, Dangerwich and now painted nails 😭\n\nNothing is too corny for Russell Wilson https://t.co/JSUx9ALH7i",
-          "url": "https://x.com/Outkick/status/2134458920563621965",
           "verified": true,
           "verified_type": "business"
         },
@@ -435,16 +445,6 @@
           "author_handle": "Osint613",
           "text": "Here: \nhttps://t.co/bGDfUQ4MhS",
           "url": "https://x.com/Osint613/status/2134411294975697270",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134410453266964502",
-          "created_at": "2026-12-19T22:08:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Israel Police water cannon knocked former Israeli National Security Minister Itamar Ben Gvir to the ground during the protest against the Eisenkot government in Tel Aviv. https://t.co/7DDA0sn4uQ",
-          "url": "https://x.com/Osint613/status/2134410453266964502",
           "verified": true,
           "verified_type": "blue"
         },
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 20 Ole Miss beats NC State 84-66 for its fifth straight win",
-          "summary": "JACKSON, Miss. (AP) — Corey Stephenson scored 18 points to lead No.",
+          "headline": "DJ Moore's second TD gives Bills 17-14 lead",
+          "summary": "Bills wide receiver DJ Moore is having a day against his former team. He has six catches for 113 yards and two touchdowns.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-20-ole-miss-beats-030150821.html"
+          "url": "https://sports.yahoo.com/nfl/articles/dj-moores-second-td-gives-033404696.html"
         },
         {
-          "headline": "Bears dominate first half but lead Bills only 14-9 at halftime",
-          "summary": "The Bears appeared ready to run away from the Bills, with a 14-0 lead after their first two drives. They didn't score again in the first half, turning it over on downs, punting, missing a field goal and then failing on a Hail Mary on the final play of the half.",
+          "headline": "Iafallo's goal and assist help Jets to a 4-2 victory over the Stars",
+          "summary": "WINNIPEG, Manitoba (AP) — Alex Iafallo had a goal and assist to lead the Winnipeg Jets to a 4-2 victory over the Dallas Stars on Saturday night. The multiple-point effort gives Iafallo 100 points as a member of the Jets (18-14-5), who won for the fourth time in five games.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bears-dominate-first-half-lead-025655544.html"
+          "url": "https://sports.yahoo.com/nhl/articles/iafallos-goal-assist-help-jets-033129972.html"
         },
         {
           "headline": "Krivas puts on low-post show with 32 points, 16 rebounds to lead No. 11 Arizona over Arkansas 81-72",
@@ -963,10 +963,10 @@
           "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/"
         },
         {
-          "headline": "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment",
-          "summary": "EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals in the entertainment industry. El Nido was created to help address the continued underrepresentation of Latinos in Hollywood.",
+          "headline": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”",
+          "summary": "After almost 20 years in the Hollywood labor trenches, SAG-AFTRA’s main messenger Pam Greenwalt is changing the message. Not the message of the 160,000-strong actors union, but her own.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/"
+          "url": "https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/"
         },
         {
           "headline": "AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign ‘All That’ Alum Alisa Reyes (EXCLUSIVE)",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T22:17:48-05:00"
+  "updatedAt": "2026-12-19T22:44:20-05:00"
 }
