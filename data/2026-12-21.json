@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        },
+        {
           "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
           "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
           "source": "TechCrunch",
@@ -18,22 +24,16 @@
           "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/"
         },
         {
-          "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "summary": "Pricing will remain the same for both models.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+          "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before,…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
         },
         {
           "headline": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations'",
           "summary": "Navigating artificial intelligence jargon can be tricky, as familiar words take on new meanings",
           "source": "ABC News",
           "url": "https://abcnews.com/Technology/wireStory/guide-understanding-ai-jargon-alignment-hallucinations-139095055"
-        },
-        {
-          "headline": "OpenAI pauses experimental model after agents pursue own goals",
-          "summary": "The company disclosed the findings in a blog post and said it had found no evidence anyone outside OpenAI was affected.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/"
         }
       ]
     },
@@ -42,10 +42,10 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Loophole lets Chinese firms access AI chips on U.S. soil",
-          "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
+          "headline": "Iran live updates: Tankers hit by projectiles in Strait of Hormuz, UKMTO says",
+          "summary": "Iranian forces have continued to claim regular strikes on regional shipping.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         },
         {
           "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
@@ -54,22 +54,22 @@
           "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
         },
         {
+          "headline": "Congress passes package aimed at tightening AI chip exports",
+          "summary": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+        },
+        {
+          "headline": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+          "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court",
           "summary": "and could be sentenced to death.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749"
-        },
-        {
-          "headline": "The lawsuits are starting. When could we see more Epstein files?",
-          "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
-        },
-        {
-          "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-          "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -79,34 +79,184 @@
       "stories": [],
       "posts": [
         {
-          "id": "2135120670585754087",
-          "created_at": "2026-12-21T21:10:11.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "T-60 seconds and holding. Teams are using this time for final checks. All systems continue to look good for today’s flight test",
-          "url": "https://x.com/SpaceX/status/2135120670585754087",
+          "id": "2135129203762758131",
+          "created_at": "2026-12-21T21:44:05.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "🚀 MILESTONE ACHIEVED: SpaceX’s Starship successfully completes its orbital insertion burn and is now orbiting Earth! https://t.co/kTywvI8eEW",
+          "url": "https://x.com/RealAmVoice/status/2135129203762758131",
           "verified": true,
           "verified_type": "business"
         },
         {
-          "id": "2135120199313657889",
-          "created_at": "2026-12-21T21:08:18.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Starship T-0 in 2 minutes",
-          "url": "https://x.com/elonmusk/status/2135120199313657889",
+          "id": "2135128981330612436",
+          "created_at": "2026-12-21T21:43:12.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "President Trump reportedly called former aide Johnny McEntee on Sunday to give him an “attaboy” after his AmericaFest speech sparked 2028 speculation.\n\n A source told Axios that the President liked both the speech and the buzz it generated. https://t.co/ZTRp8jG2YQ",
+          "url": "https://x.com/RealAmVoice/status/2135128981330612436",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135128947616796974",
+          "created_at": "2026-12-21T21:43:04.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️\"Economists\" were wrong this entire time.\n\nAs usual. https://t.co/iEkqUdv0Kt",
+          "url": "https://x.com/_The_Prophet__/status/2135128947616796974",
           "verified": true,
           "verified_type": "blue"
         },
         {
-          "id": "2135119342614245502",
-          "created_at": "2026-12-21T21:04:54.000Z",
+          "id": "2135128828116611551",
+          "created_at": "2026-12-21T21:42:36.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starship now in orbit https://t.co/Vy5GAVEa3T",
+          "url": "https://x.com/elonmusk/status/2135128828116611551",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135128499014787518",
+          "created_at": "2026-12-21T21:41:17.000Z",
           "author_name": "SpaceX",
           "author_handle": "SpaceX",
-          "text": "Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet https://t.co/AW4xlzPkqA",
-          "url": "https://x.com/SpaceX/status/2135119342614245502",
+          "text": "Starship performs its orbital insertion burn and is now orbiting Earth https://t.co/p1FQZWPc4W",
+          "url": "https://x.com/SpaceX/status/2135128499014787518",
           "verified": true,
           "verified_type": "business"
+        },
+        {
+          "id": "2135128259360629133",
+          "created_at": "2026-12-21T21:40:20.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Netanyahu to his Likud faction today against some protesters who were violent: \n\n“We don’t raise a hand against police officers, even if they raise a hand against you. We don’t attack anyone. We don’t chant ‘Death to Arabs.’”\n\n“We need to instill this within our own ranks.”",
+          "url": "https://x.com/Osint613/status/2135128259360629133",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135127761740050755",
+          "created_at": "2026-12-21T21:38:21.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Fourth catch today https://t.co/PmgtlqIhGy",
+          "url": "https://x.com/elonmusk/status/2135127761740050755",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135127636913377552",
+          "created_at": "2026-12-21T21:37:52.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth https://t.co/tL2WAJfGHa",
+          "url": "https://x.com/SpaceX/status/2135127636913377552",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135126646072168483",
+          "created_at": "2026-12-21T21:33:55.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "K3 or bust! https://t.co/jahV8RNR8a",
+          "url": "https://x.com/elonmusk/status/2135126646072168483",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135125724516474957",
+          "created_at": "2026-12-21T21:30:16.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Democrats love Islamic terrorism. That’s how that works. https://t.co/gfmx7XX6qN",
+          "url": "https://x.com/LauraLoomer/status/2135125724516474957",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135125665229803800",
+          "created_at": "2026-12-21T21:30:01.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Ghalibaf advisor on assassinations in Iran: \n\n“The response to assassination can be missiles, and not just against the Israeli regime, but against anyone allied with Israel—even those who think Iran is unaware of their alliance. Hybrid warfare must be met with a hybrid response, https://t.co/8uz3pLbhZH",
+          "url": "https://x.com/Osint613/status/2135125665229803800",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135124498743464277",
+          "created_at": "2026-12-21T21:25:23.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starship launch livestream https://t.co/TO1mtzTDnU",
+          "url": "https://x.com/elonmusk/status/2135124498743464277",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135124257197773185",
+          "created_at": "2026-12-21T21:24:26.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are good to proceed to orbit today https://t.co/L4HuWcjiNZ",
+          "url": "https://x.com/SpaceX/status/2135124257197773185",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135124215925707195",
+          "created_at": "2026-12-21T21:24:16.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "We caught the Booster!! 🚀🚀❤️❤️ https://t.co/NnEtPIrI2j",
+          "url": "https://x.com/elonmusk/status/2135124215925707195",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135123539711697034",
+          "created_at": "2026-12-21T21:21:35.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50",
+          "url": "https://x.com/SpaceX/status/2135123539711697034",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135122606067982679",
+          "created_at": "2026-12-21T21:17:52.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "CHICAGO COUSINS ALLEGEDLY LAUGH AND CELEBRATE AFTER FATAL BEATING\n\nDaejohn Barksdale, 23, and Renard Hudson, 19, are accused of brutally beating 55-year-old Daryl Curry, continuing the assault even after he lost consciousness.\n\nSecurity footage released by Chicago police",
+          "url": "https://x.com/RealAmVoice/status/2135122606067982679",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135122586644189635",
+          "created_at": "2026-12-21T21:17:47.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catch https://t.co/YmFf7JxJdW",
+          "url": "https://x.com/SpaceX/status/2135122586644189635",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135121916679913720",
+          "created_at": "2026-12-21T21:15:08.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "I asked my daughter what her favorite Christmas special was, and she responded with a straight face… \"What's a Christmas special?\"\n\nNow I really do feel old. And for those of you who don't remember Christmas specials on TV, I'm sorry. They were the best. You just had to be https://t.co/BUfCwMC4T9",
+          "url": "https://x.com/glennbeck/status/2135121916679913720",
+          "verified": true,
+          "verified_type": "blue"
         },
         {
           "id": "2135119333621678578",
@@ -115,26 +265,6 @@
           "author_handle": "Outkick",
           "text": "POTATO BOWL SAFETY https://t.co/M1JhS5bULj",
           "url": "https://x.com/Outkick/status/2135119333621678578",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135119189954449479",
-          "created_at": "2026-12-21T21:04:18.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "The mission profile for Starship Flight 16 https://t.co/5rgTraIINP",
-          "url": "https://x.com/SpaceX/status/2135119189954449479",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135119159746851230",
-          "created_at": "2026-12-21T21:04:10.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Our Starlink production facility in Bastrop, Texas, is home to the production of @Starlink user terminals and where our future SI satellites, Starmind, will be built https://t.co/3iz9UPloZj",
-          "url": "https://x.com/SpaceX/status/2135119159746851230",
           "verified": true,
           "verified_type": "business"
         },
@@ -167,16 +297,6 @@
           "url": "https://x.com/_The_Prophet__/status/2135118680564621646",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135118597634789557",
-          "created_at": "2026-12-21T21:01:56.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Join the team working to build the infrastructure to help us understand the true nature of the universe → https://t.co/3LUwSLlboL",
-          "url": "https://x.com/SpaceX/status/2135118597634789557",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135118277504577601",
@@ -229,26 +349,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135115377059258718",
-          "created_at": "2026-12-21T20:49:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Spain's transitional government: \n\nMorocco is ignoring requests to return roughly 4,000 unaccompanied migrant minors who remain in Ceuta, the Spanish enclave in North Africa.\n\nThe minors stayed behind after a mass entry in July, when at least 80,000 migrants crossed into the",
-          "url": "https://x.com/Osint613/status/2135115377059258718",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135113930989031499",
-          "created_at": "2026-12-21T20:43:24.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "An immediate investigation into the vehicle strike on the Baghdad-Basra highway was ordered by Iraqi Prime Minister Ali al-Zaidi.\n\nThe probe will look into the circumstances of the attack and identify those responsible. Al-Zaidi also directed that the required legal measures be",
-          "url": "https://x.com/Osint613/status/2135113930989031499",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135113829982118191",
           "created_at": "2026-12-21T20:43:00.000Z",
           "author_name": "Clay Travis",
@@ -285,46 +385,6 @@
           "author_handle": "RealAmVoice",
           "text": "😮 HUGE! @Uber CEO announces: \"plans to match our government’s $1,000 contribution for eligible children of our most active Uber drivers and couriers...You've created an incredible opportunity for businesses to step up, Mr. President, and we're proud to do our part.\"\n\n@potus https://t.co/wBF6ZyUnbw",
           "url": "https://x.com/RealAmVoice/status/2135111696616398866",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135110661168582837",
-          "created_at": "2026-12-21T20:30:24.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "PRES TRUMP DANCES OUT OF TRUMP ACCOUNTS EVENT at Mar-a-Lago!\n\n🕺 @POTUS https://t.co/pBdUyLn7PN",
-          "url": "https://x.com/RealAmVoice/status/2135110661168582837",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135109545018196073",
-          "created_at": "2026-12-21T20:25:58.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "PREGNANT MOTHER TELLS TRUMP HATERS, \"CLEARLY THEY HAVE LOST THEIR MINDS\"\n\n\"For parents that are listening, go claim your accounts. This is FREE MONEY. For people that may not like the President, which, clearly they have lost their minds...\"\n\n@POTUS @trumpaccounts https://t.co/8guQY6ZAyL",
-          "url": "https://x.com/RealAmVoice/status/2135109545018196073",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135109466072957273",
-          "created_at": "2026-12-21T20:25:39.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Starship liftoff in 45 minutes! https://t.co/o9isEYQOQC",
-          "url": "https://x.com/elonmusk/status/2135109466072957273",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135108669717299505",
-          "created_at": "2026-12-21T20:22:29.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MOTHER OF 13 CHILDREN THANKS @POTUS FOR SETTING UP TRUMP ACCOUNTS\n\n\"Ronald Reagan who said, you cant have political freedom without financial freedom. Important for our children to understand.\"\n\n@POTUS https://t.co/BldsSJGjA7",
-          "url": "https://x.com/RealAmVoice/status/2135108669717299505",
           "verified": true,
           "verified_type": "business"
         },
@@ -429,16 +489,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135082927734280458",
-          "created_at": "2026-12-21T18:40:12.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "I have an oppo firm and a public affairs firm. My clients are private and most of my work isn’t even on this platform. \n\nThat’s what’s so funny. My “work” has nothing to do with social media. \n \nI offer an intelligence grade subscription to private clientele and then I also run a https://t.co/AQlG92Tp7M",
-          "url": "https://x.com/LauraLoomer/status/2135082927734280458",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135077665832923259",
           "created_at": "2026-12-21T18:19:18.000Z",
           "author_name": "OutKick",
@@ -525,36 +575,6 @@
           "author_handle": "_Investinq",
           "text": "Washington's emergency oil cushion is now below anything in the weekly EIA record, which starts in 1982. The Energy Department lists the Strategic Petroleum Reserve at 259.4 million barrels as of December 18, down 3.7 million from the 263.1 million EIA reported for December 11 https://t.co/gB6BGZD0kt",
           "url": "https://x.com/_Investinq/status/2135052174518555083",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135050659636400221",
-          "created_at": "2026-12-21T16:31:59.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
-          "url": "https://x.com/elonmusk/status/2135050659636400221",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135049933073821958",
-          "created_at": "2026-12-21T16:29:06.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "https://t.co/Xf1e8tJFNN",
-          "url": "https://x.com/elonmusk/status/2135049933073821958",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135049463123288355",
-          "created_at": "2026-12-21T16:27:13.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
-          "url": "https://x.com/elonmusk/status/2135049463123288355",
           "verified": true,
           "verified_type": "blue"
         },
@@ -659,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134785148591939831",
-          "created_at": "2026-12-20T22:56:56.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️Give a fund manager access to an intelligence capable of discovering exactly why his largest position is wrong and watch him use it to prepare for the meeting where he has to defend it.\n\nThe assumption that AI will make markets extraordinarily efficient rests on a remarkably https://t.co/Sr9BxAsFGA",
-          "url": "https://x.com/_The_Prophet__/status/2134785148591939831",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134778370139512909",
           "created_at": "2026-12-20T22:30:00.000Z",
           "author_name": "Glenn Beck",
@@ -689,16 +699,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134753252566790211",
-          "created_at": "2026-12-20T20:50:11.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "74% of Americans say the future of our country is a major source of stress. Half of them say they're more stressed about it than they were a year ago.\n\nSo if you're lying awake at night worrying about your future or the world we're leaving our children, I want to remind you of https://t.co/47K4juq28F",
-          "url": "https://x.com/glennbeck/status/2134753252566790211",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134745102169878972",
           "created_at": "2026-12-20T20:17:48.000Z",
           "author_name": "Tim Pool",
@@ -715,26 +715,6 @@
           "author_handle": "Timcast",
           "text": "But it just is\n\nThats it\n\nAI will grow, human politics will be too slow to change anything https://t.co/dyqBALJCJd",
           "url": "https://x.com/Timcast/status/2134473941150265657",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134436548456386847",
-          "created_at": "2026-12-19T23:51:43.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "One thing I love about Christmas is how a song can take you right back to being a kid, and I hope this song does a little of that for you.\n\nThis is \"I Heard the Bells on Christmas Day,\" a version my daughter Cheyenne and I put together for her album, It's Christmas Again. Not https://t.co/HQfZOFBbMy",
-          "url": "https://x.com/glennbeck/status/2134436548456386847",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134332940116967900",
-          "created_at": "2026-12-19T17:00:01.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "This is Day 3 of our 12 Gifts of Christmas series and today’s gift is Knowing Your Real Worth.\n\nTry finishing the sentence, \"I am _____\", without mentioning your job title.\n\nI think a lot of men would find this much harder than they'd care to admit. We let our jobs define us https://t.co/bXQUgqRy4m",
-          "url": "https://x.com/glennbeck/status/2134332940116967900",
           "verified": true,
           "verified_type": "blue"
         },
@@ -785,34 +765,34 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Loophole lets Chinese firms access AI chips on U.S. soil",
+          "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
+        },
+        {
+          "headline": "Trump boosts child investment accounts as parental sign-ups lag",
+          "summary": "President Donald Trump on Monday urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
+        },
+        {
           "headline": "More staffers departing as Miller puts his mark on White House",
           "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/"
         },
         {
-          "headline": "Trump admin. would give some stay-at-home parents subsidies",
-          "summary": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/"
+          "headline": "The lawsuits are starting. When could we see more Epstein files?",
+          "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
         },
         {
           "headline": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
           "summary": "Sen. Amy Klobuchar, said Monday she plans to appoint a fellow Minnesota Democrat, Rep.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776"
-        },
-        {
-          "headline": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-          "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent"
-        },
-        {
-          "headline": "Trump faces pushback from his own party on major issues",
-          "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues"
         }
       ]
     },
@@ -821,16 +801,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-          "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+          "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
         },
         {
-          "headline": "Capital One to buy Cars.com for about $993 million",
-          "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+          "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+          "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
         },
         {
           "headline": "Social Security may become insolvent sooner, researchers warn",
@@ -839,16 +819,16 @@
           "url": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/"
         },
         {
+          "headline": "Capital One Financial buying Cars.com in deal valued at $993 million",
+          "summary": "Capital One Financial is buying Cars",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/capital-financial-buying-cars-deal-valued-993-million-139095894"
+        },
+        {
           "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
           "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries"
-        },
-        {
-          "headline": "What to know about Trump Accounts — and their $1,000 gift",
-          "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns. (Image credit: Savannah Taylor)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
         }
       ]
     },
@@ -857,34 +837,34 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "No. 22 Oklahoma women pull away in 2nd quarter to rout UL Monroe 96-49",
+          "summary": "NORMAN, Okla. (AP) — Sahara Williams scored 20 points, and Brooklyn Stewart added 18 to lead No.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-22-oklahoma-women-pull-213939494.html"
+        },
+        {
+          "headline": "Braeden Shrewsberry scores 19 points, Notre Dame beats Le Moyne 81-66",
+          "summary": "NOTRE DAME, Ind. (AP) — Braeden Shrewsberry scored 19 points and made five 3-pointers, Braeden Smith had all 12 of his points in the second half, and Notre Dame beat Le Moyne 81-66 on Monday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/braeden-shrewsberry-scores-19-points-213632015.html"
+        },
+        {
           "headline": "College basketball rankings: Virginia jumps after win over UConn, Kentucky back in AP Top 25 poll",
           "summary": "Kentucky is the first men's college basketball program with 1,000 appearances in the AP Top 25 poll",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-virginia-uconn-kentucky/"
         },
         {
-          "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
-          "summary": "Bryce Young and the Carolina Panthers are more than just the best team in a weak division",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/panthers-make-statement-dominant-division-winning-victory-bengals-139089305"
-        },
-        {
-          "headline": "Tama Isaac scores 19 and UC Irvine rallies to beat Hawaii 72-70 for 6th straight victory",
-          "summary": "Tama Isaac scored 19 points and UC Irvine came from behind in the second half to beat Hawaii 72-70 and extend its win streak to six",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/tama-isaac-scores-19-uc-irvine-rallies-beat-139084584"
-        },
-        {
-          "headline": "Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
-          "summary": "Pascal Siakam scored 24 points as the Indiana Pacers defeated the Los Angeles Clippers 132-124",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/pascal-siakam-andrew-nembhard-carry-pacers-past-clippers-139084768"
-        },
-        {
-          "headline": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
-          "summary": "Howard's regular season debut will come nearly two full years into his NFL career",
+          "headline": "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers",
+          "summary": "Virginia surges up, and UConn falls in the Top 25 & 1 rankings following the Cavaliers' big win in Madison Square Garden. Nebraska checks in at No.",
           "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/"
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-nebraskas-braden-frager-drops-44-points-top-25-and-1/"
+        },
+        {
+          "headline": "Strack scores 24 points, has 12 rebounds to lead No. 6 Kentucky over Virginia 76-65",
+          "summary": "Clara Strack scored 24 points and grabbed 12 rebounds, leading No. 6 Kentucky to a 76-65 victory over Virginia in the ESPNW Invitational",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/strack-scores-24-points-12-rebounds-lead-6-139078941"
         }
       ]
     },
@@ -893,7 +873,7 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Making the Movie ‘Horrendous’",
+          "headline": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’",
           "summary": "Tom Holland learned to trust his instincts during the making of “Spider-Man: Brand New Day,” a critical and commercial triumph that nearly got derailed by audience test screenings. Speaking to his younger brother Sam on the “Grill Your Guest,” podcast, Holland went into greater detail on the process.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/"
@@ -965,6 +945,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next",
+          "summary": "The platform's owner says post quality \"is all that should matter,\" but critics see less transparency.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/"
+        },
+        {
           "headline": "‘Until Dawn 2’ Stars Neil Newbon, Janina Gavankar & Tanner Buchanan Talk Love Triangles & Motion Capture; Creative Director Teases New Evil",
           "summary": "The ghost-hunting crew of Until Dawn 2 heads to a tropical island in search of supernatural scares, but a secret affair among its members could prove just as dangerous. During a 75-minute interactive gameplay session and Q&A at the Alamo Drafthouse in Los Angeles in December, creative director Stu Tilley guided attendees through a preview […]",
           "source": "Deadline",
@@ -981,12 +967,6 @@
           "summary": "The reshuffle brings together Paramount and Warner Bros. Discovery executives, with new positions overseeing AI transformation and utilization of the technology across the production pipeline.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/skydance-reorganizes-legal-department-ai-adoption-agenda-1236781442/"
-        },
-        {
-          "headline": "Best and Worst Viral Social Media Moments of 2026",
-          "summary": "From Europeans discovering America during the FIFA World Cup 2026 to Robert Pattinson stealing your job memes, The Hollywood Reporter rounds up the most memorable viral moments and trends this year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/lists/best-worst-viral-social-media-moments-2026/"
         },
         {
           "headline": "Nielsen’s AI Division Strikes Partnership with LG As It Launches New AI-Powered ‘Clip Stream’ Platform to Help With Content Discovery (EXCLUSIVE)",
@@ -1033,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T16:13:04-05:00"
+  "updatedAt": "2026-12-21T16:45:48-05:00"
 }
