@@ -6,16 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
           "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
           "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-        },
-        {
-          "headline": "Instinct is the first AI agent given access to Amazon listings",
-          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse .",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
         },
         {
           "headline": "When we look at AI all we see is ourselves",
@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "French foreign minister enters Gaza, hails greater aid access",
-          "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago.",
+          "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+          "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/"
+          "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+        },
+        {
+          "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
+          "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
+        },
+        {
+          "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "China threatens measures against US laws to restrict AI chip exports",
@@ -54,22 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "3 savings account types to consider opening in 2027",
-          "summary": "The start of a new year could be a good time to reconsider your savings account options. Here are three to know now.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/"
-        },
-        {
           "headline": "JonBenét Ramsey's family 30 years after her murder: 'We fight for her'",
           "summary": "Nearly 30 years after 6-year-old JonBenét Ramsey was found dead in her family's Colorado home, her family is speaking out.",
           "source": "ABC News",
           "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
-        },
-        {
-          "headline": "Hormuz ship attacks reach new weekly record",
-          "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135029953188213030",
+          "created_at": "2026-12-21T15:09:42.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": ".@RonDeSantis is sitting out in 2028. \n\nHe doesn’t think Republicans can win in 2028.\n\nHe may not be wrong about that. https://t.co/dthUu3gcKR",
+          "url": "https://x.com/LauraLoomer/status/2135029953188213030",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135028632691134474",
+          "created_at": "2026-12-21T15:04:27.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli PM Gadi Eisenkot met Sir Tony Blair and Gaza High Representative Nickolay Mladenov at the Prime Minister's Office.\n\nEisenkot confirmed his government will fully implement all agreements reached under former PM Benjamin Netanyahu. He told the board Israel will not accept https://t.co/uAXZgpYpQA",
+          "url": "https://x.com/Osint613/status/2135028632691134474",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135027513856585818",
+          "created_at": "2026-12-21T15:00:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Three carriers that compete for every customer just lined up behind the same satellite company. AT&amp;T, T-Mobile and Verizon's joint venture named AST SpaceMobile its first direct-to-device partner, and $ASTS was $32.77 premarket at 8:28 AM CT, 16.5% above Friday's $28.12 close. It https://t.co/ziwHAlHkNT",
+          "url": "https://x.com/_Investinq/status/2135027513856585818",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135025431946342441",
+          "created_at": "2026-12-21T14:51:44.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Judge Tarek Bitar, lead investigator of the Beirut port disaster, issued a 1,000-page indictment over the August 4, 2020 explosion.\n\nThe blast was neither planned nor deliberate, according to the indictment. Bitar referred the accusation against former Lebanese President Michel",
+          "url": "https://x.com/Osint613/status/2135025431946342441",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135025235925594376",
+          "created_at": "2026-12-21T14:50:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "VP VANCE CHALLENGES AMERICAFEST HECKLERS TO TAKE THE STAGE AS 2028 STRAW POLL REVEALS MAJOR SHIFT!\n\n“Rather than interrupt the speech that all these people came to hear, why don't you get on up here and speak for yourself?”\n\nAmerican Sunrise reacts to the confrontation, with https://t.co/f6LPcQrZJp",
+          "url": "https://x.com/RealAmVoice/status/2135025235925594376",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135024733125251568",
+          "created_at": "2026-12-21T14:48:57.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Anthropic stock, $ANT, extends losses to nearly -10% on the day after surging +27.5% last week.\n\nAnthropic officially joined the Nasdaq 100 today. https://t.co/sFJVdgnPI5",
+          "url": "https://x.com/KobeissiLetter/status/2135024733125251568",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135022296259584500",
           "created_at": "2026-12-21T14:39:16.000Z",
@@ -179,16 +239,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135015975946715309",
-          "created_at": "2026-12-21T14:14:10.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Mehdi Mohammadi, adviser to the speaker of Iran's parliament, on yesterday's assassination on the outskirts of Tehran:\n\n\"The response to the assassination can be firing missiles, and not only at the Israeli regime, but also at anyone who made an alliance with Israel, including https://t.co/uv465ljDck",
-          "url": "https://x.com/Osint613/status/2135015975946715309",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135015795159712098",
           "created_at": "2026-12-21T14:13:26.000Z",
           "author_name": "Laura Loomer",
@@ -205,16 +255,6 @@
           "author_handle": "SportNState",
           "text": "Remember when the mainstream NFL media told us that Aaron Rodgers’ criticisms of Mike McCarthy were the ramblings of a disgruntled quarterback?\n\nA few weeks and one pitiful overtime tie later, it sure seems like his ex-teammates agree with him.\nhttps://t.co/koYm2L2If1",
           "url": "https://x.com/SportNState/status/2135015316317172217",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135013485100572673",
-          "created_at": "2026-12-21T14:04:16.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Israel Katz:\n\nA joint Israeli-American operation, Operation Blue-White, was set to eliminate serious threats in Iran. The strike was scheduled for the eve of the government's swearing-in. The U.S. canceled it because of Eisenkot's position, and the IDF's preparations were called https://t.co/rThUvQPMK7",
-          "url": "https://x.com/Osint613/status/2135013485100572673",
           "verified": true,
           "verified_type": "blue"
         },
@@ -245,16 +285,6 @@
           "author_handle": "RealAmVoice",
           "text": "BREAKING: MUSIC LEGEND FRANKIE VALLI DEAD AT 92\n\nThe iconic voice behind The Four Seasons has passed away at the age of 92, according to an announcement from his family and The Four Seasons Organization.\n\nWith timeless hits like “Sherry,” “Big Girls Don’t Cry” and “Can’t Take My https://t.co/vj4HZyv9n8",
           "url": "https://x.com/RealAmVoice/status/2135010377406566886",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135008976005669318",
-          "created_at": "2026-12-21T13:46:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TRUMP TO DATA CENTER DEVELOPERS: TAKE YOUR BUSINESS TO ALABAMA, LOUISIANA AND WEST VIRGINIA!\n\nPresident Trump is urging companies looking to build data centers to immediately contact officials in the three states, highlighting their readiness to welcome new investment.\n\n“They https://t.co/pPJf9nF6AD",
-          "url": "https://x.com/RealAmVoice/status/2135008976005669318",
           "verified": true,
           "verified_type": "business"
         },
@@ -409,26 +439,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134869993648984136",
-          "created_at": "2026-12-21T04:34:05.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024.\n\nThis figure has nearly tripled over the last 3 months and is more than double the average recorded between https://t.co/82XydVTiIR",
-          "url": "https://x.com/KobeissiLetter/status/2134869993648984136",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134866722540904915",
-          "created_at": "2026-12-21T04:21:05.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Gay mafia is real",
-          "url": "https://x.com/LauraLoomer/status/2134866722540904915",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134866126933008878",
           "created_at": "2026-12-21T04:18:43.000Z",
           "author_name": "OutKick",
@@ -467,16 +477,6 @@
           "url": "https://x.com/Outkick/status/2134847746590838790",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2134823417107157276",
-          "created_at": "2026-12-21T01:29:00.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "South Korea just printed the strongest early read on chip demand in years, and it came from customs data rather than a company forecast. Exports in the first 20 days of December hit a record $78.9 billion for that stretch of any month, and chip shipments rose 237.3% to $39.27 https://t.co/RDlxLffrTq",
-          "url": "https://x.com/_Investinq/status/2134823417107157276",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2134817823499456965",
@@ -745,6 +745,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
+          "summary": "Sen. Amy Klobuchar, said Monday she plans to appoint a fellow Minnesota Democrat, Rep.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776"
+        },
+        {
           "headline": "House to take up bills aimed at tightening AI export controls",
           "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.",
           "source": "CBS News",
@@ -767,12 +773,6 @@
           "summary": "Movie star Timothée Chalamet made waves among Democratic lawmakers following his call to regulate artificial intelligence on NBC’s “Saturday Night Live.”",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716"
-        },
-        {
-          "headline": "Russian drones bombard Ukrainian cities as Ukraine targets landmark Russian bridge",
-          "summary": "New Russian attacks targeted several Ukrainian cities, killing at least four people and wounding dozens. At the same time, Ukraine used a drone to hit a landmark bridge prized by Russian President Vladimir Putin.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge/"
         }
       ]
     },
@@ -781,16 +781,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+          "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
+        },
+        {
           "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
           "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
-        },
-        {
-          "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-          "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
         },
         {
           "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
@@ -817,10 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Bills beat Bears but need to keep their foot on the gas",
-          "summary": "The Bills hosted the Bears and won by six points to move to 12 – 2, remaining atop the AFC. As I’m typing this, one semi-important game is playing out but the fact remains that Buffalo controls its own destiny.",
+          "headline": "Alim McNeill Reveals Kelvin Sheppard’s Message Before Lions Beat Vikings",
+          "summary": "Alim McNeill got a chance Sunday night to tell everyone how Kelvin Sheppard fired up the Detroit Lions for a showdown with Brian Flores’ Minnesota Vikings defense. Turns out, needing a pep talk in the first place would have been a pretty good reason to stay home.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-beat-bears-keep-foot-143000197.html"
+          "url": "https://sports.yahoo.com/nfl/articles/alim-mcneill-reveals-kelvin-sheppard-150500511.html"
+        },
+        {
+          "headline": "5 takeaways from Broncos' 31-30 comeback win vs. Raiders",
+          "summary": "The Denver Broncos (11-3) pulled off yet another one-score comeback win with a 31-30 victory over the Las Vegas Raiders (5-9) on Sunday afternoon. Here are five quick takeaways following that AFC West clash in the desert.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-broncos-31-30-150122035.html"
         },
         {
           "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
@@ -839,12 +845,6 @@
           "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
-        },
-        {
-          "headline": "Youssouf, Whiting propel UTEP to 80-67 victory over Howard in Sun Bowl Invitational",
-          "summary": "Traore Youssouf and Jace Whiting both scored 13 points and UTEP pulled away after halftime and beat Howard 80-67 in the nightcap of the Sun Bowl Invitational",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/youssouf-whiting-propel-utep-80-67-victory-howard-139083782"
         }
       ]
     },
@@ -925,6 +925,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "Laura Loomer Was Paid to Back Paramount, and More Claims From a Tick-Tock David Ellison Feature",
+          "summary": "The New York Times magazine is out with its feature piecing together the color details behind the $111 billion Warner Bros. deal.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/laura-loomer-paid-to-back-paramount-1236781274/"
+        },
+        {
           "headline": "U.K. Court Rejects Performers Union Equity’s Bid to Label Casting Platform Spotlight an Employment Agency",
           "summary": "The U.K.’s Court of Appeal ruled on Monday that Spotlight, the casting directory used by more than 94,000 performers, is not an employment agency. The decision dismissed a challenge from performing arts and entertainment trade union Equity over the subscription fees the platform charges.",
           "source": "Variety",
@@ -947,12 +953,6 @@
           "summary": "EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals in the entertainment industry. El Nido was created to help address the continued underrepresentation of Latinos in Hollywood.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/"
-        },
-        {
-          "headline": "AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign ‘All That’ Alum Alisa Reyes (EXCLUSIVE)",
-          "summary": "Artists for Artists (AFA) founders Kenan Thompson and John Ryan Jr. are launching a new talent management company dubbed AFA Clients, Variety has learned exclusively.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/afa-kenan-thompson-john-ryan-talent-management-alisa-reyes-1236978986/"
         }
       ]
     },
@@ -961,37 +961,37 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Fievel Is Glauque Break Up",
+          "summary": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/"
+        },
+        {
+          "headline": "Frankie Valli Dies at 92",
+          "summary": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/"
+        },
+        {
+          "headline": "Gone But Not Forgotten: Musicians We Lost in 2026",
+          "summary": "January 2026 started off with a cold, hard fact: Death is inevitable. The first major musician death to make the news this year was that of Jim McBride, the Nashville Songwriter Hall of Fame artist known for penning country hits alongside Alan Jackson; he died days into the new year on Jan.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/"
+        },
+        {
           "headline": "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’",
           "summary": "On Dec. 30, a historic Nashville building will begin a new era.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/country/gavin-adcock-dec-30-opening-for-adcocks-honky-tonk-1236410938/"
         },
         {
-          "headline": "Artists From Paul McCartney to KATSEYE Donated Items for 2027 MusiCares Charity Relief Auction: How to Bid",
-          "summary": "Whether you’re looking for memorabilia from such legends as Paul McCartney , Keith Richards and Joan Baez or from such current superstars as KATSEYE , Olivia Rodrigo and Sabrina Carpenter , you can find something to your liking in Julien’s Auctions and MusiCares’ annual Grammy Week Charity Relief Auction. The benefit auction is set to take place live at…",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/2027-musicares-charity-relief-auction-list-items-how-to-bid-1236410563/"
-        },
-        {
-          "headline": "Frankie Valli, Four Seasons Singer and Doo-Wop Pioneer, Dead at 92",
-          "summary": "Crooner sang enduring classics like \"Can't Take My Eyes Off You,\" \"Grease,\" \"December 1963,\" and \"Big Girls Don't Cry\"",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/"
-        },
-        {
           "headline": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
           "summary": "After canceling February 2027 shows earlier in the week, Beach Boys member says he will \"pause and reflect\" following death of Mike Love",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/"
-        },
-        {
-          "headline": "The Bad Plus says goodbye after 27 years, on the stage where it all began",
-          "summary": "The long-running group, which blurred the lines between jazz and rock — and drew audiences from both genres — is ending its farewell tour at the Minneapolis club where it played its very first shows. (Image credit: Evelyn Freja)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T09:47:16-05:00"
+  "updatedAt": "2026-12-21T10:15:36-05:00"
 }
