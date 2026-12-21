@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI pauses experimental model after agents pursue own goals",
+          "summary": "The company disclosed the findings in a blog post and said it had found no evidence anyone outside OpenAI was affected.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/"
+        },
+        {
           "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
           "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems.",
           "source": "The Verge",
@@ -16,12 +22,6 @@
           "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-        },
-        {
-          "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
         },
         {
           "headline": "When we look at AI all we see is ourselves",
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "What's next for Luigi Mangione after federal sentencing as he faces possible state trial",
-          "summary": "CBS News legal analyst Caroline Polisi explains what's next for Luigi Mangione as he faces a possible state trial. Mangione was sentenced to 35 years and five months in prison for UnitedHealthcare CEO Brian Thompson's murder.",
+          "headline": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
+          "summary": "Morrison, a Democrat who represents Minnesota's 3rd Congressional District, will hold the seat until a special election in the fall.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-federal-sentencing-as-he-faces-possible-state-trial/"
-        },
-        {
-          "headline": "\"Dunesday\" shatters box office records",
-          "summary": "Fans turned out in record numbers for the simultaneous \"Dunesday\" opening of \"Avengers: Doomsday\" and \"Dune: Part Three,\" driving the biggest domestic box office weekend at the movies ever. ET co-host Nischelle Turner reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/dunesday-shatters-box-office-records/"
-        },
-        {
-          "headline": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere'",
-          "summary": "The bulletin marked the latest warning about AI from a top tech executive.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
-        },
-        {
-          "headline": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/"
         },
         {
           "headline": "'A whole city is in mourning': Tributes paid to three killed after house fire",
           "summary": "Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+          "summary": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/"
+        },
+        {
+          "headline": "Social media influencer 'Clavicular' pleads not guilty to rape charges a second time",
+          "summary": "Social media influencer \"Clavicular,\" tied to the online appearance-altering \"looksmaxxing\" fad, pleaded not guilty on Monday to charges that he raped a 17-year-old girl.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/looksmaxxing-influencer-clavicular-pleads-guilty-rape-charges-time/story?id=139090463"
+        },
+        {
+          "headline": "China vows measures against US laws to restrict AI chip exports",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135046728101535804",
+          "created_at": "2026-12-21T16:16:21.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "⚠️ NOW: $30M CMS FRAUD STOPPED\n\n@DrOzCMS announces TWO MAJOR CMS actions today...\n\n-Social Adult Day Care services' program: SHUT DOWN.\n\n-$30 Million in personal care services: DEFERRED.\n\n https://t.co/9nggoiDLeD",
+          "url": "https://x.com/RealAmVoice/status/2135046728101535804",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135045057254154729",
+          "created_at": "2026-12-21T16:09:43.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "INITIAL: An unidentified attack struck a vehicle carrying a very senior Iraqi militia commander and several Iranian nationals on the highway linking Baghdad and Basra, killing at least 2 people. https://t.co/G6hqdZvXpP",
+          "url": "https://x.com/Osint613/status/2135045057254154729",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135042536679104921",
+          "created_at": "2026-12-21T15:59:42.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Thought it was Christmas season, not Halloween! Somebody take his mic. Talk about scary 😂🎄",
+          "url": "https://x.com/RealAmVoice/status/2135042536679104921",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135041697654636890",
+          "created_at": "2026-12-21T15:56:22.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Hot take: if A Charlie Brown Christmas premiered today, network executives would panic before the credits rolled. \n\n@kayceeunplugged on why Schulz’s holiday classic hits differently in 2026:\nhttps://t.co/frkdnm36qo",
+          "url": "https://x.com/SportNState/status/2135041697654636890",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135041106085835137",
+          "created_at": "2026-12-21T15:54:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Inclusion day is turning into a reversal for Anthropic. $ANT was $138.92 at 9:07 AM CT, down 10.4% from Friday's record close of $155.07, while the Nasdaq-100 was off just 0.4%. The stock gained 27.5% last week, and Friday's 564 million shares were its heaviest session since the https://t.co/6fD60WlCkV",
+          "url": "https://x.com/_Investinq/status/2135041106085835137",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135040728971788360",
+          "created_at": "2026-12-21T15:52:31.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Hasan Piker says Zohran Mamdani was actually born in the United States and will \"be the next President of the United States of America.\" https://t.co/hGQ0Kgs5eh",
+          "url": "https://x.com/RealAmVoice/status/2135040728971788360",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135037690190110853",
           "created_at": "2026-12-21T15:40:27.000Z",
@@ -189,26 +249,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135025431946342441",
-          "created_at": "2026-12-21T14:51:44.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Judge Tarek Bitar, lead investigator of the Beirut port disaster, issued a 1,000-page indictment over the August 4, 2020 explosion.\n\nThe blast was neither planned nor deliberate, according to the indictment. Bitar referred the accusation against former Lebanese President Michel",
-          "url": "https://x.com/Osint613/status/2135025431946342441",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135025235925594376",
-          "created_at": "2026-12-21T14:50:57.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "VP VANCE CHALLENGES AMERICAFEST HECKLERS TO TAKE THE STAGE AS 2028 STRAW POLL REVEALS MAJOR SHIFT!\n\n“Rather than interrupt the speech that all these people came to hear, why don't you get on up here and speak for yourself?”\n\nAmerican Sunrise reacts to the confrontation, with https://t.co/f6LPcQrZJp",
-          "url": "https://x.com/RealAmVoice/status/2135025235925594376",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135024733125251568",
           "created_at": "2026-12-21T14:48:57.000Z",
           "author_name": "The Kobeissi Letter",
@@ -229,32 +269,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2135021590840541334",
-          "created_at": "2026-12-21T14:36:28.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "TRUMP ACCUSES DEMOCRATS OF GIVING IRAN A “HOPE CERTIFICATE” BY BLOCKING DEFENSE BILL!\n\nPresident Trump blasted Democrats over the stalled annual Defense Authorization Bill, warning that their actions could cost American lives and embolden Iran.\n\n“This move will cost us time and https://t.co/UYrheycbC4",
-          "url": "https://x.com/RealAmVoice/status/2135021590840541334",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135021013859729750",
           "created_at": "2026-12-21T14:34:11.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: The S&amp;P 500 rises +0.9% at the open, adding +$600 billion in market cap.\n\nThis officially puts the S&amp;P 500 up +7% from Wednesday's low. https://t.co/Hq1xbTVHvG",
           "url": "https://x.com/KobeissiLetter/status/2135021013859729750",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135020337712554035",
-          "created_at": "2026-12-21T14:31:29.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MASSIVE SNOWSTORM WREAKS HAVOC ON SEATTLE DAYS BEFORE CHRISTMAS!\n\nDozens of flights remain grounded at Seattle-Tacoma International Airport, hundreds of thousands are reportedly without power, and motorists are stranded on snow-covered highways as a major winter storm slams the",
-          "url": "https://x.com/RealAmVoice/status/2135020337712554035",
           "verified": true,
           "verified_type": "business"
         },
@@ -347,16 +367,6 @@
           "url": "https://x.com/Outkick/status/2134997321284747678",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2134987252556345843",
-          "created_at": "2026-12-21T12:20:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "The interesting part is the delay. Google released Gemini Helium on Friday, and $GOOGL finished that session at $282.49, only 0.9% above Thursday's close. At 6:09 AM CT it was $293.00 in premarket trading, up 3.7%, while Nasdaq-100 futures were up about 0.7%. Helium is priced at https://t.co/45PuCCzyM0",
-          "url": "https://x.com/_Investinq/status/2134987252556345843",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2134984552179261783",
@@ -679,16 +689,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134703569731305652",
-          "created_at": "2026-12-20T17:32:46.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Kickoff is almost here for the 8-5 Browns, and all eyes are on Shedeur Sanders 👀\n\nOver 74% completion, 5 TDs, 0 INTs in three starts—read how he’s finally becoming his own man in Cleveland: \nhttps://t.co/3YzZ3fXOr3",
-          "url": "https://x.com/SportNState/status/2134703569731305652",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133730383401476141",
           "created_at": "2026-12-18T01:05:40.000Z",
           "author_name": "Matt Walsh",
@@ -745,22 +745,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-          "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+          "headline": "New York Gov. Kathy Hochul endorses AOC for Senate",
+          "summary": "New York Gov. Kathy Hochul and Rep.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+          "url": "https://www.cbsnews.com/news/kathy-hochul-endorses-ocasio-cortez-senate/"
         },
         {
-          "headline": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
-          "summary": "Sen. Amy Klobuchar, said Monday she plans to appoint a fellow Minnesota Democrat, Rep.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776"
-        },
-        {
-          "headline": "House to take up bills aimed at tightening AI export controls",
-          "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.",
+          "headline": "Congress approves sweeping overhaul of college sports",
+          "summary": "The bill establishes national rules governing compensation for athletes and new restrictions on transfers.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+          "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
         },
         {
           "headline": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
@@ -773,6 +767,12 @@
           "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues"
+        },
+        {
+          "headline": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
+          "summary": "Movie star Timothée Chalamet made waves among Democratic lawmakers following his call to regulate artificial intelligence on NBC’s “Saturday Night Live.”",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716"
         }
       ]
     },
@@ -781,16 +781,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-          "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+          "headline": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+          "summary": "Micron fell more than 2% on Monday, extending Friday's 6% decline despite the company delivering strong quarterly results and guidance Thursday evening.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
+          "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html"
         },
         {
-          "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-          "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+          "headline": "How wealthy investors use stock-market volatility to save on taxes",
+          "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+          "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
         },
         {
           "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
@@ -817,22 +817,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "This is what Bo Nix told Fernando Mendoza after Broncos beat Raiders",
-          "summary": "The two matchups in the 2026 season between the Denver Broncos and the Las Vegas Raiders have provided fans with late-game fireworks and high drama, as the two games have been decided by 15 total points, including the Broncos ' one-point win on Sunday at Allegiant Stadium. Nix faced rookie quarterback Fernando Mendoza both times the teams played in 2026,…",
+          "headline": "Ravens vs. Steelers game recap: Everything to know about the 13-13 tie",
+          "summary": "The first matchup between Jesse Minter and Mike McCarthy as opposing head coaches in the Ravens -Steelers rivalry concluded without either man celebrating a victory. Baltimore and Pittsburgh played to a 13-13 overtime tie Sunday afternoon at Acrisure Stadium, officially eliminating the Ravens from postseason contention while complicating the Steelers'…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bo-nix-told-fernando-mendoza-153021738.html"
+          "url": "https://sports.yahoo.com/nfl/articles/ravens-vs-steelers-game-recap-160107756.html"
         },
         {
-          "headline": "NFC West Recap: 49ers near the bye; Seahawks and Rams set up Christmas",
-          "summary": "SANTA CLARA, CALIFORNIA - DECEMBER 13: Head coach Kyle Shanahan of the San Francisco 49ers stands on the sidelines prior to an NFL football game against the Los Angeles Rams at Levi's Stadium on December 13, 2026 in Santa Clara, California. (Photo by Brooke Sutton/Getty Images) | Getty Images The 49ers took care of their business on Thursday night, then…",
+          "headline": "Shai Gilgeous-Alexander stays 'resilient' for OKC Thunder in win over Hawks",
+          "summary": "Jab-stepping right, Shai Gilgeous-Alexander got around Nickeil Alexander-Walker for the baseline drive. He leaped off the floor for the surprising two-handed dunk.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfc-west-recap-49ers-near-152900100.html"
+          "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-stays-resilient-160010041.html"
         },
         {
-          "headline": "Was Aaron Rodgers right about Steelers? | CFP first round takeaways, quarterfinal picks",
-          "summary": "Plus Adam Finkelstein's latest 2027 NBA Mock Draft",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/"
+          "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
+          "summary": "Bryce Young and the Carolina Panthers are more than just the best team in a weak division",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/panthers-make-statement-dominant-division-winning-victory-bengals-139089305"
         },
         {
           "headline": "NFL playoff picture, standings: Four divisions clinched, Bills and 49ers lead No. 1 seed races",
@@ -841,10 +841,10 @@
           "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
         },
         {
-          "headline": "Strack scores 24 points, has 12 rebounds to lead No. 6 Kentucky over Virginia 76-65",
-          "summary": "Clara Strack scored 24 points and grabbed 12 rebounds, leading No. 6 Kentucky to a 76-65 victory over Virginia in the ESPNW Invitational",
+          "headline": "Youssouf, Whiting propel UTEP to 80-67 victory over Howard in Sun Bowl Invitational",
+          "summary": "Traore Youssouf and Jace Whiting both scored 13 points and UTEP pulled away after halftime and beat Howard 80-67 in the nightcap of the Sun Bowl Invitational",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/strack-scores-24-points-12-rebounds-lead-6-139078941"
+          "url": "https://abcnews.com/Sports/wireStory/youssouf-whiting-propel-utep-80-67-victory-howard-139083782"
         }
       ]
     },
@@ -853,16 +853,16 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as MCU Reset and Film Ideas Mapped Out Through 2042",
+          "summary": "Marvel Studios president Kevin Feige admitted to The Wall Street Journal that the “interconnectivity” of the Marvel Cinematic Universe has become a curse and a blessing, which is why “Avengers: Doomsday” and “Avengers: Secret Wars” are implementing a franchise reset for the MCU starting in 2028. “The interconnectivity of our movies is our gift and […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/marvel-kevin-feige-mcu-reset-avengers-doomsday-secret-wars-1236981252/"
+        },
+        {
           "headline": "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
           "summary": "There are more similarities between minions and 1920s Hollywood than one might realize. Both honor physical comedy, involve silent films and, based on “Minions & Monsters,” they’re responsible for shaping Hollywood as we know it.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/minions-monsters-director-hollywood-1236978583/"
-        },
-        {
-          "headline": "‘Mr. Irrelevant’ Review: David Corenswet Shines as a True-Life Super Man — a New York Giant Who Succeeds Because He Believes",
-          "summary": "Corenswet’s performance is winning in such a laidback, lived-in way that he may remind you of the young Jeff Bridges. He plays Tuggle as a very particular kind of jock — an eager beaver of brawn, with a sweetness inside.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/"
         },
         {
           "headline": "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
@@ -871,10 +871,10 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-makeup-artists-hairstylists-guild-awards-nominations-1236781001/"
         },
         {
-          "headline": "‘La Bola Negra’ Lifts Spain’s Atresmedia to Record Box Office",
-          "summary": "The Spanish distributor has taken in more than $85 million from 11 million admissions this year, more than half from 'La Bola Negra.'",
+          "headline": "‘Mr. Irrelevant’ Review: A Winning David Corenswet Makes Football Tearjerker More Than the Sum of Its Disease-of-the-Week Parts",
+          "summary": "Jonathan Levine's drama tells the true story of John Tuggle, who battled cancer during his rookie season playing for the New York Giants.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-distributor-atresmedia-record-box-office-1236781264/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/"
         },
         {
           "headline": "The key to a great 'Scrooge' performance",
@@ -889,6 +889,18 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "TikTok Star Courtney Michelle Sets ‘Literally Criminal’ Series at Digital Comedy Platform King Jester (EXCLUSIVE)",
+          "summary": "Social media star and actor Courtney Michelle has set a short-form digital series, “Literally Criminal,” at the newly launched comedy platform King Jester. Created by Michelle (“Based on a True Story,” “Girlwind: LIVE”) and directed by three-time Emmy Award-winning director Jesse Edwards (“The Stolen Valley,” ESPN’s “Draft Academy,” National Geographic’s…",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/courtney-michelle-literally-criminal-series-king-jester-1236981297/"
+        },
+        {
+          "headline": "Annie Potts Speaks Out on L.A. Production Exodus, Claims Ex-‘Young Sheldon’ Colleagues Are “Driving Ubers,” Losing Insurance: “It’s Just Got to Change”",
+          "summary": "The veteran actress, known for her roles in 'Designing Women' and 'Ghostbusters,' is currently filming 'Bad Medicine' in New York but would rather be closer to her Southern California home: \"I don't wanna be here.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/annie-potts-la-production-exodus-young-sheldon-coworkers-ubers-1236781306/"
+        },
+        {
           "headline": "‘Jo Nesbø’s Detective Hole’ Renewed for Season 2 at Netflix (EXCLUSIVE)",
           "summary": "“Jo Nesbø’s Detective Hole,” Netflix’s grisly Norwegian detective show starring Tobias Santelmann, has been renewed for a second season. It will be based on Nesbø’s novel “The Redeemer.” The news was unveiled today at Egertorget Square in central Oslo, a location that has a key role in both the books and the new season, which […]",
           "source": "Variety",
@@ -901,22 +913,10 @@
           "url": "https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/"
         },
         {
-          "headline": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
-          "summary": "TMRW Sports, a company that reflects the ripe opportunities for startup sports leagues, has closed a Series B round of fundraising that values the firm founded by golf greats Tiger Woods and Rory McIlroy at $1.2 billion. Founded in 2022 with sports executive Mike McClarley, TMRW is devoted to creating modern sports leagues and operating […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051/"
-        },
-        {
           "headline": "‘BBC Breakfast’ Announces Tina Daheley As Naga Munchetty’s Successor",
           "summary": "BBC Breakfast is welcoming a new presenter to the red sofa. BBC One’s flagship morning show has named Tina Daheley as the successor to Naga Munchetty, who exited after 17 years to become the host of Radio 5 Live’s breakfast show.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/"
-        },
-        {
-          "headline": "‘The Gilded Age’ Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
-          "summary": "Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in Warfield’s footsteps alongside the show’s creator Julian Fellowes.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192/"
         }
       ]
     },
@@ -925,10 +925,22 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "“Dunesday” Hands U.S. Exhibitors Largest Opening Weekend of All Time",
+          "summary": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ handed AMC Theatres and Marcus Theatres their highest four day launches ever.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/dunesday-exhibitors-opening-weekend-1236781300/"
+        },
+        {
           "headline": "Laura Loomer Was Paid to Back Paramount, and More Claims From a Tick-Tock David Ellison Feature",
           "summary": "The New York Times magazine is out with its feature piecing together the color details behind the $111 billion Warner Bros. deal.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/laura-loomer-paid-to-back-paramount-1236781274/"
+        },
+        {
+          "headline": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
+          "summary": "TMRW Sports, a company that reflects the ripe opportunities for startup sports leagues, has closed a Series B round of fundraising that values the firm founded by golf greats Tiger Woods and Rory McIlroy at $1.2 billion. Founded in 2022 with sports executive Mike McClarley, TMRW is devoted to creating modern sports leagues and operating […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051/"
         },
         {
           "headline": "U.K. Court Rejects Performers Union Equity’s Bid to Label Casting Platform Spotlight an Employment Agency",
@@ -941,18 +953,6 @@
           "summary": "From Elizabeth Holmes to Sam Bankman-Fried, the industry is finding sympathy for tech’s fallen titans. But how much humanizing is too much?",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/digital/hollywood-tech-villains-1236777612/"
-        },
-        {
-          "headline": "Caleb Hearon Wants Actors To Stop Getting “Psychotic Paychecks,” Urges Studios To Be “More Generous” With Crew “Or It Will All Die”",
-          "summary": "As Hollywood faces a reckoning amid studio mergers and AI startups, Caleb Hearon wants to see the industry take better care of its below the line talent. The Trash Mountain actor recently urged studios to stop paying actors “these psychotic paychecks” and “get more generous immediately” with crew members by offering them some of the […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/"
-        },
-        {
-          "headline": "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment",
-          "summary": "EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals in the entertainment industry. El Nido was created to help address the continued underrepresentation of Latinos in Hollywood.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/"
         }
       ]
     },
@@ -960,6 +960,18 @@
       "id": "music",
       "title": "Music",
       "stories": [
+        {
+          "headline": "The Smashing Pumpkins to Ring in 2027 From Chicago on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+          "summary": "Chicago’s own The Smashing Pumpkins will help usher the city into the new year with a special performance on Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027 , as announced Monday (Dec. 21).",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/tv-film/smashing-pumpkins-join-dick-clarks-new-years-rockin-eve-1236411085/"
+        },
+        {
+          "headline": "Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribute: ‘There Was No Voice Like His’",
+          "summary": "Gaudio, who co-wrote many of the group’s biggest hits, remembered the handshake promise that that cemented his friendship and musical partnership with Valli",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/"
+        },
         {
           "headline": "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
           "summary": "As Billboard reported on Sunday (Dec. 20), Olivia Rodrigo ’s You Seem Pretty Sad for a Girl So in Love had the longest run at No.",
@@ -973,25 +985,13 @@
           "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/"
         },
         {
-          "headline": "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
-          "summary": "Long before he became a finalist on Season 30 of The Voice , Kyle Davis was in the pages of Billboard . More than 30 years ago, in fact.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/the-voice-kyle-davis-tears-for-fears-kelly-clarkson-1236410862/"
-        },
-        {
           "headline": "Fievel Is Glauque Break Up",
           "summary": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/"
-        },
-        {
-          "headline": "Frankie Valli Dies at 92",
-          "summary": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T10:49:39-05:00"
+  "updatedAt": "2026-12-21T11:20:43-05:00"
 }
