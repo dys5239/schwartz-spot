@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
-          "summary": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes and firearms violations.",
+          "headline": "Loophole lets Chinese firms access AI chips on U.S. soil",
+          "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/"
+          "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
+        },
+        {
+          "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
+          "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
+        },
+        {
+          "headline": "Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court",
+          "summary": "and could be sentenced to death.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749"
         },
         {
           "headline": "The lawsuits are starting. When could we see more Epstein files?",
@@ -54,22 +66,10 @@
           "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
         },
         {
-          "headline": "Loophole lets Chinese firms access AI chips on U.S. soil",
-          "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
-        },
-        {
           "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
           "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Banksy artwork covered by wooden box with portable toilet next to it",
-          "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,166 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135120670585754087",
+          "created_at": "2026-12-21T21:10:11.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "T-60 seconds and holding. Teams are using this time for final checks. All systems continue to look good for today’s flight test",
+          "url": "https://x.com/SpaceX/status/2135120670585754087",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135120199313657889",
+          "created_at": "2026-12-21T21:08:18.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starship T-0 in 2 minutes",
+          "url": "https://x.com/elonmusk/status/2135120199313657889",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135119342614245502",
+          "created_at": "2026-12-21T21:04:54.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet https://t.co/AW4xlzPkqA",
+          "url": "https://x.com/SpaceX/status/2135119342614245502",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135119333621678578",
+          "created_at": "2026-12-21T21:04:52.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "POTATO BOWL SAFETY https://t.co/M1JhS5bULj",
+          "url": "https://x.com/Outkick/status/2135119333621678578",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135119189954449479",
+          "created_at": "2026-12-21T21:04:18.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "The mission profile for Starship Flight 16 https://t.co/5rgTraIINP",
+          "url": "https://x.com/SpaceX/status/2135119189954449479",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135119159746851230",
+          "created_at": "2026-12-21T21:04:10.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Our Starlink production facility in Bastrop, Texas, is home to the production of @Starlink user terminals and where our future SI satellites, Starmind, will be built https://t.co/3iz9UPloZj",
+          "url": "https://x.com/SpaceX/status/2135119159746851230",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135119115165512122",
+          "created_at": "2026-12-21T21:04:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Boise State had no business being on the same field as Texas. With the CFP expanding to 24 teams next season, it's time to eliminate automatic bids for Group of Six programs. The NIL era has essentially created two different divisions of college football. https://t.co/jmdkne0fmT",
+          "url": "https://x.com/ClayTravis/status/2135119115165512122",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135118741478470057",
+          "created_at": "2026-12-21T21:02:31.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "There are a lot of fanbases On Tilt after the CFP First Round… \n\nJoin @JoeRaineri @kellyinvegas &amp; @ArielEpstein as they break down the first round results and get you ready for Monday Night Football on @HardRockBet  https://t.co/apQ6VlwDjG",
+          "url": "https://x.com/SportNState/status/2135118741478470057",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135118680564621646",
+          "created_at": "2026-12-21T21:02:16.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️The economic system is beginning to dismantle the mechanism through which ordinary people acquire economic value.\n\nThat’s the deepest implication of this study.\n\nFor generations, companies paid inexperienced people to perform relatively simple work. In exchange, those people https://t.co/gZOEKh58ey",
+          "url": "https://x.com/_The_Prophet__/status/2135118680564621646",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135118597634789557",
+          "created_at": "2026-12-21T21:01:56.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Join the team working to build the infrastructure to help us understand the true nature of the universe → https://t.co/3LUwSLlboL",
+          "url": "https://x.com/SpaceX/status/2135118597634789557",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135118277504577601",
+          "created_at": "2026-12-21T21:00:40.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "GREAT GRANDFATHER WATCHES GREAT GRANDDAUGHTER FOLLOW HIS FOOTSTEPS\n\nHayden went to Medical School just like her great grandfather, even attending the same college. And her great grandfather WATCHED her GRADUATE as they both put on their white coats!\n\n@stevegrubershow https://t.co/h26b4zxoxa",
+          "url": "https://x.com/RealAmVoice/status/2135118277504577601",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135118014765023674",
+          "created_at": "2026-12-21T20:59:37.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "More pain incoming https://t.co/GasMZ6B1kI",
+          "url": "https://x.com/Osint613/status/2135118014765023674",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135116234874056927",
+          "created_at": "2026-12-21T20:52:33.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Sounds of gunfire near Lebanons parliament  https://t.co/jHeZacVRQB",
+          "url": "https://x.com/Osint613/status/2135116234874056927",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135115812709253180",
+          "created_at": "2026-12-21T20:50:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israel National Security Minister Yair Golan will review Ben-Gvir's firearm licensing reform over concerns that guns were handed out indiscriminately.\n\nNo final decision on weapons policy yet.\n\nChannel 13",
+          "url": "https://x.com/Osint613/status/2135115812709253180",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135115530759557479",
+          "created_at": "2026-12-21T20:49:45.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Hasn’t anyone who works for President Trump told him that Chinese lobbyist John McEntee is running an op against his admin to further divide the GOP and attack his cabinet members for the purpose of promoting a Neo-Nazi pipe dream campaign for President?\n\nThis is what I mean",
+          "url": "https://x.com/LauraLoomer/status/2135115530759557479",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135115377059258718",
+          "created_at": "2026-12-21T20:49:09.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Spain's transitional government: \n\nMorocco is ignoring requests to return roughly 4,000 unaccompanied migrant minors who remain in Ceuta, the Spanish enclave in North Africa.\n\nThe minors stayed behind after a mass entry in July, when at least 80,000 migrants crossed into the",
+          "url": "https://x.com/Osint613/status/2135115377059258718",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2135113930989031499",
           "created_at": "2026-12-21T20:43:24.000Z",
@@ -109,16 +269,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135112233546108970",
-          "created_at": "2026-12-21T20:36:39.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Propellant load is underway for today’s launch",
-          "url": "https://x.com/SpaceX/status/2135112233546108970",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135111761430994990",
           "created_at": "2026-12-21T20:34:47.000Z",
           "author_name": "Laura Loomer",
@@ -145,26 +295,6 @@
           "author_handle": "RealAmVoice",
           "text": "PRES TRUMP DANCES OUT OF TRUMP ACCOUNTS EVENT at Mar-a-Lago!\n\n🕺 @POTUS https://t.co/pBdUyLn7PN",
           "url": "https://x.com/RealAmVoice/status/2135110661168582837",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135110140584165777",
-          "created_at": "2026-12-21T20:28:20.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Interesting that Eisenkot’s party wrote this today about Netanyahu ordering strike on Iran: “The opposition leader spreads lies and falsehoods as naturally as he breathes…” \n\nNow, Israels Defense\nMinister Lieberman confirms, the order was indeed given… https://t.co/08dps3yHel",
-          "url": "https://x.com/Osint613/status/2135110140584165777",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135109818964717922",
-          "created_at": "2026-12-21T20:27:03.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Watch Starship Flight 16 https://t.co/Hn6kdGP8w2",
-          "url": "https://x.com/SpaceX/status/2135109818964717922",
           "verified": true,
           "verified_type": "business"
         },
@@ -209,16 +339,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135107121394188784",
-          "created_at": "2026-12-21T20:16:20.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CREATING A NEW GENERATION: SUDDENLY OUR KIDS ARE LOOKING TWICE AT BERNIE SANDERS\n\n\"Creating a new gen of capitalists. Do you want Bernie Sanders to take the two shares you just got? GO AND CLAIM the account!\" \n\n@trumpaccounts @tedcruz @potus https://t.co/9NG8DNjpm9",
-          "url": "https://x.com/RealAmVoice/status/2135107121394188784",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135106531813097509",
           "created_at": "2026-12-21T20:14:00.000Z",
           "author_name": "Clay Travis",
@@ -229,52 +349,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135106490918715887",
-          "created_at": "2026-12-21T20:13:50.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: After Eisenkot and Liberman denied canceling a planned strike on Iran and accused Netanyahu of being a\n“Liar”, Liberman now confirms Netanyahu gave the order, calling it “blatantly illegal” and accusing him of risking thousands of lives to stay in power.\n\n“He will have to https://t.co/hlbI9UxMLv",
-          "url": "https://x.com/Osint613/status/2135106490918715887",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135106194687570190",
-          "created_at": "2026-12-21T20:12:39.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Go for propellant load. Liftoff is targeted for 3:10 p.m. CT https://t.co/PfzJ3KCHsr",
-          "url": "https://x.com/SpaceX/status/2135106194687570190",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135102380177846576",
-          "created_at": "2026-12-21T19:57:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Beirut: Hezbollah supporters clash with Lebanese security forces near the government headquarters.\n\nAl-Jadeed https://t.co/Ps4TwWQjl4",
-          "url": "https://x.com/Osint613/status/2135102380177846576",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135099349344391443",
           "created_at": "2026-12-21T19:45:27.000Z",
           "author_name": "Clay Travis",
           "author_handle": "ClayTravis",
           "text": "Braylon Staley's dropped touchdown against Iowa was the biggest dropped pass in college football history given the stakes. I have empathy for him, but in the NIL era, you can't have professional salaries and expect high school-level accountability. https://t.co/CqsvxupiSj",
           "url": "https://x.com/ClayTravis/status/2135099349344391443",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135098794681520584",
-          "created_at": "2026-12-21T19:43:15.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Earlier today, former Prime Minister Benjamin Netanyahu said the new government canceled his order for the IDF to strike Iran.\n\nNetanyahu and then-defense minister Israel Katz instructed the IDF on December 9 to prepare for a major attack on Iran within days. That was one day",
-          "url": "https://x.com/Osint613/status/2135098794681520584",
           "verified": true,
           "verified_type": "blue"
         },
@@ -319,16 +399,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135094618970788184",
-          "created_at": "2026-12-21T19:26:39.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Guys, this is getting out of control. https://t.co/92GYYbmdA8",
-          "url": "https://x.com/ClayTravis/status/2135094618970788184",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135091480075350390",
           "created_at": "2026-12-21T19:14:11.000Z",
           "author_name": "SightBringer",
@@ -337,16 +407,6 @@
           "url": "https://x.com/_The_Prophet__/status/2135091480075350390",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135091171445903834",
-          "created_at": "2026-12-21T19:12:58.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Starship Flight 16 is targeted to lift off from Starbase later today during a 75-minute window that opens at 3:00 p.m. CT. Live coverage of the mission begins ~40 minutes before launch → https://t.co/Hn6kdGPGlA https://t.co/AQ9ka8ouji",
-          "url": "https://x.com/SpaceX/status/2135091171445903834",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135090816037347459",
@@ -369,32 +429,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135084154891173900",
-          "created_at": "2026-12-21T18:45:05.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Every child receiving these shares owns a piece of the company building their future.\n \nEvery launch, every @Starlink satellite, every advancement of super intelligence with @Grok, and every step toward making life multiplanetary — they have a stake in it.\n \nThe next generation https://t.co/pCzlEMJJdu",
-          "url": "https://x.com/SpaceX/status/2135084154891173900",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135082927734280458",
           "created_at": "2026-12-21T18:40:12.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "I have an oppo firm and a public affairs firm. My clients are private and most of my work isn’t even on this platform. \n\nThat’s what’s so funny. My “work” has nothing to do with social media. \n \nI offer an intelligence grade subscription to private clientele and then I also run a https://t.co/AQlG92Tp7M",
           "url": "https://x.com/LauraLoomer/status/2135082927734280458",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135077683591778744",
-          "created_at": "2026-12-21T18:19:22.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "I find that those who make accusations of “foreign funding” are the biggest projectors.\n\nI have nothing to hide. My critics though, they have a lot of hide. \n\nBesides, you’ll see my reporting will be proven right in the end. \n\nNone of these people are honest brokers. I’ve known https://t.co/qqU11dH0d0",
-          "url": "https://x.com/LauraLoomer/status/2135077683591778744",
           "verified": true,
           "verified_type": "blue"
         },
@@ -469,16 +509,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135059906868756817",
-          "created_at": "2026-12-21T17:08:43.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Bowl season is officially underway 🫠 https://t.co/I3GGJT9bge",
-          "url": "https://x.com/Outkick/status/2135059906868756817",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135052214590664961",
           "created_at": "2026-12-21T16:38:09.000Z",
           "author_name": "Tim Pool",
@@ -525,16 +555,6 @@
           "author_handle": "elonmusk",
           "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
           "url": "https://x.com/elonmusk/status/2135049463123288355",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135049293719314807",
-          "created_at": "2026-12-21T16:26:33.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "https://t.co/Nn1n9XjSc8",
-          "url": "https://x.com/elonmusk/status/2135049293719314807",
           "verified": true,
           "verified_type": "blue"
         },
@@ -595,16 +615,6 @@
           "author_handle": "SportNState",
           "text": "Remember when the mainstream NFL media told us that Aaron Rodgers’ criticisms of Mike McCarthy were the ramblings of a disgruntled quarterback?\n\nA few weeks and one pitiful overtime tie later, it sure seems like his ex-teammates agree with him.\nhttps://t.co/koYm2L2If1",
           "url": "https://x.com/SportNState/status/2135015316317172217",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135012859927199903",
-          "created_at": "2026-12-21T14:01:47.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Hutton &amp; Withrow are LIVE on this Monday!\n\n🍊 Vols drop the ball in CFP loss to Iowa\n🔥 Cam Ward’s best 1st quarter yet?\n🏛️ Congress passes the Protect College Sports Act\n💰 We Made What? | @HardRockBet https://t.co/Jt4VRiQzgk",
-          "url": "https://x.com/SportNState/status/2135012859927199903",
           "verified": true,
           "verified_type": "blue"
         },
@@ -679,22 +689,52 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134753671841984664",
-          "created_at": "2026-12-20T20:51:51.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️The eye becomes single when there is nothing within you that needs the truth to be otherwise.\n\nIncluding the possibility that you have been profoundly mistaken about the very things you believed you understood most deeply.",
-          "url": "https://x.com/_The_Prophet__/status/2134753671841984664",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134753252566790211",
           "created_at": "2026-12-20T20:50:11.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
           "text": "74% of Americans say the future of our country is a major source of stress. Half of them say they're more stressed about it than they were a year ago.\n\nSo if you're lying awake at night worrying about your future or the world we're leaving our children, I want to remind you of https://t.co/47K4juq28F",
           "url": "https://x.com/glennbeck/status/2134753252566790211",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134745102169878972",
+          "created_at": "2026-12-20T20:17:48.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Human politics will not allow this\n\nForeign governments are also working on AI\n\nLegislation will never get past pro AI Trump\n\nStrap in lads, this train is NOT stopping https://t.co/usUFXoZFUR",
+          "url": "https://x.com/Timcast/status/2134745102169878972",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134473941150265657",
+          "created_at": "2026-12-20T02:20:18.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "But it just is\n\nThats it\n\nAI will grow, human politics will be too slow to change anything https://t.co/dyqBALJCJd",
+          "url": "https://x.com/Timcast/status/2134473941150265657",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134436548456386847",
+          "created_at": "2026-12-19T23:51:43.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "One thing I love about Christmas is how a song can take you right back to being a kid, and I hope this song does a little of that for you.\n\nThis is \"I Heard the Bells on Christmas Day,\" a version my daughter Cheyenne and I put together for her album, It's Christmas Again. Not https://t.co/HQfZOFBbMy",
+          "url": "https://x.com/glennbeck/status/2134436548456386847",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134332940116967900",
+          "created_at": "2026-12-19T17:00:01.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "This is Day 3 of our 12 Gifts of Christmas series and today’s gift is Knowing Your Real Worth.\n\nTry finishing the sentence, \"I am _____\", without mentioning your job title.\n\nI think a lot of men would find this much harder than they'd care to admit. We let our jobs define us https://t.co/bXQUgqRy4m",
+          "url": "https://x.com/glennbeck/status/2134332940116967900",
           "verified": true,
           "verified_type": "blue"
         },
@@ -745,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Trump admin. would give some stay-at-home parents subsidies",
-          "summary": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/"
-        },
-        {
           "headline": "More staffers departing as Miller puts his mark on White House",
           "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/"
+        },
+        {
+          "headline": "Trump admin. would give some stay-at-home parents subsidies",
+          "summary": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/"
         },
         {
           "headline": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
@@ -781,34 +821,34 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+          "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        },
+        {
+          "headline": "Capital One to buy Cars.com for about $993 million",
+          "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+        },
+        {
           "headline": "Social Security may become insolvent sooner, researchers warn",
           "summary": "The Penn Wharton Budget Model says retirees could face an automatic benefit cut as soon as June 2032, with the typical check slashed by $521 a month.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/"
         },
         {
-          "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-          "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
-        },
-        {
-          "headline": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
-        },
-        {
-          "headline": "Capital One Financial buying Cars.com in deal valued at $993 million",
-          "summary": "Capital One Financial is buying Cars",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/capital-financial-buying-cars-deal-valued-993-million-139095894"
-        },
-        {
           "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
           "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries"
+        },
+        {
+          "headline": "What to know about Trump Accounts — and their $1,000 gift",
+          "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns. (Image credit: Savannah Taylor)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
         }
       ]
     },
@@ -817,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Brooklyn Meyer scores 20 points, South Dakota State upsets No. 21 Mississippi women 69-61",
-          "summary": "WEST PALM BEACH, Fla. (AP) — Brooklyn Meyer scored 20 points, Mahli Abdouch added 13 points and South Dakota State beat No.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/brooklyn-meyer-scores-20-points-203453035.html"
-        },
-        {
-          "headline": "Detroit Lions Release Ridiculous Statistic Following Win Over Vikings",
-          "summary": "When you think about the success of the Detroit Lions offense this season, chances are the first things that come to mind are the ridiculous numbers being put up by Jahmyr Gibbs and the continued consistency of Jared Goff. However, there is another aspect of Detroit’s offensive success that probably isn’t getting nearly enough attention.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-release-ridiculous-statistic-203000408.html"
-        },
-        {
           "headline": "College basketball rankings: Virginia jumps after win over UConn, Kentucky back in AP Top 25 poll",
           "summary": "Kentucky is the first men's college basketball program with 1,000 appearances in the AP Top 25 poll",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-virginia-uconn-kentucky/"
         },
         {
-          "headline": "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers",
-          "summary": "Virginia surges up, and UConn falls in the Top 25 & 1 rankings following the Cavaliers' big win in Madison Square Garden. Nebraska checks in at No.",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-nebraskas-braden-frager-drops-44-points-top-25-and-1/"
-        },
-        {
           "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
           "summary": "Bryce Young and the Carolina Panthers are more than just the best team in a weak division",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/panthers-make-statement-dominant-division-winning-victory-bengals-139089305"
+        },
+        {
+          "headline": "Tama Isaac scores 19 and UC Irvine rallies to beat Hawaii 72-70 for 6th straight victory",
+          "summary": "Tama Isaac scored 19 points and UC Irvine came from behind in the second half to beat Hawaii 72-70 and extend its win streak to six",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/tama-isaac-scores-19-uc-irvine-rallies-beat-139084584"
+        },
+        {
+          "headline": "Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+          "summary": "Pascal Siakam scored 24 points as the Indiana Pacers defeated the Los Angeles Clippers 132-124",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/pascal-siakam-andrew-nembhard-carry-pacers-past-clippers-139084768"
+        },
+        {
+          "headline": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
+          "summary": "Howard's regular season debut will come nearly two full years into his NFL career",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/"
         }
       ]
     },
@@ -852,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Making the Movie ‘Horrendous’",
+          "summary": "Tom Holland learned to trust his instincts during the making of “Spider-Man: Brand New Day,” a critical and commercial triumph that nearly got derailed by audience test screenings. Speaking to his younger brother Sam on the “Grill Your Guest,” podcast, Holland went into greater detail on the process.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/"
+        },
         {
           "headline": "Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on ‘Dune’: “He Is Willing to Take Risks”",
           "summary": "“Robert is an actor who is very playful and who doesn’t operate with fear,” Villeneuve said.",
@@ -863,12 +909,6 @@
           "summary": "“Titanique” is coming to the big screen. The musical’s live capture rights have been acquired by Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/"
-        },
-        {
-          "headline": "Ben Affleck Says Lawyers Told Him to ‘Take All the AI Out’ of His ‘Animals’ Movie, but Netflix Changed Course Two Weeks Before Release",
-          "summary": "Ben Affleck has heralded his use of AI in his Netflix thriller movie “Animals” as “a good example” of how to ethically use AI in a film — but it apparently took a nearly $600 million deal to get the tech in the film. Affleck told the Atlantic’s Nick Thompson during a recent podcast interview that as attorneys […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/"
         },
         {
           "headline": "The Actress Who Scored 100 With Women",
@@ -925,6 +965,12 @@
       "title": "Media",
       "stories": [
         {
+          "headline": "‘Until Dawn 2’ Stars Neil Newbon, Janina Gavankar & Tanner Buchanan Talk Love Triangles & Motion Capture; Creative Director Teases New Evil",
+          "summary": "The ghost-hunting crew of Until Dawn 2 heads to a tropical island in search of supernatural scares, but a secret affair among its members could prove just as dangerous. During a 75-minute interactive gameplay session and Q&A at the Alamo Drafthouse in Los Angeles in December, creative director Stu Tilley guided attendees through a preview […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/until-dawn-2-interview-cast-1237255969/"
+        },
+        {
           "headline": "Comics Who Won The Year: 15 Who Set The Bar In 2026",
           "summary": "Comedy went big in 2026 — with myriad comics elevating from clubs to theaters, and many even making their way into arenas and stadiums. The biggest success story, by the numbers, was Nate Bargatze, who topped Billboard Boxscore’s list of the top 10 highest-grossing comedy tours of the year, with $95.7M.",
           "source": "Deadline",
@@ -943,12 +989,6 @@
           "url": "https://www.hollywoodreporter.com/lists/best-worst-viral-social-media-moments-2026/"
         },
         {
-          "headline": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round",
-          "summary": "TMRW Sports, the venture launched by Tiger Woods, golfer Rory McIlroy and former NBC Sports executive Mike McCarley in 2022, has raised fresh capital valuing it at $1.2 billion. The new Series B fundraising more than doubles its valuation from a Seried A round in 2024, the company noted Monday.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/tiger-woods-tmrw-sports-valuation-doubles-new-funding-round-1237255726/"
-        },
-        {
           "headline": "Nielsen’s AI Division Strikes Partnership with LG As It Launches New AI-Powered ‘Clip Stream’ Platform to Help With Content Discovery (EXCLUSIVE)",
           "summary": "Media measurement giant Nielsen restructured itself into four units earlier this month, including one distinctly focused on artificial intelligence. Now, that new AI unit has its first target: the online ecosystem of clipped content.",
           "source": "Variety",
@@ -960,6 +1000,18 @@
       "id": "music",
       "title": "Music",
       "stories": [
+        {
+          "headline": "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina",
+          "summary": "Paulo Londra is a married man. The “Tal Vez” singer and his partner, Martina Quetglas Boj, wed in an intimate ceremony in Córdoba, Argentina, after more than four years together.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/"
+        },
+        {
+          "headline": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+          "summary": "The artists are currently in the midst of settlement talks around Stefani’s “Shake the Snow Globe”",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/"
+        },
         {
           "headline": "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
           "summary": "It takes a village to raise children, as the saying goes. And in Nick Cannon ‘s case, that village includes not one, not two, but six baby mamas (so far).",
@@ -973,25 +1025,13 @@
           "url": "https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/"
         },
         {
-          "headline": "Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts",
-          "summary": "Wham! ’s “Last Christmas” holds for a sixth week at No.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-six-weeks-1236411343/"
-        },
-        {
           "headline": "Cécile McLorin Salvant: Different 'textures and colors' make a voice beautiful",
           "summary": "The jazz singer is currently nominated for three Grammy Awards. Salvant talks about how she interprets songs and alters melodies to make them her own.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6087778/cecile-mclorin-salvant"
-        },
-        {
-          "headline": "Faye Wong, a Phoebe Bridgers Remix, and More: This Week’s Pitchfork Selects Playlist",
-          "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/faye-wong-a-phoebe-bridgers-remix-and-more-this-weeks-pitchfork-selects-playlist/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T15:49:22-05:00"
+  "updatedAt": "2026-12-21T16:13:04-05:00"
 }
