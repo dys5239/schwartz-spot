@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+        },
+        {
           "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
           "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
           "source": "Wired",
           "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
-        },
-        {
-          "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-          "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-          "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+          "headline": "What's next for Luigi Mangione after federal sentencing as he faces possible state trial",
+          "summary": "CBS News legal analyst Caroline Polisi explains what's next for Luigi Mangione as he faces a possible state trial. Mangione was sentenced to 35 years and five months in prison for UnitedHealthcare CEO Brian Thompson's murder.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+          "url": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-federal-sentencing-as-he-faces-possible-state-trial/"
         },
         {
-          "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
-          "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
+          "headline": "\"Dunesday\" shatters box office records",
+          "summary": "Fans turned out in record numbers for the simultaneous \"Dunesday\" opening of \"Avengers: Doomsday\" and \"Dune: Part Three,\" driving the biggest domestic box office weekend at the movies ever. ET co-host Nischelle Turner reports.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
+          "url": "https://www.cbsnews.com/video/dunesday-shatters-box-office-records/"
         },
         {
-          "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "China threatens measures against US laws to restrict AI chip exports",
-          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "JonBenét Ramsey's family 30 years after her murder: 'We fight for her'",
-          "summary": "Nearly 30 years after 6-year-old JonBenét Ramsey was found dead in her family's Colorado home, her family is speaking out.",
+          "headline": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere'",
+          "summary": "The bulletin marked the latest warning about AI from a top tech executive.",
           "source": "ABC News",
-          "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
+          "url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
+        },
+        {
+          "headline": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "'A whole city is in mourning': Tributes paid to three killed after house fire",
+          "summary": "Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135037690190110853",
+          "created_at": "2026-12-21T15:40:27.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "There are two options if we truly want to drive down crime and protect innocent people: 1. Take away a judge’s ability to release violent criminals. 2. Start holding judges who release violent felons responsible like we do bartenders who overserve drunk people. https://t.co/qegwxUsQkl",
+          "url": "https://x.com/ClayTravis/status/2135037690190110853",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135035391396684274",
+          "created_at": "2026-12-21T15:31:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Morocco's King Mohammed VI to Israeli Prime Minister Gadi Eisenkot:\n\n\"I hope your swearing-in will mark a new day in relations between the Kingdom of Morocco and the State of Israel.\"\n\nThe personal letter arrived today, delivered by envoy Abderrahim Beyyoudh. In it, the king https://t.co/kKI3Tul5W5",
+          "url": "https://x.com/Osint613/status/2135035391396684274",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135035062060269679",
+          "created_at": "2026-12-21T15:30:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "The US equity market experienced a historic rebound last week:\n\nThe S&amp;P 500 rose +5.9% between Wednesday and Friday last week, its strongest 3-day rolling performance since April 2025.\n\nExcluding April 2025, this marks its largest 3-day gain since November 2020.\n\nFurthermore, all https://t.co/L3DOox0DSo",
+          "url": "https://x.com/KobeissiLetter/status/2135035062060269679",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135034468683403489",
+          "created_at": "2026-12-21T15:27:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "More than 3,700 tons of munitions and military equipment arrived in Israel aboard two cargo ships. The vessels docked simultaneously, one at the Port of Haifa and one at the Port of Ashdod. Offloading is now complete.\n\nIsrael's Ministry of Defense https://t.co/4HxC6ckDpf",
+          "url": "https://x.com/Osint613/status/2135034468683403489",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135033600420741358",
+          "created_at": "2026-12-21T15:24:12.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "After reports came out this morning claiming @RonDeSantis is not running for President, DeSantis’s comms director @AlexLanfran is calling the story “bogus”. \n\nHe claims DeSantis never said he’s not running in 2028. https://t.co/Uj45oDDXU6",
+          "url": "https://x.com/LauraLoomer/status/2135033600420741358",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135032852408660084",
+          "created_at": "2026-12-21T15:21:13.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Who's cutting onions? 🥹 Welcome home, and God bless our military families this Christmas! 🇺🇸❤️",
+          "url": "https://x.com/RealAmVoice/status/2135032852408660084",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135031967196369023",
+          "created_at": "2026-12-21T15:17:42.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Prayers for everyone impacted by this winter storm, especially those trying to make it home to their loved ones for Christmas. Stay safe, America! 🇺🇸🙏",
+          "url": "https://x.com/RealAmVoice/status/2135031967196369023",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135031386851495999",
+          "created_at": "2026-12-21T15:15:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli Prime Minister Gadi Eisenkot on opposition leader Netanyahu:\n\n\"The opposition leader spreads lies and falsehoods as naturally as he breathes, exploiting national security for his personal interests.\n\nThat era is over.\n\nNational security is no longer in the hands of a man",
+          "url": "https://x.com/Osint613/status/2135031386851495999",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2135029953188213030",
           "created_at": "2026-12-21T15:09:42.000Z",
@@ -169,26 +249,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135020769470034256",
-          "created_at": "2026-12-21T14:33:12.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "President Trump posts: \n\n\"Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will",
-          "url": "https://x.com/Osint613/status/2135020769470034256",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135020693460803977",
-          "created_at": "2026-12-21T14:32:54.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "President Trump on Truth Social:\n\n“Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a \"Hope Certificate\" by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear.",
-          "url": "https://x.com/Osint613/status/2135020693460803977",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135020337712554035",
           "created_at": "2026-12-21T14:31:29.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -217,26 +277,6 @@
           "url": "https://x.com/KobeissiLetter/status/2135016986044162531",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135016808994242819",
-          "created_at": "2026-12-21T14:17:28.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "❤️ THE BEST CHRISTMAS GIFT THESE TWO BOYS COULD EVER ASK FOR!\n\nTwo Michigan middle schoolers thought their dad would be thousands of miles away for Christmas.\n\nBut after months deployed in the Middle East, Air Force Sgt. Michael Geist walked onto the court during their basketball https://t.co/U7GrPgRHSJ",
-          "url": "https://x.com/RealAmVoice/status/2135016808994242819",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135016735380066531",
-          "created_at": "2026-12-21T14:17:11.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Macron is in Lebanon.\n\nHe flies by helicopter to Deir Kifa for Christmas dinner with French UNIFIL troops, then meets President Joseph Aoun. https://t.co/EmK0kyxq42",
-          "url": "https://x.com/Osint613/status/2135016735380066531",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135015795159712098",
@@ -277,16 +317,6 @@
           "url": "https://x.com/_Investinq/status/2135010404388774021",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135010377406566886",
-          "created_at": "2026-12-21T13:51:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: MUSIC LEGEND FRANKIE VALLI DEAD AT 92\n\nThe iconic voice behind The Four Seasons has passed away at the age of 92, according to an announcement from his family and The Four Seasons Organization.\n\nWith timeless hits like “Sherry,” “Big Girls Don’t Cry” and “Can’t Take My https://t.co/vj4HZyv9n8",
-          "url": "https://x.com/RealAmVoice/status/2135010377406566886",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135003321999999475",
@@ -359,16 +389,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134972956476346542",
-          "created_at": "2026-12-21T11:23:13.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "The Woke Reich is a foreign op funded by our adversaries to rot the minds of American youth by making them single issue voters about Jews. Attacking Jewish people and bashing Israel 24/7 isn’t a viable political movement, and it doesn’t appeal to everyday Americans. There are",
-          "url": "https://x.com/LauraLoomer/status/2134972956476346542",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134972592624673188",
           "created_at": "2026-12-21T11:21:46.000Z",
           "author_name": "SpaceX",
@@ -385,16 +405,6 @@
           "author_handle": "SpaceX",
           "text": "Crew has ingressed Dragon, the hatch is closed, and Dragon is ready for an on-time port relocation at the @Space_Station https://t.co/eGAxLXyvgB",
           "url": "https://x.com/SpaceX/status/2134967452060753989",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134946309593301093",
-          "created_at": "2026-12-21T09:37:20.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Nvidia, $NVDA, rises over +3% and reclaims $145/share, now up +25% from its low seen 6 days ago.\n\nThe stock has now added +$700 billion worth of market cap since Tuesday’s low. https://t.co/cyUh5D0H8h",
-          "url": "https://x.com/KobeissiLetter/status/2134946309593301093",
           "verified": true,
           "verified_type": "business"
         },
@@ -669,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134741437879083033",
-          "created_at": "2026-12-20T20:03:15.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "The Bengals are the most difficult team to understand in the NFL. Legit can beat anyone and lose to anyone too. Zero consistency. Explain it, Bengals fans. (I know offensive line is still a mess, but what else?)",
-          "url": "https://x.com/ClayTravis/status/2134741437879083033",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134703569731305652",
           "created_at": "2026-12-20T17:32:46.000Z",
           "author_name": "Sport & State",
@@ -745,6 +745,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+          "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+        },
+        {
           "headline": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
           "summary": "Sen. Amy Klobuchar, said Monday she plans to appoint a fellow Minnesota Democrat, Rep.",
           "source": "NBC News",
@@ -767,12 +773,6 @@
           "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues"
-        },
-        {
-          "headline": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
-          "summary": "Movie star Timothée Chalamet made waves among Democratic lawmakers following his call to regulate artificial intelligence on NBC’s “Saturday Night Live.”",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716"
         }
       ]
     },
@@ -817,22 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Alim McNeill Reveals Kelvin Sheppard’s Message Before Lions Beat Vikings",
-          "summary": "Alim McNeill got a chance Sunday night to tell everyone how Kelvin Sheppard fired up the Detroit Lions for a showdown with Brian Flores’ Minnesota Vikings defense. Turns out, needing a pep talk in the first place would have been a pretty good reason to stay home.",
+          "headline": "This is what Bo Nix told Fernando Mendoza after Broncos beat Raiders",
+          "summary": "The two matchups in the 2026 season between the Denver Broncos and the Las Vegas Raiders have provided fans with late-game fireworks and high drama, as the two games have been decided by 15 total points, including the Broncos ' one-point win on Sunday at Allegiant Stadium. Nix faced rookie quarterback Fernando Mendoza both times the teams played in 2026,…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/alim-mcneill-reveals-kelvin-sheppard-150500511.html"
+          "url": "https://sports.yahoo.com/nfl/articles/bo-nix-told-fernando-mendoza-153021738.html"
         },
         {
-          "headline": "5 takeaways from Broncos' 31-30 comeback win vs. Raiders",
-          "summary": "The Denver Broncos (11-3) pulled off yet another one-score comeback win with a 31-30 victory over the Las Vegas Raiders (5-9) on Sunday afternoon. Here are five quick takeaways following that AFC West clash in the desert.",
+          "headline": "NFC West Recap: 49ers near the bye; Seahawks and Rams set up Christmas",
+          "summary": "SANTA CLARA, CALIFORNIA - DECEMBER 13: Head coach Kyle Shanahan of the San Francisco 49ers stands on the sidelines prior to an NFL football game against the Los Angeles Rams at Levi's Stadium on December 13, 2026 in Santa Clara, California. (Photo by Brooke Sutton/Getty Images) | Getty Images The 49ers took care of their business on Thursday night, then…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-broncos-31-30-150122035.html"
-        },
-        {
-          "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
-          "summary": "Bryce Young and the Carolina Panthers are more than just the best team in a weak division",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/panthers-make-statement-dominant-division-winning-victory-bengals-139089305"
+          "url": "https://sports.yahoo.com/nfl/articles/nfc-west-recap-49ers-near-152900100.html"
         },
         {
           "headline": "Was Aaron Rodgers right about Steelers? | CFP first round takeaways, quarterfinal picks",
@@ -845,6 +839,12 @@
           "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
+        },
+        {
+          "headline": "Strack scores 24 points, has 12 rebounds to lead No. 6 Kentucky over Virginia 76-65",
+          "summary": "Clara Strack scored 24 points and grabbed 12 rebounds, leading No. 6 Kentucky to a 76-65 victory over Virginia in the ESPNW Invitational",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/strack-scores-24-points-12-rebounds-lead-6-139078941"
         }
       ]
     },
@@ -961,6 +961,24 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
+          "summary": "As Billboard reported on Sunday (Dec. 20), Olivia Rodrigo ’s You Seem Pretty Sad for a Girl So in Love had the longest run at No.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/albums-most-weeks-no-1-every-year-billboard-200-1236411003/"
+        },
+        {
+          "headline": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
+          "summary": "Organizers of the Indian Sneaker Festival said the drone that crashed into Drew Taggart was not associated with their team and profusely apologized",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/"
+        },
+        {
+          "headline": "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
+          "summary": "Long before he became a finalist on Season 30 of The Voice , Kyle Davis was in the pages of Billboard . More than 30 years ago, in fact.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/the-voice-kyle-davis-tears-for-fears-kelly-clarkson-1236410862/"
+        },
+        {
           "headline": "Fievel Is Glauque Break Up",
           "summary": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
           "source": "Pitchfork",
@@ -971,27 +989,9 @@
           "summary": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/"
-        },
-        {
-          "headline": "Gone But Not Forgotten: Musicians We Lost in 2026",
-          "summary": "January 2026 started off with a cold, hard fact: Death is inevitable. The first major musician death to make the news this year was that of Jim McBride, the Nashville Songwriter Hall of Fame artist known for penning country hits alongside Alan Jackson; he died days into the new year on Jan.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/"
-        },
-        {
-          "headline": "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’",
-          "summary": "On Dec. 30, a historic Nashville building will begin a new era.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/gavin-adcock-dec-30-opening-for-adcocks-honky-tonk-1236410938/"
-        },
-        {
-          "headline": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
-          "summary": "After canceling February 2027 shows earlier in the week, Beach Boys member says he will \"pause and reflect\" following death of Mike Love",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T10:15:36-05:00"
+  "updatedAt": "2026-12-21T10:49:39-05:00"
 }
