@@ -6,16 +6,22 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "headline": "Instinct is the first AI agent given access to Amazon listings",
+          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse .",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        },
+        {
           "headline": "When we look at AI all we see is ourselves",
           "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually;…",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-        },
-        {
-          "headline": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-          "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
         },
         {
           "headline": "Why People Hate Data Centers This Time Around",
@@ -24,16 +30,10 @@
           "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
         },
         {
-          "headline": "Doomsday prepping is having a mainstream moment. Here's why",
-          "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats"
-        },
-        {
-          "headline": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense",
-          "summary": "Microsoft's CEO is raising concern about AI's role in cybersecurity",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074"
+          "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
         }
       ]
     },
@@ -41,6 +41,24 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "French foreign minister enters Gaza, hails greater aid access",
+          "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/"
+        },
+        {
+          "headline": "China threatens measures against US laws to restrict AI chip exports",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "3 savings account types to consider opening in 2027",
+          "summary": "The start of a new year could be a good time to reconsider your savings account options. Here are three to know now.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/"
+        },
         {
           "headline": "JonBenét Ramsey's family 30 years after her murder: 'We fight for her'",
           "summary": "Nearly 30 years after 6-year-old JonBenét Ramsey was found dead in her family's Colorado home, her family is speaking out.",
@@ -52,24 +70,6 @@
           "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
-          "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
-        },
-        {
-          "headline": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-          "summary": "The data does not show how many people accepted offers or what they were offered.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
-          "summary": "Pope Leo XIV has told cardinals, bishops and priests they must do more to help abuse survivors heal",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135022296259584500",
+          "created_at": "2026-12-21T14:39:16.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Browns are catching strays from Baker Mayfield. \n\nAnd honestly, they probably deserve it.\nhttps://t.co/CT64EXQm3c",
+          "url": "https://x.com/Outkick/status/2135022296259584500",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135021590840541334",
+          "created_at": "2026-12-21T14:36:28.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TRUMP ACCUSES DEMOCRATS OF GIVING IRAN A “HOPE CERTIFICATE” BY BLOCKING DEFENSE BILL!\n\nPresident Trump blasted Democrats over the stalled annual Defense Authorization Bill, warning that their actions could cost American lives and embolden Iran.\n\n“This move will cost us time and https://t.co/UYrheycbC4",
+          "url": "https://x.com/RealAmVoice/status/2135021590840541334",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135021013859729750",
+          "created_at": "2026-12-21T14:34:11.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The S&amp;P 500 rises +0.9% at the open, adding +$600 billion in market cap.\n\nThis officially puts the S&amp;P 500 up +7% from Wednesday's low. https://t.co/Hq1xbTVHvG",
+          "url": "https://x.com/KobeissiLetter/status/2135021013859729750",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135020769470034256",
+          "created_at": "2026-12-21T14:33:12.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "President Trump posts: \n\n\"Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will",
+          "url": "https://x.com/Osint613/status/2135020769470034256",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135020693460803977",
+          "created_at": "2026-12-21T14:32:54.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "President Trump on Truth Social:\n\n“Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a \"Hope Certificate\" by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear.",
+          "url": "https://x.com/Osint613/status/2135020693460803977",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135020337712554035",
+          "created_at": "2026-12-21T14:31:29.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MASSIVE SNOWSTORM WREAKS HAVOC ON SEATTLE DAYS BEFORE CHRISTMAS!\n\nDozens of flights remain grounded at Seattle-Tacoma International Airport, hundreds of thousands are reportedly without power, and motorists are stranded on snow-covered highways as a major winter storm slams the",
+          "url": "https://x.com/RealAmVoice/status/2135020337712554035",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135018205404119384",
+          "created_at": "2026-12-21T14:23:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Capital One is buying the marketplace shoppers use before they choose a lender. It agreed to acquire https://t.co/xRcOt4eoVT for $17.00 a share in cash, about $993 million and a 32.5% premium to Friday's $12.83 close. At 7:37 AM CT, $CARS was $16.95 in premarket trading, five https://t.co/VkHSPeLtMz",
+          "url": "https://x.com/_Investinq/status/2135018205404119384",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135016986044162531",
+          "created_at": "2026-12-21T14:18:10.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: OpenAI is granting \"select companies\" access to its most powerful unreleased AI models as part of a new initiative called \"Voyager,\" per Bloomberg.\n\nThe program includes access to a new AI model, GPT-Ada, which is already being used by companies including AMD, Shopify,",
+          "url": "https://x.com/KobeissiLetter/status/2135016986044162531",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135016808994242819",
+          "created_at": "2026-12-21T14:17:28.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "❤️ THE BEST CHRISTMAS GIFT THESE TWO BOYS COULD EVER ASK FOR!\n\nTwo Michigan middle schoolers thought their dad would be thousands of miles away for Christmas.\n\nBut after months deployed in the Middle East, Air Force Sgt. Michael Geist walked onto the court during their basketball https://t.co/U7GrPgRHSJ",
+          "url": "https://x.com/RealAmVoice/status/2135016808994242819",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135016735380066531",
+          "created_at": "2026-12-21T14:17:11.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Macron is in Lebanon.\n\nHe flies by helicopter to Deir Kifa for Christmas dinner with French UNIFIL troops, then meets President Joseph Aoun. https://t.co/EmK0kyxq42",
+          "url": "https://x.com/Osint613/status/2135016735380066531",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2135015975946715309",
           "created_at": "2026-12-21T14:14:10.000Z",
@@ -129,16 +229,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135012513716576412",
-          "created_at": "2026-12-21T14:00:24.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu on Iran:\n\n\"Continuing the naval blockade in the Strait of Hormuz alone, important as it may be, will not stop Iran's race toward weapons of mass destruction.\n\nNor will agreements with Iran. These agreements are worthless.\n\nFrom Iran's perspective, their entire purpose",
-          "url": "https://x.com/Osint613/status/2135012513716576412",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135010404388774021",
           "created_at": "2026-12-21T13:52:01.000Z",
           "author_name": "StockMarket.News",
@@ -159,16 +249,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135009918591647748",
-          "created_at": "2026-12-21T13:50:05.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Egyptian President Abdel Fattah El-Sisi congratulated Prime Minister Gadi Eisenkot on forming Israel's new government and taking office.\n\nOn the call, Eisenkot stressed that both countries share an interest in demilitarizing Gaza, dismantling Hamas's capabilities and neutralizing",
-          "url": "https://x.com/Osint613/status/2135009918591647748",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135008976005669318",
           "created_at": "2026-12-21T13:46:21.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -177,16 +257,6 @@
           "url": "https://x.com/RealAmVoice/status/2135008976005669318",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135006379454914655",
-          "created_at": "2026-12-21T13:36:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Eisenkot: Preparations for an attack on Iran were not canceled. Netanyahu is lying.",
-          "url": "https://x.com/Osint613/status/2135006379454914655",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135003321999999475",
@@ -389,62 +459,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2134853407483556001",
-          "created_at": "2026-12-21T03:28:10.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "California Democrats are floating the idea of providing illegal immigrants with $2,000 in taxpayer-funded rental assistance that could result in up to $24,000 a year.\n\nThe proposal would apply to low-income residents, including illegal immigrants.\n\nDemocratic Assemblymembers Rick https://t.co/AYtWzovEdT",
-          "url": "https://x.com/RealAmVoice/status/2134853407483556001",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2134847746590838790",
           "created_at": "2026-12-21T03:05:40.000Z",
           "author_name": "OutKick",
           "author_handle": "Outkick",
           "text": "Jahmyr Gibbs: Very fast, very good https://t.co/qkk9b8mJhT",
           "url": "https://x.com/Outkick/status/2134847746590838790",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134845413983183029",
-          "created_at": "2026-12-21T02:56:24.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US technology stocks suffered a historic reversal this year:\n\nThe S&amp;P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date return for any sector https://t.co/3WHi5fOex8",
-          "url": "https://x.com/KobeissiLetter/status/2134845413983183029",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134827367994458440",
-          "created_at": "2026-12-21T01:44:42.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "FLEA FLICKERRR https://t.co/u3OKv4kPav",
-          "url": "https://x.com/Outkick/status/2134827367994458440",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134826581633708517",
-          "created_at": "2026-12-21T01:41:34.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "🚨 TRUMP UNVEILS MASSIVE LIST OF LEGISLATIVE ACCOMPLISHMENTS, ACCUSES MEDIA OF IGNORING THEM!\n\nPresident Trump is touting what he calls one of the most productive legislative sessions in congressional history, highlighting 734 confirmed nominees, 80 federal judges and a sweeping https://t.co/l0oHhWjNHe",
-          "url": "https://x.com/RealAmVoice/status/2134826581633708517",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2134825992648843666",
-          "created_at": "2026-12-21T01:39:14.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Foreign demand for US assets is at historic levels:\n\nInvestors outside the US bought +$1.9 trillion of US securities in the 12 months ending August 2026, the largest 12-month rolling sum on record.\n\nForeign purchases of US assets have more than doubled over the last 3 years. https://t.co/6rlzThgtay",
-          "url": "https://x.com/KobeissiLetter/status/2134825992648843666",
           "verified": true,
           "verified_type": "business"
         },
@@ -477,16 +497,6 @@
           "url": "https://x.com/glennbeck/status/2134801029380161865",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2134798031245684928",
-          "created_at": "2026-12-20T23:48:07.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NOW: President Trump just is in THE BEAST leaving Trump International ahead of another week of working from Florida.\n\nhttps://t.co/t1SiJ83MGR",
-          "url": "https://x.com/RealAmVoice/status/2134798031245684928",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2134785926094102618",
@@ -669,16 +679,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134719990301708476",
-          "created_at": "2026-12-20T18:38:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Sunday's drone strike off Basra is the third incident along that coast since December 15, and it hit the ship-to-ship loading area Iraq uses to keep crude moving. Iraqi authorities said an unidentified drone struck the funnel of the tanker SHT2, with debris falling onto the https://t.co/8Af1R6MLy4",
-          "url": "https://x.com/_Investinq/status/2134719990301708476",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2134703569731305652",
           "created_at": "2026-12-20T17:32:46.000Z",
           "author_name": "Sport & State",
@@ -745,7 +745,7 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "House to take up bill aimed at tightening AI export controls",
+          "headline": "House to take up bills aimed at tightening AI export controls",
           "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
@@ -781,16 +781,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-          "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
+          "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
         },
         {
-          "headline": "Treasury yields rise as holiday-shortened week begins",
-          "summary": "U.S. Treasury yields were slightly higher on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+          "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+          "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
         },
         {
           "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
@@ -805,10 +805,10 @@
           "url": "https://abcnews.com/Business/wireStory/brutal-job-market-hits-black-women-hardest-long-139073025"
         },
         {
-          "headline": "New York City Council passes rules restricting Amazon's use of third-party drivers",
-          "summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+          "headline": "What to know about Trump Accounts — and their $1,000 gift",
+          "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns. (Image credit: Savannah Taylor)",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers"
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
         }
       ]
     },
@@ -817,16 +817,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Liverpool 2-1 Tottenham: Player ratings to the theme of alternative Christmas songs",
-          "summary": "LONDON, ENGLAND - DECEMBER 23: Detailed view of a Christmas jumper saying VAR Humbug ahead of the Premier League match between Tottenham Hotspur and Everton FC at Tottenham Hotspur Stadium on December 23, 2023 in London, England. (Photo by Catherine Ivill/Getty Images) | Getty Images “Liverpool defeated Tottenham Hotspur at Anfield on Sunday” is a…",
+          "headline": "Bills beat Bears but need to keep their foot on the gas",
+          "summary": "The Bills hosted the Bears and won by six points to move to 12 – 2, remaining atop the AFC. As I’m typing this, one semi-important game is playing out but the fact remains that Buffalo controls its own destiny.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/liverpool-2-1-tottenham-player-140630114.html"
-        },
-        {
-          "headline": "Manti Te’o explains biggest reason for Lions success in Week 15 win over Vikings",
-          "summary": "The Detroit Lions delivered one of their most important performances of the 2026 NFL season on Sunday night, earning a hard-fought road victory against a division rival. While the offense made several key plays, it was the defense that ultimately made the biggest difference.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/manti-te-o-explains-biggest-140550736.html"
+          "url": "https://sports.yahoo.com/nfl/articles/bills-beat-bears-keep-foot-143000197.html"
         },
         {
           "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
@@ -845,6 +839,12 @@
           "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
+        },
+        {
+          "headline": "Youssouf, Whiting propel UTEP to 80-67 victory over Howard in Sun Bowl Invitational",
+          "summary": "Traore Youssouf and Jace Whiting both scored 13 points and UTEP pulled away after halftime and beat Howard 80-67 in the nightcap of the Sun Bowl Invitational",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/youssouf-whiting-propel-utep-80-67-victory-howard-139083782"
         }
       ]
     },
@@ -853,28 +853,28 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
+          "summary": "There are more similarities between minions and 1920s Hollywood than one might realize. Both honor physical comedy, involve silent films and, based on “Minions & Monsters,” they’re responsible for shaping Hollywood as we know it.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/minions-monsters-director-hollywood-1236978583/"
+        },
+        {
           "headline": "‘Mr. Irrelevant’ Review: David Corenswet Shines as a True-Life Super Man — a New York Giant Who Succeeds Because He Believes",
           "summary": "Corenswet’s performance is winning in such a laidback, lived-in way that he may remind you of the young Jeff Bridges. He plays Tuggle as a very particular kind of jock — an eager beaver of brawn, with a sweetness inside.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/"
         },
         {
-          "headline": "‘Obsession,’ ‘Digger’ and ‘Michael’ Lead Make-Up Artists and Hair Stylists Guild Nominations",
-          "summary": "Antoine Fuqua’s “Michael” led the 14th annual Makeup Artists & Hair Stylists Guild Award nominations. The Michael Jackson biopic landed three nominations, including best period and/or character hair styling, best special makeup prosthetics and best period and/or character makeup.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/makeup-hairstylist-guild-nominations-2027-1236979104/"
+          "headline": "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
+          "summary": "Among TV nominees, the 2026 Oscars, 'Dancing With the Stars' and 'Saturday Night Live' tied for a leading four nods apiece.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-makeup-artists-hairstylists-guild-awards-nominations-1236781001/"
         },
         {
           "headline": "‘La Bola Negra’ Lifts Spain’s Atresmedia to Record Box Office",
           "summary": "The Spanish distributor has taken in more than $85 million from 11 million admissions this year, more than half from 'La Bola Negra.'",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-distributor-atresmedia-record-box-office-1236781264/"
-        },
-        {
-          "headline": "Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
-          "summary": "Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/"
         },
         {
           "headline": "The key to a great 'Scrooge' performance",
@@ -888,6 +888,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "‘Jo Nesbø’s Detective Hole’ Renewed for Season 2 at Netflix (EXCLUSIVE)",
+          "summary": "“Jo Nesbø’s Detective Hole,” Netflix’s grisly Norwegian detective show starring Tobias Santelmann, has been renewed for a second season. It will be based on Nesbø’s novel “The Redeemer.” The news was unveiled today at Egertorget Square in central Oslo, a location that has a key role in both the books and the new season, which […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/global/jo-nesbo-detective-hole-season-2-netflix-1236981231/"
+        },
         {
           "headline": "Javier Bardem On The “Surprising” Globes Snub For ‘Dune’, His Tip For The Next Bond Villain & The Importance Of Speaking Up",
           "summary": "EXCLUSIVE: Oscar winner Javier Bardem is on a roll. The Spanish screen icon is coming off a Golden Globe nomination for Apple’s reboot of Cape Fear, a big box office weekend for Denis Villeneuve’s Dune: Part Three, and excellent notices for Cannes drama The Beloved, which opens in the U.S.",
@@ -905,12 +911,6 @@
           "summary": "BBC Breakfast is welcoming a new presenter to the red sofa. BBC One’s flagship morning show has named Tina Daheley as the successor to Naga Munchetty, who exited after 17 years to become the host of Radio 5 Live’s breakfast show.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/"
-        },
-        {
-          "headline": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
-          "summary": "In his HBO series “Scams for a Better Tomorrow,” comedian and gonzo journalist Oobah Butler exposes — and exploits — the bullshit clogging American industries. He develops a skin serum made from “ethically sourced” children’s tears to stick it to the wellness world, and he uses mind tricks to fool top sommeliers into endorsing smoke-tainted wine.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/"
         },
         {
           "headline": "‘The Gilded Age’ Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
@@ -949,10 +949,10 @@
           "url": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/"
         },
         {
-          "headline": "SAG-AFTRA Communications Chief Transitions to Advisory Role",
-          "summary": "Pamela Greenwalt, who has spent nearly two decades at the union, is becoming a senior strategic advisor in the new year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/head-sag-aftra-communications-transitions-advisory-role-1236780442/"
+          "headline": "AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign ‘All That’ Alum Alisa Reyes (EXCLUSIVE)",
+          "summary": "Artists for Artists (AFA) founders Kenan Thompson and John Ryan Jr. are launching a new talent management company dubbed AFA Clients, Variety has learned exclusively.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/afa-kenan-thompson-john-ryan-talent-management-alisa-reyes-1236978986/"
         }
       ]
     },
@@ -993,5 +993,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T09:15:49-05:00"
+  "updatedAt": "2026-12-21T09:47:16-05:00"
 }
