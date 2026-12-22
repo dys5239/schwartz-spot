@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "As AI songs get better, it's harder to tell what's real and what's not",
+          "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not"
+        },
+        {
           "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
           "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of…",
           "source": "The Verge",
@@ -28,12 +34,6 @@
           "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came…",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-        },
-        {
-          "headline": "Congress passes sweeping measures to keep AI chips out of China",
-          "summary": "Congress passed sweeping measures Monday to control AI chip exports amid Jensen Huang's affairs with foreign nationals. Nikole Killion reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+          "summary": "Kennedy is known for such novels as \"Ironweed,\" \"Roscoe\" and \"Legs.\"",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Entertainment/wireStory/pulitzer-winning-novelist-william-kennedy-master-albany-tales-139132074"
+        },
+        {
+          "headline": "Chinese doctors warn of MERS reemergence",
+          "summary": "Chinese officials say three people have been infected with Middle East Respiratory Syndrome, also known as MERS, and one person has died. Dr.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/what-to-know-about-the-mers-virus/"
+        },
+        {
           "headline": "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
           "summary": "A ballistic missile attack in Kyiv has resulted in damage across the Ukrainian capital, according to the city's mayor.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
         },
         {
-          "headline": "Trump has first face-to-face meeting with new Israeli PM Eisenkot",
-          "summary": "This will be the first in-person meeting between the leaders.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
-        },
-        {
-          "headline": "Trump confirms deal to sell Red Cross headquarters to his library",
-          "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
-        },
-        {
-          "headline": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-          "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+          "headline": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+          "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Why are tensions high between the US and Cuba right now?",
-          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,166 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135520669425082619",
+          "created_at": "2026-12-22T23:39:38.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "President Trump: “Syria would like to see Israel get off their land”",
+          "url": "https://x.com/Osint613/status/2135520669425082619",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135519930221048054",
+          "created_at": "2026-12-22T23:36:42.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "President Trump: \n\nWe have no immediate plan on Iran",
+          "url": "https://x.com/Osint613/status/2135519930221048054",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135519259132326344",
+          "created_at": "2026-12-22T23:34:02.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "This means players will now have to be very strategic about when they elect to transfer. It also incentivizes graduating early. Given athletes are on campus all year graduating in three years is easy to do if you commit to it. Smart to encourage this with another “free” transfer.",
+          "url": "https://x.com/ClayTravis/status/2135519259132326344",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135519192816492945",
+          "created_at": "2026-12-22T23:33:46.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Trump live with Eisenkot https://t.co/jvVjkZjIGs",
+          "url": "https://x.com/Osint613/status/2135519192816492945",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135519087371649210",
+          "created_at": "2026-12-22T23:33:21.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "PETA is demanding that NORAD remove reindeer from its annual Santa tracker, claiming the Christmas tradition promotes animal cruelty.\n\nWe wish we were joking. 🎅🏻 https://t.co/Y72BApr5eV",
+          "url": "https://x.com/RealAmVoice/status/2135519087371649210",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135518815987564820",
+          "created_at": "2026-12-22T23:32:16.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Big news in college athletics: all players transferring this year will be using their one time free transfer. Once you use your “free” transfer you can only transfer again without sitting out if you graduate or head coach leaves. Sanity!No more five teams in five years.",
+          "url": "https://x.com/ClayTravis/status/2135518815987564820",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135517130615595143",
+          "created_at": "2026-12-22T23:25:34.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "🇺🇸🇺🇸 https://t.co/1LMuAqxbG4",
+          "url": "https://x.com/elonmusk/status/2135517130615595143",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135517003095973934",
+          "created_at": "2026-12-22T23:25:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Watch a catch Georgia Southern! 🔥 https://t.co/aGz3NST7Fe",
+          "url": "https://x.com/Outkick/status/2135517003095973934",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135516928831574522",
+          "created_at": "2026-12-22T23:24:46.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Gift Grok @Bot to your friends &amp; family. They will love it! https://t.co/bugAi1w5Tw",
+          "url": "https://x.com/elonmusk/status/2135516928831574522",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135516885139513853",
+          "created_at": "2026-12-22T23:24:36.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Americans are shopping online more than ever:\n\nUS nonstore retail sales surged +11.7% YoY in November, to a record $128.9 billion.\n\nThis marks the largest YoY increase since July 2022, and the 2nd-largest since April 2021.\n\nSince 2020, nonstore retail sales have more than https://t.co/cOBfnb7R2t",
+          "url": "https://x.com/KobeissiLetter/status/2135516885139513853",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135515728266596400",
+          "created_at": "2026-12-22T23:20:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Patrick Mahomes is not the same quarterback right now, and I think it's time to remove the Kansas City Chiefs from the list of Super Bowl contenders. I think this is finally the Buffalo Bills' year. https://t.co/LZGpgTF5nq",
+          "url": "https://x.com/ClayTravis/status/2135515728266596400",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135515655268954407",
+          "created_at": "2026-12-22T23:19:42.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BOMBSHELL UPDATE: INTELLIGENCE OFFICIALS ACCUSED OF DELIBERATELY KEEPING TRUMP IN THE DARK\n\n“They did not want Donald Trump to take certain actions, so they kept information from him that might trigger those actions.”\n\nIn an explosive follow-up to yesterday’s reporting, https://t.co/qYIkl7m1Ln",
+          "url": "https://x.com/RealAmVoice/status/2135515655268954407",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135515366210023877",
+          "created_at": "2026-12-22T23:18:33.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Anyone who doesn’t hate Jewish people and anyone who doesn’t blame Israel for all of their problems is now a boomer and a neocon. 😂\n\nIt’s a literal mental disorder. https://t.co/yDznUONe0u",
+          "url": "https://x.com/LauraLoomer/status/2135515366210023877",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135514958565724569",
+          "created_at": "2026-12-22T23:16:56.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Dr. Hussam Abu Safiya, director of Gaza’s Kamal Adwan Hospital, was previously identified as a Hamas colonel. \n\nA 2023 Hamas Interior Ministry publication lists him as a brigadier general. 👇🏻 https://t.co/7Y4Cixpnhg",
+          "url": "https://x.com/Osint613/status/2135514958565724569",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135514164894339310",
+          "created_at": "2026-12-22T23:13:47.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "NEWLY UNSEALED COURT OPINIONS RAISE CONCERNS OVER FBI SURVEILLANCE\n\n@jsolomonReports reports that the Office of the Director of National Intelligence has released previously sealed court opinions revealing concerns over the FBI’s surveillance searches involving Americans under https://t.co/536fZaZWdx",
+          "url": "https://x.com/RealAmVoice/status/2135514164894339310",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135514014935302604",
+          "created_at": "2026-12-22T23:13:11.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "✨To the Stars ✨ https://t.co/UJmm8p8pUO",
+          "url": "https://x.com/elonmusk/status/2135514014935302604",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2135513729001312733",
           "created_at": "2026-12-22T23:12:03.000Z",
@@ -129,16 +289,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135504919318913101",
-          "created_at": "2026-12-22T22:37:03.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Reporter: \"Will you sign the chips export control measure passed by Congress?\"\n\n@POTUS: \"We'll see — I'm looking at it now. I just got it.\" https://t.co/ofGoUGQOVl",
-          "url": "https://x.com/RealAmVoice/status/2135504919318913101",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135504649251881067",
           "created_at": "2026-12-22T22:35:58.000Z",
           "author_name": "Sport & State",
@@ -155,16 +305,6 @@
           "author_handle": "KobeissiLetter",
           "text": "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as $365 million worth of levered positions are liquidated in 4 hours. https://t.co/u7fZiAiKKt",
           "url": "https://x.com/KobeissiLetter/status/2135504132324651428",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135503313319694518",
-          "created_at": "2026-12-22T22:30:40.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "El Salvador’s President Nayib Bukele is earning worldwide recognition for his remarkable transformation of a nation once plagued by violent crime.\n\nThanks to his aggressive crackdown on criminal gangs, families can now safely celebrate Christmas in streets once gripped by fear.",
-          "url": "https://x.com/RealAmVoice/status/2135503313319694518",
           "verified": true,
           "verified_type": "business"
         },
@@ -199,36 +339,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135499359328542984",
-          "created_at": "2026-12-22T22:14:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Those hands are together for a long time https://t.co/6BmmlBFE50",
-          "url": "https://x.com/Osint613/status/2135499359328542984",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135499055891628251",
-          "created_at": "2026-12-22T22:13:45.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "PRESIDENT TRUMP WELCOMES ISRAEL’S NEW PRIME MINISTER TO MAR-A-LAGO\n\nJUST IN: President Trump greets Israel’s new Prime Minister Gadi Eisenkot at Mar-a-Lago.\n\n@POTUS @gadi_eisenkot @Bannons_WarRoom https://t.co/TSDMqNVWvD",
-          "url": "https://x.com/RealAmVoice/status/2135499055891628251",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135498987880825276",
-          "created_at": "2026-12-22T22:13:29.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Reportor: Netanyahu calls for protests against Eisenkot's government.\n\nPresident Trump: I know nothing about it. https://t.co/3YNwKYoYxK",
-          "url": "https://x.com/Osint613/status/2135498987880825276",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135498736906502166",
           "created_at": "2026-12-22T22:12:29.000Z",
           "author_name": "OutKick",
@@ -237,26 +347,6 @@
           "url": "https://x.com/Outkick/status/2135498736906502166",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135497683347325042",
-          "created_at": "2026-12-22T22:08:17.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The first minutes with Eisenkot  https://t.co/T14SC7H7kz",
-          "url": "https://x.com/Osint613/status/2135497683347325042",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135497225492922470",
-          "created_at": "2026-12-22T22:06:28.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump on Eisenkot: \n\n\"He looks like a nice man to me! I hear he's plenty tough, too!\"\n https://t.co/H8S3QEG3GK",
-          "url": "https://x.com/Osint613/status/2135497225492922470",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135496679390322856",
@@ -277,26 +367,6 @@
           "url": "https://x.com/SpaceX/status/2135491927021932996",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135491601145159938",
-          "created_at": "2026-12-22T21:44:07.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "If Nike really wanted to change the brand, they’d drop LeBron James from his lifetime contract and go all in with dominant young athletes who love America. Find their next Jordan. LeBron has almost zero value now and he will have even less in the years ahead.",
-          "url": "https://x.com/ClayTravis/status/2135491601145159938",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135489304483049808",
-          "created_at": "2026-12-22T21:35:00.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Pressure is being a parent who doesn't know if they can afford Christmas presents for their kids or a 20-year-old serving in our military. Getting paid hundreds of thousands of dollars to catch a football is a privilege. https://t.co/66uQ4HGXfq",
-          "url": "https://x.com/ClayTravis/status/2135489304483049808",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135488762708918762",
@@ -349,16 +419,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135482958564004085",
-          "created_at": "2026-12-22T21:09:47.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "American taxpayers subsidize American universities. Reserving 80% of athletic scholarships for American kids isn’t remotely controversial. Honestly, I would bet most Americans want it to be 100%. Do American athletes get foreign athletic scholarships anywhere in the world?",
-          "url": "https://x.com/ClayTravis/status/2135482958564004085",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135481588263637300",
           "created_at": "2026-12-22T21:04:20.000Z",
           "author_name": "Sport & State",
@@ -387,16 +447,6 @@
           "url": "https://x.com/KobeissiLetter/status/2135479184222769204",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135478411405443238",
-          "created_at": "2026-12-22T20:51:43.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Oy vey I’m shaking in my boots. \n\nWhat are they going to do? Send another Nazi to my house to try to kill me? \n\nJust like last time? https://t.co/ltOF6uUPnL https://t.co/EenuZYCK1H",
-          "url": "https://x.com/LauraLoomer/status/2135478411405443238",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135476492423598193",
@@ -445,16 +495,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️I'd be far more interested in what happens when Garry gives a significantly more intelligent model every application Y Combinator has rejected over the last 15 years.\n\nWith one particularly interesting complication.\n\nThe founders who went on to build billion-dollar companies https://t.co/QuqOECzms6",
           "url": "https://x.com/_The_Prophet__/status/2135466204865405056",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135465970013499459",
-          "created_at": "2026-12-22T20:02:16.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
-          "url": "https://x.com/elonmusk/status/2135465970013499459",
           "verified": true,
           "verified_type": "blue"
         },
@@ -519,52 +559,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2135458009702666748",
-          "created_at": "2026-12-22T19:30:39.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Starship entering the atmosphere  https://t.co/XEhvIlaet7",
-          "url": "https://x.com/elonmusk/status/2135458009702666748",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135456917824696570",
           "created_at": "2026-12-22T19:26:18.000Z",
           "author_name": "SpaceX",
           "author_handle": "SpaceX",
           "text": "Starship is reentering Earth’s atmosphere https://t.co/jqgkNmItvK",
           "url": "https://x.com/SpaceX/status/2135456917824696570",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135452303075512483",
-          "created_at": "2026-12-22T19:07:58.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "True https://t.co/r12Kzdh2iJ",
-          "url": "https://x.com/elonmusk/status/2135452303075512483",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135448326833377496",
-          "created_at": "2026-12-22T18:52:10.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "The Chiefs are no longer untouchable.\n\n@craigcartonlive takes a victory lap after Tommy DeVito and the Patriots knocked off Kansas City. https://t.co/jvkDspHfMB",
-          "url": "https://x.com/Outkick/status/2135448326833377496",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135442379947524488",
-          "created_at": "2026-12-22T18:28:32.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US Treasuries continue to underperform:\n\nTreasury Notes and Bonds maturing in more than 12 months have underperformed 3-month Treasury Bills, considered a proxy for cash, by -3 percentage points so far in 2026, on track for the 5th annual underperformance over the last 6 years. https://t.co/hfppKVTi65",
-          "url": "https://x.com/KobeissiLetter/status/2135442379947524488",
           "verified": true,
           "verified_type": "business"
         },
@@ -709,12 +709,32 @@
           "verified_type": "blue"
         },
         {
+          "id": "2135121916679913720",
+          "created_at": "2026-12-21T21:15:08.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "I asked my daughter what her favorite Christmas special was, and she responded with a straight face… \"What's a Christmas special?\"\n\nNow I really do feel old. And for those of you who don't remember Christmas specials on TV, I'm sorry. They were the best. You just had to be https://t.co/BUfCwMC4T9",
+          "url": "https://x.com/glennbeck/status/2135121916679913720",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2135097781551542527",
           "created_at": "2026-12-21T19:39:13.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
           "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our",
           "url": "https://x.com/MattWalshBlog/status/2135097781551542527",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2134801029380161865",
+          "created_at": "2026-12-21T00:00:02.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Christmas is supposed to be the happiest time of the year. But for a lot of men, it’s the time that we can feel darkness the most.\n\nThat was true for the man who wrote one of my favorite Christmas carols, “I Heard the Bells on Christmas Day.” \n\nHenry Wadsworth Longfellow had https://t.co/iDUxdwcOXH",
+          "url": "https://x.com/glennbeck/status/2134801029380161865",
           "verified": true,
           "verified_type": "blue"
         },
@@ -801,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
-          "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+          "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+          "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
         },
         {
-          "headline": "Nvidia to hire first-ever compliance officer after scandal",
-          "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal"
+          "headline": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+          "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html"
         },
         {
           "headline": "Ford sued by families of students who died due to carbon monoxide leak",
@@ -819,16 +839,16 @@
           "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/"
         },
         {
-          "headline": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-          "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
-        },
-        {
           "headline": "What to know about the toxic spills in Chile's Mapocho River",
           "summary": "The Mapocho River in Santiago has turned green due to toxic spills from the British mining company Anglo American",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/toxic-spills-chiles-mapocho-river-139129099"
+        },
+        {
+          "headline": "Democrats question legality of Social Security email to retirees",
+          "summary": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/"
         }
       ]
     },
@@ -837,16 +857,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Kusturica scores 18 points as No. 10 UCLA routs UC Riverside 82-50 for a sixth straight win",
-          "summary": "LOS ANGELES (AP) — Nikola Kusturica scored 18 points while making 10 of 10 free throws and tied his career high with nine rebounds, and No. 10 UCLA routed UC Riverside 82-50 on Tuesday for its sixth straight win.",
+          "headline": "Clemson gets win over Colgate behind Ace Buckner career best performance",
+          "summary": "Clemson needed a spark after a slow start against Colgate on Tuesday, and Ace Buckner gave the Tigers one before halftime. He kept going after the break, finishing with a career-high 34 points in a 71-61 win at Littlejohn Coliseum.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kusturica-scores-18-points-no-230347144.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/clemson-gets-win-over-colgate-232535370.html"
         },
         {
-          "headline": "Dolphins Grab Herron As 1-15 Season Crumbles In Miami",
-          "summary": "Credit: Kirby Lee-Imagn Images The Miami Dolphins made a move on Monday that screams desperation mixed with hope. They claimed rookie offensive lineman Alan Herron off the New Orleans Saints practice squad.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/dolphins-grab-herron-1-15-230100336.html"
+          "headline": "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+          "summary": "Rodney Nelson ran for 124 yards, Drew Bellisari had 104 yards rushing, and Miami of Ohio defeated Delaware 28-9 in the Puerto Rico Bowl, the second bowl game ever played in Puerto Rico",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/miami-ohio-potent-running-game-win-puerto-rico-139131515"
+        },
+        {
+          "headline": "Kusturica scores 18 points as No. 10 UCLA routs UC Riverside 82-50 for a sixth straight win",
+          "summary": "Nikola Kusturica scored 18 points to lead No. 10 UCLA to an 82-50 win over UC Riverside",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/kusturica-scores-18-points-10-ucla-routs-uc-139132520"
         },
         {
           "headline": "'Genius' grant winner Hanif Abdurraqib talks about his journey on 'Wild Card'",
@@ -855,16 +881,10 @@
           "url": "https://www.npr.org/2026/12/22/nx-s1-5108721-e1/genius-grant-winner-hanif-abdurraqib-talks-about-his-journey-on-wild-card"
         },
         {
-          "headline": "Paul McNeil Jr. pours in 30 points for N.C. State in 88-42 win over Alabama A&M",
-          "summary": "Paul McNeil Jr. scored 30 points and N",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/paul-mcneil-jr-pours-30-points-nc-state-139130100"
-        },
-        {
-          "headline": "Malachi Moreno gets double-double as Kentucky beats Sacred Heart 91-66",
-          "summary": "Malachi Moreno had a double-double with 22 points and 19 rebounds to lead No. 25 Kentucky to a 91-66 win over Sacred Heart",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/malachi-moreno-gets-double-double-kentucky-beats-sacred-139130190"
+          "headline": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+          "summary": "History is littered with teams that won meaningless games and landed franchise-changing players.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/"
         }
       ]
     },
@@ -999,19 +1019,19 @@
           "url": "https://www.billboard.com/music/pop/andre-3000-bts-hey-ya-tiktok-video-1236412154/"
         },
         {
-          "headline": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
-          "summary": "The rapper thanked Kathy Hochul “for recognizing that mistakes made more than three decades ago do not define the person I am today”",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/"
-        },
-        {
           "headline": "Frost Children and Kim Petras Link Up for New EP",
           "summary": "The three-track FC vs. KP is out now",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/"
+        },
+        {
+          "headline": "Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
+          "summary": "Artist will donate all of her royalties to “organizations dedicated to advancing research and providing support for people, specifically women of color, living with autoimmune diseases”",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-22T18:12:59-05:00"
+  "updatedAt": "2026-12-22T18:42:56-05:00"
 }
