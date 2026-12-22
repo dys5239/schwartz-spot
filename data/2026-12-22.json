@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+        },
+        {
           "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
           "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "Congress passed sweeping measures Monday to control AI chip exports amid Jensen Huang's affairs with foreign nationals. Nikole Killion reports.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/"
-        },
-        {
-          "headline": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-          "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief. (Image credit: Al Drago)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
         }
       ]
     },
@@ -42,7 +42,7 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Ballistic missile attack in Kyiv leaves 5 injured, residential buildings damaged",
+          "headline": "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
           "summary": "A ballistic missile attack in Kyiv has resulted in damage across the Ukrainian capital, according to the city's mayor.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135513729001312733",
+          "created_at": "2026-12-22T23:12:03.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Next level! https://t.co/yx48OIbMLM",
+          "url": "https://x.com/Outkick/status/2135513729001312733",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135513667051630859",
+          "created_at": "2026-12-22T23:11:48.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Houthis under attack https://t.co/FJaXLGf3BR",
+          "url": "https://x.com/Osint613/status/2135513667051630859",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135510191856865315",
+          "created_at": "2026-12-22T22:58:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "TRUMP AND EISENKOT: HIGH-STAKES TALKS AT MAR-A-LAGO\n\n@ReporterMcCabe tells @Bannons_WarRoom that President Trump wants to establish a strong understanding with Israel’s new prime minister before Democrats take control of Congress.\n\nMcCabe outlines Gadi Eisenkot’s priorities, https://t.co/bLzqgSP0HG",
+          "url": "https://x.com/RealAmVoice/status/2135510191856865315",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135506921109016977",
+          "created_at": "2026-12-22T22:45:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Braylon Staley should have addressed the media after dropping what would have been the game-winning touchdown. I bet he would have done every interview imaginable had he caught it. Being a professional means owning your failures, too. https://t.co/oQnxLQhL41",
+          "url": "https://x.com/ClayTravis/status/2135506921109016977",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2135505158616256890",
           "created_at": "2026-12-22T22:38:00.000Z",
@@ -199,16 +239,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135498112714305581",
-          "created_at": "2026-12-22T22:10:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AI WAR WITH CHINA: REGULATE OR DOMINATE?\n\n@Bannons_WarRoom and @ericbolling discuss Congress’ sweeping AI chip restrictions and how America should maintain its technological advantage over Communist China.\n\nBolling advocates for free-market competition and American innovation, https://t.co/YsqBUzynZ7",
-          "url": "https://x.com/RealAmVoice/status/2135498112714305581",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135497683347325042",
           "created_at": "2026-12-22T22:08:17.000Z",
           "author_name": "Open Source Intel",
@@ -225,16 +255,6 @@
           "author_handle": "Osint613",
           "text": "Trump on Eisenkot: \n\n\"He looks like a nice man to me! I hear he's plenty tough, too!\"\n https://t.co/H8S3QEG3GK",
           "url": "https://x.com/Osint613/status/2135497225492922470",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135497016893419988",
-          "created_at": "2026-12-22T22:05:39.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump and Eisenkot https://t.co/SXmEmIDyfV",
-          "url": "https://x.com/Osint613/status/2135497016893419988",
           "verified": true,
           "verified_type": "blue"
         },
@@ -335,16 +355,6 @@
           "author_handle": "ClayTravis",
           "text": "American taxpayers subsidize American universities. Reserving 80% of athletic scholarships for American kids isn’t remotely controversial. Honestly, I would bet most Americans want it to be 100%. Do American athletes get foreign athletic scholarships anywhere in the world?",
           "url": "https://x.com/ClayTravis/status/2135482958564004085",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135482323210584459",
-          "created_at": "2026-12-22T21:07:15.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Some of y’all are so dumb you make my brain hurt. 20% of college scholarships can still go to foreign players. All of the people you cite are American citizens. This rule would have zero impact on them. https://t.co/IB6iUnBdMi",
-          "url": "https://x.com/ClayTravis/status/2135482323210584459",
           "verified": true,
           "verified_type": "blue"
         },
@@ -649,16 +659,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135393974387130438",
-          "created_at": "2026-12-22T15:16:11.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "There's a pretty ugly line being crossed in @PabloTorre's latest sports commentary.\n\nhttps://t.co/t1cHxN56G2",
-          "url": "https://x.com/Outkick/status/2135393974387130438",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135325080167322001",
           "created_at": "2026-12-22T10:42:26.000Z",
           "author_name": "SightBringer",
@@ -765,16 +765,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
-          "summary": "Eisenkot will also ask Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+          "headline": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+          "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale"
         },
         {
-          "headline": "Democrats plan to fight Red Cross building sale",
-          "summary": "Democrats are up in arms over President Trump's plan to turn the Red Cross headquarters into a home for his library foundation and say they plan to use their majority in Congress to stop it.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale"
+          "headline": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
+          "summary": "Eisenkot will also ask Mr. Trump not to end U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
         },
         {
           "headline": "What awaits the Democratic-led Congress in the new year: From the Politics Desk",
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Isaksen's two goals lift Lazio to statement win over Inter Milan for Italian Super Cup",
-          "summary": "MILAN (AP) — Gustav Isaksen scored twice and Christos Mandas made crucial saves as Lazio beat Inter Milan 2-1 to win the Italian Super Cup on Tuesday, making a statement about its Serie A ambitions in the process. Denmark winger Isaksen dribbled past two defenders to score in the first half before hitting a fine low shot from outside the area for the…",
+          "headline": "Kusturica scores 18 points as No. 10 UCLA routs UC Riverside 82-50 for a sixth straight win",
+          "summary": "LOS ANGELES (AP) — Nikola Kusturica scored 18 points while making 10 of 10 free throws and tied his career high with nine rebounds, and No. 10 UCLA routed UC Riverside 82-50 on Tuesday for its sixth straight win.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/isaksens-two-goals-lift-lazio-223350304.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kusturica-scores-18-points-no-230347144.html"
         },
         {
-          "headline": "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
-          "summary": "BAYAMON, Puerto Rico (AP) — Rodney Nelson ran for 124 yards, Drew Bellisari had 104 yards rushing, and Miami of Ohio defeated Delaware 28-9 in the Puerto Rico Bowl, the second bowl game ever played in Puerto Rico. Miami had 317 yards rushing.",
+          "headline": "Dolphins Grab Herron As 1-15 Season Crumbles In Miami",
+          "summary": "Credit: Kirby Lee-Imagn Images The Miami Dolphins made a move on Monday that screams desperation mixed with hope. They claimed rookie offensive lineman Alan Herron off the New Orleans Saints practice squad.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/miami-ohio-uses-potent-running-222359418.html"
+          "url": "https://sports.yahoo.com/nfl/articles/dolphins-grab-herron-1-15-230100336.html"
         },
         {
           "headline": "'Genius' grant winner Hanif Abdurraqib talks about his journey on 'Wild Card'",
@@ -855,16 +855,16 @@
           "url": "https://www.npr.org/2026/12/22/nx-s1-5108721-e1/genius-grant-winner-hanif-abdurraqib-talks-about-his-journey-on-wild-card"
         },
         {
-          "headline": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
-          "summary": "History is littered with teams that won meaningless games and landed franchise-changing players.",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/"
+          "headline": "Paul McNeil Jr. pours in 30 points for N.C. State in 88-42 win over Alabama A&M",
+          "summary": "Paul McNeil Jr. scored 30 points and N",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/paul-mcneil-jr-pours-30-points-nc-state-139130100"
         },
         {
-          "headline": "Mitch Marner scores twice, Golden Knights beat Hurricanes 4-1 in Stanley Cup Final rematch",
-          "summary": "Mitch Marner scored two goals and the Golden Knights scored three goals in the first 10 minutes as Vegas beat the Carolina Hurricanes 4-1 to end a four-game losing streak on Monday night",
+          "headline": "Malachi Moreno gets double-double as Kentucky beats Sacred Heart 91-66",
+          "summary": "Malachi Moreno had a double-double with 22 points and 19 rebounds to lead No. 25 Kentucky to a 91-66 win over Sacred Heart",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mitch-marner-scores-golden-knights-beat-hurricanes-4-139113924"
+          "url": "https://abcnews.com/Sports/wireStory/malachi-moreno-gets-double-double-kentucky-beats-sacred-139130190"
         }
       ]
     },
@@ -909,6 +909,18 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Everything We Know About ‘The Pitt’ Season 3 So Far",
+          "summary": "The Pitt will be back for more medical mysteries and emergencies to solve. HBO renewed the drama series for a third season ahead of the premiere of season 2, which ran from January to April over 15 episodes.",
+          "source": "Deadline",
+          "url": "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/"
+        },
+        {
+          "headline": "‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes",
+          "summary": "The actress lists \"Look What You Made Me Do\" as one of her go-to songs before filming.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/gilded-age-kelley-curran-taylor-swift-scenes-carrie-coon-1236782522/"
+        },
+        {
           "headline": "Get Pardoned Or Die Tryin’: 50 Cent Granted Christmas Clemency By New York Governor",
           "summary": "50 Cent will certainly be celebrating in the club tonight. The Power franchise producer and rapper was among a dozen New Yorkers past and present granted a pardon Tuesday by New York Gov.",
           "source": "Deadline",
@@ -921,22 +933,10 @@
           "url": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/"
         },
         {
-          "headline": "‘The Murder Of JonBenét Ramsey’ Weekly Audience Grows 52% To No. 1 In Netflix TV; ‘From’ Sneaks To Third Place",
-          "summary": "The Murder of JonBenét Ramsey grew its audience 52% in its first full week on Netflix, gathering 12 million views from December 14 to 20. The limited series, starring Melissa McCarthy and Clive Owen, rose to the top of the English TV list for the week as well, reaching the Top 10 in 88 countries […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/murder-of-jonbenet-ramsey-audience-grows-from-ranks-netflix-1237256775/"
-        },
-        {
-          "headline": "How ‘Harry Potter’ Director Mark Mylod Is Navigating One of the Biggest Jobs in TV History",
-          "summary": "With seven books and just as many seasons (at least) to produce, HBO’s favorite filmmaker discusses grueling timetables, secrecy protocols and finding his visual inspiration in, of all places, 'Phantom Thread.'",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/how-harry-potter-director-mark-mylod-interview-1236782187/"
-        },
-        {
-          "headline": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
-          "summary": "Have I got news for you about “Have I Got News For You.” CNN has renewed the comedy-news program — one of the most-watched and most-streamed series on its schedule — for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes.",
+          "headline": "‘The Murder of JonBenét Ramsey’ Jumps 52%, Hitting 12 Million Views in Second Week on Netflix",
+          "summary": "“The Murder of JonBenét Ramsey,” the Netflix true crime series starring Melissa McCarthy, hit a strong 12 million views on Netflix between Dec. 14-20.",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/"
+          "url": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108/"
         }
       ]
     },
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T17:45:22-05:00"
+  "updatedAt": "2026-12-22T18:12:59-05:00"
 }
