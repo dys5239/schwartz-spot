@@ -42,8 +42,20 @@
       "title": "News",
       "stories": [
         {
+          "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+          "summary": "Payton Gendron, who killed 10 people and wounded three others in a Buffalo, New York, mass shooting, has been found guilty of federal hate crimes and firearms violations.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/"
+        },
+        {
           "headline": "Iran live updates: US carries out deadly airstrike in Iraq, US official confirms",
-          "summary": "Iranian forces have continued to claim regular strikes on regional shipping.",
+          "summary": "A drone struck a vehicle in southern Iraq, according to Iraqi officials.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         },
@@ -58,18 +70,6 @@
           "summary": "The proposal offers the parents an $8,280 annual federal childcare subsidy.",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/trump-administration-offering-pay-stay-home-parents-new/story?id=139098217"
-        },
-        {
-          "headline": "Rain and wind forecast ahead of mild Christmas Day",
-          "summary": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
-          "summary": "Thieves smashed a window and stole dozens of bags of toys and bicycles for kids in Atlanta's homeless shelters. Word about the \"gang of Grinches\" spread, and the group received more donated toys than it had before.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit/"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135188067061563613",
+          "created_at": "2026-12-22T01:37:59.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Do you ever feel like you're just wasting your life at work? You're not the only one. Only 29% of American workers say they're engaged at work. That's the lowest number Gallup has recorded since 2011.\n\nBut guess who else felt that way? Johann Sebastian Bach. Three hundred years https://t.co/h9kFcE5OeO",
+          "url": "https://x.com/glennbeck/status/2135188067061563613",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135187767235838061",
+          "created_at": "2026-12-22T01:36:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "A man in Highland Park, Michigan, climbed over a restaurant counter, grabbed an entire tray of fried chicken, and casually walked out without paying. https://t.co/b2xhMYITt8",
+          "url": "https://x.com/RealAmVoice/status/2135187767235838061",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135185459999645903",
+          "created_at": "2026-12-22T01:27:38.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "What a play call!\n\n4th and 1 TO THE HOUSE https://t.co/YXnheWWYNX",
+          "url": "https://x.com/Outkick/status/2135185459999645903",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135183774090727696",
+          "created_at": "2026-12-22T01:20:56.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "I look forward to these every week  https://t.co/yf6L1sX0G8",
+          "url": "https://x.com/Outkick/status/2135183774090727696",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135180160144171434",
           "created_at": "2026-12-22T01:06:34.000Z",
@@ -107,16 +147,6 @@
           "url": "https://x.com/Timcast/status/2135178506984190033",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135178489129267278",
-          "created_at": "2026-12-22T00:59:56.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "backup stream 8pm et. https://t.co/5m8RlsAY4i",
-          "url": "https://x.com/RealAmVoice/status/2135178489129267278",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135178420531413062",
@@ -289,16 +319,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135151892623999191",
-          "created_at": "2026-12-21T23:14:15.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Would’ve been hilarious if he pulled up an ice cream sandwich there instead of water  https://t.co/u4u185IPHD",
-          "url": "https://x.com/Outkick/status/2135151892623999191",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135148326664495266",
           "created_at": "2026-12-21T23:00:04.000Z",
           "author_name": "Elon Musk",
@@ -397,16 +417,6 @@
           "url": "https://x.com/Osint613/status/2135137825154646295",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135137189629411809",
-          "created_at": "2026-12-21T22:15:49.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Kevin Durant had signed a lifetime with Nike in 2023, now it’s over https://t.co/cq7QwxLvrN",
-          "url": "https://x.com/Outkick/status/2135137189629411809",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135137118473035847",
@@ -699,36 +709,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2134801029380161865",
-          "created_at": "2026-12-21T00:00:02.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "Christmas is supposed to be the happiest time of the year. But for a lot of men, it’s the time that we can feel darkness the most.\n\nThat was true for the man who wrote one of my favorite Christmas carols, “I Heard the Bells on Christmas Day.” \n\nHenry Wadsworth Longfellow had https://t.co/iDUxdwcOXH",
-          "url": "https://x.com/glennbeck/status/2134801029380161865",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134778370139512909",
-          "created_at": "2026-12-20T22:30:00.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "In 1975, the hot toy for Christmas was a rock.\n\nFor $3.95, you could buy a Pet Rock from a beach in Mexico, packed in a little cardboard carrier with air holes, some straw, and a training manual. They sold a million and a half of them.\n\nThen came Christmas 1977. Every kid wanted https://t.co/Jb7LkAzn1M",
-          "url": "https://x.com/glennbeck/status/2134778370139512909",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2134753252566790211",
-          "created_at": "2026-12-20T20:50:11.000Z",
-          "author_name": "Glenn Beck",
-          "author_handle": "glennbeck",
-          "text": "74% of Americans say the future of our country is a major source of stress. Half of them say they're more stressed about it than they were a year ago.\n\nSo if you're lying awake at night worrying about your future or the world we're leaving our children, I want to remind you of https://t.co/47K4juq28F",
-          "url": "https://x.com/glennbeck/status/2134753252566790211",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2133730383401476141",
           "created_at": "2026-12-18T01:05:40.000Z",
           "author_name": "Matt Walsh",
@@ -799,10 +779,10 @@
           "url": "https://www.nbcnews.com/politics/politics-news/5-shocking-results-midterms-politics-desk-rcna615879"
         },
         {
-          "headline": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-          "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+          "headline": "Two political journalists on what the next year could hold for President Trump",
+          "summary": "NPR's Scott Detrow talks with New Yorker writer Susan Glasser and Mark Liebovich of The Atlantic on whether President Trump has lost control of the GOP and what the coming year might look like.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085248/two-political-journalists-on-what-the-next-year-could-hold-for-president-trump"
         }
       ]
     },
@@ -811,16 +791,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+          "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+        },
+        {
           "headline": "Nike ends lifetime deal with Kevin Durant",
           "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
-        },
-        {
-          "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-          "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
         },
         {
           "headline": "Merger of two banks creates largest Black-owned bank in the U.S.",
@@ -847,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Batemon goes 6-for-6 from deep in win over Lumberjacks",
+          "summary": "Iowa State guard Jamarion Batemon (1) looks for pass the ball around Northern Arizona guard Ryan Abelman (11) and forward Tamiel Green (6) during the first half at Hilton Coliseum on Dec. 21, 2026, in Ames.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/batemon-goes-6-6-deep-013414077.html"
+        },
+        {
+          "headline": "Patriots take early 7-0 lead on Chiefs",
+          "summary": "The game got off on the wrong foot for the Patriots as kicker Andy Borregales booted the opening kickoff out of bounds. The Chiefs, though, did nothing with the field position.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-early-7-0-lead-013221256.html"
+        },
+        {
           "headline": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
           "summary": "The Villans may have lost stars like Morgan Rogers and Emiliano Martinez to the Blues, but Unai Emery's side cashed the checks on Monday",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge/"
         },
         {
-          "headline": "Auburn women’s basketball drops second straight, falls 87-63 to Tulsa",
-          "summary": "Auburn women’s basketball dropped its second straight game to an American Conference foe, falling 87-63 to Tulsa in the Cherokee Invitational finale Monday afternoon. After suffering back-to-back losses in Cherokee, the Tigers head home with a 10-4 record.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/auburn-women-basketball-drops-second-005428923.html"
-        },
-        {
-          "headline": "Iowa’s CFP upset over Tennessee was no surprise to Notre Dame coach Marcus Freeman",
-          "summary": "Rich Barnes-Imagn Images Iowa’s CFP upset over Tennessee was no surprise to Notre Dame coach Marcus Freeman appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/iowa-cfp-upset-over-tennessee-005355335.html"
-        },
-        {
-          "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
-          "summary": "Bryce Young and the Carolina Panthers are more than just the best team in a weak division",
+          "headline": "Istanbulluoglu ties season high with 19 points, No. 9 Louisville cashes in at line to rout Clemson",
+          "summary": "Elif Istanbulluoglu scored 11 of her 19 points in the first half, Tajianna Roberts sank five 3-pointers and finished with 18 points and No. 9 Louisville made 13 of 16 free throws to outscore Clemson 24-9 in the third quarter and pull away for a 69-46 v...",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/panthers-make-statement-dominant-division-winning-victory-bengals-139089305"
+          "url": "https://abcnews.com/Sports/wireStory/istanbulluoglu-ties-season-high-19-points-9-louisville-139080522"
         },
         {
-          "headline": "Tama Isaac scores 19 and UC Irvine rallies to beat Hawaii 72-70 for 6th straight victory",
-          "summary": "Tama Isaac scored 19 points and UC Irvine came from behind in the second half to beat Hawaii 72-70 and extend its win streak to six",
+          "headline": "Sabres beat the Kings 5-2 for their 5th straight victory",
+          "summary": "Zach Benson had two goals and an assist, Josh Doan also scored twice and the Buffalo Sabres beat the Los Angeles Kings 5-2 on Sunday night for their fifth straight victory",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/tama-isaac-scores-19-uc-irvine-rallies-beat-139084584"
+          "url": "https://abcnews.com/Sports/wireStory/sabres-beat-kings-5-2-5th-straight-victory-139081246"
         }
       ]
     },
@@ -883,10 +863,10 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
-          "summary": "The record-breaking film's final moment was only included for Infinity Vision ticket buyers over the weekend, but Disney has changed its plan: \"We've heard the fans.\"",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/"
+          "headline": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusively",
+          "summary": "The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision. The move comes after some Marvel fans expressed outrage online that they were unable to check out the post-credit scene because there were no Infinity Vision showings in their […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/"
         },
         {
           "headline": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
@@ -895,22 +875,22 @@
           "url": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/"
         },
         {
-          "headline": "Inside SAG’s Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots",
-          "summary": "There’s usually a moment at an awards show when somebody thanks the accountants. The Oscars have PricewaterhouseCoopers.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/"
-        },
-        {
           "headline": "Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88",
           "summary": "A native of Hungary, he shot on the sets of ‘Easy Rider,’ ‘One Flew Over the Cuckoo’s Nest,’ ‘L.A. Confidential,’ ‘The China Syndrome,’ ‘Bugsy,’ ‘Die Hard’ and more.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647/"
         },
         {
-          "headline": "The key to a great 'Scrooge' performance",
-          "summary": "NPR's Miles Parks, Elena Burnett and Barrie Hardymon on why Ebenezer Scrooge keeps returning to the screen, and what makes a great Christmas Carol adaptation endure.",
+          "headline": "Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on ‘Dune’: “He Is Willing to Take Risks”",
+          "summary": "“Robert is an actor who is very playful and who doesn’t operate with fear,” Villeneuve said.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/"
+        },
+        {
+          "headline": "How one writer found his calling in Hallmark holiday films",
+          "summary": "NPR's Leila Fadel speaks with television writer Zac Hug, who wrote 20 Hallmark holiday films, including \"Road to Christmas,\" \"Matching Hearts\" and \"Ghosts of Christmas Always.\"",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-5624375-e1/the-key-to-a-great-scrooge-performance"
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6069891/how-one-writer-found-his-calling-in-hallmark-holiday-films"
         }
       ]
     },
@@ -955,10 +935,10 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract",
-          "summary": "The current Independent Production Agreement was to have expired on Jan. 31, 2027.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653/"
+          "headline": "Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film & TV Producers",
+          "summary": "Almost nowhere says Christmas like Canada, and besides the snow, cold and being home to Santa Claus himself, the Great North today handed out a nicely wrapped present to screenwriters. Just days before the big day, the Writers Guild of Canada scored tentative deal with independent film producers and TV producers that extends the current […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149/"
         },
         {
           "headline": "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next",
@@ -973,16 +953,16 @@
           "url": "https://deadline.com/2026/12/until-dawn-2-interview-cast-1237255969/"
         },
         {
-          "headline": "Comics Who Won The Year: 15 Who Set The Bar In 2026",
-          "summary": "Comedy went big in 2026 — with myriad comics elevating from clubs to theaters, and many even making their way into arenas and stadiums. The biggest success story, by the numbers, was Nate Bargatze, who topped Billboard Boxscore’s list of the top 10 highest-grossing comedy tours of the year, with $95.7M.",
-          "source": "Deadline",
-          "url": "https://deadline.com/lists/comics-who-won-2026-deadline-mojo-brooks-mae-martin/"
-        },
-        {
           "headline": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
           "summary": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/"
+        },
+        {
+          "headline": "Best and Worst Viral Social Media Moments of 2026",
+          "summary": "From Europeans discovering America during the FIFA World Cup 2026 to Robert Pattinson stealing your job memes, The Hollywood Reporter rounds up the most memorable viral moments and trends this year.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lists/best-worst-viral-social-media-moments-2026/"
         }
       ]
     },
@@ -1023,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T20:11:08-05:00"
+  "updatedAt": "2026-12-21T20:45:56-05:00"
 }
