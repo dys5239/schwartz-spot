@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Ford sued by families of students who died due to carbon monoxide leak",
+          "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/"
+        },
+        {
+          "headline": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
+          "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/"
+        },
+        {
           "headline": "Police hunt seventh suspect in Joanne Young case",
           "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Massive storm that pounded West Coast threatening holiday travel across the country",
-          "summary": "Forecasts show roughly 300 million people will likely be impacted by a major cross-country storm that's already knocked out power for more than half a million in the Pacific Northwest. CBS News' Rob Marciano and Skyler Henry have more.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/massive-storm-that-pounded-west-coast-threatening-holiday-travel-across-the-country/"
         },
         {
           "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
@@ -64,12 +70,6 @@
           "summary": "A Georgia judge has overturned the election of a Democratic state House candidate and declared the Republican incumbent the only qualified candidate",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/georgia-judge-overturns-victory-democratic-state-house-candidate-139124802"
-        },
-        {
-          "headline": "Xbox says sign-in and online services have been restored",
-          "summary": "The issue was caused by a \"syncing error\" in its servers, Microsoft's Xbox said on social media on Tuesday.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135461413741011085",
+          "created_at": "2026-12-22T19:44:10.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship is executing a banking maneuver and final approach as it returns to Starbase for a catch https://t.co/mFplzYBnoM",
+          "url": "https://x.com/SpaceX/status/2135461413741011085",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135459903611289822",
+          "created_at": "2026-12-22T19:38:10.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "No we aren’t becoming the left. You are trying to make the GOP become the left by forcing the GOP to accept groypers as people who move the needle. They are literally Democrats. Anyone who pushes for them to be taken seriously as a political movement is working in support of the https://t.co/gDVDDZt3H7 https://t.co/q1J3vtgdAy",
+          "url": "https://x.com/LauraLoomer/status/2135459903611289822",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135459051593220501",
+          "created_at": "2026-12-22T19:34:47.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "ISRAELI PM HAS ARRIVED IN FLORIDA TO MEET @POTUS: \"THIS IS A HUGE DEAL\"\n\n@JackPosobiec breaks down what newly elected PM Eisenkot and Pres. Trump will be discussing; Iran, funding, and more...\"Looks like he going over for TWOFOLD...\" https://t.co/t26WpzTiJS",
+          "url": "https://x.com/RealAmVoice/status/2135459051593220501",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135458930222379502",
+          "created_at": "2026-12-22T19:34:18.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Moderna, $MRNA, is up +733% so far in 2026, on track to be the best-performing S&amp;P 500 stock of the year.\n\nThis would also rank as the 2nd-highest annual return for an S&amp;P 500 stock this century, behind only Tesla, $TSLA, which gained +743% in 2020.\n\nModerna's gain is https://t.co/XygIUmmDHA",
+          "url": "https://x.com/KobeissiLetter/status/2135458930222379502",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135458009702666748",
+          "created_at": "2026-12-22T19:30:39.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Starship entering the atmosphere  https://t.co/XEhvIlaet7",
+          "url": "https://x.com/elonmusk/status/2135458009702666748",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135456917824696570",
+          "created_at": "2026-12-22T19:26:18.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship is reentering Earth’s atmosphere https://t.co/jqgkNmItvK",
+          "url": "https://x.com/SpaceX/status/2135456917824696570",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135456403586507166",
+          "created_at": "2026-12-22T19:24:16.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "President Trump has named Jarrod Agen @jarrodagen as White House communications director.",
+          "url": "https://x.com/LauraLoomer/status/2135456403586507166",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135456356845138092",
+          "created_at": "2026-12-22T19:24:04.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Watch Starship return to Starbase https://t.co/ELVIHQx96f",
+          "url": "https://x.com/SpaceX/status/2135456356845138092",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135453001926270996",
           "created_at": "2026-12-22T19:10:45.000Z",
@@ -259,16 +339,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135446308127203414",
-          "created_at": "2026-12-22T18:44:09.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at Starbase https://t.co/ELVIHQwBgH",
-          "url": "https://x.com/SpaceX/status/2135446308127203414",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135445206367347174",
           "created_at": "2026-12-22T18:39:46.000Z",
           "author_name": "Open Source Intel",
@@ -287,26 +357,6 @@
           "url": "https://x.com/elonmusk/status/2135444348007301356",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135443345250148566",
-          "created_at": "2026-12-22T18:32:22.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Text your @Bot! https://t.co/lP3velLEXx",
-          "url": "https://x.com/elonmusk/status/2135443345250148566",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135443089905025181",
-          "created_at": "2026-12-22T18:31:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "UNREAL! San Mateo County, CA Supervisor Noelia Corzo asks FOLLOWERS on INSTAGRAM TO HELP DOX ICE AGENT!\n\nCorzo wants her followers to identify and dox the \"unmasked ICE agent who is going viral in a video showing him explaining to anti-ICE activists that they’re inside of a jail",
-          "url": "https://x.com/RealAmVoice/status/2135443089905025181",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135442379947524488",
@@ -339,26 +389,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135431949602717767",
-          "created_at": "2026-12-22T17:47:05.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Starship is proceeding past the final checkpoint and is go for return to launch site. Tune in as coverage resumes for Starship’s catch in ~60 minutes → https://t.co/Hn6kdGP8w2 https://t.co/8ZxXYRgb9m",
-          "url": "https://x.com/SpaceX/status/2135431949602717767",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135428013428785291",
-          "created_at": "2026-12-22T17:31:27.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Texas didn’t turn blue thanks to Indians. Texas turned blue because of Muslims and illegal aliens and the fact that we have a plumber as our DHS secretary who refuses to actually carry out Mass deportations. \n\nMuslims mobilized all of the illegals in Texas. They were bragging https://t.co/oudNKAhEB2",
-          "url": "https://x.com/LauraLoomer/status/2135428013428785291",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135426564661923863",
           "created_at": "2026-12-22T17:25:41.000Z",
           "author_name": "Sport & State",
@@ -377,16 +407,6 @@
           "url": "https://x.com/KobeissiLetter/status/2135424453416726780",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135424281379037453",
-          "created_at": "2026-12-22T17:16:37.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Gross. Baseless attacks on @SLOTUS because she’s Indian. \n\nIndians in America overwhelmingly vote Republican. \n\nThese people are toxic and their goal is to get Democrats elected. Remember that. https://t.co/c5VA1g29cF",
-          "url": "https://x.com/LauraLoomer/status/2135424281379037453",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135423547820380379",
@@ -509,16 +529,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135404936447889785",
-          "created_at": "2026-12-22T15:59:45.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Arizona Attorney General Kris Mayes continues to mislead Arizonans about SpaceX’s proposed supercomputer project in Cochise County.\n\nThe project represents a $50 billion investment, thousands of good paying jobs, and significant tax revenue for local schools and public services. https://t.co/3UmQaUdvzD https://t.co/zJGtLHtlGQ",
-          "url": "https://x.com/SpaceX/status/2135404936447889785",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135401224862302415",
           "created_at": "2026-12-22T15:45:00.000Z",
           "author_name": "StockMarket.News",
@@ -565,16 +575,6 @@
           "author_handle": "Outkick",
           "text": "More on Nike terminating the relationship with Kevin Durant: https://t.co/ib8hb7vdvI",
           "url": "https://x.com/Outkick/status/2135387127756296454",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135383040184533218",
-          "created_at": "2026-12-22T14:32:44.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US labor demand is rapidly deteriorating:\n\nNew job postings on Indeed fell -14% YoY in the week ending December 4th, to the lowest level since the 2020 pandemic.\n\nMoM, this metric dropped -15%, its biggest MoM decline since April 2020.\n\nSince the February 2022 peak, new job https://t.co/WZ5sJaTNtl",
-          "url": "https://x.com/KobeissiLetter/status/2135383040184533218",
           "verified": true,
           "verified_type": "business"
         },
@@ -771,12 +771,6 @@
           "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951"
         },
         {
-          "headline": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-          "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/"
-        },
-        {
           "headline": "Scottie Scheffler is No. 1 and it's a long road to the top for everyone else",
           "summary": "Scottie Scheffler has been No. 1 in golf for nearly four years and the gap keeps growing",
           "source": "ABC News",
@@ -787,6 +781,12 @@
           "summary": "Eisenkot will also ask Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+        },
+        {
+          "headline": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+          "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
         },
         {
           "headline": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
@@ -801,7 +801,7 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+          "headline": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
           "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
@@ -819,16 +819,16 @@
           "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/"
         },
         {
-          "headline": "Ford sued by families of students who died due to carbon monoxide leak",
-          "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/"
-        },
-        {
           "headline": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
           "summary": "Americans’ confidence in the economy retreated this month as concerns about still-elevated inflation and the job market persist",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/us-consumer-confidence-slumps-month-anxiety-inflation-job-139121538"
+        },
+        {
+          "headline": "Behind the scenes of holiday gift returns",
+          "summary": "Kelly O'Grady goes inside a FedEx facility to learn about the operation behind holiday gift returns and why retailers are seeing an increase in returns.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/behind-the-scenes-of-holiday-gift-returns/"
         }
       ]
     },
@@ -837,16 +837,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Wolverines in the NFL Week 15: Blake Corum reaches 1,000 rushing yards, J.J. McCarthy leads comeback win",
-          "summary": "INGLEWOOD, CA - DECEMBER 20: Los Angeles Rams running back Blake Corum (24) rushes with the ball during the game between the Los Angeles Rams and the Dallas Cowboys on December 20, 2026 at SoFi Stadium in Inglewood, CA. (Photo by David Dennis/Icon Sportswire via Getty Images) | Icon Sportswire via Getty Images Blake Corum entered Sunday needing 69…",
+          "headline": "Seahawks playoff scenarios: How Seattle can clinch a Wild Card (or be eliminated) in Week 17",
+          "summary": "(Photo by Steph Chambers/Getty Images) | Getty Images The Seattle Seahawks currently sit in the last NFC Wild Card spot entering Christmas week. While it would’ve been nice for the Seahawks to be in a “win-and-in” situation against the Los Angeles Rams, results elsewhere in Week 15 didn’t break Seattle’s way .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/wolverines-nfl-week-15-blake-190000765.html"
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-scenarios-seattle-clinch-192830968.html"
         },
         {
-          "headline": "Tommy DeVito, Patriots Pull Off Upset Not Seen Since Tom Brady's First Super Bowl",
-          "summary": "originally appeared on NESN . Add NESN as a Preferred Source by clicking here .",
+          "headline": "Dolan, Guyton deliver career highs and No. 19 Illinois rolls past Old Dominion 110-43",
+          "summary": "CHAMPAIGN, Ill. (AP) — Gretchen Dolan set career highs with 38 points and 10 3-pointers, Aaliyah Guyton scored a career-high 25 points off the bench, and No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-patriots-pull-off-185708188.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/dolan-guyton-deliver-career-highs-192734702.html"
+        },
+        {
+          "headline": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death",
+          "summary": "An Argentine court has sentenced six healthcare professionals to prison for their roles in Diego Maradona's 2020 death",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/diego-maradonas-doctors-caregivers-receive-3-10-years-139122316"
         },
         {
           "headline": "Mitch Marner scores twice, Golden Knights beat Hurricanes 4-1 in Stanley Cup Final rematch",
@@ -855,16 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/mitch-marner-scores-golden-knights-beat-hurricanes-4-139113924"
         },
         {
-          "headline": "North Carolina sets 3-pointer record in 85-54 win over The Citadel",
-          "summary": "Terrence Brown and Jaydon Young both scored 18 points and North Carolina made a school-record 19 3-pointers on Monday night in an 85-54 victory over The Citadel",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/north-carolina-sets-3-pointer-record-85-54-139111549"
-        },
-        {
-          "headline": "Cayden Boozer dominates as No. 6 Duke pulls away to beat No. 16 Texas Tech 68-48 at MSG",
-          "summary": "Cayden Boozer had 17 points and seven assists, John Blackwell scored 11 of his 15 points in the second half and No. 6 Duke pulled away to defeat No.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cayden-boozer-dominates-6-duke-pulls-beat-16-139110523"
+          "headline": "How New York Giants can clinch NFC East in two ways in Week 16",
+          "summary": "originally appeared on The Sporting News . Add The Sporting News as a Preferred Source by clicking here .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/york-giants-clinch-nfc-east-192327113.html"
         }
       ]
     },
@@ -909,6 +909,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Taylor Sheridan Refuses to Attend His Own L.A. Premieres Over City’s “Corrupting” Nature",
+          "summary": "The 'Landman' and 'Tulsa King' creator says he avoids the \"stupid red carpet thing\" and explains how he can write a TV episode in just 12 hours.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/taylor-sheridan-interview-premieres-scripts-1236782419/"
+        },
+        {
           "headline": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
           "summary": "Have I got news for you about “Have I Got News For You.” CNN has renewed the comedy-news program — one of the most-watched and most-streamed series on its schedule — for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes.",
           "source": "Variety",
@@ -931,12 +937,6 @@
           "summary": "The Golden Globe nominee was \"in the woods alone\" and trying to take charge of his career. He reflects on that period leading to the accolades coming his way for Netflix's acclaimed limited series.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/hoon-lee-east-of-eden-golden-globes-interview-1236782243/"
-        },
-        {
-          "headline": "‘Ted’ & ‘Parenthood’ Star Max Burkholder Leads Pilot Dramedy ‘Before The Drugs Kick In’",
-          "summary": "EXCLUSIVE: Max Burkholder (Ted series) is set to star in Before The Drugs Kick In, a half-hour comedy-drama pilot written and executive-produced by Mike Lemme, based on his one-woman show that premiered at the 2023 Edinburgh Fringe Festival. Directed and executive-produced by Jen Stafford, the independent pilot, produced by Next Door Pictures, has…",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/ted-parenthood-max-burkholder-pilot-before-drugs-kick-in-1237256071/"
         }
       ]
     },
@@ -981,22 +981,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "The 10 Best Rap Songs of 2026: Staff Picks",
-          "summary": "The storyline that might ruffle a lot of feathers in the hip-hop community heading into next year is this: Who can we lean on to make hit records? The reality is that Drake was the only rapper to score a top 10 single on the Hot 100 as a lead artist, leading Twitter warriors and music pundits to dismiss the genre as a whole.",
+          "headline": "Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance",
+          "summary": "Ye (formerly Kanye West ) and his wife, Bianca Censori, are spreading the love this holiday season. The couple hosted a vow renewal ceremony on Sunday (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/lists/best-rap-songs-2026/"
+          "url": "https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-vow-renewal-ceremony-star-studded-1236411949/"
         },
         {
-          "headline": "Phoebe Bridgers: ‘The Things I Want to Say About Trump Are a Felony’",
-          "summary": "Phoebe Bridgers just said everything without saying anything about Donald Trump . Related Watch Phoebe Bridgers Take Over Electric Lady Studios for Cinematic 3-Song ‘Lost Weekend’ Live Set Phoebe Bridgers Postpones U.K.",
+          "headline": "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
+          "summary": "50 Cent is more than just a lil bit happy. On Tuesday (Dec.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/phoebe-bridgers-donald-trump-things-i-want-to-say-felony-1236411992/"
-        },
-        {
-          "headline": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
-          "summary": "The rapper thanked Kathy Hochul \"for recognizing that mistakes made more than three decades ago do not define the person I am today\"",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/"
+          "url": "https://www.billboard.com/music/rb-hip-hop/50-cent-pardoned-new-york-governor-hochul-pardon-reaction-1236412054/"
         },
         {
           "headline": "Frost Children and Kim Petras Link Up for New EP",
@@ -1009,9 +1003,15 @@
           "summary": "Artist will donate all of her royalties to “organizations dedicated to advancing research and providing support for people, specifically women of color, living with autoimmune diseases”",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/"
+        },
+        {
+          "headline": "Sault Return With Surprise Album Untitled (Courage)",
+          "summary": "It’s the collective’s second release of 2026",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-22T14:12:05-05:00"
+  "updatedAt": "2026-12-22T14:45:12-05:00"
 }
