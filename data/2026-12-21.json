@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Timothée Chalamet makes AI plea hours before OpenAI announces model shutdown",
+          "summary": "Timothée Chalamet did not mince words during his \"Saturday Night Live\" sign-off, pleading for guardrails on artificial intelligence development. This came hours before OpenAI announced it was shutting down an experimental model.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/"
+        },
+        {
           "headline": "Nvidia scandal propels Congress to crack down on chip exports",
           "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president.",
           "source": "The Verge",
@@ -18,22 +24,16 @@
           "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         },
         {
-          "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
         },
         {
           "headline": "Sniffing out your secrets with AI isn't hard. It costs about $100.",
           "summary": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/"
-        },
-        {
-          "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before,…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "SpaceX shares donated by company, Musk land in Trump Accounts",
-          "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
-        },
-        {
-          "headline": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-          "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Ex-Olympian takes step toward suing federal government over Reflecting Pool case",
-          "summary": "The man charged with tampering with the Lincoln Memorial Reflecting Pool said in a filing that those responsible for \"malicious prosecution\" should be held accountable.",
+          "headline": "Iran live updates: US carries out deadly airstrike in Iraq, US official confirms",
+          "summary": "Iranian forces have continued to claim regular strikes on regional shipping.",
           "source": "ABC News",
-          "url": "https://abcnews.com/Politics/olympian-charged-reflecting-pool-case-takes-step-suing/story?id=139102706"
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         },
         {
-          "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
-          "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-        },
-        {
-          "headline": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
-          "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+          "headline": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+          "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Trump administration offering to pay stay-at-home parents in new proposal",
+          "summary": "The proposal offers the parents an $8,280 annual federal childcare subsidy.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-administration-offering-pay-stay-home-parents-new/story?id=139098217"
+        },
+        {
+          "headline": "Rain and wind forecast ahead of mild Christmas Day",
+          "summary": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
+          "summary": "Thieves smashed a window and stole dozens of bags of toys and bicycles for kids in Atlanta's homeless shelters. Word about the \"gang of Grinches\" spread, and the group received more donated toys than it had before.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit/"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135180160144171434",
+          "created_at": "2026-12-22T01:06:34.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Judge Corletra Mance once declared, “My mission in life is to defend black men and keep them outta jails.”\n\nNow, Mance has reportedly been arrested for assault.\n\nThe alleged victim? A Black man. https://t.co/4fK4VALDc1",
+          "url": "https://x.com/RealAmVoice/status/2135180160144171434",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135180086144118933",
+          "created_at": "2026-12-22T01:06:16.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Anyone else have to squint and make sure it’s Jason Kelce and not Bert Kreischer?  https://t.co/2SMBkjEVAN",
+          "url": "https://x.com/Outkick/status/2135180086144118933",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135178506984190033",
+          "created_at": "2026-12-22T01:00:00.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Democrats Are MORE CORRUPT Than Republicans DEBATE\n\nw/ @alexstein99 @MaddiesHotTake @rebekazeljko @realTateBrown @philthatremains @carterbanks https://t.co/O1kLd7RhYo",
+          "url": "https://x.com/Timcast/status/2135178506984190033",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135178489129267278",
+          "created_at": "2026-12-22T00:59:56.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "backup stream 8pm et. https://t.co/5m8RlsAY4i",
+          "url": "https://x.com/RealAmVoice/status/2135178489129267278",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135178420531413062",
+          "created_at": "2026-12-22T00:59:39.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "He’s back and absolutely DIALED tonight  https://t.co/htSRANatVd",
+          "url": "https://x.com/Outkick/status/2135178420531413062",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135177200756232638",
+          "created_at": "2026-12-22T00:54:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BEN BERGQUAM: DON’T LET DIVISION DERAIL THE AMERICA FIRST MOVEMENT\n\nDespite the naysayers, @BenBergquam says AmericaFest was packed with patriots who love Turning Point USA, support President Trump, and are committed to carrying on Charlie Kirk’s legacy.\n\nBergquam called out Nick https://t.co/vKYRybH0FH",
+          "url": "https://x.com/RealAmVoice/status/2135177200756232638",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135173608402039034",
           "created_at": "2026-12-22T00:40:32.000Z",
@@ -159,26 +219,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135168071207944583",
-          "created_at": "2026-12-22T00:18:32.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "https://t.co/kJz6UItvEW",
-          "url": "https://x.com/RealAmVoice/status/2135168071207944583",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135167950344855728",
-          "created_at": "2026-12-22T00:18:03.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A LITTLE NASHVILLE MAGIC THIS CHRISTMAS\n\nReal America’s Music artist @DPAK_WORLD shares the inspiration behind his original holiday song, “Christmas in Nashville,” featured on the Real America’s Christmas album.\n\nFrom festive banjos to live instrumentation, he wrote, performed, https://t.co/WZxH1rLudz",
-          "url": "https://x.com/RealAmVoice/status/2135167950344855728",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135165509247353047",
           "created_at": "2026-12-22T00:08:21.000Z",
           "author_name": "SightBringer",
@@ -207,16 +247,6 @@
           "url": "https://x.com/_The_Prophet__/status/2135163894838800437",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135162148569620499",
-          "created_at": "2026-12-21T23:55:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NEW EPSTEIN BILL PUTS VICTIMS FIRST AND PROTECTS TRANSPARENCY\n\n“We all want transparency, and I can tell you that the president wants transparency as well.”\n\n@RepOgles outlines his alternative Epstein files legislation, designed to address constitutional concerns, give victims https://t.co/NmiESs6dXM",
-          "url": "https://x.com/RealAmVoice/status/2135162148569620499",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135159128461021184",
@@ -549,16 +579,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135119333621678578",
-          "created_at": "2026-12-21T21:04:52.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "POTATO BOWL SAFETY https://t.co/M1JhS5bULj",
-          "url": "https://x.com/Outkick/status/2135119333621678578",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135118741478470057",
           "created_at": "2026-12-21T21:02:31.000Z",
           "author_name": "Sport & State",
@@ -577,16 +597,6 @@
           "url": "https://x.com/_The_Prophet__/status/2135118680564621646",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135112258996887775",
-          "created_at": "2026-12-21T20:36:45.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Apparently, the WNBA's commissioner search is a women-only affair. \n\n@sophaller wants to know why.\nhttps://t.co/gSsIglnQJ3",
-          "url": "https://x.com/Outkick/status/2135112258996887775",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135108151347495218",
@@ -765,22 +775,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
-          "summary": "Morrison, a Democrat who represents Minnesota's 3rd Congressional District, will hold the seat until a special election in the fall.",
+          "headline": "SpaceX shares donated by company, Musk land in Trump Accounts",
+          "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/"
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+        },
+        {
+          "headline": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+          "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
         },
         {
           "headline": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
           "summary": "The Colorado Republican’s resignation came after the last House votes for the year, and less than two weeks before the end of the congressional term on Jan. 3.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/lauren-boebert-immediately-resigns-congress-before-end-term-rcna615892"
-        },
-        {
-          "headline": "More staffers departing as Miller puts his mark on White House",
-          "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/"
         },
         {
           "headline": "The 5 most shocking results of the midterms: From the Politics Desk",
@@ -837,22 +847,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jayson Tatum on how Boston Celtics executed in second half to beat Detroit Pistons",
-          "summary": "The Boston Celtics had the worst stretch of games they have had since current Celtics President of Basketball Operations Brad Stevens was the head coach of the team in the month of November. But they have since bounced back under current head coach Joe Mazzulla, with star forward Jayson Tatum inserting himself into the top five of the 2027 MVP race with…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-boston-celtics-executed-001634264.html"
-        },
-        {
-          "headline": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why",
-          "summary": "PITTSBURGH (AP) — Mike McCarthy had an issue with the basis of the question. That might be part of the problem for the first-year Pittsburgh Steelers head coach.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-understands-steelers-were-001419526.html"
-        },
-        {
           "headline": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
           "summary": "The Villans may have lost stars like Morgan Rogers and Emiliano Martinez to the Blues, but Unai Emery's side cashed the checks on Monday",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge/"
+        },
+        {
+          "headline": "Auburn women’s basketball drops second straight, falls 87-63 to Tulsa",
+          "summary": "Auburn women’s basketball dropped its second straight game to an American Conference foe, falling 87-63 to Tulsa in the Cherokee Invitational finale Monday afternoon. After suffering back-to-back losses in Cherokee, the Tigers head home with a 10-4 record.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/auburn-women-basketball-drops-second-005428923.html"
+        },
+        {
+          "headline": "Iowa’s CFP upset over Tennessee was no surprise to Notre Dame coach Marcus Freeman",
+          "summary": "Rich Barnes-Imagn Images Iowa’s CFP upset over Tennessee was no surprise to Notre Dame coach Marcus Freeman appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/iowa-cfp-upset-over-tennessee-005355335.html"
         },
         {
           "headline": "Panthers make a statement with dominant, division-winning victory over the Bengals",
@@ -873,6 +883,12 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
+          "summary": "The record-breaking film's final moment was only included for Infinity Vision ticket buyers over the weekend, but Disney has changed its plan: \"We've heard the fans.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/"
+        },
+        {
           "headline": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
           "summary": "Several original “Harry Potter” cast members have reprised their on-screen roles in the Broadway production of “Harry Potter and the Cursed Child,” but the former Boy Who Lived, Daniel Radcliffe, has no desire to be one of them. “No, I’m good,” the actor said during a recent episode of the “Sam Roberts’ Show” when asked […]",
           "source": "Variety",
@@ -891,12 +907,6 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647/"
         },
         {
-          "headline": "Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on ‘Dune’: “He Is Willing to Take Risks”",
-          "summary": "“Robert is an actor who is very playful and who doesn’t operate with fear,” Villeneuve said.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/"
-        },
-        {
           "headline": "The key to a great 'Scrooge' performance",
           "summary": "NPR's Miles Parks, Elena Burnett and Barrie Hardymon on why Ebenezer Scrooge keeps returning to the screen, and what makes a great Christmas Carol adaptation endure.",
           "source": "NPR",
@@ -909,10 +919,16 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Tinx Reflects On Hosting ‘The Circle’ After Finale: “Cannot Believe It’s Over”",
-          "summary": "Hulu rebooted The Circle and named Tinx host, who is now reflecting on fronting the competition after the season finale. Christina Najjar, better known as Tinx, took to social media to share her feelings after hosting her first season of the Studio Lambert production.",
+          "headline": "Richard Portnow Dies: ‘The Sopranos’ Actor Was 79",
+          "summary": "Richard Portnow, an actor on The Sopranos, has died. He was 79.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/tinx-reflects-hosting-the-circle-finale-hulu-1237256179/"
+          "url": "https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/"
+        },
+        {
+          "headline": "TV Show Book Adaptations Arriving In 2027 So Far",
+          "summary": "Several best-selling books will make way for returning TV shows and new ones in 2027. The final few weeks of the year have Season 3 of Prime Video’s Maxton Hall wrapping up in addition to the premiere of Harry Potter & The Sorcerer’s Stone on HBO Christmas Day.",
+          "source": "Deadline",
+          "url": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/"
         },
         {
           "headline": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
@@ -925,12 +941,6 @@
           "summary": "The 'St. Denis Medical' star discusses her rich history with mockumentary, that 'Bridesmaids' reunion at the Oscars and the most amusing residuals check she still gets every once in a while.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/wendi-mclendon-covey-cut-magic-mike-scene-1236781622/"
-        },
-        {
-          "headline": "Frankie Valli’s Cause Of Death Revealed",
-          "summary": "The cause of death has been confirmed for legendary singer Frankie Valli. Valli died of “pneumonia due to respiratory failure,” his rep confirmed to People.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/"
         },
         {
           "headline": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T19:45:24-05:00"
+  "updatedAt": "2026-12-21T20:11:08-05:00"
 }
