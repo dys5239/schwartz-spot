@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Severe weather threatens busy US holiday travel",
-          "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+          "headline": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
+          "summary": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Lily Collins hints Emily in Paris could return after final series",
+          "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "ICE officer involved in Maine shooting terminated",
+          "summary": "The Immigration and Customs Enforcement officer who shot and killed a Colombian man in Maine in July was terminated.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/ice-officer-involved-maine-shooting-terminated/story?id=139138703"
         },
         {
           "headline": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
@@ -58,18 +70,6 @@
           "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-        },
-        {
-          "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-          "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135587826494242823",
+          "created_at": "2026-12-23T04:06:29.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "One trip to Qatar and you already want to ban our dogs from public places. \n\nDisgusting. https://t.co/7B8z05EGQg",
+          "url": "https://x.com/LauraLoomer/status/2135587826494242823",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135583139443753251",
+          "created_at": "2026-12-23T03:47:52.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "No one was cooler than Clint Eastwood 🫡🇺🇸 https://t.co/Kn6j5RVjXf",
+          "url": "https://x.com/Outkick/status/2135583139443753251",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135582290352779364",
           "created_at": "2026-12-23T03:44:29.000Z",
@@ -449,16 +469,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135523908509909145",
-          "created_at": "2026-12-22T23:52:30.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "The helmet with the assist 💪 https://t.co/VAmprWWjKv",
-          "url": "https://x.com/Outkick/status/2135523908509909145",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135522019693183195",
           "created_at": "2026-12-22T23:45:00.000Z",
           "author_name": "Clay Travis",
@@ -535,16 +545,6 @@
           "author_handle": "ClayTravis",
           "text": "Patrick Mahomes is not the same quarterback right now, and I think it's time to remove the Kansas City Chiefs from the list of Super Bowl contenders. I think this is finally the Buffalo Bills' year. https://t.co/LZGpgTF5nq",
           "url": "https://x.com/ClayTravis/status/2135515728266596400",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135515366210023877",
-          "created_at": "2026-12-22T23:18:33.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Anyone who doesn’t hate Jewish people and anyone who doesn’t blame Israel for all of their problems is now a boomer and a neocon. 😂\n\nIt’s a literal mental disorder. https://t.co/yDznUONe0u",
-          "url": "https://x.com/LauraLoomer/status/2135515366210023877",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,34 +775,34 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+          "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
+        },
+        {
+          "headline": "Kansas governor pardons former mayor who voted as a noncitizen",
+          "summary": "Joe Ceballos, a legal U.S. permanent resident, had pleaded guilty after saying he voted without knowing it was illegal.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072"
+        },
+        {
           "headline": "Eisenkot holds first face-to-face meeting with Trump",
           "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
         },
         {
-          "headline": "Trump confirms deal to sell Red Cross headquarters to his library",
-          "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+          "headline": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+          "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale"
         },
         {
           "headline": "What awaits the Democratic-led Congress in the new year: From the Politics Desk",
           "summary": "In today’s edition, Sahil Kapur previews the deadlines and priorities the Democrats will inherit when they take control of Congress in 2027.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/politics-news/awaits-democratic-led-congress-new-year-politics-desk-rcna616049"
-        },
-        {
-          "headline": "Trump energy adviser Jarrod Agen named new White House communications director",
-          "summary": "Jarrod Agen, executive director of the White House National Energy Dominance Council, is set to serve as the next White House communications director.",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036"
-        },
-        {
-          "headline": "Georgia judge overturns victory of state House candidate after eligibility challenge",
-          "summary": "A Georgia judge has overturned the election of a Democratic state House candidate and declared the Republican incumbent the only qualified candidate",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/georgia-judge-overturns-victory-democratic-state-house-candidate-139124802"
         }
       ]
     },
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Trump says 'no immediate plan' for new military action against Iran",
+          "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        },
+        {
           "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
           "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
-        },
-        {
-          "headline": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-          "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html"
         },
         {
           "headline": "Nvidia to hire first-ever compliance officer after scandal",
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "3 quick takeaways from Wisconsin’s blowout win over Purdue Fort Worth: Jalen Brown has arrived",
-          "summary": "MADISON, WISCONSIN - DECEMBER 22: Jalen Brown #35 of the Wisconsin Badgers dribbles the ball against the Purdue Fort Wayne Mastodons during the second half at Kohl Center on December 22, 2026 in Madison, Wisconsin. (Photo by Patrick McDermott/Getty Images) | Getty Images The Wisconsin Badgers had their best defensive performance since 2021 as they beat…",
+          "headline": "Stars beat Flames 5-2 but lose top scorer Jason Robertson to injury",
+          "summary": "DALLAS (AP) — Jason Robertson scored his team-high 19th goal for Dallas but left late in the first period with a lower-body injury before the Stars beat the Calgary Flames 5-2 on Tuesday night in the final game for both teams before the NHL’s Christmas break. Wyatt Johnston had a goal and an assist, and Joel Kiviranta, Jamie Benn and Oskar Back also…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/3-quick-takeaways-wisconsin-blowout-033701539.html"
+          "url": "https://sports.yahoo.com/nhl/articles/stars-beat-flames-5-2-040227904.html"
         },
         {
-          "headline": "Connor McMichael lifts the Blues to a 2-1 win over the Lightning in a shootout",
-          "summary": "TAMPA, Fla. (AP) — Connor McMichael scored the only goal in a shootout, Joel Hofer stopped 29 shots and the St.",
+          "headline": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
+          "summary": "OKLAHOMA CITY (AP) — Duncan Robinson scored 22 points, Daniss Jenkins had 21 and the Detroit Pistons beat the Oklahoma City Thunder 127-117 on Tuesday night in a matchup of short-handed teams. John Collins added 17 points and Isaiah Joe scored 14 in his return to Oklahoma City for Detroit (17-12), which shot 48% from 3-point range (20 of 42).",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/connor-mcmichael-lifts-blues-2-033315299.html"
+          "url": "https://sports.yahoo.com/nba/articles/pistons-beat-thunder-127-117-040224638.html"
         },
         {
           "headline": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
@@ -865,16 +865,16 @@
           "url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/"
         },
         {
-          "headline": "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
-          "summary": "Rodney Nelson ran for 124 yards, Drew Bellisari had 104 yards rushing, and Miami of Ohio defeated Delaware 28-9 in the Puerto Rico Bowl, the second bowl game ever played in Puerto Rico",
+          "headline": "Marcus Johnson, Camden Heide both drop 20 in South Carolina's 98-62 win over North Carolina Central",
+          "summary": "Marcus Johnson and Camden Heide each put up 20 points to put South Carolina over North Carolina Central 98-62 on Tuesday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/miami-ohio-potent-running-game-win-puerto-rico-139131515"
+          "url": "https://abcnews.com/Sports/wireStory/marcus-johnson-camden-heide-drop-20-south-carolinas-139132530"
         },
         {
-          "headline": "Kusturica scores 18 points as No. 10 UCLA routs UC Riverside 82-50 for a sixth straight win",
-          "summary": "Nikola Kusturica scored 18 points to lead No. 10 UCLA to an 82-50 win over UC Riverside",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/kusturica-scores-18-points-10-ucla-routs-uc-139132520"
+          "headline": "'Genius' grant winner Hanif Abdurraqib talks about his journey on 'Wild Card'",
+          "summary": "Hanif Abdurraqib, the recipient of a MacArthur \"genius grant,\" said he just wants to be known as a good neighbor. He spent periods of his youth incarcerated and living on the streets in Ohio.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-5108721-e1/genius-grant-winner-hanif-abdurraqib-talks-about-his-journey-on-wild-card"
         }
       ]
     },
@@ -961,6 +961,12 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/youtube-canadian-content-makers-1236782222/"
         },
         {
+          "headline": "Donald Trump Picks Jarrod Agen As Next White House Communications Director",
+          "summary": "Donald Trump has picked Jarrod Agen to serve as his next White House communications director, succeeding Steven Cheung. Agen has served as executive director of the National Energy Dominance Council and is an adviser to Interior Secretary Doug Burghum.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/jarrod-agen-trump-white-house-communications-director-1237256851/"
+        },
+        {
           "headline": "Netflix’s World Cup Deal Gets A Bipartisan Congressional Red Card: “A Streaming Paywall Would Hit American Soccer Fans In The Pocket”",
           "summary": "EXCLUSIVE: A posse of Democrats and Republicans have banded together to call offside on Netflix’s $3.5 billion deal with FIFA for the U.S. rights to the next two World Cups.",
           "source": "Deadline",
@@ -977,12 +983,6 @@
           "summary": "ABC News and Audiochuck alumnus Reena Mehta has been tapped as CEO of podcast firm Pushkin Industries, home of Malcolm Gladwell’s audio content and other top series. Mehta will take the reins as chief executive on Jan.",
           "source": "Variety",
           "url": "https://variety.com/2026/digital/news/reena-mehta-pushkin-revisionist-malcolm-gladwell-podcast-1236982180/"
-        },
-        {
-          "headline": "Australian YouTube Star Bridey Drake Sets Her Sights on U.S., Signs With ARC Collective for Representation",
-          "summary": "Bridey Drake has become a pop culture star in Australia as a pioneering YouTube content creator with a knack for tackling subjects that reflect the culture and quirkiness of her native country. And now, she’s set her sights on a charm offensive on the side of the equator.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/biz/news/bridey-drake-pure-averge-night-sweet-thing-arc-collective-1236982135/"
         }
       ]
     },
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T22:48:00-05:00"
+  "updatedAt": "2026-12-22T23:14:03-05:00"
 }
