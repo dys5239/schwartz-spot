@@ -42,34 +42,731 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Ex-officer in Couzens' Met unit jailed for rape",
-          "summary": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.",
+          "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "What we know about the planned sale of Red Cross HQ to Trump foundation",
-          "summary": "The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
-          "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-        },
-        {
-          "headline": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
-          "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/"
-        },
-        {
-          "headline": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "summary": "A ballistic missile attack in Kyiv resulted in damage across the Ukrainian capital, according to the city's mayor.",
+          "headline": "TSA expects to screen 43.5 million passengers over the holidays",
+          "summary": "The busiest days over the holiday period at TSA checkpoints are expected to be Sunday, Dec. 27; Monday, Dec.",
           "source": "ABC News",
-          "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
+          "url": "https://abcnews.com/US/tsa-expects-screen-435-million-passengers-holidays/story?id=139135409"
+        },
+        {
+          "headline": "Farage to receive state-funded armed security after increase in threats",
+          "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Democrats who campaigned on affordability lay out 2027 plans on wages and housing",
+          "summary": "After campaigning on affordability, Democrats who recently gained power in state legislatures and governors’ offices now face the challenge of doing something about it",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/democrats-campaigned-affordability-lay-2027-plans-wages-childcare-139143536"
+        },
+        {
+          "headline": "10 killed in Ukraine hours before Christmas ceasefire",
+          "summary": "Russian overnight strikes across Ukraine killed at least 10 people and wounded dozens more, including an 8-year-old girl, authorities said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "title": "On X",
+      "stories": [],
+      "posts": [
+        {
+          "id": "2135714874118349265",
+          "created_at": "2026-12-23T12:31:20.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Finnish Air Force Hornets downed a drone over Pihtipudas in central Finland at around 11:55 local time.\n\nThe drone is suspected of carrying explosives, foreign and security policy sources told Iltalehti.\n\nPolice are securing the site. No injuries or damage.",
+          "url": "https://x.com/Osint613/status/2135714874118349265",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135712882407194954",
+          "created_at": "2026-12-23T12:23:25.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "PM Eisenkot heads straight to the Kirya once he lands from the U.S.\n\nOn the schedule: a working meeting with the defense minister and several more meetings.\n\nPrime Minister's Office",
+          "url": "https://x.com/Osint613/status/2135712882407194954",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135712424837923310",
+          "created_at": "2026-12-23T12:21:36.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "An LNG tanker was hit by an unknown projectile in the Arabian Gulf. Crew safe. Damage assessment underway. No environmental impact.\n\nUKMTO https://t.co/JeWoKiq3Yj",
+          "url": "https://x.com/Osint613/status/2135712424837923310",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135711232179228850",
+          "created_at": "2026-12-23T12:16:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Lebanese Prime Minister: I have directed that more firmness be shown in dealing with rioters and that violators be prosecuted.",
+          "url": "https://x.com/Osint613/status/2135711232179228850",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135710783031967922",
+          "created_at": "2026-12-23T12:15:04.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A Lebanese Christian man named Elias is urging Israel to intervene against Hezbollah. In a message delivered in Hebrew, he accused the group of burning a Christmas tree in central Beirut and blocking access roads to Christian areas. He warned that the Lebanese army still cannot https://t.co/PQUaYaVP39",
+          "url": "https://x.com/Osint613/status/2135710783031967922",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135710013759078592",
+          "created_at": "2026-12-23T12:12:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "SpaceX brought in $14.6 billion of revenue last quarter. The New York Times now reports it's on track to buy about $250 billion of $NVDA chips next year, more than four times that amount every quarter. The $90 billion it held in cash and securities at the end of September doesn't https://t.co/HF7mI6fopk",
+          "url": "https://x.com/_Investinq/status/2135710013759078592",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135676771643355552",
+          "created_at": "2026-12-23T09:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THE EARLY BIRD WITH ED MARTIN https://t.co/ta0ZnNpDi2",
+          "url": "https://x.com/RealAmVoice/status/2135676771643355552",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135631519498817567",
+          "created_at": "2026-12-23T07:00:07.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "❤️ https://t.co/JvUbHb5Frv",
+          "url": "https://x.com/elonmusk/status/2135631519498817567",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135619095525732598",
+          "created_at": "2026-12-23T06:10:44.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Single eye.",
+          "url": "https://x.com/_The_Prophet__/status/2135619095525732598",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135616158548062688",
+          "created_at": "2026-12-23T05:59:04.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Tucker Qatarlson really wants @JDVance to be President.\n\nWe get it. \n\nHe’s not being too modest about his efforts to smear @PeteHegseth and @marcorubio ahead of 2028 and he’s also not being shy about who likely leaked this information to him, although I am sure it’s greatly https://t.co/txXcuoOtfe",
+          "url": "https://x.com/LauraLoomer/status/2135616158548062688",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135614304997069088",
+          "created_at": "2026-12-23T05:51:42.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Who is leaking to @TuckerCarlson? \n\nThere’s only a few people in these meetings, and by process of elimination, I think we can all take our guess as to who is leaking this information to Tucker. \n\nHow would Tucker know what happened in a private meeting at Mar a Lago today unless https://t.co/txXcuoOtfe",
+          "url": "https://x.com/LauraLoomer/status/2135614304997069088",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135605001473196380",
+          "created_at": "2026-12-23T05:14:44.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "FLASHBACK: Clint Eastwood ROASTED Obama https://t.co/7KB1u9xH54",
+          "url": "https://x.com/RealAmVoice/status/2135605001473196380",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135602127867445700",
+          "created_at": "2026-12-23T05:03:19.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Las Vegas gets an NBA expansion team, what should they call it? 🏀🎰\n\nLet’s hear your best team names in the comments!\n\n#NBA #LasVegas #Basketball #NBAExpansion #Sports https://t.co/niOrvNJ5Xo",
+          "url": "https://x.com/SportNState/status/2135602127867445700",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135598576046883120",
+          "created_at": "2026-12-23T04:49:12.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Even the young Pittsburgh fans have had enough. 😂\n\nPittsburgh sports fans never miss an opportunity.\n\n🎥: aceadams86 - IG\n\n#Steelers #MikeMcCarthy #Pittsburgh #Penguins #NFL https://t.co/R4azlcZdy9",
+          "url": "https://x.com/SportNState/status/2135598576046883120",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135591834386579509",
+          "created_at": "2026-12-23T04:22:25.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "It’s funny how @jamesfishback is attacking @JDVance’s wife Usha Vance @SLOTUS for being Indian and brown. \n\nDid you know that James Fishback is literally an anchor baby? His mother’s name is Aydee Fishback and she was born in Colombia. \n\nShe looks like a nice lady. \n\nI did some https://t.co/0Wf8TiB8Xl https://t.co/c5VA1g29cF",
+          "url": "https://x.com/LauraLoomer/status/2135591834386579509",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135587826494242823",
+          "created_at": "2026-12-23T04:06:29.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "One trip to Qatar and you already want to ban our dogs from public places. \n\nDisgusting. https://t.co/7B8z05EGQg",
+          "url": "https://x.com/LauraLoomer/status/2135587826494242823",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135583139443753251",
+          "created_at": "2026-12-23T03:47:52.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "No one was cooler than Clint Eastwood 🫡🇺🇸 https://t.co/Kn6j5RVjXf",
+          "url": "https://x.com/Outkick/status/2135583139443753251",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135579351756505221",
+          "created_at": "2026-12-23T03:32:49.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Ashton is making a fundamentally flawed assumption about where collective intelligence will accumulate.\n\nFor the last 25 years, software companies have benefited from an extraordinary arrangement. Their most sophisticated customers effectively performed a substantial portion of https://t.co/R0SVdqdJ9D",
+          "url": "https://x.com/_The_Prophet__/status/2135579351756505221",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135579313722339814",
+          "created_at": "2026-12-23T03:32:40.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "This is RSI\n\nIts about to go nova\n\nBusinesses are already collapsing\n\nThe water line is gone and we know what comes next https://t.co/gTIkcUG5Wz",
+          "url": "https://x.com/Timcast/status/2135579313722339814",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135574632245928119",
+          "created_at": "2026-12-23T03:14:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "21 times earnings down to about 17.\n\nThat's how much cheaper the S&amp;P 500 got this year, according to JPMorgan Private Bank's Stephen Parker, because earnings grew about 30% while the index was up only about 7.5%.\n\n\"You've got that valuation cushion that you haven't seen in a https://t.co/xNk8huQ6Fc",
+          "url": "https://x.com/_Investinq/status/2135574632245928119",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135572993548177819",
+          "created_at": "2026-12-23T03:07:33.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "He played the Man With No Name. There wasn't a soul in America who didn't know it.\nClint Eastwood was at the top of my bucket list forever. Kind. Smart. Brilliant. The cowboy was a role. The man was real.\nA piece of me went with him today, and a piece of the America I grew up in. https://t.co/h5vwlG3OLB",
+          "url": "https://x.com/glennbeck/status/2135572993548177819",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135570355758813405",
+          "created_at": "2026-12-23T02:57:04.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Beauchamp: I don't believe it. You killed five men and single-handed...Uh, that's a Spencer rifle, right?...Who, uh, who'd you kill first?...When confronted by superior numbers, an experienced gunfighter will always fire on the best shot first.\n\nWill: Is that so?\n\nBeauchamp: https://t.co/i8wvcySrXR",
+          "url": "https://x.com/_The_Prophet__/status/2135570355758813405",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135568945612775896",
+          "created_at": "2026-12-23T02:51:28.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "An American original. There will never be another quite like him.\n\nRIP Clint Eastwood. 🇺🇸 https://t.co/IUe7o8Dz8S",
+          "url": "https://x.com/Outkick/status/2135568945612775896",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135567485671751917",
+          "created_at": "2026-12-23T02:45:40.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "The US stock market is in its own league.\n\nTotal public equity market capitalization of the US stock market is up to $76.3 trillion.\n\nThis is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined.\n\nThis is also larger than the https://t.co/CqbdN2tOzI",
+          "url": "https://x.com/KobeissiLetter/status/2135567485671751917",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135565376411041851",
+          "created_at": "2026-12-23T02:37:17.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "This is really well said on Clint Eastwood. RIP. https://t.co/xbqPziumqX",
+          "url": "https://x.com/ClayTravis/status/2135565376411041851",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135564483364028808",
+          "created_at": "2026-12-23T02:33:44.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️RIP Clint Eastwood.\n\nThe man with no name.  https://t.co/714KPWSykf",
+          "url": "https://x.com/_The_Prophet__/status/2135564483364028808",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135563076351185127",
+          "created_at": "2026-12-23T02:28:08.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "SpaceX began with a Mariachi Band party https://t.co/rKDwtkAsMT",
+          "url": "https://x.com/elonmusk/status/2135563076351185127",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135562065960137127",
+          "created_at": "2026-12-23T02:24:08.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Doesn’t sound like the humans are fully in control https://t.co/XzO3RC9T7f",
+          "url": "https://x.com/elonmusk/status/2135562065960137127",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135558255011365032",
+          "created_at": "2026-12-23T02:08:59.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Wtf they doing at the Independence Bowl 😭 https://t.co/CeY7HjsU3d",
+          "url": "https://x.com/Outkick/status/2135558255011365032",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135555385947808186",
+          "created_at": "2026-12-23T01:57:35.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "REMEMBERING AN AMERICAN ICON: CLINT EASTWOOD\n\nThe @lfs6b crew reacts to the breaking news that legendary actor, director, and filmmaker Clint Eastwood has passed away at 96.\n\nVincent Butta reflects on Eastwood’s extraordinary career, from his iconic Westerns and Dirty Harry films https://t.co/6oIDQSRs4O",
+          "url": "https://x.com/RealAmVoice/status/2135555385947808186",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135555043671540001",
+          "created_at": "2026-12-23T01:56:13.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s.\n\nThis also marks their 3rd consecutive YoY increase of at least +20.0%.\n\nMoM, the US Import Price Index https://t.co/dVovgQpqy2",
+          "url": "https://x.com/KobeissiLetter/status/2135555043671540001",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135553493704606092",
+          "created_at": "2026-12-23T01:50:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "A January rate hike would be an awkward one to explain.\n\nNovember CPI already fell 0.1%, and Wharton's Jeremy Siegel thinks December's reading will \"very likely\" be negative too.\n\n\"I sometimes think about how is Donald Trump going to react to that. Two consecutive negative CPIs https://t.co/dZOsHAm3ff",
+          "url": "https://x.com/_Investinq/status/2135553493704606092",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135553165613572327",
+          "created_at": "2026-12-23T01:48:45.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "“Steelers fire Mike McCarthy.”\n\nAaron Rodgers won the war 😭 https://t.co/NneouGsEOC",
+          "url": "https://x.com/Outkick/status/2135553165613572327",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135552442112549327",
+          "created_at": "2026-12-23T01:45:53.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: HOLLYWOOD LEGEND CLINT EASTWOOD DEAD AT 96\n\nLegendary actor and Oscar-winning filmmaker Clint Eastwood has died at the age of 96, according to The New York Times. https://t.co/liFeGIQi2H",
+          "url": "https://x.com/RealAmVoice/status/2135552442112549327",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135550999762960481",
+          "created_at": "2026-12-23T01:40:09.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "My life is just a cycle of people hating me for uncovering things I’m not supposed to uncover or talk about. \n\nLiterally hated by people for making life uncomfortable for those with something to hide.\n\nAnd then of course I’m always proven right…\n\nWash, rinse, repeat. https://t.co/T5EXCUXKCP",
+          "url": "https://x.com/LauraLoomer/status/2135550999762960481",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135549533555662937",
+          "created_at": "2026-12-23T01:34:20.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "2027 will be super weird https://t.co/kLNZnYLrOG",
+          "url": "https://x.com/elonmusk/status/2135549533555662937",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135549384129749079",
+          "created_at": "2026-12-23T01:33:44.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Ordinarily, we think of causality as moving from the past into the present and from the present into the future.\n\nBut an intelligent being possesses the extraordinary capacity to construct a representation of a future that does not yet exist and allow that representation to",
+          "url": "https://x.com/_The_Prophet__/status/2135549384129749079",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135547334117527674",
+          "created_at": "2026-12-23T01:25:35.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Argentina’s President Javier Milei MOCKING the Left during a session in Congress today. https://t.co/cA180JuZLh",
+          "url": "https://x.com/RealAmVoice/status/2135547334117527674",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135546254189007310",
+          "created_at": "2026-12-23T01:21:18.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Guy on the right is fighting for his life  https://t.co/aUjemLAE35",
+          "url": "https://x.com/Outkick/status/2135546254189007310",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135540906514341890",
+          "created_at": "2026-12-23T01:00:03.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "EXPOSING The Nigerian Christian GENOCIDE\n\nw/ @realTateBrown @MikeArnoldTruth @KellenPDL https://t.co/HLF94YEx7G",
+          "url": "https://x.com/Timcast/status/2135540906514341890",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135537119539978420",
+          "created_at": "2026-12-23T00:45:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "The American Psychiatric Association found that 41% of Americans are expecting more stress this holiday season. Last year, it was 28%.\n\nAnd when they asked what people were most worried about, the number one answer was grief. Nearly a third said they were worried about being https://t.co/YUgIG8zQfU",
+          "url": "https://x.com/glennbeck/status/2135537119539978420",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135531470689296507",
+          "created_at": "2026-12-23T00:22:33.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "This is WILD\n\nHe used AI to add a gunman during a lockdown and got a felony charge.\n\nBut this is a free speech question\n\nHe never made anything threats, he made a picture.\n\nWhat do you think? Criminal or not? https://t.co/EWlcuzZ3Yu",
+          "url": "https://x.com/Timcast/status/2135531470689296507",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135530920094405045",
+          "created_at": "2026-12-23T00:20:22.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Markets are a game of expectations versus reality.\n\n\"In a matter of months, markets went from pricing in near-perfection for the AI Revolution to questioning its economic viability, without a proportionate deterioration in fundamentals,\" - @TKL_Adam to @SullyCNBC.\n\nWe believe https://t.co/5ARBSnKbTQ",
+          "url": "https://x.com/KobeissiLetter/status/2135530920094405045",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135525315749589160",
+          "created_at": "2026-12-22T23:58:06.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Last week everyone was talking about the death cross. Jim Cramer was watching a different signal.\n\nThe S&amp;P short-range oscillator, which he has used for decades, fell below minus 6 last Tuesday, deep into oversold territory.\n\n\"We've seen that level three times this year, and all https://t.co/7SVVGnyBHK",
+          "url": "https://x.com/_Investinq/status/2135525315749589160",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135522019693183195",
+          "created_at": "2026-12-22T23:45:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "My advice to Braylon Staley is simple: Use this failure as fuel. Work harder than anybody else to ensure that the next time you're in that situation, you deliver. Don't allow one mistake to define your career. https://t.co/dRXFpx3aRQ",
+          "url": "https://x.com/ClayTravis/status/2135522019693183195",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135521748183547919",
+          "created_at": "2026-12-22T23:43:55.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "I recently got a letter from a dad who couldn’t afford a tree this Christmas, and for the first time in his life, he actually considered that his family would be better off with a life insurance payout than with him.\n\nThat hit me. I know what that feeling can do to a man. I've https://t.co/GEH3TK1Km4",
+          "url": "https://x.com/glennbeck/status/2135521748183547919",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135519259132326344",
+          "created_at": "2026-12-22T23:34:02.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "This means players will now have to be very strategic about when they elect to transfer. It also incentivizes graduating early. Given athletes are on campus all year graduating in three years is easy to do if you commit to it. Smart to encourage this with another “free” transfer.",
+          "url": "https://x.com/ClayTravis/status/2135519259132326344",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135518815987564820",
+          "created_at": "2026-12-22T23:32:16.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Big news in college athletics: all players transferring this year will be using their one time free transfer. Once you use your “free” transfer you can only transfer again without sitting out if you graduate or head coach leaves. Sanity!No more five teams in five years.",
+          "url": "https://x.com/ClayTravis/status/2135518815987564820",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135517130615595143",
+          "created_at": "2026-12-22T23:25:34.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "🇺🇸🇺🇸 https://t.co/1LMuAqxbG4",
+          "url": "https://x.com/elonmusk/status/2135517130615595143",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135516885139513853",
+          "created_at": "2026-12-22T23:24:36.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Americans are shopping online more than ever:\n\nUS nonstore retail sales surged +11.7% YoY in November, to a record $128.9 billion.\n\nThis marks the largest YoY increase since July 2022, and the 2nd-largest since April 2021.\n\nSince 2020, nonstore retail sales have more than https://t.co/cOBfnb7R2t",
+          "url": "https://x.com/KobeissiLetter/status/2135516885139513853",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135515728266596400",
+          "created_at": "2026-12-22T23:20:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Patrick Mahomes is not the same quarterback right now, and I think it's time to remove the Kansas City Chiefs from the list of Super Bowl contenders. I think this is finally the Buffalo Bills' year. https://t.co/LZGpgTF5nq",
+          "url": "https://x.com/ClayTravis/status/2135515728266596400",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135504649251881067",
+          "created_at": "2026-12-22T22:35:58.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Santa Clay is here with 8 winners for Christmas Eve, Christmas Day and the rest of Week 16 on @HardRockBet 🎅\nhttps://t.co/KC16kcwM5F",
+          "url": "https://x.com/SportNState/status/2135504649251881067",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135504132324651428",
+          "created_at": "2026-12-22T22:33:55.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as $365 million worth of levered positions are liquidated in 4 hours. https://t.co/u7fZiAiKKt",
+          "url": "https://x.com/KobeissiLetter/status/2135504132324651428",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135501641197781130",
+          "created_at": "2026-12-22T22:24:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Nine of the S&amp;P 500's 11 sectors rose today, and the index still snapped its longest winning streak since October.\n\nTech was the reason. The S&amp;P 500 slipped 0.42% to 7,318.07, the Nasdaq Composite lost 1.08% to 24,745.98 and the Dow was basically flat at 49,781.23.\n\n$NVDA fell https://t.co/NVFdPuvSsD",
+          "url": "https://x.com/_Investinq/status/2135501641197781130",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135491927021932996",
+          "created_at": "2026-12-22T21:45:25.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Humanity now has a fully reusable rocket.\n \nStarship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary → https://t.co/nMgQ5gtfUi https://t.co/GisEzMkHH4",
+          "url": "https://x.com/SpaceX/status/2135491927021932996",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135481588263637300",
+          "created_at": "2026-12-22T21:04:20.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Has the Chiefs Kingdom Fallen?🤔\n\nJoin @kellyinvegas @ArielEpstein &amp; @JoeRaineri as they debate the Chiefs’ standing, as well as the NFL playoff picture on @HardRockBet  https://t.co/q7bDpci70i",
+          "url": "https://x.com/SportNState/status/2135481588263637300",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135479579758223748",
+          "created_at": "2026-12-22T20:56:21.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "What a fucking time to be alive... https://t.co/tKPADP5BoK",
+          "url": "https://x.com/Timcast/status/2135479579758223748",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135469913674592474",
+          "created_at": "2026-12-22T20:17:57.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "We've been told the strong man is the one at the head of the table, the one who never has to get up. \n\nBut this Christmas, we celebrate the birth of a man who did the opposite. He left the head of the table to become a servant to all who would let him.\n\nFor centuries, the English https://t.co/oDLNFkYu4Q",
+          "url": "https://x.com/glennbeck/status/2135469913674592474",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135465466676355327",
+          "created_at": "2026-12-22T20:00:16.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Tennessee fans are still feeling the brutal sting of the Rocky Drop.\n\nThe aftermath from the Vols’ early postseason exit continues, writes @markjburns88.\nhttps://t.co/Ew1jeuSlI3",
+          "url": "https://x.com/SportNState/status/2135465466676355327",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135462210201907359",
+          "created_at": "2026-12-22T19:47:20.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the entire SpaceX team!",
+          "url": "https://x.com/SpaceX/status/2135462210201907359",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135462114399494413",
+          "created_at": "2026-12-22T19:46:57.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Mechazilla catches Starship! https://t.co/LkOmRfawyQ",
+          "url": "https://x.com/SpaceX/status/2135462114399494413",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135461413741011085",
+          "created_at": "2026-12-22T19:44:10.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship is executing a banking maneuver and final approach as it returns to Starbase for a catch https://t.co/mFplzYBnoM",
+          "url": "https://x.com/SpaceX/status/2135461413741011085",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135456917824696570",
+          "created_at": "2026-12-22T19:26:18.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Starship is reentering Earth’s atmosphere https://t.co/jqgkNmItvK",
+          "url": "https://x.com/SpaceX/status/2135456917824696570",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135423547820380379",
+          "created_at": "2026-12-22T17:13:42.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "It will never happen\n\nThe warnings we shared fell on deaf ears due to human constraints. \n\nHumans cannot react to threats it cannot perceive.\n\nBy the the time huma ity recognized the threat the system was in full blown RSI.\n\nNow democrats will try to advance legislation that will https://t.co/QqVfksrZ6u",
+          "url": "https://x.com/Timcast/status/2135423547820380379",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135097781551542527",
+          "created_at": "2026-12-21T19:39:13.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our",
+          "url": "https://x.com/MattWalshBlog/status/2135097781551542527",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133730383401476141",
+          "created_at": "2026-12-18T01:05:40.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892\n\nhttps://t.co/PMHs9hZAbj",
+          "url": "https://x.com/MattWalshBlog/status/2133730383401476141",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133728331485135155",
+          "created_at": "2026-12-18T00:57:31.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Very important point here https://t.co/TMRWjskLag",
+          "url": "https://x.com/MattWalshBlog/status/2133728331485135155",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133331884071346516",
+          "created_at": "2026-12-16T22:42:11.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the",
+          "url": "https://x.com/MattWalshBlog/status/2133331884071346516",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133330033582149716",
+          "created_at": "2026-12-16T22:34:50.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "The world is a safer place without this raging lunatic in it. This is perhaps one of the most clearly justified shootings we’ve seen on video in years. https://t.co/jhgekr8xDA",
+          "url": "https://x.com/MattWalshBlog/status/2133330033582149716",
+          "verified": true,
+          "verified_type": "blue"
         }
       ]
     },
@@ -84,6 +781,12 @@
           "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
         },
         {
+          "headline": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+          "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/"
+        },
+        {
           "headline": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
           "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
           "source": "NPR",
@@ -94,12 +797,6 @@
           "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/"
-        },
-        {
-          "headline": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
-          "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/"
         },
         {
           "headline": "Kansas governor pardons former mayor who voted as a noncitizen",
@@ -150,12 +847,6 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Survey: Will the Lions beat the Giants in Week 16?",
-          "summary": "Nov 23, 2025; Detroit, Michigan, USA; Detroit Lions running back Jahmyr Gibbs (0) runs the ball for a touchdown in over time against the New York Giants at Ford Field. Mandatory Credit: Lon Horwedel-Imagn Images | IMAGN IMAGES via Reuters Connect Throughout the season, SB Nation will host NFL fan surveys, sponsored by FanDuel Sportsbook .",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/survey-lions-beat-giants-week-120000460.html"
-        },
-        {
           "headline": "Stars beat Flames 5-2 but lose top scorer Jason Robertson to injury",
           "summary": "Jason Robertson scored his team-high 19th goal for Dallas but left late in the first period with a lower-body injury before the Stars beat the Calgary Flames 5-2",
           "source": "ABC News",
@@ -178,6 +869,12 @@
           "summary": "Hanif Abdurraqib, the recipient of a MacArthur \"genius grant,\" said he just wants to be known as a good neighbor. He spent periods of his youth incarcerated and living on the streets in Ohio.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/22/nx-s1-5108721-e1/genius-grant-winner-hanif-abdurraqib-talks-about-his-journey-on-wild-card"
+        },
+        {
+          "headline": "Trey Campbell scores 16, passes 1,600 career points as Utah beats Southern Utah 68-58",
+          "summary": "Trey Campbell scored 16 points and reached 1,600 for his career as Utah pulled away late for a 68-58 victory over Southern Utah on Tuesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/trey-campbell-scores-16-passes-1600-career-points-139139763"
         }
       ]
     },
@@ -240,16 +937,16 @@
           "url": "https://www.hollywoodreporter.com/lists/international-series-binge-watch-holidays-2026-2027/"
         },
         {
+          "headline": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+          "summary": "Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series “Alliance” and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/"
+        },
+        {
           "headline": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
           "summary": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to Spaghetti Westerns and Dirty Harry films to become one of the rare Hollywood actor-directors worthy of the word “iconic,” died today. He was 96-years-old.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/"
-        },
-        {
-          "headline": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery",
-          "summary": "All those cigarettes in “Mad Men” may not have been real, but Don Draper’s fictional nicotine addiction still took a toll on Jon Hamm’s body. “By 2013, I had shredded my voice from all the smoking, that I had vocal cord surgery,” Hamm told Brian Williams on his Netflix podcast “We’re Back!” Hamm said the […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/"
         }
       ]
     },
@@ -294,22 +991,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
-          "summary": "Charli xcx ’s soundtrack to Wuthering Heights is producing some unexpected drama, as Sky Ferreira renews claims that its song “Chains of Love” leans heavily on one of her own, earlier works without attribution. Both artists bring receipts.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/"
+          "headline": "Charli xcx Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+          "summary": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/"
         },
         {
           "headline": "Gone But Not Forgotten: Musicians We Lost in 2026",
           "summary": "January 2026 started off with a cold, hard fact: Death is inevitable. The first major musician death to make the news this year was that of Jim McBride, the Nashville Songwriter Hall of Fame artist known for penning country hits alongside Alan Jackson; he died days into the new year on Jan.",
           "source": "Billboard",
           "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/"
-        },
-        {
-          "headline": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
-          "summary": "The star discussed his June 2024 stop in Apple TV documentary Timberlake",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/"
         },
         {
           "headline": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
@@ -322,9 +1013,15 @@
           "summary": "The three-track FC vs. KP is out now",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/"
+        },
+        {
+          "headline": "NPR's Stephen Thompson shares his list of underappreciated Christmas songs",
+          "summary": "NPR's Steve Inskeep chats with music reporter and Pop Culture Happy Hour co-host Stephen Thompson about his playlist of underappreciated Christmas tunes.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6074065/nprs-stephen-thompson-shares-his-list-of-underappreciated-christmas-songs"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-23T07:11:48-05:00"
+  "updatedAt": "2026-12-23T07:46:56-05:00"
 }
