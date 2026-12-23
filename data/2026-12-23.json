@@ -6,16 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Claude is refusing to do a ton of math now",
+          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        },
+        {
           "headline": "Friend’s AI pendant is now $999 per month",
           "summary": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-        },
-        {
-          "headline": "This $99 phone has a vibe-codable OS",
-          "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
         },
         {
           "headline": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "SpaceX pulls off historic double-catch of Starship rocket",
-          "summary": "SpaceX made the first full recovery of an orbit-class vehicle on Tuesday with its catch of a Starship rocket following Monday's recovery of its booster. Meanwhile, NASA is dealing with a cooling system issue at the International Space Station.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/spacex-pulls-off-historic-double-catch-of-starship-rocket/"
+          "headline": "Pet owners given more information on vet costs as reforms kick in",
+          "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Trump defends apparent deal for Red Cross site, says it would be good for White House expansion",
-          "summary": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports.",
+          "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
+          "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/trump-defends-apparent-deal-for-red-cross-site-says-it-would-be-good-for-white-house-expansion/"
+          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+        },
+        {
+          "headline": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+          "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
         },
         {
           "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
@@ -64,12 +70,6 @@
           "summary": "Nearly two years after the Trump administration froze funding for some of NIH's cancer research efforts, ABC News examines the cuts' painful legacy.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/minute-counts-administrations-cancer-research-cuts-left-dire/story?id=138984325"
-        },
-        {
-          "headline": "Mother of Henry Nowak's killer refused major deportation appeal",
-          "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135755938371920142",
+          "created_at": "2026-12-23T15:14:30.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Kyiv's busy Podilsky Bridge was hit by a Russian missile. At least 5 people are dead.\n\nDrones and missiles have pounded civilian sites across the capital for hours. https://t.co/xlaWPkcrFK",
+          "url": "https://x.com/Osint613/status/2135755938371920142",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135754520244236525",
+          "created_at": "2026-12-23T15:08:52.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Sport &amp; State’s @ByJasonFoster is a Baseball Hall of Fame Voter ⚾️\n\nHere’s his ballot for the class of 2027: https://t.co/HBpxljSJRc",
+          "url": "https://x.com/SportNState/status/2135754520244236525",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135754306737553578",
+          "created_at": "2026-12-23T15:08:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Economists expected companies to order more equipment in November. Core capital goods orders, a stand-in for business investment, fell 1.5% instead, the biggest monthly drop since February 2023. Machinery was down 2% and computers 2.7%.\n\nI wouldn't call it a capex bust, because https://t.co/zZkEUxWWmf",
+          "url": "https://x.com/_Investinq/status/2135754306737553578",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135754301100167416",
+          "created_at": "2026-12-23T15:08:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Non-dealer net long positioning in US equity futures is up to a record $371 billion.\n\nThis measure captures asset managers, hedge funds, Commodity Trading Advisors (CTAs), and other institutional investors.\n\nOver the last 6 weeks, net long positioning in US equity https://t.co/759hAwnDKF",
+          "url": "https://x.com/KobeissiLetter/status/2135754301100167416",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135753143044427846",
+          "created_at": "2026-12-23T15:03:24.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "On the strikes hitting regime targets in Iraq and Iran, Ebrahim Azizi, Chairman of the National Security Committee in Iran's parliament:\n\n\"The resistance has survived more difficult days than these. The resistance is not an organization. It lives in the hearts of the Iraqis,",
+          "url": "https://x.com/Osint613/status/2135753143044427846",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135752437176598676",
+          "created_at": "2026-12-23T15:00:36.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Northern Lebanon's new Qlayaat airport launched its first commercial flight, bound for Egypt.\n\nHezbollah and its allies opposed the airport's opening. The road leading to it is named after Nawaf Salam, Lebanon's prime minister and a judge.\n\nAt Beirut's airport, passengers have https://t.co/xgsCk4VeH4",
+          "url": "https://x.com/Osint613/status/2135752437176598676",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135751498965327938",
+          "created_at": "2026-12-23T14:56:52.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Following this morning's escalation of Hezbollah protests in Beirut, Lebanese Prime Minister Nawaf Salam issued new orders to the country's security establishment.\n\nProtesters are to be strictly prosecuted before the competent judicial authority. Security forces were instructed",
+          "url": "https://x.com/Osint613/status/2135751498965327938",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135751095209103540",
+          "created_at": "2026-12-23T14:55:16.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Washington and Colorado voters approved girls' sports protections. Judges blocked them. \n\nNow California and Oregon are watching closely.\nhttps://t.co/dFB3zXgq13",
+          "url": "https://x.com/Outkick/status/2135751095209103540",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135749963531403646",
+          "created_at": "2026-12-23T14:50:46.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "JUST IN: Weapons depot near an Iraqi Air Force base hit by another U.S. airstrike today, per Iraqi reports.\n\nN12 https://t.co/o2uXCu4uHt",
+          "url": "https://x.com/Osint613/status/2135749963531403646",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135749671058395200",
+          "created_at": "2026-12-23T14:49:36.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "CLINT EASTWOOD WASN’T HAVING IT WITH CALIFORNIA’S COVID MASK RULES!\n\nIn this throwback video from the COVID era, the Hollywood legend is seen going about his business without a mask as the person filming points out the $100 fines for violating mask rules.\n\n“Mr. Eastwood said no,",
+          "url": "https://x.com/RealAmVoice/status/2135749671058395200",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2135747421535719808",
           "created_at": "2026-12-23T14:40:40.000Z",
@@ -105,16 +205,6 @@
           "author_handle": "_Investinq",
           "text": "SpaceX just caught the whole rocket.\n\nBooster on Monday, ship on Tuesday, a little over 22 hours apart. No orbital rocket had ever been recovered in full before.\n\n\"There it is. The Holy Grail.\"\n\n$SPCX closed down 0.9% on Tuesday anyway.\n\nThat reaction makes some sense. Catching https://t.co/9Nw2An5hUH",
           "url": "https://x.com/_Investinq/status/2135746781426405600",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135746672437362932",
-          "created_at": "2026-12-23T14:37:41.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Finland. The site where a drone or missile was shot down. https://t.co/yxIuuzzdbr https://t.co/CAIojhnT4K",
-          "url": "https://x.com/Osint613/status/2135746672437362932",
           "verified": true,
           "verified_type": "blue"
         },
@@ -149,16 +239,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135743130989425144",
-          "created_at": "2026-12-23T14:23:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Finnish Air Force: A single flying object that entered Finnish airspace from the east was shot down. It was probably a drone or a missile.\n\nNo risk to civilians and no military threat to Finland. The Air Force won't comment on its country of origin. https://t.co/DPDYt1JVM0",
-          "url": "https://x.com/Osint613/status/2135743130989425144",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135742198507343901",
           "created_at": "2026-12-23T14:19:54.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -185,16 +265,6 @@
           "author_handle": "LauraLoomer",
           "text": "Tucker Qatarlson has been deployed to tarnish the reputations of both @PeteHegseth and @marcorubio ahead of 2028, for obvious reasons of course.\n\nTucker wants JD to be President and feels that he needs to spread foreign conspiracy theories that appeal to the Jew obsessed Islamic https://t.co/4fj7lqGcK5",
           "url": "https://x.com/LauraLoomer/status/2135741821137359078",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135739555072393664",
-          "created_at": "2026-12-23T14:09:24.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A Lebanese Army officer, hoisted onto the shoulders of cheering Hezbollah rioters.\n\nHis troops never moved to reopen the blocked roads. https://t.co/q2BpDg4kFb",
-          "url": "https://x.com/Osint613/status/2135739555072393664",
           "verified": true,
           "verified_type": "blue"
         },
@@ -235,36 +305,6 @@
           "author_handle": "RealAmVoice",
           "text": "HEGSETH FIRES BACK AT TUCKER CARLSON OVER EXPLOSIVE WAR AND BRIBERY ALLEGATIONS: “A SHAMELESS SMEAR!”\n\nTucker Carlson claims @SecWar Pete Hegseth is aggressively pushing to destroy Iran’s civilian energy infrastructure within the next ten days, alleging that VP JD Vance opposes https://t.co/lsrrrqpNV3",
           "url": "https://x.com/RealAmVoice/status/2135736385063510445",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135736090187436223",
-          "created_at": "2026-12-23T13:55:38.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Britain has declared Iran's detention of two British citizens arbitrary.\n\nThe couple was on a trip around the world when Iran arrested them while they traveled in the country in 2025. Both are now serving 10-year prison sentences in Iran on espionage charges, which they deny.",
-          "url": "https://x.com/Osint613/status/2135736090187436223",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135735633780064542",
-          "created_at": "2026-12-23T13:53:49.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A Kuwaiti citizen affiliated with ISIS was arrested before carrying out a terror plot. His target was religious events of one sect.\n\nThe suspect had received training to carry out terrorist acts. He has been referred to the competent authorities.\n\nKuwait's Interior Ministry",
-          "url": "https://x.com/Osint613/status/2135735633780064542",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135733576788320692",
-          "created_at": "2026-12-23T13:45:39.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "25,000 REPORTS A DAY: SEN. RON JOHNSON ACCUSES FEDS OF CONCEALING COVID VACCINE SAFETY CONCERNS!\n\nNewly released testimony and subpoenaed documents reveal that federal safety monitoring systems were overwhelmed with more than 25,000 adverse event reports per day during the COVID https://t.co/tCDS896GBZ",
-          "url": "https://x.com/RealAmVoice/status/2135733576788320692",
           "verified": true,
           "verified_type": "business"
         },
@@ -319,16 +359,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135710013759078592",
-          "created_at": "2026-12-23T12:12:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "SpaceX brought in $14.6 billion of revenue last quarter. The New York Times now reports it's on track to buy about $250 billion of $NVDA chips next year, more than four times that amount every quarter. The $90 billion it held in cash and securities at the end of September doesn't https://t.co/HF7mI6fopk",
-          "url": "https://x.com/_Investinq/status/2135710013759078592",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135631519498817567",
           "created_at": "2026-12-23T07:00:07.000Z",
           "author_name": "Elon Musk",
@@ -365,16 +395,6 @@
           "author_handle": "SportNState",
           "text": "Las Vegas gets an NBA expansion team, what should they call it? 🏀🎰\n\nLet’s hear your best team names in the comments!\n\n#NBA #LasVegas #Basketball #NBAExpansion #Sports https://t.co/niOrvNJ5Xo",
           "url": "https://x.com/SportNState/status/2135602127867445700",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135598576046883120",
-          "created_at": "2026-12-23T04:49:12.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Even the young Pittsburgh fans have had enough. 😂\n\nPittsburgh sports fans never miss an opportunity.\n\n🎥: aceadams86 - IG\n\n#Steelers #MikeMcCarthy #Pittsburgh #Penguins #NFL https://t.co/R4azlcZdy9",
-          "url": "https://x.com/SportNState/status/2135598576046883120",
           "verified": true,
           "verified_type": "blue"
         },
@@ -509,16 +529,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135553165613572327",
-          "created_at": "2026-12-23T01:48:45.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“Steelers fire Mike McCarthy.”\n\nAaron Rodgers won the war 😭 https://t.co/NneouGsEOC",
-          "url": "https://x.com/Outkick/status/2135553165613572327",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135549533555662937",
           "created_at": "2026-12-23T01:34:20.000Z",
           "author_name": "Elon Musk",
@@ -567,16 +577,6 @@
           "url": "https://x.com/Timcast/status/2135531470689296507",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135530920094405045",
-          "created_at": "2026-12-23T00:20:22.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Markets are a game of expectations versus reality.\n\n\"In a matter of months, markets went from pricing in near-perfection for the AI Revolution to questioning its economic viability, without a proportionate deterioration in fundamentals,\" - @TKL_Adam to @SullyCNBC.\n\nWe believe https://t.co/5ARBSnKbTQ",
-          "url": "https://x.com/KobeissiLetter/status/2135530920094405045",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135522019693183195",
@@ -775,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "ICE fires officer who fatally shot man in Maine",
-          "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/"
-        },
-        {
           "headline": "How 2028 hopefuls are laying the groundwork for White House bids",
           "summary": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/"
+        },
+        {
+          "headline": "ICE fires officer who fatally shot man in Maine",
+          "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/"
         },
         {
           "headline": "Democrats who campaigned on affordability lay out 2027 plans on wages and housing",
@@ -811,16 +811,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-          "summary": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
+          "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html"
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
         },
         {
-          "headline": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-          "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+          "headline": "Republicans are losing faith in the economy under Trump, surveys show",
+          "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+          "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
         },
         {
           "headline": "China fines Japanese companies over exports of critical mineral for military technology",
@@ -847,16 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Interesting stat that ties the LA Lakers' 23-6 start that ties them to former championship team emerges",
-          "summary": "Photo by Sean M. Haffey/Getty Images The Los Angeles Lakers have gotten off to a flying start and are second in the Western Conference, holding a 23-6 record.",
+          "headline": "5 keys to an Eagles win over the Texans on Christmas Eve",
+          "summary": "It was too little and too late, it seems. Yet it still provided an impressive watch.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/interesting-stat-ties-la-lakers-143214382.html"
-        },
-        {
-          "headline": "'Doing it there was very pleasing': Smriti Mandhana after India score 378/5 in 154-run win over South Africa",
-          "summary": "NEW DELHI: India captain Smriti Mandhana has revealed that the team wanted to adopt a more attacking batting approach and regularly post totals above 340-350 runs in ODIs. Her comments came after India completed a 3-0 series whitewash against South Africa with a 154-run victory in the final match at Mangaung Oval.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/doing-very-pleasing-smriti-mandhana-142400852.html"
+          "url": "https://sports.yahoo.com/nfl/articles/5-keys-eagles-win-over-150424304.html"
         },
         {
           "headline": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
@@ -865,16 +859,22 @@
           "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/"
         },
         {
-          "headline": "Stars beat Flames 5-2 but lose top scorer Jason Robertson to injury",
-          "summary": "Jason Robertson scored his team-high 19th goal for Dallas but left late in the first period with a lower-body injury before the Stars beat the Calgary Flames 5-2",
+          "headline": "Geyse Ferreira stars as Club América clinches back-to-back Mexican women's soccer titles",
+          "summary": "Former Manchester United striker Geyse Ferreira scored a goal and assisted on another to help Club América draw 3-3 with Monterrey",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/stars-beat-flames-5-2-lose-top-scorer-139139497"
+          "url": "https://abcnews.com/Sports/wireStory/geyse-ferreira-stars-club-amrica-clinches-back-back-139140280"
         },
         {
-          "headline": "Scheifele scores shootout winner in 1,000th game with Jets in 3-2 victory over Predators",
-          "summary": "Mark Scheifele scored the shootout winner in his 1,000th game with Winnipeg, and the Jets beat the Nashville Predators 3-2 on Tuesday night",
+          "headline": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
+          "summary": "Kiefer Sherwood scored two goals, including the go-ahead score late in the second period, and Macklin Celebrini extended his scoring streak to 13 games as the San Jose Sharks beat the Seattle Kraken 5-2 on Tuesday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/scheifele-scores-shootout-winner-1000th-game-jets-3-139139586"
+          "url": "https://abcnews.com/Sports/wireStory/sherwood-scores-goals-sharks-beat-kraken-5-2-139140739"
+        },
+        {
+          "headline": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
+          "summary": "Lazio defeated Inter 2-1 to win the Supercoppa Italiana, highlighting Gattuso's return to the elite ranks of Italian soccer",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/"
         }
       ]
     },
@@ -883,34 +883,34 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "“Clint and Me”: Surprising Close Encounters With a Down-to-Earth Hollywood Legend",
+          "summary": "A former Reporter recounts his early run-ins with the big screen icon in this feature originally published in 1993.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-reporter-1980s-1236783069/"
+        },
+        {
+          "headline": "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+          "summary": "There’s a lot of full moon but precious little light in “Werwulf,” a heavy obsidian slab of creature horror that sees Robert Eggers valiantly testing the limits of what he can make and break with major studio money, and pushing his luck with audiences just a little further than that. Like his 2024 hit “Nosferatu,” […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/reviews/werwulf-review-1236983535/"
+        },
+        {
+          "headline": "How the British Royal Family Is Stealing Harry and Meghan’s TV Crown With a New Streaming Push",
+          "summary": "At Windsor Castle in January after the world premiere of “Finding Harmony,” King Charles’ environmentalism-focused doc feature for Prime Video, the British monarch told Variety it had been “absolutely awful” to see himself on the big screen. Clearly, it hadn’t been all that awful.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/global/british-royal-family-is-stealing-harry-and-meghan-tv-crown-1236983276/"
+        },
+        {
           "headline": "Curry Barker’s ‘Anything But Ghosts’ Trailer Reveals First Footage of Horror Comedy With Cooper Tomlinson, Bryce Dallas Howard, Aaron Paul",
           "summary": "The 27-year-old filmmaker behind the breakout hit 'Obsession' also co-writes and stars alongside Tomlinson in the Focus Features and Blumhouse movie, which hits theaters May 7, 2027.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/anything-but-ghosts-trailer-curry-barker-1236782632/"
         },
         {
-          "headline": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
-          "summary": "With the winding 24-minute opening shot of “Gondhal,” director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The filmmaker wields movement like a ritual, as political and spiritual dimensions emerge from beneath unsuspecting surfaces, turning this…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/gondhal-review-1236976010/"
-        },
-        {
-          "headline": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
-          "summary": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/"
-        },
-        {
           "headline": "'Artificial' screenwriter says he wants to combat public denial about AI",
           "summary": "After his friend, a scientist at OpenAI, showed him an early iteration of the technology, Simon Rich channeled his awe and fear into Artificial . Rich has also written for SNL .",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/22/nx-s1-6088768/artificial-simon-rich"
-        },
-        {
-          "headline": "How one writer found his calling in Hallmark holiday films",
-          "summary": "NPR's Leila Fadel speaks with television writer Zac Hug, who wrote 20 Hallmark holiday films, including \"Road to Christmas,\" \"Matching Hearts\" and \"Ghosts of Christmas Always.\"",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6069891/how-one-writer-found-his-calling-in-hallmark-holiday-films"
         }
       ]
     },
@@ -918,6 +918,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "Heidi Klum Joins ‘Germany’s Got Talent’ for Netflix Europe",
+          "summary": "Heidi Klum is joining a German version of “America’s Got Talent” for Netflix. “Germany’s Got Talent” is set to be available on Netflix in Germany, Austria and Switzerland, the three regions from which it also seeks to recruit “the best talent… to a very special stage.” Casting is open now for the show.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/global/heidi-klum-germanys-got-talent-netflix-1236983686/"
+        },
         {
           "headline": "Spain Joins Ireland, Netherlands in Eurovision Boycott",
           "summary": "Spanish state broadcaster RTVE said it will not take part in the popular pan-European song contest in protest over Israel’s participation.",
@@ -929,12 +935,6 @@
           "summary": "The BBC has filed an appeal to the UN after saying it has been branded a “military target” by the Iranian regime. The filing to UN Special Rapporteurs also comes amid renewed threats to BBC News Persian journalists, the broadcaster said.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/"
-        },
-        {
-          "headline": "Netflix Greenlights German Version Of ‘Got Talent’ & Recruits Former ‘America’s Got Talent’ Judge Heidi Klum",
-          "summary": "EXCLUSIVE: Netflix has confirmed that Heidi Klum will be a judge on the German version of Got Talent, which it has picked up from local network RTL after almost 20 years. The streamer is now openly recruiting contestants for the next series, which will be shown across Germany, Austria and Switzerland next year.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/netflix-germanys-got-talent-heidi-klum-agt-fremantle-1237257208/"
         },
         {
           "headline": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T09:43:40-05:00"
+  "updatedAt": "2026-12-23T10:17:17-05:00"
 }
