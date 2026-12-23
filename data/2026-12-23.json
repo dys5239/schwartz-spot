@@ -6,16 +6,16 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+        },
+        {
           "headline": "AI brain devices could enable \"mental surveillance,\" experts warn",
           "summary": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain interface technology.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/"
-        },
-        {
-          "headline": "Claude is refusing to do a ton of math now",
-          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
         },
         {
           "headline": "Friend’s AI pendant is now $999 per month",
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "A timeline of the Karen Read case",
+          "summary": "Here's a look at how events have unfolded in the Karen Read case.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/"
+        },
+        {
+          "headline": "State declares state of emergency ahead of holiday storm",
+          "summary": "Heavy snow and strong winds threatened more travel disruption in parts of the Midwest on Wednesday morning and elsewhere this week.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        },
+        {
+          "headline": "Man jailed after abuse victim signalled stranger",
+          "summary": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Medals stolen from ex armed forces minister's home",
           "summary": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
           "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
-        },
-        {
-          "headline": "16 killed in Ukraine hours before Christmas ceasefire",
-          "summary": "Russian overnight strikes across Ukraine killed at least 16 people and wounded dozens more, including an 8-year-old girl, authorities said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
-        },
-        {
-          "headline": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-          "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
         }
       ]
     },
@@ -79,12 +79,102 @@
       "stories": [],
       "posts": [
         {
-          "id": "2135770092147237082",
-          "created_at": "2026-12-23T16:10:45.000Z",
+          "id": "2135777344988364869",
+          "created_at": "2026-12-23T16:39:34.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "Kyiv was hit by 36 ballistic missiles, 40 cruise missiles and 240 drones across six barrages, per Zelensky.\n\nAt least 5 were killed in the afternoon attack, hours before an expected Christmas ceasefire.\n\n2 more were killed overnight in another Russian strike on the city. https://t.co/xnnlyg9kRV",
-          "url": "https://x.com/Osint613/status/2135770092147237082",
+          "text": "A building housing Canadian government accommodations in Kyiv was damaged in a Russian drone strike. All Canadian staff are safe.\n\nCanada's Foreign Ministry",
+          "url": "https://x.com/Osint613/status/2135777344988364869",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135777174116589917",
+          "created_at": "2026-12-23T16:38:53.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Catching Super Heavy https://t.co/pQ4aUhCe99",
+          "url": "https://x.com/elonmusk/status/2135777174116589917",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135776682069938534",
+          "created_at": "2026-12-23T16:36:56.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "From the MLB lockout to lame Hollywood movies to Spotify Wrapped and more, @ByJasonFoster and other Sport &amp; State staffers have a lot of problems with you people, and now you’re gonna hear about it. \n\nIn honor of Festivus, behold the Airing of Grievances for 2026.",
+          "url": "https://x.com/SportNState/status/2135776682069938534",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135776521587409221",
+          "created_at": "2026-12-23T16:36:18.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Super Heavy Booster 23 returning to the pad at Starbase for catch https://t.co/B575TEW5TA",
+          "url": "https://x.com/SpaceX/status/2135776521587409221",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135776491602317666",
+          "created_at": "2026-12-23T16:36:11.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "All crew aboard a tanker south of Basra, Iraq, are safe and accounted for after an unknown projectile hit the vessel, according to the ship's CSO. Damage is minor and the tanker remains operational.\n\nUKMTO https://t.co/iMnpdBp03I",
+          "url": "https://x.com/Osint613/status/2135776491602317666",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135775985538830724",
+          "created_at": "2026-12-23T16:34:10.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Catching the Super Heavy booster on Starship Flight 16 https://t.co/jPns9oACWV",
+          "url": "https://x.com/SpaceX/status/2135775985538830724",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135775719481364593",
+          "created_at": "2026-12-23T16:33:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Eisenkot: Key security issues discussed in the U.S. serve Israel's interests.",
+          "url": "https://x.com/Osint613/status/2135775719481364593",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135774321775960291",
+          "created_at": "2026-12-23T16:27:33.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Yup https://t.co/okE9xKBzza",
+          "url": "https://x.com/elonmusk/status/2135774321775960291",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135772743006380300",
+          "created_at": "2026-12-23T16:21:17.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "In 1990, only 3% of American men said they had no close friends. By 2021, that was up to 15%.\n\nYou can be sitting at a Christmas table this year with all the people you love and still feel alone. You might be carrying things you're ashamed of, things you think nobody could https://t.co/s8IpO15ccJ",
+          "url": "https://x.com/glennbeck/status/2135772743006380300",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135771456479080746",
+          "created_at": "2026-12-23T16:16:10.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A Russian missile hit Kyiv's Podilsky Bridge as it was packed with midday traffic. At least 5 dead.\n\nRussia launched a major drone and missile attack on Kyiv hours before the Trump-brokered Christmas truce. Dozens injured. Full civilian death toll unknown. https://t.co/rktSO8u8Ei",
+          "url": "https://x.com/Osint613/status/2135771456479080746",
           "verified": true,
           "verified_type": "blue"
         },
@@ -105,16 +195,6 @@
           "author_handle": "Osint613",
           "text": "Massive explosion at an industrial complex in Shanxi Province, China, early reports say. https://t.co/OIQV9iik9F",
           "url": "https://x.com/Osint613/status/2135769172730675563",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135768589554597889",
-          "created_at": "2026-12-23T16:04:47.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Lebanese authorities received a warning from Western diplomatic sources. If Hezbollah takes over state institutions, Israel will treat them as military targets and act to strike them.\n\nA Lebanese source disclosed the message to Lebanon's Al-Jadid channel. It builds on an earlier https://t.co/1Sq0EgoEC7",
-          "url": "https://x.com/Osint613/status/2135768589554597889",
           "verified": true,
           "verified_type": "blue"
         },
@@ -239,16 +319,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135755938371920142",
-          "created_at": "2026-12-23T15:14:30.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Kyiv's busy Podilsky Bridge was hit by a Russian missile. At least 5 people are dead.\n\nDrones and missiles have pounded civilian sites across the capital for hours. https://t.co/xlaWPkcrFK",
-          "url": "https://x.com/Osint613/status/2135755938371920142",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135754520244236525",
           "created_at": "2026-12-23T15:08:52.000Z",
           "author_name": "Sport & State",
@@ -277,16 +347,6 @@
           "url": "https://x.com/KobeissiLetter/status/2135754301100167416",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2135753143044427846",
-          "created_at": "2026-12-23T15:03:24.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "On the strikes hitting regime targets in Iraq and Iran, Ebrahim Azizi, Chairman of the National Security Committee in Iran's parliament:\n\n\"The resistance has survived more difficult days than these. The resistance is not an organization. It lives in the hearts of the Iraqis,",
-          "url": "https://x.com/Osint613/status/2135753143044427846",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2135751095209103540",
@@ -449,16 +509,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135602127867445700",
-          "created_at": "2026-12-23T05:03:19.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Las Vegas gets an NBA expansion team, what should they call it? 🏀🎰\n\nLet’s hear your best team names in the comments!\n\n#NBA #LasVegas #Basketball #NBAExpansion #Sports https://t.co/niOrvNJ5Xo",
-          "url": "https://x.com/SportNState/status/2135602127867445700",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135583139443753251",
           "created_at": "2026-12-23T03:47:52.000Z",
           "author_name": "OutKick",
@@ -545,26 +595,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️RIP Clint Eastwood.\n\nThe man with no name.  https://t.co/714KPWSykf",
           "url": "https://x.com/_The_Prophet__/status/2135564483364028808",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135563076351185127",
-          "created_at": "2026-12-23T02:28:08.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "SpaceX began with a Mariachi Band party https://t.co/rKDwtkAsMT",
-          "url": "https://x.com/elonmusk/status/2135563076351185127",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2135562065960137127",
-          "created_at": "2026-12-23T02:24:08.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Doesn’t sound like the humans are fully in control https://t.co/XzO3RC9T7f",
-          "url": "https://x.com/elonmusk/status/2135562065960137127",
           "verified": true,
           "verified_type": "blue"
         },
@@ -699,26 +729,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135462114399494413",
-          "created_at": "2026-12-22T19:46:57.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Mechazilla catches Starship! https://t.co/LkOmRfawyQ",
-          "url": "https://x.com/SpaceX/status/2135462114399494413",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135461413741011085",
-          "created_at": "2026-12-22T19:44:10.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Starship is executing a banking maneuver and final approach as it returns to Starbase for a catch https://t.co/mFplzYBnoM",
-          "url": "https://x.com/SpaceX/status/2135461413741011085",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135097781551542527",
           "created_at": "2026-12-21T19:39:13.000Z",
           "author_name": "Matt Walsh",
@@ -775,6 +785,12 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+          "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
+        },
+        {
           "headline": "How 2028 hopefuls are laying the groundwork for White House bids",
           "summary": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
           "source": "CBS News",
@@ -797,12 +813,6 @@
           "summary": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
-        },
-        {
-          "headline": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-          "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
         }
       ]
     },
@@ -811,16 +821,16 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-          "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+          "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+          "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+          "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
         },
         {
-          "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
-          "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+          "headline": "U.S. new home sales drop to more than four-year low in November",
+          "summary": "New home sales dropped 11.1% in November",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+          "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html"
         },
         {
           "headline": "AI can help manage your finances. Banks have concerns",
@@ -847,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "VAR controversy strikes again! Man Utd 'robbed' of crucial penalty in Crystal Palace defeat as expert panel delivers verdict",
-          "summary": "Crystal Palace FC v Manchester United - Premier League 2026/27 - Getty Images Sport The Key Match Incidents (KMI) Panel has ruled that Manchester United should have received a second-half penalty during their 2-1 defeat at Crystal Palace. Referee Simon Hooper turned down appeals after a challenge on Patrick Dorgu in the box, yet the panel reached a…",
+          "headline": "Ole Miss silences Southern Miss in Biloxi, 85-56",
+          "summary": "LAHAINIA, HI - NOVEMBER 23: Ben Henshall #10, Corey Stephenson #3 and Adam Clark #0 of the Ole Miss Rebels celebrate a shotl during a first round game of the Southwest Maui Invitational at the Lahaina Civic Center on November 23, 2026 in Lahaina, Hawaii. (Photo by Mitchell Layton/Getty Images) | Getty Images Ole Miss dominated from start to finish…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/var-controversy-strikes-again-man-160223627.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ole-miss-silences-southern-miss-161931573.html"
         },
         {
-          "headline": "Steven Pearl praises Tahaad Pettiford's 20-point effort in Auburn's win over Lehigh",
-          "summary": "The Auburn basketball team may have received a wake up call from head coach Steven Pearl after their 74-60 loss to Wisconsin on Saturday. When previewing Tuesday night's game versus Lehigh he sent a direct message to his team.",
+          "headline": "Butkus Award winner Cole is a doctor of defense as No. 1 Georgia prepares to face BYU in Peach Bowl",
+          "summary": "ATLANTA (AP) — There are times Georgia coach Kirby Smart momentarily forgets the leader of his defense plans to become a doctor. The reminder comes when Butkus Award winner Chris Cole misses a team meeting or the start of a practice because the biology major is attending a three-hour lab.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/steven-pearl-praises-tahaad-pettifords-160056491.html"
+          "url": "https://sports.yahoo.com/college-football/articles/butkus-award-winner-cole-doctor-161856100.html"
         },
         {
           "headline": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
@@ -865,16 +875,16 @@
           "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/"
         },
         {
-          "headline": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
-          "summary": "Kiefer Sherwood scored two goals, including the go-ahead score late in the second period, and Macklin Celebrini extended his scoring streak to 13 games as the San Jose Sharks beat the Seattle Kraken 5-2 on Tuesday night",
+          "headline": "Scheifele scores shootout winner in 1,000th game with Jets in 3-2 victory over Predators",
+          "summary": "Mark Scheifele scored the shootout winner in his 1,000th game with Winnipeg, and the Jets beat the Nashville Predators 3-2 on Tuesday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sherwood-scores-goals-sharks-beat-kraken-5-2-139140739"
+          "url": "https://abcnews.com/Sports/wireStory/scheifele-scores-shootout-winner-1000th-game-jets-3-139139586"
         },
         {
-          "headline": "Marcus Johnson, Camden Heide both drop 20 in South Carolina's 98-62 win over North Carolina Central",
-          "summary": "Marcus Johnson and Camden Heide each put up 20 points to put South Carolina over North Carolina Central 98-62 on Tuesday",
+          "headline": "Cutter Gauthier scores 2 more goals in Ducks' 3-1 win over Golden Knights",
+          "summary": "Cutter Gauthier scored the 30th and 31st goals of his spectacular season in the first period, and the Anaheim Ducks hung on for a 3-1 victory over the slumping Vegas Golden Knights",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/marcus-johnson-camden-heide-drop-20-south-carolinas-139132530"
+          "url": "https://abcnews.com/Sports/wireStory/cutter-gauthier-scores-2-goals-ducks-3-1-139140460"
         }
       ]
     },
@@ -882,6 +892,18 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+          "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Joe and Anthony Russo are officially lifting the lid on “Avengers: Doomsday” spoilers and answering some burning questions after the release of their latest record-breaking MCU movie.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/"
+        },
+        {
+          "headline": "Theater Employee Who Re-Created the ‘Doomsday’ Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)",
+          "summary": "Joshua MeKeel, who works at Crown City Cinemas in upstate New York, shares that he made the video in about an hour: \"For us, it was really important to give the full experience to local folks around town.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/backstory-funny-doomsday-post-credits-scene-interview-1236782649/"
+        },
         {
           "headline": "Lav Diaz, Brillante Mendoza Board Oscar-Shortlisted Filipino Short ‘Agapito’ as Executive Producers (EXCLUSIVE)",
           "summary": "Filipino auteurs Lav Diaz and Brillante Mendoza have joined “Agapito” as executive producers, throwing their weight behind the first film from the Philippines to be shortlisted for the live action short Oscar. Directed by Arvin Belarmino and Kyla Danelle Romero, “Agapito” is among 15 titles still in contention in the category, drawn from a field […]",
@@ -893,18 +915,6 @@
           "summary": "After landing a role through a top-secret audition, he found himself face to face with industry juggernauts like Brad Pitt and David Fincher: \"the most memorable part was being treated as a peer.\"",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/cliff-booth-star-jb-tadena-ending-1236780445/"
-        },
-        {
-          "headline": "‘The Bridges of Madison County’: THR’s 1995 Review",
-          "summary": "On June 2, 1995, Warner Bros. unveiled the Clint Eastwood and Meryl Streep starrer in theaters.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/bridges-of-madison-county-clint-eastwood-meryl-streep-1236783105/"
-        },
-        {
-          "headline": "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
-          "summary": "There’s a lot of full moon but precious little light in “Werwulf,” a heavy obsidian slab of creature horror that sees Robert Eggers valiantly testing the limits of what he can make and break with major studio money, and pushing his luck with audiences just a little further than that. Like his 2024 hit “Nosferatu,” […]",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/reviews/werwulf-review-1236983535/"
         },
         {
           "headline": "'Artificial' screenwriter says he wants to combat public denial about AI",
@@ -991,22 +1001,22 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Forever No. 1: The Four Seasons, ‘Walk Like a Man’",
+          "summary": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/four-seasons-walk-like-a-man-frankie-valli-forever-number-1-1236412469/"
+        },
+        {
           "headline": "How Emmanuel Cortes, a ‘Lover Boy’ From Arkansas, Won Over the Charts With His Norteño-Cumbia Hit ‘Amor’",
           "summary": "As a high school student in Arkansas, Emmanuel Cortes had a pretty well-established after-school routine. First came soccer practice with his school team, followed by a trip to the recording studio.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/latin/emmanuel-cortes-amor-latin-artist-on-the-rise-interview-1236412441/"
         },
         {
-          "headline": "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: ‘It Really Does Feel Like a Club’",
-          "summary": "In 2025, Good World founder Brandon Creed was named Billboard ’s manager of the year . Since, his company has expanded — and exploded.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/pro/ariana-grande-charli-xcx-adela-good-world-management-interview/"
-        },
-        {
-          "headline": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
-          "summary": "The star discussed his June 2024 stop in Apple TV documentary Timberlake",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/"
+          "headline": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+          "summary": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/"
         },
         {
           "headline": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
@@ -1023,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T11:13:17-05:00"
+  "updatedAt": "2026-12-23T11:41:15-05:00"
 }
