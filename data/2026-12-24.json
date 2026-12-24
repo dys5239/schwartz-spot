@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "summary": "President Donald Trump plans to sign a bill restricting China's access to advanced computing chips, despite concerns about its impact",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+        },
+        {
+          "headline": "Diesel prices dip below $5 for the first time since July",
+          "summary": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
+        },
+        {
+          "headline": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
+          "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        },
+        {
           "headline": "Investors feel holiday cheer, but how long will the good times last?",
           "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/"
         },
         {
-          "headline": "Megaspeed to face criminal charges in Singapore",
-          "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
-        },
-        {
-          "headline": "Administration must restore names of ICE detainees that 'disappeared' from database",
-          "summary": "The government must restore the names of thousands of migrant detainees that advocates say have \"disappeared\" from a database of people in ICE detention, a judge ruled.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571"
-        },
-        {
           "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
           "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
-        },
-        {
-          "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136222634945790377",
+          "created_at": "2026-12-24T22:08:59.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique",
+          "url": "https://x.com/elonmusk/status/2136222634945790377",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136220447456874503",
+          "created_at": "2026-12-24T22:00:18.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "From all of us at RAV, we wish you and your loved ones a very Blessed &amp; Merry #Christmas ! ✝️🎄 https://t.co/j6jJu0xOvU",
+          "url": "https://x.com/RealAmVoice/status/2136220447456874503",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136220351457804699",
+          "created_at": "2026-12-24T21:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "WAR ROOM WITH STEVE BANNON PM EDITION https://t.co/Pnp1mFBkKY",
+          "url": "https://x.com/RealAmVoice/status/2136220351457804699",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136218463387501036",
+          "created_at": "2026-12-24T21:52:25.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022.\n\nThis marks the largest monthly decline since January 2026.\n\nAt the same time, October's initially reported +14.2% MoM increase to an annualized rate https://t.co/zuazrS50C3",
+          "url": "https://x.com/KobeissiLetter/status/2136218463387501036",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136216629285683400",
+          "created_at": "2026-12-24T21:45:08.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026\n\nhttps://t.co/mgzFM2GbwP",
+          "url": "https://x.com/elonmusk/status/2136216629285683400",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136214909230927920",
           "created_at": "2026-12-24T21:38:17.000Z",
@@ -205,26 +255,6 @@
           "author_handle": "Outkick",
           "text": "Tulane gives it RIGHT back to Wyoming! 😤 https://t.co/hAgf3lxgzF",
           "url": "https://x.com/Outkick/status/2136196575017750960",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136195457126937020",
-          "created_at": "2026-12-24T20:21:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "EXPOSING THE MUSLIM BROTHERHOOD: CHRISTMAS FAIRES HEAVILY GUARDED\n\nAn unsettling truth that it has been 1400 years of \"this sort of thing\". @BillFederer explains how this is nothing new and the evolution of Islam has always been \"invading\" on St. Nicholas.\n\n@stevegrubershow https://t.co/c5dCaXIeMT",
-          "url": "https://x.com/RealAmVoice/status/2136195457126937020",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136195245037568333",
-          "created_at": "2026-12-24T20:20:09.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "🚨 UK CITY COUNCIL WARNS CHRISTMAS MARKETS AGAINST BEING TOO CHRISTIAN!\n\nAn equality assessment from Liverpool City Council reportedly warned that emphasizing Christianity at Christmas markets could alienate people of other faiths. It also raised concerns about traditional family https://t.co/2WjfGfkmMo",
-          "url": "https://x.com/RealAmVoice/status/2136195245037568333",
           "verified": true,
           "verified_type": "business"
         },
@@ -455,36 +485,6 @@
           "author_handle": "SportNState",
           "text": "\"Everything I’ve become, I owe to being a small fish in USC’s sea of Olympians.\" \n\nFormer walk-on swimmer @Kayceeunplugged on why non-scholarship athletes still belong—and what Iowa's CFP run and the PCSA mean for the next generation:\nhttps://t.co/ce5pj8j2UD",
           "url": "https://x.com/SportNState/status/2136139097219735830",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136138076024140104",
-          "created_at": "2026-12-24T16:32:59.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "200 Miles per gallon equivalent might be possible for Cybercab https://t.co/Fuum6hEhzC",
-          "url": "https://x.com/elonmusk/status/2136138076024140104",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136137325390233644",
-          "created_at": "2026-12-24T16:30:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "The short sellers are beginning to capitulate. \n\nOn December 17th, we warned that the \"end of the world\" trade was \"very nervous.\"\n\nWe said the trade was at an increasing risk of an unwind, which is exactly what is happening now.\n\nSince then, the S&amp;P 500 has risen +6.5% and now",
-          "url": "https://x.com/KobeissiLetter/status/2136137325390233644",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136137127520043098",
-          "created_at": "2026-12-24T16:29:13.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Twice as many people die every year in Japan as are born. \n\nJapan is dying, as are many other countries. https://t.co/xzxCaLWpCQ",
-          "url": "https://x.com/elonmusk/status/2136137127520043098",
           "verified": true,
           "verified_type": "blue"
         },
@@ -801,6 +801,12 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Megaspeed to face criminal charges in Singapore",
+          "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+        },
+        {
           "headline": "Ford sued by families of students who died due to carbon monoxide leak",
           "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
           "source": "CBS News",
@@ -811,12 +817,6 @@
           "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-        },
-        {
-          "headline": "Diesel prices dip below $5 for the first time since July",
-          "summary": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
         },
         {
           "headline": "British copper mine in Chile behind toxic spill to remain closed for 3 more weeks",
@@ -837,10 +837,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory",
-          "summary": "FRISCO, Texas (AP) — Kiefer Sibley ran for a career-high 162 yards, highlighted by a 43-yard touchdown run, and No. 25 New Mexico reached a school-record 12 victories by beating Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+          "headline": "Texans try for first ever win over Eagles",
+          "summary": "The Texans and the Eagles don't have much to play for, since both teams have been eliminated from postseason contention. However, the road team can make a little history with a victory on Christmas Eve.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/no-25-mexico-beats-liberty-212549967.html"
+          "url": "https://sports.yahoo.com/nfl/articles/texans-try-first-ever-win-215459550.html"
         },
         {
           "headline": "Charge overcome Detroit captain Hilary Knight's hat trick to beat the Clutch 4-3 in OT",
@@ -861,10 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/rudy-gobert-23-points-18-rebounds-timberwolves-beat-139161302"
         },
         {
-          "headline": "IND vs SL 2nd T20I: Why is Ishan Kishan not keeping wickets in the second innings?",
-          "summary": "India wicketkeeper-batter Ishan Kishan will not take the field in the second innings of the second T20I against Sri Lanka in Cuttack after suffering a back spasm while batting in the first innings. The Board of Control for Cricket in India (BCCI) confirmed the development, adding that its medical team is monitoring Kishan's progress.",
+          "headline": "Lions' Amon-Ra St. Brown suffered broken rib against Vikings, says he wants to play Week 16 vs. Giants",
+          "summary": "Detroit Lions receiver Amon-Ra St. Brown told reporters on Thursday that he suffered a broken rib during Week 15’s 27-24 win over the Minnesota Vikings .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/ind-vs-sl-2nd-t20i-213700450.html"
+          "url": "https://sports.yahoo.com/nfl/article/lions-amon-ra-st-brown-suffered-broken-rib-against-vikings-says-he-wants-to-play-week-16-vs-giants-220408298.html"
         }
       ]
     },
@@ -872,6 +872,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Try these three not-quite Christmas movies this holiday season",
+          "summary": "Some families have holiday movie traditions featuring films that have little to nothing to do with Christmas.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6089116/try-these-three-not-quite-christmas-movies-this-holiday-season"
+        },
         {
           "headline": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
           "summary": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
@@ -895,12 +901,6 @@
           "summary": "NPR's Scott Detrow talks with film critic David Sterritt, who wrote The Cinema of Clint Eastwood: Chronicles of America , about the life and legacy of the filmmaker, who died on Tuesday at age 96.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/23/nx-s1-6090054/clint-eastwood-helped-pushed-the-western-genre-to-new-ground"
-        },
-        {
-          "headline": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
-          "summary": "The Wall Street Journal reported that after Jassy saw a cut, he spoke to Prime Video chief Mike Hopkins about finding another option for the film, which it ultimately sold to Neon.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/"
         }
       ]
     },
@@ -908,6 +908,12 @@
       "id": "tv",
       "title": "TV",
       "stories": [
+        {
+          "headline": "TV Show Book Adaptations Arriving In 2027",
+          "summary": "Several best-selling books will make way for returning TV shows and new ones in 2027. The final few weeks of 2026 have Season 3 of Prime Video’s Maxton Hall wrapping up in addition to the premiere of Harry Potter & The Sorcerer’s Stone on HBO Christmas Day.",
+          "source": "Deadline",
+          "url": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/"
+        },
         {
           "headline": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series",
           "summary": "SPOILER ALERT: This post spoils Season 6 of Emily in Paris now streaming on Netflix. The sun has set on Emily in Paris, which gifted viewers with its sixth and final season on Christmas Eve 2026.",
@@ -919,12 +925,6 @@
           "summary": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/"
-        },
-        {
-          "headline": "Pass The Clicker, Hold My Beverage: Deadline’s Top 10 New TV Shows Of 2026",
-          "summary": "The era of Peak TV is long gone, yet there was still a lot of small-screen action to jump into this year, with some of the new players turning out to be truly top-notch. Welcome to Deadline’s Top 10 New TV Shows of 2026.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/top-10-new-tv-shows-2026-1237257493/"
         },
         {
           "headline": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
@@ -981,6 +981,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
+          "summary": "JISOO is gearing up for a new chapter in her solo career. On Thursday (Dec.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/"
+        },
+        {
           "headline": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
           "summary": "Enigmatic Scottish art-pop outfit released just four albums over 40 years, but gained cult following that included fans like Annie Lennox, Peter Gabriel, and Taylor Swift",
           "source": "Rolling Stone",
@@ -999,12 +1005,6 @@
           "url": "https://www.rollingstone.com/music/music-news/nugs-subscription-deal-offer-dec-2026-live-concert-streaming-1235683430/"
         },
         {
-          "headline": "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’",
-          "summary": "It’s been nearly 20 years since Brooks & Dunn put out a studio album of all new material, but it looks like 2027 could be the year. Though the superstar country duo has released two well-received Reboot collections featuring remakes of their best-loved hits with contemporary artists, the pair’s last studio set of all new songs was 2007’s Cowboy Town .",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359/"
-        },
-        {
           "headline": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
           "summary": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
           "source": "Pitchfork",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T16:42:35-05:00"
+  "updatedAt": "2026-12-24T17:10:25-05:00"
 }
