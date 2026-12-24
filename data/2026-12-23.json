@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Final and biggest supermoon of 2026 brightens night sky around the world",
+          "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Cross-country storm threatens holiday travel with snow, heavy rain",
+          "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+        },
+        {
           "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
           "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
           "source": "CBS News",
@@ -52,18 +64,6 @@
           "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-          "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
-        },
-        {
-          "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
-          "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2135925933991166218",
+          "created_at": "2026-12-24T02:30:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "A giant box showed up at my house recently, and if you were there, you would have seen a 62-year-old man turn into a kid again. I was SURE this massive box was a Christmas gift.\n\nWell, it wasn’t. My wife had ordered what seemed like endless rolls of wrapping paper. Initially, I https://t.co/E6PXHgtle8",
+          "url": "https://x.com/glennbeck/status/2135925933991166218",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135924027717804355",
+          "created_at": "2026-12-24T02:22:26.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "EARLIER: Hundreds of homes destroyed in a massive fire at an informal settlement in Cape Town, South Africa. https://t.co/AlOcSTfRxC",
+          "url": "https://x.com/Osint613/status/2135924027717804355",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2135918388413079982",
           "created_at": "2026-12-24T02:00:01.000Z",
@@ -499,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135832270389047469",
-          "created_at": "2026-12-23T20:17:49.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Oil tankers were targeted in 11 attacks in Iraqi territorial waters over the past 6 days, Iraq’s Security Media Cell said.",
-          "url": "https://x.com/Osint613/status/2135832270389047469",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135819821530882557",
           "created_at": "2026-12-23T19:28:21.000Z",
           "author_name": "The Kobeissi Letter",
@@ -709,16 +719,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2135564483364028808",
-          "created_at": "2026-12-23T02:33:44.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️RIP Clint Eastwood.\n\nThe man with no name.  https://t.co/714KPWSykf",
-          "url": "https://x.com/_The_Prophet__/status/2135564483364028808",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135097781551542527",
           "created_at": "2026-12-21T19:39:13.000Z",
           "author_name": "Matt Walsh",
@@ -775,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+          "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+        },
+        {
           "headline": "Trump signs sweeping farm bill",
           "summary": "It's the first farm bill to be signed into law since 2018.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
-        },
-        {
-          "headline": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
-          "summary": "Before the Christmas ceasefire between Russia and Ukraine began, a barrage of Russian drones and ballistic missiles killed several people across Ukraine, including a mother and her two daughters. Holly Williams reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/"
         },
         {
           "headline": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
@@ -847,34 +847,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Lunch Winfield accounts for 3 TDs, Louisiana-Lafayette tops Jacksonville State in New Orleans Bowl",
-          "summary": "Lunch Winfield had two touchdown runs and a touchdown pass, Louisiana-Lafayette held off a late rally, and the Ragin’ Cajuns defeated Jacksonville State 31-25",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/lunch-winfield-accounts-3-tds-louisiana-lafayette-tops-139156469"
+          "headline": "Hawks torch Pistons 129-102 behind season-best shooting and Lu Dort's 27 points",
+          "summary": "ATLANTA (AP) — Lu Dort scored a season-high 27 points and the Atlanta Hawks dominated the Detroit Pistons 129-102 on Wednesday night while shooting a season-high 59.5% from the floor and 48.3% from 3-point range. Onyeka Okongwu had 21 points and Nickeil Alexander-Walker had 19 points and five assists for the Hawks, who won for the third time in four games.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/hawks-torch-pistons-129-102-023651116.html"
         },
         {
-          "headline": "Sarah Strong scores 41 in near triple-double and No. 11 UConn women defeat Villanova 99-79",
-          "summary": "Sarah Strong set her career-high with 41 points, while nearly completing her first triple-double, and No. 11 UConn breezed past Villanova 99-79",
+          "headline": "Cochran scores 23, Santa Clara defeats Oregon State 100-85 at the Capistrano Invitational",
+          "summary": "SAN JUAN CAPISTRANO, Calif. (AP) — K.J.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/cochran-scores-23-santa-clara-023204332.html"
+        },
+        {
+          "headline": "Villanova basketball player Devin Royal arrested in Ohio hours after win over Providence",
+          "summary": "Villanova basketball player Devin Royal has been arrested in Ohio, hours after the Wildcats won their game against Providence",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sarah-strong-scores-41-triple-double-11-uconn-139153707"
+          "url": "https://abcnews.com/Sports/wireStory/villanova-basketball-player-devin-royal-arrested-ohio-hours-139152081"
+        },
+        {
+          "headline": "Dybantsa and George each score 23 points as the Wizards beat the Raptors 109-102",
+          "summary": "AJ Dybantsa and Kyshawn George each scored 23 points, and the Washington Wizards beat the Toronto Raptors 109-102 on Tuesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/dybantsa-george-score-23-points-wizards-beat-raptors-139138278"
         },
         {
           "headline": "'Genius' grant winner Hanif Abdurraqib talks about his journey on 'Wild Card'",
           "summary": "Hanif Abdurraqib, the recipient of a MacArthur \"genius grant,\" said he just wants to be known as a good neighbor. He spent periods of his youth incarcerated and living on the streets in Ohio.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/22/nx-s1-5108721-e1/genius-grant-winner-hanif-abdurraqib-talks-about-his-journey-on-wild-card"
-        },
-        {
-          "headline": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
-          "summary": "Kiefer Sherwood scored two goals, including the go-ahead score late in the second period, and Macklin Celebrini extended his scoring streak to 13 games as the San Jose Sharks beat the Seattle Kraken 5-2 on Tuesday night",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/sherwood-scores-goals-sharks-beat-kraken-5-2-139140739"
-        },
-        {
-          "headline": "Packers’ Jordan Love Brushes Off ‘Underdog’ Label Ahead of Bears Showdown",
-          "summary": "The Green Bay Packers visit Soldier Field on Christmas Day with an 8-6 record and will face the NFC North-leading Chicago Bears . According to ESPN, the Packers have a 39 percent chance of winning given their strong 11-3 record.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/packers-jordan-love-brushes-off-020451798.html"
         }
       ]
     },
@@ -882,6 +882,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin",
+          "summary": "Ever wonder what Hillary Clinton’s favorite Christmas movie is? “Home Alone” is the answer, thanks, in part, to her own experience of forgetting a child.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/"
+        },
         {
           "headline": "Taylor Sheridan Refunded Jennifer Lawrence After One Acting Lesson When She Was 17-Years-Old",
           "summary": "The writer-director told the 'Hunger Games' star's mother that she'd \"have an Academy Award in five or 10 years\" after the lesson.",
@@ -899,12 +905,6 @@
           "summary": "Good news for “Heated Rivalry” fans — “A Kingfisher Christmas,” the show’s spinoff holiday special centered on Scott Hunter and Kip Grady, has officially wrapped production. François Arnaud, who plays Hunter, the fictional hockey player and captain of the New York Admirals, shared a selfie to social media late Tuesday night with the caption “It’s […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/"
-        },
-        {
-          "headline": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-          "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Marvel fans rushed to theaters this past weekend to see “Avengers: Doomsday,” which broke the record for biggest domestic opening weekend ever with $365 million.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/"
         },
         {
           "headline": "'Artificial' screenwriter says he wants to combat public denial about AI",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T21:11:48-05:00"
+  "updatedAt": "2026-12-23T21:41:24-05:00"
 }
