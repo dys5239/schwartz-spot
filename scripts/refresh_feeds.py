@@ -111,7 +111,9 @@ FEEDS: list[dict] = [
     {"url": "https://www.cbssports.com/rss/headlines/", "source": "CBS Sports", "section": "sports"},
     {"url": "https://sports.yahoo.com/rss/", "source": "Yahoo Sports", "section": "sports"},
     {"url": "https://abcnews.go.com/abcnews/sportsheadlines", "source": "ABC News", "section": "sports"},
-    {"url": "https://feeds.npr.org/1008/rss.xml", "source": "NPR", "section": "sports"},
+    # Editor (Dec 23): NPR 1008 is "NPR Topics: Culture" (sent Wild Card poet interview
+    # into Sports for 26 runs Dec 22-23); 1055 is "NPR Topics: Sports".
+    {"url": "https://feeds.npr.org/1055/rss.xml", "source": "NPR", "section": "sports"},
     # Editor (Dec 14): CBS News sports dropped (0 fresh items Sun Dec 13 and Mon Dec 14; newest Sat 7:55 PM).
     # Editor (Dec 7): BBC Sport's feed also carries a few bbc.co.uk/news/ and iPlayer
     # items ("I'm A Celebrity winner crowned ... featuring Rooney" held Sports 6 runs).
@@ -156,6 +158,9 @@ FEEDS: list[dict] = [
         "source": "The Hollywood Reporter",
         "section": "tv",
     },
+    # Editor (Dec 23): 4th TV feed after TV fell to 4 stories across 4 Sunday midday
+    # runs on Dec 20. IndieWire TV is trade-quality (12/12 usable, 4/4 verified).
+    {"url": "https://www.indiewire.com/t/tv/feed/", "source": "IndieWire", "section": "tv"},
     # Media
     # Editor (Nov 20): Media = the media business. THR's business feed replaces
     # Deadline's unfiltered main feed.
@@ -321,7 +326,7 @@ SPORTS_TEMPLATE_RE = re.compile(
     r"\b(open|game) thread\b|"
     # Editor (Dec 18): Yahoo fan-site uniform-number listicles ("The Greatest Dodgers by Uniform Number: 6-10",
     # "Greatest Rockies Players To Wear Numbers 0-5").
-    r"\b(greatest|best)\b.*\b(by uniform number|to wear numbers?)\b|"
+    r"\b(greatest|best)\b.*\b(by (uniform|jersey) number|to wear numbers?)\b|"
     # Editor (Dec 7): plural AP template "Olsen and King score 18 as Auburn defeats Eastern
     # Kentucky 95-60, ..." (17 runs) / "Ndjonga, Daughtry both score 15 to lead Stony Brook
     # to 74-69 victory over Delaware". Ranked and pro-team recaps ("Allen and Mitchell each
@@ -354,7 +359,7 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Dec 9): expert picks/prediction columns without the word "odds" ("Pro Picks:
     # Chiefs will edge the Bengals ..." 4 runs, "Prisco's Week 14 NFL picks: ..." , "Week 14
     # picks, score predictions: ...", "FPL GW12 Scout Picks"). Draft picks / "picks off" pass.
-    r"^pro picks:|\bweek \d+ (nfl |college football )?(expert )?picks\b|\bnfl week \d+ (expert )?picks\b|"
+    r"^pro picks:|\bweek \d+ (nfl |college football )?(expert |upset )?picks\b|\bnfl week \d+ (expert |upset )?picks\b|"
     r"\bscore predictions\b|\bour picks for\b|\bscout picks\b|"
     # Editor (Dec 10): AP small-college variants that slipped today: "Cal Baptist never trailed
     # and beat Utah 80-77" (13 runs), "Ben Hammond, Isaiah Elohim each score 17 and Virginia Tech
@@ -367,7 +372,11 @@ SPORTS_TEMPLATE_RE = re.compile(
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|posts|totals|has) \d+ (points )?off (the )?bench to (help|lead|lift|power|carry|guide|propel|push|steer|spark) |"
     r"\bpredicting upsets\b|^(nfl|nba|nhl|college football|cfb|week \d+) predictions\b|^[^:]+ vs\.? [^:]+ odds:|^[mw]bb recap:|"
     # Editor (Dec 15): Yahoo fan-site "Recap: OKC Blue have meltdown in 96-92 loss ..." (G League).
-    r"^recap: ",
+    # Editor (Dec 23): also "Instant Recap: Spartans Maul the Grizzlies, 100-57", and unranked/non-pro
+    # AP variants with "points and N steals", trailing "at the .../for ...", or "passes N career points".
+    r"^(instant )?recap: |"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|has|posts|totals) \d+( off (the )?bench)?( points)?( and \d+ \w+)?, [^,]+ \d+-\d+( (at |for |on |to ).*)?$|"
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|has|posts|totals) \d+, passes [\d,]+ career points as [^,]+ \d+-\d+",
     re.I,
 )
 # Editor (Nov 25): Billboard's "Duran Duran's Biggest Billboard Hits" list took the
@@ -671,7 +680,7 @@ SPORTS_TERMS_RE = re.compile(
     r"tight ends?|cornerbacks?|touchdowns?|TDs?|field goals?|interceptions?|run game|passing game|"
     r"offensive coordinator|defensive coordinator|head coach|halftime|overtime win|playoffs?|postseason|"
     r"goalkeeper|goalie|striker|midfielder|hat[- ]trick|Premier League|La Liga|Serie A|Bundesliga|"
-    r"Champions League|Europa League|World Cup qualif\w*|Grand Slam|PGA Tour|NASCAR|UFC|"
+    r"Champions League|Europa League|World Cup qualif\w*|Grand Slam|PGA Tour|LPGA|Ryder Cup|No\.? 1 in golf|NASCAR|UFC|"
     r"(first|second) (NFL|NBA|career) start|QB|LB|WR|RB|CB|AFC|NFC|"
     r"[Cc]ollege football picks|Football Bowl Subdivision|FBS|(SEC|ACC|Big Ten|Big 12) championship games?|"  # Editor (Dec 2)
     r"kickers?|punters?|rushing yards|won \d+ straight|division lead|bye week|(from|after|out of|coming off) the bye|road (games?|wins?|loss(es)?)|wild[- ]card (race|spot|berth|round)|\d+-game (skid|winning streak|losing streak))\b|"
