@@ -6,10 +6,16 @@
       "title": "AI",
       "stories": [
         {
-          "headline": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+          "headline": "OpenAI's Altman warns AI has reached turning point, urges stronger federal oversight",
           "summary": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas",
           "source": "ABC News",
           "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410"
+        },
+        {
+          "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
         },
         {
           "headline": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
@@ -28,12 +34,6 @@
           "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing ,…",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-        },
-        {
-          "headline": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-          "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
         }
       ]
     },
@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Urgent Christmas Eve spacewalk begins space station repair",
-          "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+          "headline": "Trump says he will sign export controls bill into law",
+          "summary": "President Trump told NBC News that he would sign the export controls bill into law \"soon, as it gets sent to me.\"",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
         },
         {
-          "headline": "Ukraine and Russia accuse each other of violating holiday truce",
-          "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+          "headline": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
+          "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        },
+        {
+          "headline": "Officer who used Taser on 70-year-old woman wasn't fully certified",
+          "summary": "An officer who used a Taser on a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+          "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/"
+        },
+        {
+          "headline": "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
           "summary": "A federal judge has turned away the latest attempt to block Donald Trump’s future presidential library in Miami, ruling that a group of local residents doesn’t have standing to sue over the planned 47-story monument to the Republican’s legacy",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429"
-        },
-        {
-          "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Belgium's king uses Christmas message to call for end to political crisis",
-          "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136169092742783485",
+          "created_at": "2026-12-24T18:36:14.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Trump to WSJ: \"Cuba doesn't have oil.\"\n\nUnlike Venezuela, the island offers no economic reason for U.S. military intervention, per Trump. Cuba \"has a beautiful coastline, but coastline typically isn't as valuable as oil.\" https://t.co/58dEKgj8Q9",
+          "url": "https://x.com/Osint613/status/2136169092742783485",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136167699378225384",
+          "created_at": "2026-12-24T18:30:42.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Redistributing wealth is suddenly controversial when Elon Musk is giving it away to American kids. https://t.co/C1VgagtIMz",
+          "url": "https://x.com/RealAmVoice/status/2136167699378225384",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136167527738642538",
+          "created_at": "2026-12-24T18:30:01.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THERE IS A DEEPER GAME BEING PLAYED: AMERICA IS NOT A COLONY\n\n\"There are more important things than making money in this country. Making sure this beautiful gift that we have been given continues for future generations.\"\n\n\"We know there is a deeper game being played...are you https://t.co/ul1Vh7KjWt",
+          "url": "https://x.com/RealAmVoice/status/2136167527738642538",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136165766483583183",
+          "created_at": "2026-12-24T18:23:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Nvidia gets most of the attention in the chip export bill, but the companies that make the machines have more of their sales at stake in China.\n\nTrump told NBC News today he'll sign it even though he thinks it \"can cause lots of problems.\" China was about 25% of Applied https://t.co/CEFfSWjKUI",
+          "url": "https://x.com/_Investinq/status/2136165766483583183",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136164098006253692",
+          "created_at": "2026-12-24T18:16:23.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Remember when the NBA owned Christmas Day? It used to be the league's signature day of the regular season. The NFL essentially stepped in, told the NBA to get out of the way and took Christmas for itself. https://t.co/WtsBRyjRDY",
+          "url": "https://x.com/ClayTravis/status/2136164098006253692",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136163110419325377",
           "created_at": "2026-12-24T18:12:28.000Z",
@@ -219,16 +269,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136152159414526083",
-          "created_at": "2026-12-24T17:28:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu on Iran:\n\n“Since October, we have identified a shift. The Iranian regime is attempting to rebuild its nuclear program and develop extremely dangerous capabilities that threaten Israel.\n\nDuring the handover meeting, I told Eisenkot, ‘You still have time to act,’ but he",
-          "url": "https://x.com/Osint613/status/2136152159414526083",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136151470315872283",
           "created_at": "2026-12-24T17:26:12.000Z",
           "author_name": "Elon Musk",
@@ -257,16 +297,6 @@
           "url": "https://x.com/ClayTravis/status/2136144912248680547",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136141099072897130",
-          "created_at": "2026-12-24T16:45:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "\"And all the angels in Heaven shall sing, On Christmas Day\" 🪽\n\nThe King's College Choir which as founded in the fifteenth century in Cambridge is one of the world’s \"best known choral groups\". Here they are singing \"I Saw Three Ships a Sailing\" from their 2026 Christmas show, https://t.co/tqzBiIzOOU",
-          "url": "https://x.com/RealAmVoice/status/2136141099072897130",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136139097219735830",
@@ -339,16 +369,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136131653516886199",
-          "created_at": "2026-12-24T16:07:28.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "MIGRANT WHO ENTERED U.S. UNDER BIDEN PAROLE PROGRAM CHARGED WITH RAPING AUTISTIC UBER PASSENGER!\n\nVenezuelan national Yohalbert Pastor Palacios Jimenez, who entered the U.S. in 2023 through the Biden administration’s humanitarian parole program, has been indicted on four counts https://t.co/AOZisG3SRs",
-          "url": "https://x.com/RealAmVoice/status/2136131653516886199",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136125341815247016",
           "created_at": "2026-12-24T15:42:23.000Z",
           "author_name": "The Kobeissi Letter",
@@ -357,16 +377,6 @@
           "url": "https://x.com/KobeissiLetter/status/2136125341815247016",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2136125264841310389",
-          "created_at": "2026-12-24T15:42:05.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "CNBC asked one of Wall Street's $NVDA bears where the floor is.\n\n\"A hundred bucks.\"\n\nThat's Jay Goldberg of Seaport, who rates the stock a sell with a $130 target. It closed at $140.81 on Wednesday, so $100 would be another 29% down.\n\nHe admits it looks cheap on the headline https://t.co/FlZ5GBvd7Z",
-          "url": "https://x.com/_Investinq/status/2136125264841310389",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2136123402364883158",
@@ -425,16 +435,6 @@
           "author_handle": "SportNState",
           "text": ".@ClayTravis has donated $39,795 to match Tennessee LB Arion Carter’s season-long charitable pledge.\n\nWhat began with an NCAA suspension over a $427 plane ticket has now generated nearly $80,000 to support cancer patients.\nhttps://t.co/ZeQgCVsoyA",
           "url": "https://x.com/SportNState/status/2136110900944028154",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136107189529882895",
-          "created_at": "2026-12-24T14:30:15.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Last night with @kilmeade my festivus airing of grievances: i had four: leaf blower noise and excessive use, people who bring oversized bags as carry ons, Mamdani’s reign in NYC and our broken tax code. Enjoy and give me your own. https://t.co/wqnQQteOr3",
-          "url": "https://x.com/ClayTravis/status/2136107189529882895",
           "verified": true,
           "verified_type": "blue"
         },
@@ -837,6 +837,12 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Three keys for a Northwestern football Pinstripe Bowl win over Virginia",
+          "summary": "EVANSTON, ILLINOIS - NOVEMBER 28: Head Coach David Braun of the Northwestern Wildcats reacts during the fourth quarter of the game against the Illinois Fighting Illini at Ryan Field on November 28, 2026 in Evanston, Illinois. (Photo by Zoe Davis/Getty Images) | Getty Images Welp, this is a weird situation, isn’t it?",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/three-keys-northwestern-football-pinstripe-182029287.html"
+        },
+        {
           "headline": "Harden's 26 points, 11 rebounds pace Cavs to 125-112 win over Wizards",
           "summary": "James Harden scored 26 points, added 11 assists and keyed a late fourth-quarter run as the Cleveland Cavaliers beat the short-handed Washington Wizards 125-112",
           "source": "ABC News",
@@ -855,16 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/thunder-outlast-zion-williamson-pelicans-108-98-139160960"
         },
         {
-          "headline": "Cowboys vs. Jaguars: Matchups to watch in Week 16",
-          "summary": "Photo by Cooper Neill/Getty Images Despite not really having anything to play for during the remainder of the 2026 regular season, the Dallas Cowboys are worth watching nonetheless. No, the outcome of the game no longer matters, but that doesn’t mean there aren’t certain players or matchup’s worth tuning in for.",
+          "headline": "Luka Doncic Injury Raises Big Questions About the Lakers’ 2027 Championship Hopes",
+          "summary": "Support Local Media - Click to Add LA Sports Report as a Preferred Source on Google Los Angeles Lakers superstar Luka Doncic sustained in injury in Wednesday night’s blowout loss to the Denver Nuggets, putting at risk his availability to play Christmas Day. The Lakers will host former teammate LeBron James and the Philadelphia 76ers on Friday, but Doncic…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-vs-jaguars-matchups-watch-180000010.html"
-        },
-        {
-          "headline": "Chicago Bears vs. Green Bay Packers: Week 16 Players to Watch",
-          "summary": "CHICAGO, ILLINOIS - JANUARY 10: Christian Watson #9 of the Green Bay Packers runs with the ball and scores a touchdown against Nick McCloud #24 of the Chicago Bears during an NFL wild card playoff game at Soldier Field on January 10, 2026 in Chicago, Illinois. (Photo by Michael Owens/Getty Images) | Getty Images And just like that we are in the final…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-vs-green-bay-180000732.html"
+          "url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-raises-big-183219951.html"
         }
       ]
     },
@@ -945,12 +945,6 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "The Battle Over the Lakers Multibillion Dollar TV Rights Deal Gets Ugly",
-          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
-        },
-        {
           "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
           "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
           "source": "Deadline",
@@ -963,16 +957,22 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
         },
         {
-          "headline": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
-          "summary": "Skydance’s David Ellison and co-CEO Ynon Kreiz thanked staff for the “monumental undertaking” of merging with Warner Bros. Discovery and ticked off accomplishments, including “significant progress in integrating our businesses and establishing a new organizational structure with a unified and fully aligned leadership team.” “At the same time,” the execs…",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/"
+          "headline": "Happy Holidays, We’ve Got a Lot to Do. Signed, Skydance Bosses",
+          "summary": "David Ellison and Ynon Kreiz send an end-of-year note to Paramount and Warner Bros. employees capping a blockbuster 2026 — with buyouts in season and layoffs, cost-cutting and a major restructuring up next.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/skydance-ceos-end-of-year-note-1236783492/"
         },
         {
           "headline": "Lionsgate, Studio With “For Sale” Sign Attached, Is On a Winning Streak",
           "summary": "Credit its execs who've been buying up literary properties for the next on-screen steamy love story or fantasy blockbuster.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/lionsgate-screen-adaptations-1236783184/"
+        },
+        {
+          "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
+          "summary": "ABC News and Audiochuck alumnus Reena Mehta has been tapped as CEO of podcast firm Pushkin Industries, home of Malcolm Gladwell’s audio content and other top series. Mehta will take the reins as chief executive on Jan.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/digital/news/reena-mehta-pushkin-revisionist-malcolm-gladwell-podcast-1236982180/"
         }
       ]
     },
@@ -981,16 +981,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
+          "summary": "After releasing his new joint album, Playaz Only Live Once , with Statik Selektah, 2 Chainz already has his sights set on 2027. In a new interview with The Debut Live , Chainz revealed that he has two albums finished and ready to drop in the coming year.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/"
+        },
+        {
           "headline": "Tragedy Khadafi, New York Rap Architect, Dies at 55",
           "summary": "New York rap pioneer Tragedy Khadafi (born Percy Chapman) has died at 55 years old. The Mobb Deep and Nas collaborator’s death was confirmed by childhood friend and comedian Dread Archie Jr.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/"
-        },
-        {
-          "headline": "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
-          "summary": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/chart-beat/frankie-valli-my-eyes-adored-you-forever-number-one-1236413082/"
         },
         {
           "headline": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
@@ -999,19 +999,19 @@
           "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/"
         },
         {
+          "headline": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+          "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys .",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons"
+        },
+        {
           "headline": "'Music belongs to the moment': Patti Smith's guitarist Lenny Kaye is 'Goin' Local'",
           "summary": "Kaye's collaboration with Smith began in 1971 and continues to this day. He says she taught him to trust his musical sensibilities — and to always keep evolving.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6088787/music-belongs-to-the-moment-patti-smiths-guitarist-lenny-kaye-is-goin-local"
-        },
-        {
-          "headline": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
-          "summary": "It’s one of the rapper's two songs featured in the official soundtrack for Grand Theft Auto VI",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-24T13:16:30-05:00"
+  "updatedAt": "2026-12-24T13:39:41-05:00"
 }
