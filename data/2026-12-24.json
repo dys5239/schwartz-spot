@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Why tech made us feel insane this year",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+        },
+        {
           "headline": "Popular to-do app Things now works with ChatGPT and Claude",
           "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
           "source": "TechCrunch",
@@ -28,12 +34,6 @@
           "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
           "source": "Wired",
           "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
-        },
-        {
-          "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved…",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+          "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
+        },
         {
           "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
           "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
@@ -60,16 +66,10 @@
           "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
         },
         {
-          "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-          "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
-        },
-        {
-          "headline": "Amish bishop charged with pressuring woman to drop protective order",
-          "summary": "An Amish woman in Indiana has obtained a court order of protection against her husband after fleeing from him",
+          "headline": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+          "summary": "Both Ukraine and Russia alleged ceasefire violations during the first of three 48-hour holiday truces on Thursday, with the agreement broadly appearing to be holding.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/amish-bishop-charged-pressuring-woman-drop-protective-order-139164140"
+          "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136131653516886199",
+          "created_at": "2026-12-24T16:07:28.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MIGRANT WHO ENTERED U.S. UNDER BIDEN PAROLE PROGRAM CHARGED WITH RAPING AUTISTIC UBER PASSENGER!\n\nVenezuelan national Yohalbert Pastor Palacios Jimenez, who entered the U.S. in 2023 through the Biden administration’s humanitarian parole program, has been indicted on four counts https://t.co/AOZisG3SRs",
+          "url": "https://x.com/RealAmVoice/status/2136131653516886199",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136131519760454097",
+          "created_at": "2026-12-24T16:06:56.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli Prime Minister Gadi Eisenkot, speaking to Mossad division chiefs:\n\n\"Achieving victory still lies ahead of us. Crucial months are ahead. We must act according to a clear and actionable strategy, quietly and responsibly, without bravado. The real test is one of deeds, not https://t.co/PELLuTEbdi",
+          "url": "https://x.com/Osint613/status/2136131519760454097",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136130190959079840",
+          "created_at": "2026-12-24T16:01:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israel's Prime Minister visited Mossad headquarters today. https://t.co/q1uzDEWY2H",
+          "url": "https://x.com/Osint613/status/2136130190959079840",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136127152328237220",
+          "created_at": "2026-12-24T15:49:35.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Netanyahu called in by PM Eisenkot for a briefing. The summons follows Eisenkot's U.S. trip.\n\nKann news",
+          "url": "https://x.com/Osint613/status/2136127152328237220",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136125341815247016",
+          "created_at": "2026-12-24T15:42:23.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Anthropic stock, $ANT, hits a fresh record high of $160/share, now worth $2.1 trillion.\n\nAnthropic is now officially larger than SpaceX, making it the 6th most valuable public company in the world.\n\nThat's +119% since the November 25th bottom. https://t.co/qHIzSPNxeB",
+          "url": "https://x.com/KobeissiLetter/status/2136125341815247016",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136125264841310389",
+          "created_at": "2026-12-24T15:42:05.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "CNBC asked one of Wall Street's $NVDA bears where the floor is.\n\n\"A hundred bucks.\"\n\nThat's Jay Goldberg of Seaport, who rates the stock a sell with a $130 target. It closed at $140.81 on Wednesday, so $100 would be another 29% down.\n\nHe admits it looks cheap on the headline https://t.co/FlZ5GBvd7Z",
+          "url": "https://x.com/_Investinq/status/2136125264841310389",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136123402364883158",
           "created_at": "2026-12-24T15:34:41.000Z",
@@ -199,42 +259,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136110928294707222",
-          "created_at": "2026-12-24T14:45:06.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Car explosion in Damascus. 2 killed, several wounded in the upscale Mezzeh district, per reports from Syria.",
-          "url": "https://x.com/Osint613/status/2136110928294707222",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136110900944028154",
           "created_at": "2026-12-24T14:45:00.000Z",
           "author_name": "Sport & State",
           "author_handle": "SportNState",
           "text": ".@ClayTravis has donated $39,795 to match Tennessee LB Arion Carter’s season-long charitable pledge.\n\nWhat began with an NCAA suspension over a $427 plane ticket has now generated nearly $80,000 to support cancer patients.\nhttps://t.co/ZeQgCVsoyA",
           "url": "https://x.com/SportNState/status/2136110900944028154",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136110555345654109",
-          "created_at": "2026-12-24T14:43:38.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "French President Macron held a call with Palestinian President Mahmoud Abbas.\n\nCiting the New York Declaration, Macron reaffirmed France's commitment to the two-state solution.\n\nHe pledged support for humanitarian access to Gaza, limits on West Bank settlement expansion and",
-          "url": "https://x.com/Osint613/status/2136110555345654109",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136110080080724381",
-          "created_at": "2026-12-24T14:41:44.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Mahmoud Abbas, head of the Palestinian Authority:\n\n“They say that Hitler killed the Jews because they were Jews. That is not true. It was because of their role in society--usury, money, etc. It was not antisemitism.”\n\nThese people will never have our respect. These people will https://t.co/GG43tmS7lM",
-          "url": "https://x.com/Osint613/status/2136110080080724381",
           "verified": true,
           "verified_type": "blue"
         },
@@ -337,16 +367,6 @@
           "url": "https://x.com/_Investinq/status/2136082715313344552",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136081959378104726",
-          "created_at": "2026-12-24T12:50:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "HE WAS BORN IN A MANGER. HE DIED ON A CROSS. HE ROSE FROM THE GRAVE.\n\nThe Christmas story doesn't end in Bethlehem.\nMore than 2,000 years ago, God sent His only Son into this world on a mission that would change eternity.\n\nAnd that mission was for YOU.\n\nNo matter your past, your https://t.co/8EmXsYiiKA",
-          "url": "https://x.com/RealAmVoice/status/2136081959378104726",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136062791194669383",
@@ -489,16 +509,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2135930478050107847",
-          "created_at": "2026-12-24T02:48:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "One more Fed hike only gets rates back to where they were before last year's cuts.\n\nFor former Atlanta Fed President Raphael Bostic, that's the minimum.\n\n\"I would look for two to three more increases from here, just to make sure that we were in a restrictive space.\"\n\nThose cuts https://t.co/i3AAFmLFZo",
-          "url": "https://x.com/_Investinq/status/2135930478050107847",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2135925933991166218",
           "created_at": "2026-12-24T02:30:00.000Z",
           "author_name": "Glenn Beck",
@@ -587,16 +597,6 @@
           "url": "https://x.com/glennbeck/status/2135883329966936116",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2135882884821192821",
-          "created_at": "2026-12-23T23:38:57.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: President Trump says the Fed is a bigger “problem” than China. https://t.co/0bkWNqCyPr",
-          "url": "https://x.com/KobeissiLetter/status/2135882884821192821",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2135873284210143736",
@@ -775,16 +775,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+          "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
+        },
+        {
           "headline": "Trump signs sweeping 5-year farm bill",
           "summary": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
-        },
-        {
-          "headline": "How Indiana's failed redistricting push may have helped Democrats",
-          "summary": "As Democrats swept races across the country, they also made their first statewide gains in Indiana since 2012.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/"
         },
         {
           "headline": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
@@ -847,16 +847,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jalen Brunson does not want the Knicks to use any excuse after 15-15 start",
-          "summary": "Photo by Maddie Meyer/Getty Images The New York Knicks have once again fallen short, and this time it happened against the struggling Utah Jazz, who walked out of Madison Square Garden with a 127-114 win. It was the Knicks’ third consecutive loss, and it has now led to their record becoming 15-15 through the first 30 games of the season.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-does-not-want-153000272.html"
-        },
-        {
-          "headline": "J.B. Bickerstaff Sends Blunt Message on Pistons Defense After Hawks Rout",
-          "summary": "The Atlanta Hawks shot 59.5% from the field against the Detroit Pistons on Wednesday night, and head coach J.B. Bickerstaff still doesn’t think his team’s defense has a problem.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/j-b-bickerstaff-sends-blunt-152500575.html"
+          "headline": "Jazz rout the Knicks 127-114- at MSG to snap a 5-game losing streak",
+          "summary": "Lauri Markkanen scored 30 points, Ace Bailey added 22 and the Utah Jazz routed the New York Knicks 127-114 on Wednesday night to snap a five-game losing streak",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/jazz-rout-knicks-127-114-msg-snap-5-139160468"
         },
         {
           "headline": "Paulius Marauskas has 20 points and 10 rebounds for Arizona State in 72-60 win over Idaho",
@@ -871,10 +865,16 @@
           "url": "https://abcnews.com/Sports/wireStory/kevin-durant-scores-26-wearing-nikes-leads-houston-139160815"
         },
         {
-          "headline": "Charge overcome Detroit captain Hilary Knight's hat trick to beat the Clutch 4-3 in OT",
-          "summary": "Gabbie Hughes scored on a power play at 3:20 of overtime and the Ottawa Charge overcame Detroit captain Hilary Knight’s hat trick to beat the Clutch 4-3 on Wednesday night",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/charge-overcome-detroit-captain-hilary-knights-hat-trick-139160816"
+          "headline": "NFL Picks Week 16: Naughty or Nice",
+          "summary": "NEW ORLEANS, LOUISIANA - SEPTEMBER 7: Spencer Rattler #2 of the New Orleans Saints prepares to throw during an NFL football game against the Arizona Cardinals at Mercedes-Benz Superdome on September 7, 2025 in New Orleans, Louisiana. (Photo by Kevin Sabitus/Getty Images) | Getty Images The New Orleans Saints host the Arizona Cardinals in the Caesars…",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-picks-week-16-naughty-160000322.html"
+        },
+        {
+          "headline": "Thursday Night Football: Eagles vs. Texans Christmas Eve game information",
+          "summary": "Photo by Chris Coduto/Getty Images | Getty Images The Philadelphia Eagles are now 4-10 heading into their Week 16 matchup against the Houston Texans on Christmas Eve. From bad to worse, the Eagles have been eliminated from playoffs — as have the Texans — and several more players are done for the rest of the 2026 season, including quarterback Joe Milton .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-eagles-vs-155742529.html"
         }
       ]
     },
@@ -1003,16 +1003,16 @@
           "url": "https://www.billboard.com/music/chart-beat/the-four-seasons-rag-doll-frankie-valli-forever-number-one-1236413311/"
         },
         {
-          "headline": "'Music belongs to the moment': Patti Smith's guitarist Lenny Kaye is 'Goin' Local'",
-          "summary": "Kaye's collaboration with Smith began in 1971 and continues to this day. He says she taught him to trust his musical sensibilities — and to always keep evolving.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6088787/music-belongs-to-the-moment-patti-smiths-guitarist-lenny-kaye-is-goin-local"
-        },
-        {
           "headline": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
           "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys .",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons"
+        },
+        {
+          "headline": "'Music belongs to the moment': Patti Smith's guitarist Lenny Kaye is 'Goin' Local'",
+          "summary": "Kaye's collaboration with Smith began in 1971 and continues to this day. He says she taught him to trust his musical sensibilities — and to always keep evolving.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088787/music-belongs-to-the-moment-patti-smiths-guitarist-lenny-kaye-is-goin-local"
         },
         {
           "headline": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T10:41:51-05:00"
+  "updatedAt": "2026-12-24T11:11:12-05:00"
 }
