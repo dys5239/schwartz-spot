@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+          "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+        },
+        {
+          "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "King Charles says tech must not eclipse humanity, compassion",
           "summary": "It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022.",
           "source": "CBS News",
@@ -58,18 +70,6 @@
           "summary": "A stampede in southern Nigeria has killed at least 19 people",
           "source": "ABC News",
           "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452"
-        },
-        {
-          "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Chevy Chase recovering from \"a small heart issue,\" wife says",
-          "summary": "Actor and comedian Chevy Chase is \"on the mend\" after \"a small heart issue,\" his wife said in a health update posted on his Instagram account.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136508265571721228",
+          "created_at": "2026-12-25T17:03:59.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had",
+          "url": "https://x.com/elonmusk/status/2136508265571721228",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136507953767178284",
+          "created_at": "2026-12-25T17:02:45.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The joy of Christmas evolves as we age. What brings us joy at age 10 isn’t what brings us joy at age 40. The feeling is still here, but it comes from a different direction.\n\nHere’s @ByJasonFoster on the lifelong journey of Christmas joy.\nhttps://t.co/S0DmgaGvGa",
+          "url": "https://x.com/SportNState/status/2136507953767178284",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136507241591443904",
+          "created_at": "2026-12-25T16:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "CHRISTMAS SPECIAL: CHARLIE KIRK ARCHIVES | CHARLIE KIRK SHOW https://t.co/8rKqebPrg1",
+          "url": "https://x.com/RealAmVoice/status/2136507241591443904",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2136502471979598104",
           "created_at": "2026-12-25T16:40:58.000Z",
@@ -257,16 +287,6 @@
           "url": "https://x.com/_Investinq/status/2136473792180584671",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136471841053290936",
-          "created_at": "2026-12-25T14:39:15.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Wait for the end… 🤣 https://t.co/mDdcfUbFT6",
-          "url": "https://x.com/RealAmVoice/status/2136471841053290936",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136470812404093371",
@@ -465,16 +485,6 @@
           "author_handle": "LauraLoomer",
           "text": "No thank you. I don’t enjoy talking about religion. I miss the days when people kept religion private. People got along much better when we did that. \n\nI think religious conversations have become too overbearing in our politics and I prefer to not speak about it because it’s very https://t.co/LZwYsEZMN8",
           "url": "https://x.com/LauraLoomer/status/2136284367202795556",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136264520033054794",
-          "created_at": "2026-12-25T00:55:26.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Exactly https://t.co/BiDOvRM2W2",
-          "url": "https://x.com/elonmusk/status/2136264520033054794",
           "verified": true,
           "verified_type": "blue"
         },
@@ -837,34 +847,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Bills fans confident Buffalo will defeat Denver Broncos on Christmas Day",
-          "summary": "DENVER, COLORADO - JANUARY 17: Dalton Kincaid #86 of the Buffalo Bills catches a 14 yard touchdown against the Denver Broncos during the fourth quarter in the AFC Divisional Playoff game at Empower Field At Mile High on January 17, 2026 in Denver, Colorado. (Photo by Justin Edmonds/Getty Images) | Getty Images The Buffalo Bills will play in the…",
+          "headline": "How the 49ers can clinch the No. 1 seed in Week 16",
+          "summary": "(Photo by Ezra Shaw/Getty Images) | Getty Images The San Francisco 49ers punched their playoff ticket two weeks ago when they beat the Los Angeles Rams in Week 14. They clinched the NFC West title, guaranteeing themselves at least one home game in the 2027 NFL Playoffs.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-fans-confident-buffalo-defeat-161403827.html"
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-clinch-no-1-seed-170000713.html"
         },
         {
-          "headline": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
-          "summary": "Keyshawn Hall had 39 points and 10 rebounds and No. 14 St.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/keyshawn-hall-39-points-10-rebounds-14-st-139161303"
-        },
-        {
-          "headline": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
-          "summary": "Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns’ winning streak at five games",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/pacers-beat-phoenix-111-82-end-suns-winning-139161938"
-        },
-        {
-          "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-          "summary": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cedric-coward-scores-24-cam-spencer-adds-21-139161483"
-        },
-        {
-          "headline": "Packers vs. Bears live updates, inactives, where to watch: Jordan Love, Caleb Williams open Christmas Day slate with Week 16 NFC North showdown",
-          "summary": "The Chicago Bears and Green Bay Packers will kick off the Christmas NFL slate in Soldier Field, Chicago, Illinois, on Netflix at 1 p.m. ET.",
+          "headline": "NFL playoff picture: Bears can clinch, Bills and Broncos fight for AFC's No. 1 seed",
+          "summary": "Every week for the duration of the 2026 regular season , USA TODAY Sports will provide timely updates to the NFL 's ever-evolving playoff picture − typically starting Thursday night and then moving forward for the remainder of the week (through Sunday's and Monday's games ... plus Saturday's, if applicable.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/live/bears-packers-score-live-updates-highlights-stats-week-16-christmas-day-163759082.html"
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bears-clinch-165525883.html"
+        },
+        {
+          "headline": "Harden's 26 points, 11 rebounds pace Cavs to 125-112 win over Wizards",
+          "summary": "James Harden scored 26 points, added 11 assists and keyed a late fourth-quarter run as the Cleveland Cavaliers beat the short-handed Washington Wizards 125-112",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/hardens-26-points-11-rebounds-pace-cavs-125-139160114"
+        },
+        {
+          "headline": "Brandon Miller scores 35 points, short-handed Hornets beat Magic 129-114",
+          "summary": "Brandon Miller scored 35 points, Naz Reid had 23 points and nine rebounds and the Charlotte Hornets beat the Orlando Magic 129-114 on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/brandon-miller-scores-35-points-short-handed-hornets-139160283"
+        },
+        {
+          "headline": "Charge overcome Detroit captain Hilary Knight's hat trick to beat the Clutch 4-3 in OT",
+          "summary": "Gabbie Hughes scored on a power play at 3:20 of overtime and the Ottawa Charge overcame Detroit captain Hilary Knight’s hat trick to beat the Clutch 4-3 on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/charge-overcome-detroit-captain-hilary-knights-hat-trick-139160816"
         }
       ]
     },
@@ -873,10 +883,10 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
-          "summary": "Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/"
+          "headline": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+          "summary": "Scott, who followed in his father's Hollywood footsteps, has appeared in four of Clint's movies.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/"
         },
         {
           "headline": "Try these three not-quite Christmas movies this holiday season",
@@ -891,16 +901,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/"
         },
         {
-          "headline": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
-          "summary": "Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish fifth film “Werwulf” to the world, in theaters today via Focus Features.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/"
-        },
-        {
           "headline": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
           "summary": "The ‘Once Upon a Time in Hollywood’ sequel is raucous and shocking. Quentin Tarantino’s tie-in book reveals it’s also a fond farewell.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/"
+        },
+        {
+          "headline": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
+          "summary": "The Wall Street Journal reported that after Jassy saw a cut, he spoke to Prime Video chief Mike Hopkins about finding another option for the film, which it ultimately sold to Neon.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/"
         }
       ]
     },
@@ -909,10 +919,10 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series",
-          "summary": "The reviews are coming in for the highly anticipated Harry Potter and the Philosopher’s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/"
+          "headline": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+          "summary": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/"
         },
         {
           "headline": "Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch Special Stole a Holiday and Hearts",
@@ -951,16 +961,16 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
         },
         {
-          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
-          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
-        },
-        {
           "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
           "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
+        },
+        {
+          "headline": "Netflix’s World Cup Deal Enters the Political Arena",
+          "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
         },
         {
           "headline": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T11:42:36-05:00"
+  "updatedAt": "2026-12-25T12:17:56-05:00"
 }
