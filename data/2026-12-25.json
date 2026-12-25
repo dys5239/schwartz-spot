@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "UK sees one of its mildest Christmas Days on record",
+          "summary": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "King Charles, William, Kate and kids step out for Christmas service",
+          "summary": "Prince William and Kate, the Princess of Wales, and their three children joined King Charles III for the royal family's Christmas church service Friday.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490"
+        },
+        {
+          "headline": "Hundreds of flights cancelled as storm batters the East Coast",
+          "summary": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        },
+        {
           "headline": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
           "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend. (Image credit: Yuki Iwamura)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
-        },
-        {
-          "headline": "Strictly Come Dancing crowns its Christmas champions",
-          "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Harry Potter fans and critics give their verdicts on new TV show",
-          "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-          "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. (Image credit: arlutz73/Getty Images)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
-        },
-        {
-          "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-          "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136547078272606704",
+          "created_at": "2026-12-25T19:38:13.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Big body Goofy\n\nWhat happened to the NBA https://t.co/7oapg7ZefL",
+          "url": "https://x.com/Outkick/status/2136547078272606704",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136540498315919755",
+          "created_at": "2026-12-25T19:12:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Oh my goodness \n\nGolden BROKE that man’s ankles 😭  https://t.co/c0tI9XOm7h",
+          "url": "https://x.com/Outkick/status/2136540498315919755",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2136539115143242022",
           "created_at": "2026-12-25T19:06:34.000Z",
@@ -159,16 +179,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136520878792069184",
-          "created_at": "2026-12-25T17:54:06.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "This is what the NBA has come to on Christmas Day. 🤣 https://t.co/5R537TuZKx",
-          "url": "https://x.com/Outkick/status/2136520878792069184",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136519405433753842",
           "created_at": "2026-12-25T17:48:15.000Z",
           "author_name": "SightBringer",
@@ -187,16 +197,6 @@
           "url": "https://x.com/elonmusk/status/2136519047244341643",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136517545205391614",
-          "created_at": "2026-12-25T17:40:52.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Checking in on the NBA https://t.co/IINUUMWmXO",
-          "url": "https://x.com/Outkick/status/2136517545205391614",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136516096157241559",
@@ -599,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136185542198890970",
-          "created_at": "2026-12-24T19:41:36.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "The AI revolution is reshaping global equity markets:\n\nAI CapEx-related stocks now account for 85% of Taiwan's equity market, the highest proportion among any major world stock market or region.\n\nThis includes companies whose businesses are directly exposed to investment in AI https://t.co/TZiLBj4jHS",
-          "url": "https://x.com/KobeissiLetter/status/2136185542198890970",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2135925933991166218",
           "created_at": "2026-12-24T02:30:00.000Z",
           "author_name": "Glenn Beck",
@@ -837,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "NFL playoff picture: How the Broncos can clinch a playoff spot in Week 16",
-          "summary": "(Photo by Chris Unger/Getty Images) | Getty Images When Tommy DeVito connected with Hunter Henry for the game-winning touchdown against the Kansas City Chiefs on Monday night, that victory from the New England Patriots eliminated three teams from playoff contention. New England’s win meant that the New York Jets, the Houston Texans, and the Las Vegas…",
+          "headline": "Micah Parsons forces Caleb Williams fumble, Jordan Love to Matthew Golden TD ties game 7-7",
+          "summary": "The Packers have tied it up in Chicago. With the Bears leading 7-0 in the second quarter, Micah Parsons ran down Caleb Williams and stripped the ball from him, with the Packers recovering and setting their offense up in great field position.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-broncos-clinch-190000418.html"
+          "url": "https://sports.yahoo.com/nfl/articles/micah-parsons-forces-caleb-williams-191407178.html"
         },
         {
-          "headline": "Texans Report Card: Grading every performance from TNF win over Eagles",
-          "summary": "For the first time this season, the Houston Texans found themselves fighting back trailing with under two minutes on the clock. And because of that, they got to witness the impact of finding a way to win late.",
+          "headline": "Harden's 26 points, 11 rebounds pace Cavs to 125-112 win over Wizards",
+          "summary": "James Harden scored 26 points, added 11 assists and keyed a late fourth-quarter run as the Cleveland Cavaliers beat the short-handed Washington Wizards 125-112",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/hardens-26-points-11-rebounds-pace-cavs-125-139160114"
+        },
+        {
+          "headline": "Brandon Miller scores 35 points, short-handed Hornets beat Magic 129-114",
+          "summary": "Brandon Miller scored 35 points, Naz Reid had 23 points and nine rebounds and the Charlotte Hornets beat the Orlando Magic 129-114 on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/brandon-miller-scores-35-points-short-handed-hornets-139160283"
+        },
+        {
+          "headline": "Charge overcome Detroit captain Hilary Knight's hat trick to beat the Clutch 4-3 in OT",
+          "summary": "Gabbie Hughes scored on a power play at 3:20 of overtime and the Ottawa Charge overcame Detroit captain Hilary Knight’s hat trick to beat the Clutch 4-3 on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/charge-overcome-detroit-captain-hilary-knights-hat-trick-139160816"
+        },
+        {
+          "headline": "Is Jonathan Kuminga playing tonight? Timberwolves vs. Thunder injury report",
+          "summary": "Credit: Sam Navarro-Imagn Images Is Jonathan Kuminga playing tonight? Timberwolves vs.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/texans-report-card-grading-every-183616723.html"
-        },
-        {
-          "headline": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
-          "summary": "Keyshawn Hall had 39 points and 10 rebounds and No. 14 St.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/keyshawn-hall-39-points-10-rebounds-14-st-139161303"
-        },
-        {
-          "headline": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
-          "summary": "Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns’ winning streak at five games",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/pacers-beat-phoenix-111-82-end-suns-winning-139161938"
-        },
-        {
-          "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-          "summary": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cedric-coward-scores-24-cam-spencer-adds-21-139161483"
+          "url": "https://sports.yahoo.com/nba/articles/jonathan-kuminga-playing-tonight-timberwolves-192540734.html"
         }
       ]
     },
@@ -934,7 +924,7 @@
         },
         {
           "headline": "Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch Special Stole a Holiday and Hearts",
-          "summary": "Chuck Jones Companies President Craig Kausen, Seuss Enterprises CEO Susan Brandt, Sara Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how the 1966 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for more than six decades.",
+          "summary": "Seuss Enterprises CEO Susan Brandt, the descendants of co-director Chuck Jones and star Boris Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how 1966's 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for more than six decades.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/"
         }
@@ -1013,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T14:12:29-05:00"
+  "updatedAt": "2026-12-25T14:47:22-05:00"
 }
