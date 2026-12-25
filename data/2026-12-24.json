@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
+          "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+        },
+        {
+          "headline": "Judge rules ICE agents who arrested man at airport violated his rights",
+          "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/"
+        },
+        {
           "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
           "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
           "source": "BBC News",
@@ -54,22 +66,10 @@
           "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
         },
         {
-          "headline": "Trump says he will sign export controls bill into law",
-          "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
-        },
-        {
           "headline": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
           "summary": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
-          "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
         }
       ]
     },
@@ -79,22 +79,32 @@
       "stories": [],
       "posts": [
         {
+          "id": "2136316447945376193",
+          "created_at": "2026-12-25T04:21:46.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JUST NOW: @POTUS &amp; @FLOTUS spotted at Mar-A-Lago celebrating Christmas Eve! https://t.co/J7zHcma9vH",
+          "url": "https://x.com/RealAmVoice/status/2136316447945376193",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136315526184083689",
+          "created_at": "2026-12-25T04:18:06.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "How it feels after sitting through that whole game https://t.co/o73o1xrX8f",
+          "url": "https://x.com/Outkick/status/2136315526184083689",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
           "id": "2136313296886411600",
           "created_at": "2026-12-25T04:09:15.000Z",
           "author_name": "OutKick",
           "author_handle": "Outkick",
           "text": "MHJ IS BACK?!? https://t.co/MNmQ6KqMqo",
           "url": "https://x.com/Outkick/status/2136313296886411600",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136310948084490343",
-          "created_at": "2026-12-25T03:59:55.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "AFTER HOURS WITH ALEX STEIN https://t.co/2FpnTekONT",
-          "url": "https://x.com/RealAmVoice/status/2136310948084490343",
           "verified": true,
           "verified_type": "business"
         },
@@ -267,16 +277,6 @@
           "url": "https://x.com/LauraLoomer/status/2136272921635012710",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136268819194601595",
-          "created_at": "2026-12-25T01:12:31.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "HO, HO, HOLD THAT L\nhttps://t.co/fdaEfNYIPg",
-          "url": "https://x.com/Outkick/status/2136268819194601595",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136265671722029505",
@@ -785,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Trump says he will sign export controls bill into law",
+          "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        },
+        {
           "headline": "Cuban ambassador on talks with U.S., potential military action",
           "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/"
-        },
-        {
-          "headline": "U.S. military to provide planes to support Trump's deportation efforts",
-          "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
         },
         {
           "headline": "Wildlife officials were left in the dark when Trump upended an endangered species law",
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
+          "headline": "Instant analysis of Eagles' heartbreaking 17-13 loss to Texans",
+          "summary": "The Philadelphia Eagles have spent much of the 2026 season finding creative ways to lose football games, and Thursday night's Christmas Eve matchup against the Houston Texans provided another painful example. After Jake Elliott gave Philadelphia a 13-10 lead with 4:12 remaining, C.J.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/instant-analysis-eagles-heartbreaking-17-043030598.html"
+        },
+        {
           "headline": "Sophie Cunningham Snubbed Despite Outdoing 49 WNBA Stars, Leaves Former US Athlete Stunned",
           "summary": "SAN FRANCISCO, CA – MAY 28: Sophie Cunningham 8 of the Indiana Fever looks on during a game against the Golden State Valkyries on May 28, 2026 at Chase Center in San Francisco, CA. Photo by Matthew Huang/Icon Sportswire WNBA, Basketball Damen, USA MAY 28 Indiana Fever at Golden State Valkyries EDITORIAL USE ONLY Icon260528221 ©IMAGO/Matthew Huang/Icon…",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-snubbed-despite-outdoing-034040380.html"
-        },
-        {
-          "headline": "Jackson Arnold, Kayden McGee help UNLV beat San Diego State 47-25 at Hawaii Bowl",
-          "summary": "HONOLULU (AP) — Jackson Arnold threw four first-half touchdown passes, Kayden McGee had two TD receptions and a 14-yard rushing touchdown, and UNLV scored the final 33 points on Thursday as the Rebels beat San Diego State 47-25 to win the Hawaii Bowl. UNLV (9-4) finished with four consecutive wins, beginning with a 21-17 victory at then-No.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/jackson-arnold-kayden-mcgee-help-033558384.html"
         },
         {
           "headline": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
@@ -881,10 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/pacers-beat-phoenix-111-82-end-suns-winning-139161938"
         },
         {
-          "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-          "summary": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cedric-coward-scores-24-cam-spencer-adds-21-139161483"
+          "headline": "Jackson Arnold, Kayden McGee help UNLV beat San Diego State 47-25 at Hawaii Bowl",
+          "summary": "HONOLULU (AP) — Jackson Arnold threw four first-half touchdown passes, Kayden McGee had two TD receptions and a 14-yard rushing touchdown, and UNLV scored the final 33 points on Thursday as the Rebels beat San Diego State 47-25 to win the Hawaii Bowl. UNLV (9-4) finished with four consecutive wins, beginning with a 21-17 victory at then-No.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/jackson-arnold-kayden-mcgee-help-033558384.html"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T23:13:02-05:00"
+  "updatedAt": "2026-12-24T23:43:52-05:00"
 }
