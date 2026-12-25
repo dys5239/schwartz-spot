@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Camilla misses traditional service at Sandringham due to flu",
+          "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+          "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+        },
+        {
           "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
           "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
           "source": "BBC News",
@@ -52,18 +64,6 @@
           "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"
-        },
-        {
-          "headline": "Harry Potter fans and critics give their verdicts on new TV show",
-          "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-          "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
         },
         {
           "headline": "Finnish president says downed object was likely a Russian cruise missile",
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136455420734558586",
+          "created_at": "2026-12-25T13:34:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "THE AVERAGE FIRST-TIME HOMEBUYER IS NOW 40 YEARS OLD — WHAT HAPPENED TO THE AMERICAN DREAM?\n\nAre younger Americans lacking financial discipline, or has the economy made homeownership increasingly unattainable?\n\n@MW_Stormwall pushes back on Terrance Bates during a candid exchange https://t.co/YE8e3Woh4y",
+          "url": "https://x.com/RealAmVoice/status/2136455420734558586",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136454420477190600",
+          "created_at": "2026-12-25T13:30:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Amazon blocked Meta's shopping agent in September. Now the FT says it's talking with Meta and OpenAI about letting theirs in, and I think the hard part is ads.\n\nA bot that shops for you can skip the sponsored listings. $AMZN took in $19.6 billion from advertising last quarter, https://t.co/pwhmwPKvn0",
+          "url": "https://x.com/_Investinq/status/2136454420477190600",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136453303915442208",
+          "created_at": "2026-12-25T13:25:35.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Iran’s IRGC claims it has expanded its list of potential targets to include U.S. AI infrastructure in the region.\n\n“America should bid farewell to its artificial intelligence infrastructure in the region in the event of war,” IRGC spokesman Hossein Mohebbi warned.",
+          "url": "https://x.com/Osint613/status/2136453303915442208",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136449714547773728",
           "created_at": "2026-12-25T13:11:19.000Z",
@@ -149,16 +179,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136439320605262162",
-          "created_at": "2026-12-25T12:30:01.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WHY DO WE CELEBRATE THE BIRTH OF JESUS ON DECEMBER 25TH?\n\nThe earliest Christians didn't have Christmas trees, Christmas cards or the annual Christmas celebrations we know today.\n\nSo how did December 25 become one of the most celebrated days in the world?\n\nDiscover the https://t.co/y5RcgoAniv",
-          "url": "https://x.com/RealAmVoice/status/2136439320605262162",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136426344418275725",
           "created_at": "2026-12-25T11:38:28.000Z",
           "author_name": "Open Source Intel",
@@ -185,16 +205,6 @@
           "author_handle": "Osint613",
           "text": "Aerial view of dozens of tankers at anchorage off the coast of Fujairah, UAE, this morning.\n\n2 of the tankers appear to be conducting a ship-to-ship oil transfer.\n\nContributed by @cym27s https://t.co/T13yYhoxHC",
           "url": "https://x.com/Osint613/status/2136414684995563646",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136409543643177045",
-          "created_at": "2026-12-25T10:31:42.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A commercial vessel, believed to be the Al Tarf, seen on fire near Oman’s Sohar Port yesterday following a suspected Iranian attack. https://t.co/0RHl2ZlUDh",
-          "url": "https://x.com/Osint613/status/2136409543643177045",
           "verified": true,
           "verified_type": "blue"
         },
@@ -495,16 +505,6 @@
           "author_handle": "_The_Prophet__",
           "text": "⚡️Humanity discovered the possibility of intelligence existing independently of an individual human being thousands of years ago, through language.\n\nThink about what happens when civilization invents writing.\n\nA man dies. His thoughts survive him. Thousands of years later,",
           "url": "https://x.com/_The_Prophet__/status/2136187400472924492",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136186403214242063",
-          "created_at": "2026-12-24T19:45:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Wall Street heads into Christmas with the S&amp;P 500 at a six-week high, and chip stocks were no help today.\n\nThe index rose 0.71% to 7,430.93 in the half session, its highest close since November 13. It's up 7.8% in seven sessions, the best run of that length since April 2025, and https://t.co/VgPFvGknRN",
-          "url": "https://x.com/_Investinq/status/2136186403214242063",
           "verified": true,
           "verified_type": "blue"
         },
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
-          "summary": "Keyshawn Hall had 39 points and 10 rebounds and No. 14 St.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/keyshawn-hall-39-points-10-rebounds-14-st-139161303"
-        },
-        {
-          "headline": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
-          "summary": "Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns’ winning streak at five games",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/pacers-beat-phoenix-111-82-end-suns-winning-139161938"
-        },
-        {
-          "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-          "summary": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cedric-coward-scores-24-cam-spencer-adds-21-139161483"
-        },
-        {
-          "headline": "Seahawks RB Joe Mixon to make Seattle debut vs. Rams",
-          "summary": "The Seattle Seahawks are dealing with a notable injury at the running back position. Starting ball-carrier Zach Charbonnet has been ruled out for the Christmas Day matchup with the Los Angeles Rams due to a concussion.",
+          "headline": "Why the Bears will or will not beat the Packers on Christmas Day",
+          "summary": "After suffering their first loss since Week 5, the Chicago Bears are looking to bounce back on Christmas Day with a rematch against the Green Bay Packers, who defeated them back in Week 5. However, this time is much different for the Bears .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-rb-joe-mixon-seattle-130300927.html"
+          "url": "https://sports.yahoo.com/nfl/articles/why-bears-not-beat-packers-133520351.html"
         },
         {
-          "headline": "Who's healthy for 49ers vs. Chiefs? Latest injury updates for Week 16",
-          "summary": "The San Francisco 49ers have a big matchup with the Kansas City Chiefs during the holiday weekend in Week 16. The Niners are 13-1 with a chance to wrap up the conference, earn a No.",
+          "headline": "AZTECS FLAME THEN FIZZLE IN 47-25 LOSS TO UNLV REBELS IN HAWAI’I BOWL.",
+          "summary": "HONOLULU, HAWAII - DECEMBER 24: Nathan Acevedo #3 of the San Diego State Aztecs leaps over Kyron Chambers #38 of the UNLV Rebels to get into the end zone to score a touchdown during first half of the Sheraton Hawaii Bowl at the Clarence T.C. Ching Athletics Complex on December 24, 2026 in Honolulu, Hawaii.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/whos-healthy-49ers-vs-chiefs-130205197.html"
+          "url": "https://sports.yahoo.com/college-football/articles/aztecs-flame-then-fizzle-47-133420710.html"
+        },
+        {
+          "headline": "Harden's 26 points, 11 rebounds pace Cavs to 125-112 win over Wizards",
+          "summary": "James Harden scored 26 points, added 11 assists and keyed a late fourth-quarter run as the Cleveland Cavaliers beat the short-handed Washington Wizards 125-112",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/hardens-26-points-11-rebounds-pace-cavs-125-139160114"
+        },
+        {
+          "headline": "Brandon Miller scores 35 points, short-handed Hornets beat Magic 129-114",
+          "summary": "Brandon Miller scored 35 points, Naz Reid had 23 points and nine rebounds and the Charlotte Hornets beat the Orlando Magic 129-114 on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/brandon-miller-scores-35-points-short-handed-hornets-139160283"
+        },
+        {
+          "headline": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
+          "summary": "On Thursday night, the Texans beat the Eagles for the first time ever, ending an 0-6 streak since entering the NFL in 2002. That leaves only one team that the Texans have never beaten.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/texans-first-win-over-eagles-130641462.html"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T08:16:38-05:00"
+  "updatedAt": "2026-12-25T08:48:11-05:00"
 }
