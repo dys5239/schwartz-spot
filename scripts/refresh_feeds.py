@@ -236,7 +236,7 @@ LOCAL_OUTLET_RE = re.compile(
 # ("First look: A fairy-tale comedy ..." trailer with a Christmas Day pubDate held
 # News all 28 runs on Dec 16; earlier: "Match of the Day", "Listen: The Monday
 # Night Club" live streams). History since Oct 1: 7 hits in 9,578 URLs, all promos.
-JUNK_URL_RE = re.compile(r"bbc\.co\.uk/(iplayer|sounds)/|at_medium=display_ad|/product-recommendations/|/shopping/|/gift-guide|-strictly-\d+/?$|/betting/|/up-first-newsletter|/biz/lifestyle/|events-calendar|/gallery/[^/]*(deaths|obituar|in-memoriam)", re.I)
+JUNK_URL_RE = re.compile(r"bbc\.co\.uk/(iplayer|sounds)/|at_medium=display_ad|/product-recommendations/|/shopping/|/gift-guide|-strictly-\d+/?$|/betting/|/up-first-newsletter|/biz/lifestyle/|events-calendar|/gallery/[^/]*(deaths|obituar|in-memoriam)|subscription-deal-offer", re.I)
 JUNK_HEAD_RE = re.compile(
     # Editor (Nov 26): only Black Friday / Cyber Monday DEAL posts, not retail news
     # ("Necessities join gifts in Black Friday shopping carts", scam warnings).
@@ -245,6 +245,7 @@ JUNK_HEAD_RE = re.compile(
     r"gift guide|prime day|promo code|bonus code|"
     r"bonus(es)? (from|at|with) (betting|sportsbook)|"  # Editor (Nov 21)
     r"\b(best|top)\s+([\w-]+\s+){0,2}deals?\s+(on|for|at)\b|\bstreaming deals?\b|"  # Editor (Dec 18): affiliate/streaming deal roundups ("The Best Streaming Deals on Sling TV...")
+    r"\bholiday deals? gets you\b|\bgets you unlimited access\b|"  # Editor (Dec 24): consumer subscription deal promos ("Nugs $100 Holiday Deal Gets You Unlimited Access...")
     r"^\d{1,2}/\d{1,2}(/\d{2,4})?: (CBS|Face the Nation|The Takeout)",  # Editor (Nov 26, Dec 18): full-episode videos ("11/26: CBS Evening News", "12/18: The Takeout with Major Garrett")
     re.I,
 )
@@ -376,7 +377,11 @@ SPORTS_TEMPLATE_RE = re.compile(
     # AP variants with "points and N steals", trailing "at the .../for ...", or "passes N career points".
     r"^(instant )?recap: |"
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|has|posts|totals) \d+( off (the )?bench)?( points)?( and \d+ \w+)?, [^,]+ \d+-\d+( (at |for |on |to ).*)?$|"
-    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|has|posts|totals) \d+, passes [\d,]+ career points as [^,]+ \d+-\d+",
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (scores|puts up|has|posts|totals) \d+, passes [\d,]+ career points as [^,]+ \d+-\d+|"
+    # Editor (Dec 24): unranked/non-pro AP "has N points and N rebounds for X in N-N win over Y"
+    # (Arizona State-Idaho, 10 runs Dec 24) and "NFL Picks Week 16: Naughty or Nice".
+    r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (?:has|scores?|puts up|posts|totals) \d+ points?(?:,? (?:and )?\d+ (?:rebounds?|assists?|steals?|blocks?))? for [^,]+ in \d+-\d+ (?:win|victory) over\b|"
+    r"\b(?:nfl|nba|mlb|nhl|cfb|college football|college basketball) (?:expert |upset )?picks,? week \d+\b",
     re.I,
 )
 # Editor (Nov 25): Billboard's "Duran Duran's Biggest Billboard Hits" list took the
@@ -1008,7 +1013,10 @@ def near_duplicate(a: frozenset, b: frozenset) -> bool:
     if small < 4:
         return False
     shared = len(a & b)
-    return shared / small >= 0.8 or (shared >= 5 and shared / small >= 0.4)
+    # Editor (Dec 24): 4+ shared words covering >=65% of the shorter headline catches
+    # reworded duplicates like CBS/ABC Trump export-controls bill and Frankie Valli
+    # (5/5 true duplicates, 0 false positives across Nov-Dec 24 replay).
+    return shared / small >= 0.8 or (shared >= 5 and shared / small >= 0.4) or (shared >= 4 and shared / small >= 0.65)
 
 
 # Editor (Dec 13): CBS "Earthquake in northwestern China kills more than 3 dozen
