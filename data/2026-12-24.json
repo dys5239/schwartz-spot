@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-          "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+          "headline": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
+          "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "summary": "President Trump said Thursday that that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "headline": "What it's like to work the Christmas shift - by those on the NHS front line",
+          "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Cross-country storm disrupts holiday travel with snow, heavy rain",
@@ -54,22 +66,10 @@
           "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
         },
         {
-          "headline": "Storms bring flight chaos and flood warnings to US",
-          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "U.S. military to provide planes to support Trump's deportation efforts",
           "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
-        },
-        {
-          "headline": "Family of woman fatally shot by a cop on her way home for the holidays seeks answers",
-          "summary": "Katherine \"Katie\" Timmerman was killed in a grocery store parking lot in Oregon.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/constantly-crying-family-woman-fatally-shot-cop-home/story?id=139168387"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136260792341102917",
+          "created_at": "2026-12-25T00:40:37.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "You can enable your Tesla to make joyous sounds &amp; greetings https://t.co/zaTqQL6rHq",
+          "url": "https://x.com/elonmusk/status/2136260792341102917",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136258606962000373",
+          "created_at": "2026-12-25T00:31:56.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "JAKE PAUL YOU GOT KNOCKED THE F**K OUT MAN https://t.co/23zbbWPEu5",
+          "url": "https://x.com/Outkick/status/2136258606962000373",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136258570295669126",
+          "created_at": "2026-12-25T00:31:47.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "PRESIDENT TRUMP: “CHRISTMAS IS BACK!” https://t.co/hy8qOZeSry",
+          "url": "https://x.com/RealAmVoice/status/2136258570295669126",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136258473835036770",
+          "created_at": "2026-12-25T00:31:24.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "A festive Hawaii Bowl for Dan Mullen  https://t.co/X7ZyexCUYT",
+          "url": "https://x.com/Outkick/status/2136258473835036770",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136258121186046221",
+          "created_at": "2026-12-25T00:30:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BIG TECH AND TEACHERS’ UNIONS ARE CUTTING PARENTS OUT AGAIN\n\n“They're leaving out the key decision-maker in children's lives.”\n\nMoms for Liberty’s @TinaDescovich calls out Big Tech’s AI partnerships with teachers’ unions, arguing that parents are once again being excluded from https://t.co/93sfiJA4xa",
+          "url": "https://x.com/RealAmVoice/status/2136258121186046221",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136256778761535687",
+          "created_at": "2026-12-25T00:24:40.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing &amp; dance: has to be experienced to be believed https://t.co/HE8RPegvy4",
+          "url": "https://x.com/elonmusk/status/2136256778761535687",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136254109674352945",
+          "created_at": "2026-12-25T00:14:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "$230.4 billion in one quarter.\n\nThat's what $MSFT, $GOOGL, $AMZN, $META and $ORCL spent on capex in the three months through September, up 118% from a year earlier. Their operations brought in $198.6 billion.\n\nFormer SEC Chair Gary Gensler has a word for the AI boom.\n\n\"I think https://t.co/ZHubNqCt6J",
+          "url": "https://x.com/_Investinq/status/2136254109674352945",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136253634279018677",
+          "created_at": "2026-12-25T00:12:10.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "(While naked and only wearing sandals 👀)",
+          "url": "https://x.com/elonmusk/status/2136253634279018677",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136252695493132309",
           "created_at": "2026-12-25T00:08:26.000Z",
@@ -95,26 +175,6 @@
           "author_handle": "elonmusk",
           "text": "⚔️ Kekius Maximus ⚔️",
           "url": "https://x.com/elonmusk/status/2136252029228257632",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136251582031241404",
-          "created_at": "2026-12-25T00:04:01.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "RAV STORY OF CHRISTMAS https://t.co/5pnbVez0KT",
-          "url": "https://x.com/RealAmVoice/status/2136251582031241404",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136251151515300060",
-          "created_at": "2026-12-25T00:02:18.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://t.co/ukdPBNpjPW",
-          "url": "https://x.com/elonmusk/status/2136251151515300060",
           "verified": true,
           "verified_type": "blue"
         },
@@ -145,16 +205,6 @@
           "author_handle": "RealAmVoice",
           "text": ".@POTUS: \"Do you know where Santa is right now?\"  \n\nKID: \"No.\"\n\n@POTUS: \"Over Switzerland. That's a long way away. They make good watches in Switzerland.\" 😂 https://t.co/rlebRLlOt2",
           "url": "https://x.com/RealAmVoice/status/2136247408757543181",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136246634153685105",
-          "created_at": "2026-12-24T23:44:21.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": ".@POTUS and @FLOTUS make calls to our great American service members — wishing them a MERRY CHRISTMAS! https://t.co/DwLOn6ryGh",
-          "url": "https://x.com/RealAmVoice/status/2136246634153685105",
           "verified": true,
           "verified_type": "business"
         },
@@ -239,26 +289,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136222939192193417",
-          "created_at": "2026-12-24T22:10:12.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "China is making a lot of smart moves",
-          "url": "https://x.com/elonmusk/status/2136222939192193417",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136222634945790377",
-          "created_at": "2026-12-24T22:08:59.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique",
-          "url": "https://x.com/elonmusk/status/2136222634945790377",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136218463387501036",
           "created_at": "2026-12-24T21:52:25.000Z",
           "author_name": "The Kobeissi Letter",
@@ -327,26 +357,6 @@
           "url": "https://x.com/Osint613/status/2136197719819423851",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136196715191427537",
-          "created_at": "2026-12-24T20:26:00.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Hunter Henry. A man of the people  https://t.co/AYVtE6cQLY",
-          "url": "https://x.com/Outkick/status/2136196715191427537",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136196575017750960",
-          "created_at": "2026-12-24T20:25:26.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Tulane gives it RIGHT back to Wyoming! 😤 https://t.co/hAgf3lxgzF",
-          "url": "https://x.com/Outkick/status/2136196575017750960",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136193916500398322",
@@ -477,16 +487,6 @@
           "url": "https://x.com/KobeissiLetter/status/2136161364934525027",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2136157210363482581",
-          "created_at": "2026-12-24T17:49:01.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "The Fed just cut its estimate of what America's richest 0.1% own by $3.6 trillion.\n\nThey still hold about five times as much as the entire bottom half of the country.\n\nThe top 0.1% is roughly 136,000 households worth $24.0 trillion in the third quarter. The bottom 50% is about 67 https://t.co/rE9X0G02o7",
-          "url": "https://x.com/_Investinq/status/2136157210363482581",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2136154593000391000",
@@ -857,34 +857,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "AFC North Week 15 Recap: No winners this week",
-          "summary": "CHARLOTTE, NORTH CAROLINA - DECEMBER 20: Joe Burrow #9 of the Cincinnati Bengals looks on from the sideline in the fourth quarter against the Carolina Panthers at Bank of America Stadium on December 20, 2026 in Charlotte, North Carolina. (Photo by Jared C.",
+          "headline": "Harden's 26 points, 11 rebounds pace Cavs to 125-112 win over Wizards",
+          "summary": "James Harden scored 26 points, added 11 assists and keyed a late fourth-quarter run as the Cleveland Cavaliers beat the short-handed Washington Wizards 125-112",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/hardens-26-points-11-rebounds-pace-cavs-125-139160114"
+        },
+        {
+          "headline": "Bulls go on huge 2nd-half run, roll past Heat 143-110 and snap Miami's 13-game home win streak",
+          "summary": "Buddy Hield scored 25 points in 18 minutes off the bench, including six in an 11-second span in the opening moments of the fourth quarter as the Chicago Bulls began pulling away to what became a 143-110 romp over the Miami Heat on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/bulls-huge-2nd-half-run-roll-past-heat-139160374"
+        },
+        {
+          "headline": "Brandon Miller scores 35 points, short-handed Hornets beat Magic 129-114",
+          "summary": "Brandon Miller scored 35 points, Naz Reid had 23 points and nine rebounds and the Charlotte Hornets beat the Orlando Magic 129-114 on Wednesday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/brandon-miller-scores-35-points-short-handed-hornets-139160283"
+        },
+        {
+          "headline": "Texans at Eagles, Week 16 ‘TNF’ Christmas Eve game chat",
+          "summary": "HOUSTON, TX - DECEMBER 03: Houston Texans fans dress as Santa Claus cheer during the football game between Denver Broncos and Houston Texans at NRG Stadium on December 3, 2023 in Houston, Texas. (Photo by Leslie Plaza Johnson/Icon Sportswire via Getty Images) | Icon Sportswire via Getty Images Christmas Eve is upon us, and with that comes a bit of NFL…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/afc-north-week-15-recap-235636161.html"
+          "url": "https://sports.yahoo.com/nfl/articles/texans-eagles-week-16-tnf-003000550.html"
         },
         {
-          "headline": "Chiefs’ Eric Bieniemy has interesting explanation for Emmett Johnson, Josh Downs playing time",
-          "summary": "Denny Medley-Imagn Images Chiefs’ Eric Bieniemy has interesting explanation for Emmett Johnson, Josh Downs playing time appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
+          "headline": "Dillon Thieneman good to go for Bears-Packers showdown after clearing concussion protocol",
+          "summary": "Mandatory Credit: Patrick Gorski-Imagn Images Dillon Thieneman good to go for Bears-Packers showdown after clearing concussion protocol appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/chiefs-eric-bieniemy-interesting-explanation-235416570.html"
-        },
-        {
-          "headline": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
-          "summary": "Keyshawn Hall had 39 points and 10 rebounds and No. 14 St.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/keyshawn-hall-39-points-10-rebounds-14-st-139161303"
-        },
-        {
-          "headline": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
-          "summary": "Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns’ winning streak at five games",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/pacers-beat-phoenix-111-82-end-suns-winning-139161938"
-        },
-        {
-          "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-          "summary": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/cedric-coward-scores-24-cam-spencer-adds-21-139161483"
+          "url": "https://sports.yahoo.com/nfl/articles/dillon-thieneman-good-bears-packers-002053727.html"
         }
       ]
     },
@@ -1001,6 +1001,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+          "summary": "Norbert Putnam , a session bassist, producer and studio owner whose work helped shape the Muscle Shoals and Nashville recording scenes, has died. He was 84.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/"
+        },
+        {
           "headline": "The Blue Nile’s Robert Bell Dies at 74",
           "summary": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
           "source": "Pitchfork",
@@ -1023,15 +1029,9 @@
           "summary": "Handel's \"Messiah\" now has a libretto in Spanish. The ensemble that sings it says it's a way the masterpiece can speak to more Americans.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6077483/handels-messiah-now-has-a-spanish-version-meant-to-reach-more-people"
-        },
-        {
-          "headline": "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
-          "summary": "JISOO is gearing up for a new chapter in her solo career. On Thursday (Dec.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-24T19:10:11-05:00"
+  "updatedAt": "2026-12-24T19:41:17-05:00"
 }
