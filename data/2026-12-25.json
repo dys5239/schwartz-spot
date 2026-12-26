@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "US warship spotted headed for Cuba",
+          "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+        },
+        {
           "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
           "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
           "source": "BBC News",
@@ -64,12 +70,6 @@
           "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-          "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
         }
       ]
     },
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136669081042571714",
+          "created_at": "2026-12-26T03:43:00.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Best present you got or gave for $50 or less — I’ll start. My 16 year old got me this. Perfection. https://t.co/X60rR06TC0",
+          "url": "https://x.com/ClayTravis/status/2136669081042571714",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136661798879395932",
           "created_at": "2026-12-26T03:14:04.000Z",
@@ -529,16 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136483305226719452",
-          "created_at": "2026-12-25T15:24:48.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "This is 100% correct. https://t.co/nZYUui0NLr",
-          "url": "https://x.com/ClayTravis/status/2136483305226719452",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136453303915442208",
           "created_at": "2026-12-25T13:25:35.000Z",
           "author_name": "Open Source Intel",
@@ -791,6 +791,12 @@
           "url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/"
         },
         {
+          "headline": "Trinidad and Tobago recalls its diplomats from Cuba",
+          "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+        },
+        {
           "headline": "New law on Epstein files sparks fight between Democrats and DOJ",
           "summary": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents on Jeffrey Epstein.",
           "source": "NBC News",
@@ -807,12 +813,6 @@
           "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. (Image credit: Jacquelyn Martin)",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-        },
-        {
-          "headline": "Judge rules ICE agents who arrested man at airport violated his rights",
-          "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/"
         }
       ]
     },
@@ -863,10 +863,10 @@
           "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html"
         },
         {
-          "headline": "Rams, Seahawks tied 10-10 at halftime on Christmas night",
-          "summary": "It’s been a heavyweight fight between two experienced NFC West teams on Christmas night, with the Rams and Seahawks tied 10-10 at halftime. Aided by some Seattle penalties, Los Angeles struck first with a 1-yard touchdown run by Blake Corum.",
+          "headline": "3 Steelers questionable for Week 16 vs. Panthers",
+          "summary": "Three Pittsburgh Steelers players were just listed as questionable to play in the Week 16 matchup against the Carolina Panthers , including an All-Pro kicker and an underrated edge rusher who just returned to practice. 3 Steelers questionable to play in Week 16 Thanks to the final Week 16 injury report, three Steelers were ultimately listed as…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/rams-seahawks-tied-10-10-024717058.html"
+          "url": "https://sports.yahoo.com/nfl/articles/3-steelers-questionable-week-16-033024681.html"
         },
         {
           "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
@@ -881,10 +881,10 @@
           "url": "https://www.npr.org/2026/12/25/nx-s1-6070848/ho-ho-hoops-nbas-christmas-day-line-up-starts-with-championship-series-rematch"
         },
         {
-          "headline": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
-          "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss"
+          "headline": "Why LeBron James’ historic moment on Christmas Day with Bronny almost didn’t happen",
+          "summary": "While the 76ers were less than five minutes from pulling off a 126-104 victory over the Lakers on Christmas Day , a second act was about to follow that was headlined by LeBron and Bronny James. Once the dust settled on the two becoming the first father-son duo to face off in an NBA game , LeBron revealed it almost didn’t happen.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/why-lebron-james-historic-moment-033004797.html"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T22:17:34-05:00"
+  "updatedAt": "2026-12-25T22:45:06-05:00"
 }
