@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Eye Opener: Russia-Ukraine holiday truce ends",
-          "summary": "The U.S.-brokered Christmas ceasefire between Russia and Ukraine has ended. All that and all that matters in today's Eye Opener.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/eye-opener-russia-ukraine-holiday-truce-ends/"
-        },
-        {
-          "headline": "The stirring stories behind 12 of our favorite Global South photos from 2026",
-          "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns"
-        },
-        {
           "headline": "Heavy rain and strong winds to disrupt Boxing Day plans",
           "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
-          "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least two people and injuring 20 others, Ukrainian authorities said.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
+          "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+        },
+        {
+          "headline": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+          "summary": "President Trump says he plans to sign a bill that would further restrict China's access to advanced computer chips. This comes as the Trump administration considers possible military action in Cuba.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
+        },
+        {
+          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+          "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136855751981142379",
+          "created_at": "2026-12-26T16:04:46.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Football rivalries are one thing. Threatening a man's wife and kids is another. \n\nZaire Franklin says his family is now being targeted.\nhttps://t.co/AxUvDGvM9K",
+          "url": "https://x.com/Outkick/status/2136855751981142379",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136853730759004335",
+          "created_at": "2026-12-26T15:56:44.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "US navy warship Hershel \"Woody\" Williams spotted off the coast of Cuba. https://t.co/h1Io9At8WS",
+          "url": "https://x.com/RealAmVoice/status/2136853730759004335",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136853291942510679",
+          "created_at": "2026-12-26T15:55:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Inflationary pressures are rising again across the US economy:\n\n56% of goods and services in the Dallas Fed's Trimmed-Mean PCE inflation rate recorded price increases of at least 3% YoY in November, the highest proportion since mid-2023.\n\nUnlike headline PCE inflation, this https://t.co/r8mCt1lK4y",
+          "url": "https://x.com/KobeissiLetter/status/2136853291942510679",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136853005714542988",
+          "created_at": "2026-12-26T15:53:52.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "I rather like the new Harry Potter\n\nIts a little slow in areas but I think its actually quite good\n\nNot a fan of the Snape casting and never will be, but it is what it is.",
+          "url": "https://x.com/Timcast/status/2136853005714542988",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136842583812849962",
           "created_at": "2026-12-26T15:12:27.000Z",
@@ -155,16 +195,6 @@
           "author_handle": "RealAmVoice",
           "text": "A wild brawl erupts at Hamilton Place Mall in Chattanooga, Tennessee, as girls exchange blows during the holiday shopping season. https://t.co/jGbaf19zq3",
           "url": "https://x.com/RealAmVoice/status/2136827293251272752",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136824366692270416",
-          "created_at": "2026-12-26T14:00:03.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "BREAKING: CUBA’S COMMUNIST REGIME ‘LOSING ITS FOOTING’\n\nAmid an increased U.S. military presence near Cuba, UN Ambassador and incoming White House Press Secretary Mike Waltz declares the communist regime is “LOSING ITS FOOTING” and says Raúl Castro has been indicted.",
-          "url": "https://x.com/RealAmVoice/status/2136824366692270416",
           "verified": true,
           "verified_type": "business"
         },
@@ -317,16 +347,6 @@
           "url": "https://x.com/_Investinq/status/2136661798879395932",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136657519334555733",
-          "created_at": "2026-12-26T02:57:04.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Sean McVay’s “get-back” coach got poached to be Mike McCarthy’s ice cream sandwich boy  https://t.co/3EzDio1xWf",
-          "url": "https://x.com/Outkick/status/2136657519334555733",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136638644471668927",
@@ -499,16 +519,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136534432320254425",
-          "created_at": "2026-12-25T18:47:58.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Gold and silver are experiencing a challenging year:\n\nGold prices are down -15.9% so far in 2026, on track for their worst annual performance since 2013.\n\nThis follows 3 consecutive yearly gains in 2023, 2024, and 2025, at +13.0%, +27.2%, and +65.2%, respectively.\n\nDuring the https://t.co/d08fvxKB64",
-          "url": "https://x.com/KobeissiLetter/status/2136534432320254425",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136519047244341643",
           "created_at": "2026-12-25T17:46:50.000Z",
           "author_name": "Elon Musk",
@@ -535,16 +545,6 @@
           "author_handle": "Timcast",
           "text": "Not quite\n\nRegular people use AI and dont think it will destroy everything largely for this reason\n\nThose of us using the latest models and with knowledge of the internal models are freaking out https://t.co/Te9BajZboJ",
           "url": "https://x.com/Timcast/status/2136500909576233091",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136496304670822652",
-          "created_at": "2026-12-25T16:16:27.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Hahah oh god its going to be so wild\n\nWhat a terrible casting choice\n\nThis is awful https://t.co/RpvUsAdXZF",
-          "url": "https://x.com/Timcast/status/2136496304670822652",
           "verified": true,
           "verified_type": "blue"
         },
@@ -857,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Aston Villa 2-0 Leeds: What Farke said",
-          "summary": "Leeds boss Daniel Farke, speaking to Match of the Day: \"Disappointing result. With two in-form sides, often it's who serves less mistakes and they were better in this today.",
+          "headline": "Everton 0-1 Sunderland: Live | George & O’Brien on at halftime",
+          "summary": "LIVERPOOL, ENGLAND - DECEMBER 26: A general view before the Premier League 2026/27 match between Everton and Sunderland at Hill Dickinson Stadium on December 26, 2026 in Liverpool, United Kingdom. (Photo by Tony McArdle/Everton FC via Getty Images) | Everton FC via Getty Images Live Blog 46’ – Everton immediately almost on business as they win a corner…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/aston-villa-2-0-leeds-150024663.html"
+          "url": "https://sports.yahoo.com/soccer/articles/everton-vs-sunderland-starting-lineups-121110977.html"
+        },
+        {
+          "headline": "Manzambi reflects on outstanding Jackson partnership after Villa beat Leeds",
+          "summary": "Johan Manzambi says he is relishing playing with striker Nicolas Jackson and is keen to continue building on their impressive partnership this season. No player has provided more Premier League assists than Manzambi this term, with four of those coming for Jackson.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/manzambi-reflects-outstanding-jackson-partnership-160400440.html"
         },
         {
           "headline": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
@@ -875,16 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858"
         },
         {
-          "headline": "College football TV schedule 2026: Bowl games today, December 26",
-          "summary": "After taking a 24-hour break to celebrate Christmas, the 2026-27 college football bowl season is back in action with a loaded five-game slate on Saturday, Dec. 26.",
+          "headline": "With Friday’s loss, the Heat have now lost two games in a row for the first time since their 0-4 start. Including Wednesday’s 143-110 loss t",
+          "summary": "Miami’s 85 points were not only the fewest they’ve scored in a game all year, but the first time they failed to reach 100. Entering Christmas Day’s game, they had scored fewer than 20 points in just six quarters.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/college-football-tv-schedule-2026-153000065.html"
-        },
-        {
-          "headline": "Cowboys' game plan vs. Jaguars compromised? Brian Schottenheimer explains what really happened",
-          "summary": "Dallas hopes to snap a three-game losing streak against the Jacksonville Jaguars on Sunday night",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/cowboys-game-plan-vs-jaguars-compromised-brian-schottenheimer-explains-what-happened/"
+          "url": "https://sports.yahoo.com/nba/articles/friday-loss-heat-now-lost-160240770.html"
         }
       ]
     },
@@ -929,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
+          "summary": "Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.",
+          "source": "IndieWire",
+          "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/"
+        },
+        {
           "headline": "The Weekend Read: Clint Eastwood Appreciation, Javier Bardem’s Bond Villain Idea, Gemma Chan On ‘Josephine’, Brad Bird Talks ‘Ray Gunn’ Utopia & ‘The Gilded Age’ Finale Breakdown",
           "summary": "Happy holidays and welcome to The Weekend Read, Deadline’s curated collection of the long-ream stories you might have missed during the week. We lost a much-loved industry icon this week with the passing of Clint Eastwood on December 22nd.",
           "source": "Deadline",
@@ -951,12 +957,6 @@
           "summary": "Rick Du Brow, a TV critic and columnist who served long stretches at UPI, the Los Angeles Herald-Examiner and Los Angeles Times, has died. He was 94.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/"
-        },
-        {
-          "headline": "Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date",
-          "summary": "The fifth season will center around the romance between Francesca Bridgerton and Michaela Stirling.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/"
         }
       ]
     },
@@ -977,16 +977,16 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
         },
         {
-          "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
-          "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
+          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
+          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
         },
         {
-          "headline": "Netflix’s World Cup Deal Enters the Political Arena",
-          "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
+          "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
+          "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -1001,6 +1001,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+          "summary": "Wham! ’s “Last Christmas” is the U.K.’s Official Christmas No.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/"
+        },
+        {
           "headline": "How CMAT blends country, rock and traditional Irish music on 'Euro Country'",
           "summary": "NPR'S Scott Simon speaks to CMAT about her new album, \"Euro Country,\" her U.S. tour, and her particular blend of country, rock and traditional Irish music.",
           "source": "NPR",
@@ -1013,25 +1019,19 @@
           "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/"
         },
         {
-          "headline": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
-          "summary": "Alabama-born musician went from Muscle Shoals to Nashville's top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/"
+          "headline": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
+          "summary": "The Grammy-winning singer describes herself as a 53-year-old woman \"maneuvering her career the way she wants to.\" Scott's latest album is To Whom This May Concern . Originally broadcast March 19, 2026.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place"
         },
         {
           "headline": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
           "summary": "From career milestones to new music releases to major announcements and those little important moments, Billboard highlights uplifting moments in Latin music. In this special holiday edition, we look at how Latin artists gave back to their communities and spread Christmas cheer this week.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/"
-        },
-        {
-          "headline": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
-          "summary": "The Grammy-winning singer describes herself as a 53-year-old woman \"maneuvering her career the way she wants to.\" Scott's latest album is To Whom This May Concern . Originally broadcast March 19, 2026.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T10:43:57-05:00"
+  "updatedAt": "2026-12-26T11:17:14-05:00"
 }
