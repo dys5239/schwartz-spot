@@ -42,16 +42,16 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Heavy rain and strong winds to disrupt Boxing Day plans",
+          "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Two men die in Christmas Day house fire",
           "summary": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136832211726778506",
+          "created_at": "2026-12-26T14:31:14.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Texas authorities are searching for David Vazquez Solis, a previously deported illegal alien wanted in a fatal hit-and-run that killed 32-year-old father of four Braeden Jacob.\n\nSolis is also wanted by ICE, and members of his family are accused of helping cover up the incident.",
+          "url": "https://x.com/RealAmVoice/status/2136832211726778506",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2136827293251272752",
           "created_at": "2026-12-26T14:11:41.000Z",
@@ -135,16 +145,6 @@
           "author_handle": "RealAmVoice",
           "text": "THE NEXT GENERATION OF FREEDOM FIGHTERS\n\n“I'm about fighting for the future. I'm about the next 250 years of freedom here in the United States of America.”\n\nHigh school author @OceanRasso discusses his book Preserving Freedom for the Next Generation, dedicated to Charlie Kirk, https://t.co/Zi35QWwMEs",
           "url": "https://x.com/RealAmVoice/status/2136822628572639541",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136819841000759586",
-          "created_at": "2026-12-26T13:42:04.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "When Do You Think The U.S. Will Go Into Cuba? 🤔",
-          "url": "https://x.com/RealAmVoice/status/2136819841000759586",
           "verified": true,
           "verified_type": "business"
         },
@@ -845,10 +845,10 @@
           "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction"
         },
         {
-          "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
-          "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+          "headline": "Trump says he will sign export controls bill into law",
+          "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
         }
       ]
     },
@@ -857,16 +857,10 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "3 reasons Commanders could beat Vikings to keep Rams’ season alive",
-          "summary": "After losing to the Seattle Seahawks on Christmas, the Los Angeles Rams need to win out and the Minnesota Vikings need to lose their last three games – plus a win by the Seahawks in Week 17 – in order for L.A. to make the playoffs.",
+          "headline": "Villa beat Leeds after gift from Gruev",
+          "summary": "Leeds midfielder Ilia Gruev (C) is consoled after his own-goal (Oli SCARFF) Aston Villa took advantage of a Christmas present from Ilia Gruev to bolster their bid to qualify for the Champions League with a 2-0 win against Leeds on Saturday. Unai Emery's side were already leading through Nicolas Jackson's early strike at Villa Park before Gruev scored a…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/3-reasons-commanders-could-beat-140114496.html"
-        },
-        {
-          "headline": "CSC Reacts Results: Will the Saints defeat the Cardinals on Sunday?",
-          "summary": "NEW ORLEANS, LOUISIANA - SEPTEMBER 7: Cameron Jordan #94 of the New Orleans Saints sacks Kyler Murray #1 of the Arizona Cardinals during an NFL football game at Mercedes-Benz Superdome on September 7, 2025 in New Orleans, Louisiana. (Photo by Kevin Sabitus/Getty Images) | Getty Images In this week’s reacts poll, we asked our readers: Do you think the…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-results-saints-defeat-140000408.html"
+          "url": "https://sports.yahoo.com/soccer/articles/villa-beat-leeds-gift-gruev-142800185.html"
         },
         {
           "headline": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
@@ -879,6 +873,12 @@
           "summary": "Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christmas Day nightcap on Friday",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858"
+        },
+        {
+          "headline": "Giants’ top 10 stories of 2026: No. 5 — Abdul Carter rises with Brian Burns out",
+          "summary": "Abdul Carter | Icon Sportswire via Getty Images Brian Burns’ season-ending knee injury in a Week 3 game against the Tennessee Titans was the second cruel blow to the New York Giants in two games. Burns’ injury came just one week after the Giants lost quarterback Jaxson Dart for the season to a knee injury of his own.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/giants-top-10-stories-2026-144105183.html"
         },
         {
           "headline": "College football bowl game predictions: ATS picks for Pop-Tarts, Holiday, Duke's Mayo Bowl and more",
@@ -929,16 +929,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
+          "summary": "\"We really aim to interrogate a little bit more why they're so scared of magic, [and] why Petunia is so cruel to Harry,\" says Powley about the heart-wrenching — and surprisingly hilarious — first episode of the HBO series.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/"
+        },
+        {
           "headline": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
           "summary": "Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as it has ever been, a number of stories look set to erupt next year.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
-        },
-        {
-          "headline": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
-          "summary": "Dominic McLaughlin plays the title character, with John Lithgow, Janet McTeer, Bel Powley, Paapa Essiedu and Nick Frost in key supporting roles.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/"
         },
         {
           "headline": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
@@ -971,22 +971,22 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
         },
         {
+          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
+          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
+        },
+        {
+          "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
+          "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
+        },
+        {
           "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
           "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
-        },
-        {
-          "headline": "Netflix’s World Cup Deal Enters the Political Arena",
-          "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
-        },
-        {
-          "headline": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
-          "summary": "Skydance’s David Ellison and co-CEO Ynon Kreiz thanked staff for the “monumental undertaking” of merging with Warner Bros. Discovery and ticked off accomplishments, including “significant progress in integrating our businesses and establishing a new organizational structure with a unified and fully aligned leadership team.” “At the same time,” the execs…",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T09:17:33-05:00"
+  "updatedAt": "2026-12-26T09:48:49-05:00"
 }
