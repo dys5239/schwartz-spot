@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
           "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
           "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
           "source": "Wired",
@@ -28,12 +34,6 @@
           "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/"
-        },
-        {
-          "headline": "Jensen Huang and the dark side of the founder myth",
-          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
         }
       ]
     },
@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Heavy rain and strong winds sweep in on Boxing Day",
-          "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
+          "headline": "US Navy warship spotted near Cuba amid mounting tensions",
+          "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+        },
+        {
+          "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Saturday Sessions: Brandi Carlile plays \"Returning to Myself\"",
@@ -58,18 +70,6 @@
           "summary": "When he was just 17, Highland Park High School band director Josh Chodoroff attended a 1957 Louis Armstrong concert, secretly recording the show for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One Night in Highland Park.\"",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/he-secretly-recorded-a-louis-armstrong-concert-70-years-ago-he-just-released-it/"
-        },
-        {
-          "headline": "US warship spotted headed for Cuba",
-          "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
-        },
-        {
-          "headline": "Russian strikes kill at least 5, injure 20 in Ukraine as Christmas ceasefire expires",
-          "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least five people and injuring 20 others, Ukrainian authorities said.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
         }
       ]
     },
@@ -78,6 +78,36 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136888752429555733",
+          "created_at": "2026-12-26T18:15:54.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The IRGC and Iranian Navy say they attacked 20 ships in the Persian Gulf and Strait of Hormuz over the past 3 days.",
+          "url": "https://x.com/Osint613/status/2136888752429555733",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136888333326266739",
+          "created_at": "2026-12-26T18:14:14.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald.\n\nMeanwhile, Cuba has reportedly intensified its military defense preparations over the last 48 hours.\n\nThe",
+          "url": "https://x.com/KobeissiLetter/status/2136888333326266739",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136888118837952573",
+          "created_at": "2026-12-26T18:13:23.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Northwestern is dismantling UVA's QB 😂 https://t.co/jsWZSu1VuZ",
+          "url": "https://x.com/Outkick/status/2136888118837952573",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2136886229325271086",
           "created_at": "2026-12-26T18:05:53.000Z",
@@ -165,16 +195,6 @@
           "author_handle": "Osint613",
           "text": "Israel ELIMINATED Shakib al-Awiwi, the Hamas official overseeing operations in Judea and Samaria, (West Bank)\n\nIsrael released him in the 2011 Gilad Shalit prisoner exchange. https://t.co/3hywwInJia",
           "url": "https://x.com/Osint613/status/2136884657304018950",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136883981622919311",
-          "created_at": "2026-12-26T17:56:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Russian ultranationalist Alexander Dugin, often referred to as “Putin’s brain” to the U.S.: \n\n“You take Cuba, we take the Baltic states or something else.”",
-          "url": "https://x.com/Osint613/status/2136883981622919311",
           "verified": true,
           "verified_type": "blue"
         },
@@ -509,16 +529,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136670589930914006",
-          "created_at": "2026-12-26T03:49:00.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "JSN is just better  https://t.co/tH2GqXuhTK",
-          "url": "https://x.com/Outkick/status/2136670589930914006",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136661798879395932",
           "created_at": "2026-12-26T03:14:04.000Z",
           "author_name": "StockMarket.News",
@@ -577,16 +587,6 @@
           "url": "https://x.com/elonmusk/status/2136618679265804741",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136616685658673461",
-          "created_at": "2026-12-26T00:14:48.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Most of the market's gains are coming outside regular trading hours:\n\nA strategy of buying the S&amp;P 500 ETF, $SPY, at market close and selling at the next trading day's open would have generated a +14.2% return in 2026.\n\nOn the other hand, buying at market open and selling at https://t.co/RYxc9ueCSm",
-          "url": "https://x.com/KobeissiLetter/status/2136616685658673461",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136612907802821119",
@@ -837,22 +837,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "4 things we learned from the Broncos 24-20 loss to the Bills",
-          "summary": "DENVER, COLORADO - DECEMBER 25: Bo Nix #10 of the Denver Broncos looks to pass the ball against the Buffalo Bills during the first quarter at Empower Field At Mile High on December 25, 2026 in Denver, Colorado. (Photo by Jamie Schwaberow/Getty Images) | Getty Images Finding a way to balance the joy of Christmas with a tough loss was “fun.” After the…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/4-things-learned-broncos-24-175214339.html"
-        },
-        {
-          "headline": "Mousinho reacts to Pompey's draw with Watford",
-          "summary": "Portsmouth manager John Mousinho spoke to BBC Radio Solent after his side's 4-4 draw with Watford. For a written section of his quotes, click here .",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/mousinho-reacts-pompeys-draw-watford-175110525.html"
-        },
-        {
-          "headline": "Comical own-goal helps Aston Villa beat Leeds in Premier League",
-          "summary": "Leeds midfielder Ilia Gruev has scored a comical own-goal in his team’s 2-0 loss at Aston Villa when he sent a back-pass straight into his own net from about 30 meters out",
+          "headline": "A gift over Christmas: Villa benefits from comedy own-goal in Premier League win over Leeds",
+          "summary": "Leeds midfielder Ilia Gruev has scored a comical own-goal in his team’s 2-0 loss at Aston Villa in the Premier League after sending a back pass straight into the net from about 30 meters",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/comical-goal-helps-aston-villa-beat-leeds-premier-139186387"
+          "url": "https://abcnews.com/Sports/wireStory/gift-christmas-villa-benefits-comedy-goal-premier-league-139188306"
+        },
+        {
+          "headline": "Why the Detroit Lions benefit from a Vikings win over Commanders",
+          "summary": "Detroit Lions running back Jahmyr Gibbs (0) runs for a touchdown against Minnesota Vikings safety Harrison Smith (22) during the second half at U.S. Bank Stadium in Minneapolis on Sunday, Dec.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/why-detroit-lions-benefit-vikings-183000985.html"
+        },
+        {
+          "headline": "Fulham 0-4 Brighton: What Arbeloa said",
+          "summary": "Fulham manager Alvaro Arbeloa speaking to BBC MOTD: \"Tough to take - the way we have lost today. Worst game this season for us.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/fulham-0-4-brighton-arbeloa-182430483.html"
         },
         {
           "headline": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
@@ -861,10 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474"
         },
         {
-          "headline": "Everton 0-2 Sunderland: Post-Match Reaction| Abject and frustrating home loss",
-          "summary": "Moyes has no answers. | Getty Images Post-Match Reaction The boos that started early in the first half did not abate until the final fans departed the Hill Dickinson.",
+          "headline": "Celtic 1-1 Motherwell: What Johansson said",
+          "summary": "Motherwell manager Alfred Johansson told BBC Sport Scotland: \"It feels very frustrating to concede that late goal. At the same time I think it's a good game from us, I think the players fought really hard for each other and I also thought that we had spells in the second half where we looked good on the ball and I think that shows a lot of mental…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-post-174208369.html"
+          "url": "https://sports.yahoo.com/soccer/articles/celtic-1-1-motherwell-johansson-181613602.html"
         }
       ]
     },
@@ -909,6 +909,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "10 Of The Biggest Breakout Stars Of 2026",
+          "summary": "From Inde Navarrette’s undeniable star power in Obsession to Anthony Ippolito as a pitch-perfect Sylvester Stallone in I Play Rocky, the spot-on Jafaar Jackson in Michael, or musician-turned-first-time-actor Guitarricadelafuente in La Bola Negra… We’re witnessing a new generation of emerging stars. And from the stage to the screen, we have well-known…",
+          "source": "Deadline",
+          "url": "https://deadline.com/lists/10-breakout-stars-2026-inde-navarrette-jafaar-jackson/"
+        },
+        {
           "headline": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
           "summary": "You’re a (ratings) wizard, Harry! Harry Potter and the Philosopher’s Stone premiered on Christmas Day, helping an HBO series reach its biggest UK audience in more than seven years when comparing overnight viewing figures like-for-like.",
           "source": "Deadline",
@@ -919,12 +925,6 @@
           "summary": "Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.",
           "source": "IndieWire",
           "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/"
-        },
-        {
-          "headline": "The Weekend Read: Clint Eastwood Appreciation, Javier Bardem’s Bond Villain Idea, Gemma Chan On ‘Josephine’, Brad Bird Talks ‘Ray Gunn’ Utopia & ‘The Gilded Age’ Finale Breakdown",
-          "summary": "Happy holidays and welcome to The Weekend Read, Deadline’s curated collection of the long-ream stories you might have missed during the week. We lost a much-loved industry icon this week with the passing of Clint Eastwood on December 22nd.",
-          "source": "Deadline",
-          "url": "https://deadline.com/lists/clint-eastwood-javier-bardem-gemma-chan-interview/"
         },
         {
           "headline": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
@@ -957,16 +957,16 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
         },
         {
-          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
-          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
+          "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
+          "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
         },
         {
-          "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
-          "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
+          "headline": "Netflix’s World Cup Deal Enters the Political Arena",
+          "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T13:10:16-05:00"
+  "updatedAt": "2026-12-26T13:39:42-05:00"
 }
