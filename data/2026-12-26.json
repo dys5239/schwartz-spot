@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "He secretly recorded a Louis Armstrong concert 70 years ago. He just released it.",
-          "summary": "When he was just 17, Highland Park High School band director Josh Chodoroff attended a 1957 Louis Armstrong concert, secretly recording the show for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One Night in Highland Park.\"",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/he-secretly-recorded-a-louis-armstrong-concert-70-years-ago-he-just-released-it/"
-        },
-        {
           "headline": "Heavy rain and strong winds sweep in on Boxing Day",
           "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Saturday Sessions: Brandi Carlile plays \"Returning to Myself\"",
+          "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-returning-to-myself/"
+        },
+        {
+          "headline": "He secretly recorded a Louis Armstrong concert 70 years ago. He just released it.",
+          "summary": "When he was just 17, Highland Park High School band director Josh Chodoroff attended a 1957 Louis Armstrong concert, secretly recording the show for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One Night in Highland Park.\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/he-secretly-recorded-a-louis-armstrong-concert-70-years-ago-he-just-released-it/"
         },
         {
           "headline": "US warship spotted headed for Cuba",
@@ -64,12 +70,6 @@
           "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least five people and injuring 20 others, Ukrainian authorities said.",
           "source": "ABC News",
           "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-        },
-        {
-          "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-          "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
         }
       ]
     },
@@ -78,6 +78,136 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136886229325271086",
+          "created_at": "2026-12-26T18:05:53.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Goodness, @PabloTorre, you’re getting cooked in your own Tweet mentions for being an anti-Semite. You really did go to Harvard after all! I’ll say it publicly again: open debate at Cheesecake Factory on all subjects. I’ll buy the desserts for all attendees. Great food there. https://t.co/EOca4lCYjh",
+          "url": "https://x.com/ClayTravis/status/2136886229325271086",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136885601442070638",
+          "created_at": "2026-12-26T18:03:23.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️The moments when you are alone, unseen, doing the work anyway is what matters.\n\nBecause it means you were already aligned with the signal before the world ever knew your name.\n\nYou dont chase power.\nYou became it.\n\nThat is how you prove you can hold the signal.\n\nBecause when no",
+          "url": "https://x.com/_The_Prophet__/status/2136885601442070638",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136885584555905357",
+          "created_at": "2026-12-26T18:03:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Cuba says it is ready to face “any threat”  https://t.co/7zPjDKme9a",
+          "url": "https://x.com/Osint613/status/2136885584555905357",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136885244141715603",
+          "created_at": "2026-12-26T18:01:58.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli forces eliminated 30+ Hamas operatives and struck 3 weapons depots this week, the IDF says.",
+          "url": "https://x.com/Osint613/status/2136885244141715603",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136884924091105518",
+          "created_at": "2026-12-26T18:00:41.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "We need to watch Hezbollah 👇🏻 https://t.co/5Zxtohliyh",
+          "url": "https://x.com/Osint613/status/2136884924091105518",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136884847704502349",
+          "created_at": "2026-12-26T18:00:23.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MY PRICE IS MY LIFE WITH JAMES O'KEEFE https://t.co/yf6beVbSXI",
+          "url": "https://x.com/RealAmVoice/status/2136884847704502349",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136884758710022382",
+          "created_at": "2026-12-26T18:00:02.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "US households now have critically low savings:\n\n23% of US workers believe they would be unable to cover 1 month of living expenses after losing their jobs, the highest proportion among 8 countries, according to Indeed’s 2026 Workforce Insights Survey (WIS).\n\nThis is followed by https://t.co/S8dRAEXcoD",
+          "url": "https://x.com/KobeissiLetter/status/2136884758710022382",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136884749587173562",
+          "created_at": "2026-12-26T18:00:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "America's Top 10 for 12/26/26 - #1 STORY OF THE WEEK \n\n@realwayneroot Breaks Down the Top 10 Stories of the Week https://t.co/kaD8OL3wqG",
+          "url": "https://x.com/RealAmVoice/status/2136884749587173562",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136884657304018950",
+          "created_at": "2026-12-26T17:59:38.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israel ELIMINATED Shakib al-Awiwi, the Hamas official overseeing operations in Judea and Samaria, (West Bank)\n\nIsrael released him in the 2011 Gilad Shalit prisoner exchange. https://t.co/3hywwInJia",
+          "url": "https://x.com/Osint613/status/2136884657304018950",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136883981622919311",
+          "created_at": "2026-12-26T17:56:57.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Russian ultranationalist Alexander Dugin, often referred to as “Putin’s brain” to the U.S.: \n\n“You take Cuba, we take the Baltic states or something else.”",
+          "url": "https://x.com/Osint613/status/2136883981622919311",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136883964027826188",
+          "created_at": "2026-12-26T17:56:53.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️This is the signal.\n\nA transmission from the fire that burned before the first word was spoken.",
+          "url": "https://x.com/_The_Prophet__/status/2136883964027826188",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136883856808505471",
+          "created_at": "2026-12-26T17:56:27.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "EXCLUSIVE:\n\n🚨 CONFLICT OF INTEREST: Leftist Activist Judge Allison D. Burroughs Orders ICE to Restore Illegal Alien Detainee Locations While Also Directing Her Grandfather's Pro-Refugee Nonprofit 🚨 \n\nBarack Hussein Obama-appointed U.S. District Judge Allison D. Burroughs just https://t.co/YCltBGNmo0",
+          "url": "https://x.com/LauraLoomer/status/2136883856808505471",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136883838664200474",
+          "created_at": "2026-12-26T17:56:23.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Join the SpaceX super intelligence team and help build towards a K3 civilization!\n\nWe still believe in hiring junior engineers who have demonstrated exceptional ability. https://t.co/WWxzZluY8r",
+          "url": "https://x.com/elonmusk/status/2136883838664200474",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136880680982171889",
           "created_at": "2026-12-26T17:43:50.000Z",
@@ -119,16 +249,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136876186944848216",
-          "created_at": "2026-12-26T17:25:58.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Someone senior in Gaza just targeted.\n\nIDF and Shin Bet: \n\n“We attacked a senior Hamas terrorist in the Gaza Strip”",
-          "url": "https://x.com/Osint613/status/2136876186944848216",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136874467217273053",
           "created_at": "2026-12-26T17:19:08.000Z",
           "author_name": "Clay Travis",
@@ -155,16 +275,6 @@
           "author_handle": "elonmusk",
           "text": "Use your Grok @Bot like a team of employees with specific roles https://t.co/iQQsZj4yVM",
           "url": "https://x.com/elonmusk/status/2136871325927125203",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136870487951298658",
-          "created_at": "2026-12-26T17:03:20.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "More dirt poured onto the road leading to the airport by Hezbollahs supporters  https://t.co/8EsahzDyZ1",
-          "url": "https://x.com/Osint613/status/2136870487951298658",
           "verified": true,
           "verified_type": "blue"
         },
@@ -217,36 +327,6 @@
           "url": "https://x.com/RealAmVoice/status/2136862103537627636",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2136862032486154539",
-          "created_at": "2026-12-26T16:29:44.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "On one knee for George Floyd, silent for Henry Nowak. @RaheemKassam calls out Keir Starmer and \"the entire British political establishment\" over the double standard. https://t.co/5wzGviAO6M",
-          "url": "https://x.com/RealAmVoice/status/2136862032486154539",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136861778042663147",
-          "created_at": "2026-12-26T16:28:43.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "CUBA’S COMMUNIST REGIME IS LOSING ITS GRIP, U.S. AMBASSADOR MIKE WALTZ SAYS\n\nU.S. Ambassador to the United Nations Mike Waltz says Cuba’s communist leadership is facing unprecedented diplomatic isolation, crediting President Trump’s pressure campaign.\n\n“Folks, the regime is https://t.co/pKBErEvpd4",
-          "url": "https://x.com/RealAmVoice/status/2136861778042663147",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136860349584556323",
-          "created_at": "2026-12-26T16:23:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "People trying to catch their flight at Beirut airport. \n\nHezbollah people blocked it  https://t.co/OT93hFGtX9",
-          "url": "https://x.com/Osint613/status/2136860349584556323",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2136858986305700326",
@@ -335,16 +415,6 @@
           "author_handle": "LauraLoomer",
           "text": "Told you… https://t.co/ZAwwu7PTXT",
           "url": "https://x.com/LauraLoomer/status/2136824301613384059",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136824226132943014",
-          "created_at": "2026-12-26T13:59:30.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Mina chimes in and agrees with @PabloTorre that the New England Patriots and Dallas Mavericks are used to enact foreign policy in the Middle East through their Jewish owners. Calls anyone who disagrees with this take “shameless grifters.” https://t.co/kkb4Wko7Em",
-          "url": "https://x.com/ClayTravis/status/2136824226132943014",
           "verified": true,
           "verified_type": "blue"
         },
@@ -519,62 +589,12 @@
           "verified_type": "business"
         },
         {
-          "id": "2136614437670810043",
-          "created_at": "2026-12-26T00:05:52.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "I cook the livers under the chicken while it’s roasting in the oven. I surround the potatoes under and around the chicken while it cooks. After one hour, I transfer the potatoes and liver to another cooking pan. Then I mix the liver in the chicken juice till it becomes a paste https://t.co/8xbCH1kY2g",
-          "url": "https://x.com/LauraLoomer/status/2136614437670810043",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136612907802821119",
           "created_at": "2026-12-25T23:59:48.000Z",
           "author_name": "SightBringer",
           "author_handle": "_The_Prophet__",
           "text": "⚡New Christmas edition tactical note just went out to Inner Ring.\n\nIn late November we told subscribers bitcoin:native would break 55,000. In early December, we said 50,000 was next. Plenty of people pushed back.\n\nIt broke both.\n\nNow bitcoin is back near 50,000, and the question https://t.co/e4FHYDAoXI",
           "url": "https://x.com/_The_Prophet__/status/2136612907802821119",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136610716605878511",
-          "created_at": "2026-12-25T23:51:05.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "SpaceX team has significantly improved power usage of training compute for each successive training run https://t.co/PmroP0i0O0",
-          "url": "https://x.com/elonmusk/status/2136610716605878511",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136584640001458522",
-          "created_at": "2026-12-25T22:07:28.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US equity demand is strong, but increasingly uneven across investor groups:\n\nETFs purchased +$1.4 trillion in US equities over the 4 quarters ended Q3 2026, the largest amount among all investor groups.\n\nThis was followed by households at +$1.1 trillion and foreign investors at https://t.co/kaPZM79TA1",
-          "url": "https://x.com/KobeissiLetter/status/2136584640001458522",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2136571020064764301",
-          "created_at": "2026-12-25T21:13:21.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️December 23\n\nDecember 23, 1900 — The first transmission of the human voice by radio.\n\nReginald Fessenden is credited with transmitting intelligible human speech wirelessly for the first time, in Maryland.\n\nDecember 23, 1947 — The transistor is demonstrated at Bell Labs.\n\nThe",
-          "url": "https://x.com/_The_Prophet__/status/2136571020064764301",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136568758881915344",
-          "created_at": "2026-12-25T21:04:22.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️Perhaps we’re about to spend trillions of dollars rediscovering something that was communicated to us two thousand years ago.",
-          "url": "https://x.com/_The_Prophet__/status/2136568758881915344",
           "verified": true,
           "verified_type": "blue"
         },
@@ -817,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Falkirk 0-1 Dundee United: What Goodwin said",
-          "summary": "Dundee United manager Jim Goodwin : \"We had a really slow start to the game then we grew into it and I thought we had better moments in the opening 45 minutes. \"I'm delighted we were able to hold on and keep a clean sheet but I'm really disappointed with our performance in the second half.",
+          "headline": "4 things we learned from the Broncos 24-20 loss to the Bills",
+          "summary": "DENVER, COLORADO - DECEMBER 25: Bo Nix #10 of the Denver Broncos looks to pass the ball against the Buffalo Bills during the first quarter at Empower Field At Mile High on December 25, 2026 in Denver, Colorado. (Photo by Jamie Schwaberow/Getty Images) | Getty Images Finding a way to balance the joy of Christmas with a tough loss was “fun.” After the…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/falkirk-0-1-dundee-united-173154913.html"
+          "url": "https://sports.yahoo.com/nfl/articles/4-things-learned-broncos-24-175214339.html"
         },
         {
-          "headline": "Tottenham Hotspur 1-0 Bournemouth: Community Player Ratings",
-          "summary": "Tottenham Hotspur's Czech goalkeeper #31 Antonin Kinsky punches the ball clear during the English Premier League football match between Tottenham Hotspur and Bournemouth at the Tottenham Hotspur Stadium in London, on December 26, 2026. (Photo by CARLOS JASSO / AFP via Getty Images) / RESTRICTED TO EDITORIAL USE.",
+          "headline": "Mousinho reacts to Pompey's draw with Watford",
+          "summary": "Portsmouth manager John Mousinho spoke to BBC Radio Solent after his side's 4-4 draw with Watford. For a written section of his quotes, click here .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-1-0-bournemouth-173000009.html"
+          "url": "https://sports.yahoo.com/general/articles/mousinho-reacts-pompeys-draw-watford-175110525.html"
         },
         {
           "headline": "Comical own-goal helps Aston Villa beat Leeds in Premier League",
@@ -841,10 +861,10 @@
           "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474"
         },
         {
-          "headline": "“Closest I’m Ever Seeing Steph Curry Ask the FO to Make a Trade”: Fans Try to Decode Warriors Star’s Trade Message After Christmas Day Defeat",
-          "summary": "Steph Curry © X/ @warriors Starting strong and then fading at the finish is no way to win a race. The Golden State Warriors are learning it’s not a very good strategy for winning basketball games either.",
+          "headline": "Everton 0-2 Sunderland: Post-Match Reaction| Abject and frustrating home loss",
+          "summary": "Moyes has no answers. | Getty Images Post-Match Reaction The boos that started early in the first half did not abate until the final fans departed the Hill Dickinson.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/closest-m-ever-seeing-steph-172441261.html"
+          "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-post-174208369.html"
         }
       ]
     },
@@ -852,6 +872,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+          "summary": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach: “We wanted to almost make this like a scratch-and-sniff film.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/"
+        },
         {
           "headline": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
           "summary": "The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.",
@@ -865,22 +891,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
         },
         {
-          "headline": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Following Legal Notice and Indian Politicians’ Attack",
+          "headline": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
           "summary": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on Saturday, Khan said the film was made purely to entertain and that if any part of […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
         },
         {
-          "headline": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
-          "summary": "Donald Trump was questioned about his favorite Christmas movie, and — surprise! — it’s the one in which he makes a cameo.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/"
-        },
-        {
-          "headline": "Try these three not-quite Christmas movies this holiday season",
-          "summary": "Some families have holiday movie traditions featuring films that have little to nothing to do with Christmas.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6089116/try-these-three-not-quite-christmas-movies-this-holiday-season"
+          "headline": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
+          "summary": "The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968/"
         }
       ]
     },
@@ -889,10 +909,10 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
-          "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with fans now able to see Dominic McLaughlin in action as the J.K.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/"
+          "headline": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
+          "summary": "You’re a (ratings) wizard, Harry! Harry Potter and the Philosopher’s Stone premiered on Christmas Day, helping an HBO series reach its biggest UK audience in more than seven years when comparing overnight viewing figures like-for-like.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/"
         },
         {
           "headline": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
@@ -907,16 +927,16 @@
           "url": "https://deadline.com/lists/clint-eastwood-javier-bardem-gemma-chan-interview/"
         },
         {
-          "headline": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
-          "summary": "Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as it has ever been, a number of stories look set to erupt next year.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
-        },
-        {
           "headline": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
           "summary": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/"
+        },
+        {
+          "headline": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+          "summary": "Rick Du Brow, a TV critic and columnist who served long stretches at UPI, the Los Angeles Herald-Examiner and Los Angeles Times, has died. He was 94.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/"
         }
       ]
     },
@@ -924,6 +944,12 @@
       "id": "media",
       "title": "Media",
       "stories": [
+        {
+          "headline": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+          "summary": "Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as it has ever been, a number of stories look set to erupt next year.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
+        },
         {
           "headline": "What Happened When Jalen Brunson Met Quinta Brunson",
           "summary": "Chase connected the two Brunsons, no relation that they know of, for a comedic ad campaign that debuted on Christmas.",
@@ -941,12 +967,6 @@
           "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
-        },
-        {
-          "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
-          "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -993,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T12:45:22-05:00"
+  "updatedAt": "2026-12-26T13:10:16-05:00"
 }
