@@ -381,7 +381,10 @@ SPORTS_TEMPLATE_RE = re.compile(
     # Editor (Dec 24): unranked/non-pro AP "has N points and N rebounds for X in N-N win over Y"
     # (Arizona State-Idaho, 10 runs Dec 24) and "NFL Picks Week 16: Naughty or Nice".
     r"^(?!.*\bNo\. \d)(?!.*\b(" + PRO_NICKNAMES + r")\b)[^,]+ (?:has|scores?|puts up|posts|totals) \d+ points?(?:,? (?:and )?\d+ (?:rebounds?|assists?|steals?|blocks?))? for [^,]+ in \d+-\d+ (?:win|victory) over\b|"
-    r"\b(?:nfl|nba|mlb|nhl|cfb|college football|college basketball) (?:expert |upset )?picks,? week \d+\b",
+    r"\b(?:nfl|nba|mlb|nhl|cfb|college football|college basketball) (?:expert |upset )?picks,? week \d+\b|"
+    # Editor (Dec 25): matchup prediction columns ("Bills vs. Broncos prediction: ...",
+    # "Seahawks vs. Rams prediction: ...") and "bold predictions" roundups (9/9 hits, 0 FP Dec 10-25).
+    r"^[^:]+ vs\.? [^:]+ prediction[,:]|\bbold predictions?\b",
     re.I,
 )
 # Editor (Nov 25): Billboard's "Duran Duran's Biggest Billboard Hits" list took the
@@ -1319,10 +1322,33 @@ def headline_anchors(story: dict, vocab: set[str] | None = None) -> frozenset:
             nxt = nxt[:-1]
         if nxt not in TOPIC_STOP:
             out.add(m.group(1).lower() + " " + nxt)
+    # Editor (Dec 25): single-quoted Title Case work titles (2-5 words, e.g. ‘Home Alone 2’,
+    # ‘Heated Rivalry’, ‘Big Brother’, ‘South Park’, ‘The Gilded Age’) count as one subject
+    # within a section even when every word is ordinary lowercase vocab.
+    # Replay across all 42 daily editions + Dec 10-25 commits: 5/5 true pairs, 0 false positives.
+    for m in QUOTED_TITLE_RE.finditer(story.get("headline") or ""):
+        raw = m.group(1).strip(" .,;:!?")
+        if any(ch in raw for ch in ".!?") or re.search(r"['\u2019](?:t|re|ve|ll|d|m)\b", raw, re.I):
+            continue
+        toks = re.findall(r"[A-Za-z0-9]+", raw)
+        if not (2 <= len(toks) <= 5):
+            continue
+        if sum(1 for t in toks if t[0].isupper() or t.isdigit() or t.lower() in QUOTED_SMALL_WORDS) < len(toks):
+            continue
+        norm = " ".join(t.lower() for t in toks)
+        if norm not in QUOTED_GENERIC:
+            out.add("q:" + norm)
     return frozenset(out)
 
 
 PROGRAM_RE = re.compile(r"\b(Trump|Biden|Obama)(?![\'\u2019.]) ([A-Z][a-z]+)\b")
+QUOTED_TITLE_RE = re.compile(r"(?<!\w)\u2018([A-Z0-9][^\u2018\u2019]{2,45})\u2019(?!\w)")
+QUOTED_SMALL_WORDS = {"of", "the", "in", "on", "at", "to", "for", "and", "or", "a", "an", "vs", "with", "from", "by"}
+QUOTED_GENERIC = {
+    "the best", "no one", "new year", "white house", "black friday", "cyber monday",
+    "super bowl", "world cup", "world series", "march madness", "united states",
+    "big ten", "red carpet", "box office", "all time", "year end", "game of the year", "love and support",
+}
 
 
 class TopicBudget:
@@ -1636,7 +1662,10 @@ def main(argv: list[str] | None = None) -> None:
             # overall) so one busy feed cannot crowd out the others.
             per_src: dict[str, int] = {}
             ranked = sorted(by_section[sec_id], key=section_rank_key(sec_id))
-            limit = 8 if sec_id == "sports" else 4
+            # Editor (Dec 25): check 6 newest links per source (8 for Sports) so
+            # deduplication/superseded stories at the top of a 3-source section like
+            # Movies cannot starve it down to 4 stories (happened 16:41 & 22:11 Dec 25).
+            limit = 8 if sec_id == "sports" else 6
             for story in ranked:
                 url = story.get("url") or ""
                 src = story.get("source") or ""
