@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
+          "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country. (Image credit: Yuki Iwamura)",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+        },
+        {
           "headline": "US Navy warship spotted near Cuba",
           "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
           "source": "ABC News",
@@ -64,12 +70,6 @@
           "summary": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are conducting independent testing.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
-        },
-        {
-          "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,86 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136969211524313354",
+          "created_at": "2026-12-26T23:35:37.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "I made an infinite Game\n\nAstra was instructed to expand the game every hour.\n\nThe game uses an open world rpg system with turn based combat.\n\nEvery hour the world advances in some way.\n\nThere is a basic story but I never kmow what the next mission will be or where we will go. https://t.co/tSdUxMdR1B",
+          "url": "https://x.com/Timcast/status/2136969211524313354",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136968219525296621",
+          "created_at": "2026-12-26T23:31:41.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Things got HEATED on the football field. 😳\n\nPlayers and coaches had to be separated as chaos broke out on the sideline.\n\n#Football #CollegeFootball #CFB #Sports https://t.co/bWNng3Hv5v",
+          "url": "https://x.com/SportNState/status/2136968219525296621",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136968018433642959",
+          "created_at": "2026-12-26T23:30:53.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Deployment of 27 @Starlink satellites confirmed",
+          "url": "https://x.com/SpaceX/status/2136968018433642959",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136967042062503984",
+          "created_at": "2026-12-26T23:27:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The record was actually set on November 30, at $40.91 trillion. Treasury's daily figures had total debt down to $40.83 trillion by Wednesday, so all of this quarter's net increase came in October and November.\n\nHow it was borrowed matters more to me than the total. About https://t.co/jiLAEzK5OK",
+          "url": "https://x.com/_Investinq/status/2136967042062503984",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136966444474847584",
+          "created_at": "2026-12-26T23:24:37.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "The Duke’s Mayo Bowl is truly unlike any other bowl game. 😂\n\nCollege football is undefeated.\n\n#CollegeFootball #DukesMayoBowl #CFB #BowlSeason https://t.co/NRxqO7RPbZ",
+          "url": "https://x.com/SportNState/status/2136966444474847584",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136965952595960181",
+          "created_at": "2026-12-26T23:22:40.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "At least 3 MH-60M Black Hawks from the U.S. Army’s 160th Special Operations Aviation Regiment were spotted flying in and out of Naval Air Station Key West today (appears to be an exercise for now) , 90 miles North of Cuba.  https://t.co/6mFcgVD13r",
+          "url": "https://x.com/Osint613/status/2136965952595960181",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136965060337734118",
+          "created_at": "2026-12-26T23:19:07.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Of course. https://t.co/72XKU5uNj4",
+          "url": "https://x.com/ClayTravis/status/2136965060337734118",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136964914648682930",
+          "created_at": "2026-12-26T23:18:33.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Might’ve just given his OWN QB a concussion 😳 https://t.co/aAZfiY2C6A",
+          "url": "https://x.com/Outkick/status/2136964914648682930",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2136959158222004379",
           "created_at": "2026-12-26T22:55:40.000Z",
@@ -229,16 +309,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136950656611320244",
-          "created_at": "2026-12-26T22:21:53.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Jonathan Taylor is a BEAST 😤 https://t.co/4KYXSMvC3a",
-          "url": "https://x.com/Outkick/status/2136950656611320244",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136950232176906556",
           "created_at": "2026-12-26T22:20:12.000Z",
           "author_name": "SpaceX",
@@ -247,16 +317,6 @@
           "url": "https://x.com/SpaceX/status/2136950232176906556",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2136948658499097051",
-          "created_at": "2026-12-26T22:13:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Hezbollah is bullying Lebanon \n\nIsrael is bullying Hezbollah",
-          "url": "https://x.com/Osint613/status/2136948658499097051",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2136938806972764559",
@@ -479,16 +539,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136874467217273053",
-          "created_at": "2026-12-26T17:19:08.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Mehdi and @PabloTorre you both said the New England Patriots and the Dallas Mavericks have been used by their Jewish owners to enact pro-Israel policy in the Middle East. Please cite what the Patriots &amp; Mavs have done to enact policy in the Middle East. You guys said it. Not me. https://t.co/N7CKEfyQKp",
-          "url": "https://x.com/ClayTravis/status/2136874467217273053",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136872354425024760",
           "created_at": "2026-12-26T17:10:45.000Z",
           "author_name": "Elon Musk",
@@ -539,16 +589,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136858986305700326",
-          "created_at": "2026-12-26T16:17:37.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "You don't have to choose between watching \"Monday Night Football\" and getting a good night’s sleep. \n\nThat's the beauty of Mountain Time, where sports fans have it best, writes @markjburns88.\nhttps://t.co/l6xv5GsRAb",
-          "url": "https://x.com/SportNState/status/2136858986305700326",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136853005714542988",
           "created_at": "2026-12-26T15:53:52.000Z",
           "author_name": "Tim Pool",
@@ -575,26 +615,6 @@
           "author_handle": "LauraLoomer",
           "text": "Told you… https://t.co/ZAwwu7PTXT",
           "url": "https://x.com/LauraLoomer/status/2136824301613384059",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136675725352595647",
-          "created_at": "2026-12-26T04:09:25.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Forget the presents under the tree. \n\nNetflix delivered a Mike McDaniel cameo that was the Christmas gift NFL fans didn't know they needed.\n\n✍️: @markjburns88\nhttps://t.co/pI9WBp9XAd",
-          "url": "https://x.com/SportNState/status/2136675725352595647",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136661798879395932",
-          "created_at": "2026-12-26T03:14:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "You could have known crypto's biggest headlines of 2026 on New Year's Day and still lost close to half your money.\n\nWall Street came around on blockchain. The SEC changed its approach. The NYSE announced a platform for tokenized stocks. Michael Saylor's Strategy ($MSTR) is up to https://t.co/WXARrWqY5y",
-          "url": "https://x.com/_Investinq/status/2136661798879395932",
           "verified": true,
           "verified_type": "blue"
         },
@@ -675,16 +695,6 @@
           "author_handle": "SpaceX",
           "text": "Starship 43 landing burn and catch on Flight 16 https://t.co/zOn1p9yTOx",
           "url": "https://x.com/SpaceX/status/2135780179980992920",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2135776521587409221",
-          "created_at": "2026-12-23T16:36:18.000Z",
-          "author_name": "SpaceX",
-          "author_handle": "SpaceX",
-          "text": "Super Heavy Booster 23 returning to the pad at Starbase for catch https://t.co/B575TEW5TA",
-          "url": "https://x.com/SpaceX/status/2135776521587409221",
           "verified": true,
           "verified_type": "business"
         },
@@ -837,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Naz Reid scores season-high 31 points, hits late go-ahead basket as Hornets edge Hawks 111-107",
-          "summary": "ATLANTA (AP) — Naz Reid scored a season-high 31 points, including the go-ahead basket with 1:05 to play, and the Charlotte Hornets won for the seventh time in eight games with a 111-107 victory over the Atlanta Hawks on Saturday. The Hawks had a chance to tie, but Nickel Alexander-Walker missed a 3-pointer from the top of the key with 6.9 seconds left.",
+          "headline": "Bret Bielema, not Bill Belichick, gets covered in mayonnaise as Illinois beats North Carolina in the Duke's Mayo Bowl",
+          "summary": "If you had hopes and dreams of Bill Belichick being covered in watered-down mayonnaise on the day after Christmas, you were quite disappointed on Saturday. Illinois scored 35 straight points in a 35-14 Duke’s Mayo Bowl win.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/naz-reid-scores-season-high-231054358.html"
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/bret-bielema-not-bill-belichick-gets-covered-in-mayonnaise-as-illinois-beats-north-carolina-in-the-dukes-mayo-bowl-234215414.html"
         },
         {
-          "headline": "Newcastle 1-2 Man City: What Maresca and Doku said",
-          "summary": "Enzo Maresca spoke to Sky Sports after Manchester City's victory against Newcastle: \"A very good team win. On the ball we were very good but in some moments we could've been better.",
+          "headline": "Loser of Dolphins vs. Chargers could be big winner in 2027 NFL Draft",
+          "summary": "The Miami Dolphins and Los Angeles Chargers will face off on Sunday in a battle between two of the worst teams this year. Dubbed \"The Tank Bowl\" across social media, the loser of the battle could win the war of seasonal attrition and \"earn\" the coveted No.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/newcastle-1-2-man-city-223819634.html"
+          "url": "https://sports.yahoo.com/nfl/articles/loser-dolphins-vs-chargers-could-233038173.html"
         },
         {
           "headline": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl",
@@ -861,10 +871,10 @@
           "url": "https://abcnews.com/Sports/wireStory/dybantsa-riley-lead-wizards-123-113-win-trail-139189518"
         },
         {
-          "headline": "JC Evans throw for 3 TDs, leading James Madison past Pitt 31-17 in the Fenway Bowl",
-          "summary": "BOSTON (AP) — JC Evans threw for 198 yards and three touchdowns — two of them long scores — and James Madison beat Pittsburgh 31-17 on Saturday in the Fenway Bowl. Evans completed 13 of 22 passes and added a 1-yard TD run for the Dukes (10-3), who won their second bowl game since joining the FBS in 2023.",
+          "headline": "Reid propels Hornets to hard-fought win over Hawks",
+          "summary": "Charlotte's Naz Reid attacks the basket in the Hornets' narrow NBA win over the Atlanta Hawks (Kevin C. Cox) Naz Reid drove for the go-ahead basket with 70 seconds remaining as the Charlotte Hornets battled to a 111-107 NBA victory over the Atlanta Hawks on Saturday.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/jc-evans-throw-3-tds-230352243.html"
+          "url": "https://sports.yahoo.com/nba/articles/reid-propels-hornets-hard-fought-232428929.html"
         }
       ]
     },
@@ -951,22 +961,22 @@
           "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
         },
         {
-          "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
-          "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
+          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
+          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
+        },
+        {
+          "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
+          "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
+          "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
         },
         {
           "headline": "Netflix’s World Cup Deal Enters the Political Arena",
           "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
-        },
-        {
-          "headline": "Happy Holidays, We’ve Got a Lot to Do. Signed, Skydance Bosses",
-          "summary": "David Ellison and Ynon Kreiz send an end-of-year note to Paramount and Warner Bros. employees capping a blockbuster 2026 — with buyouts in season and layoffs, cost-cutting and a major restructuring up next.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/skydance-ceos-end-of-year-note-1236783492/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -1013,5 +1023,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T18:17:27-05:00"
+  "updatedAt": "2026-12-26T18:45:39-05:00"
 }
