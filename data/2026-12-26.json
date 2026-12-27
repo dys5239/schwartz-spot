@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "U.S. lawmakers warn Trump against military action in Cuba",
-          "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+          "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+        },
+        {
+          "headline": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
+          "summary": "At least one person was killed and more than a dozen wounded as Russia renewed its attacks on Ukraine following the expiration of a two-day Christmas ceasefire. Kamal Afzali has more.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/"
         },
         {
           "headline": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
@@ -58,18 +70,6 @@
           "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-          "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
-          "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country. (Image credit: Yuki Iwamura)",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2137007493716807742",
+          "created_at": "2026-12-27T02:07:44.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "BREAKING: Wolfchase Galleria swarmed by police and national guard after reports of a shooting in Memphis, Tennessee https://t.co/fIeh2bil6D",
+          "url": "https://x.com/RealAmVoice/status/2137007493716807742",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137007300133232927",
+          "created_at": "2026-12-27T02:06:58.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Saudi-backed Yemeni forces launch an operation to break the Houthi siege of Taiz, state media reports.",
+          "url": "https://x.com/Osint613/status/2137007300133232927",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137005984522358821",
+          "created_at": "2026-12-27T02:01:45.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US and Dominican Republic have seized a shipment carrying 70,200 gallons of diesel bound for Cuba.\n\nThe seizure comes as Cuba faces severe fuel shortages and widespread blackouts amid the Trump Administration’s efforts to block oil imports into the country.",
+          "url": "https://x.com/KobeissiLetter/status/2137005984522358821",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137005740002800094",
+          "created_at": "2026-12-27T02:00:46.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "COWBOY LOGIC BARN PARTY https://t.co/MUrLHFvqFQ",
+          "url": "https://x.com/RealAmVoice/status/2137005740002800094",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2137001267436339674",
           "created_at": "2026-12-27T01:43:00.000Z",
@@ -319,16 +359,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136958779506020468",
-          "created_at": "2026-12-26T22:54:10.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Israeli MK Bezalel Smotrich on the targeting of Hezbollah’s chief of staff:\n\n “When it comes to Israel’s security, there is no coalition and no opposition.”",
-          "url": "https://x.com/Osint613/status/2136958779506020468",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136958759012589569",
           "created_at": "2026-12-26T22:54:05.000Z",
           "author_name": "StockMarket.News",
@@ -429,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136928756258505102",
-          "created_at": "2026-12-26T20:54:52.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "NEW YORK DEMOCRAT STATE SENATOR ACCUSED OF SQUATTING IN NYC APARTMENT FOR EIGHT YEARS\n\nAccording to the New York Post, Democrat State Senator Cordell Cleare is being sued for more than $56,500 in unpaid rent, with her landlord alleging she hasn’t paid a dime since December 2018. https://t.co/a6SKZGuLTh",
-          "url": "https://x.com/RealAmVoice/status/2136928756258505102",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136927607614763215",
           "created_at": "2026-12-26T20:50:18.000Z",
           "author_name": "SightBringer",
@@ -447,16 +467,6 @@
           "url": "https://x.com/_The_Prophet__/status/2136927607614763215",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136926018955002063",
-          "created_at": "2026-12-26T20:43:59.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "Floated as a possible 2028 GOP contender, Arkansas Gov. Sarah Huckabee Sanders argued Republicans should return to conservative roots instead of populism, saying tax cuts, remaking government, and overhauling education will revive the party after the 2026 midterms. https://t.co/LakTBL6IKx",
-          "url": "https://x.com/RealAmVoice/status/2136926018955002063",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136923677723652431",
@@ -537,16 +547,6 @@
           "url": "https://x.com/_The_Prophet__/status/2136885601442070638",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136884758710022382",
-          "created_at": "2026-12-26T18:00:02.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "US households now have critically low savings:\n\n23% of US workers believe they would be unable to cover 1 month of living expenses after losing their jobs, the highest proportion among 8 countries, according to Indeed’s 2026 Workforce Insights Survey (WIS).\n\nThis is followed by https://t.co/S8dRAEXcoD",
-          "url": "https://x.com/KobeissiLetter/status/2136884758710022382",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136883856808505471",
@@ -765,16 +765,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "U.S. lawmakers warn Trump against military action in Cuba",
+          "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+        },
+        {
           "headline": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
           "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
-        },
-        {
-          "headline": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-          "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/"
         },
         {
           "headline": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
@@ -837,34 +837,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
-          "summary": "The Vikings can clinch a playoff berth with a victory over the Commanders. Minnesota has started Saturday night’s game looking like a team that wants it.",
+          "headline": "3 lessons learned from Colts 41-23 loss to Bengals",
+          "summary": "Back at Lucas Oil Stadium in Week 16, the Indianapolis Colts dropped their turnover-filled matchup with the Cincinnati Bengals by a score of 41-23. With the dust having settled on this game, let's take a look back at the Colts ' performance, with three things we learned.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-puts-qb-sneak-012402279.html"
+          "url": "https://sports.yahoo.com/nfl/articles/3-lessons-learned-colts-41-020703060.html"
         },
         {
-          "headline": "Fenway Bowl Takeaways: James Madison Tops Pitt",
-          "summary": "Photo Courtesy of the Fenway Bowl | Source: Lastwordonsports.com - Kate Pearson Halyburton, Editor James Madison was able to close out the season with a strong victory over Pitt in the Fenway Bowl , 31-17. The Panthers were able to keep the game close for the most part, which is a big deal considering the quarterback situation they were in.",
+          "headline": "Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
+          "summary": "NEW YORK (AP) — Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night. Randle shot 12 for 24 from the field and had nine rebounds for the Nets, who have won three of their last four games.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/fenway-bowl-takeaways-james-madison-011836847.html"
+          "url": "https://sports.yahoo.com/nba/articles/julius-randle-scores-33-leads-020700154.html"
         },
         {
-          "headline": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl",
-          "summary": "Alijah Jones broke up a fourth-down pass by Beau Pribula with 1:13 remaining and Northwestern hung on for a 20-14 victory over Virginia in the Pinstripe Bowl",
+          "headline": "JC Evans throw for 3 TDs, leading James Madison past Pitt 31-17 in the Fenway Bowl",
+          "summary": "JC Evans threw for 198 yards and three touchdowns _ two of them long scores _ and James Madison beat Pittsburgh 31-17 in the Fenway Bowl",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/northwestern-breaks-fourth-pass-20-14-victory-virginia-139189428"
+          "url": "https://abcnews.com/Sports/wireStory/jc-evans-throw-3-tds-leading-james-madison-139190527"
         },
         {
-          "headline": "Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
-          "summary": "AJ Dybantsa scored 25 points, Will Riley and Alex Sarr added 24 apiece, and the Washington Wizards beat the Portland Trail Blazers 123-113",
+          "headline": "Naz Reid scores season-high 31 points, hits late go-ahead basket as Hornets edge Hawks 111-107",
+          "summary": "Naz Reid scored a season-high 31 points, including the go-ahead basket with 1:05 to play, and the Charlotte Hornets won for the seventh time in eight games with a 111-107 victory over the Atlanta Hawks on Saturday",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/dybantsa-riley-lead-wizards-123-113-win-trail-139189518"
+          "url": "https://abcnews.com/Sports/wireStory/naz-reid-scores-season-high-31-points-hits-139190621"
         },
         {
-          "headline": "Chiefs Add 48-Sack Edge Rusher to Roster Ahead of 49ers Game",
-          "summary": "KANSAS CITY, MISSOURI - AUGUST 15: General Manager Brett Veach of the Kansas City Chiefs watches from the sidelines prior to the preseason game between the Los Angeles Rams and the Kansas City Chiefs at Arrowhead Stadium on August 15, 2026 in Kansas City, Missouri. (Photo by Jamie Squire/Getty Images) Getty The Kansas City Chiefs will look to break a…",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/chiefs-add-48-sack-edge-011650717.html"
+          "headline": "Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
+          "summary": "Pascal Siakam scored 20 points as the Indiana Pacers edged the Utah Jazz 118-114",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/pacers-beat-jazz-118-114-pascal-siakam-scores-139190962"
         }
       ]
     },
@@ -909,6 +909,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
+          "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” After four seasons, this week’s Yellowjackets reached the moment every LGBTQ fan has dreaded in Tai and Van’s love story. Jasmin Savoy Brown and Liv Hewson recently spoke to Deadline about depicting “the collapse of that relationship” in the episode “Other Ty,” […]",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/"
+        },
+        {
           "headline": "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
           "summary": "More than 50 years after Jim Rockford was sprung from the clink, The Rockford Files reboot was blessed with the spirit of James Garner. The late Oscar-nominated actor’s daughter Gigi Garner recently revealed that she served as “a bit of a Rockford muse” for David Boreanaz as he took over her father’s role in the […]",
           "source": "Deadline",
@@ -919,12 +925,6 @@
           "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics. The show, touted as a more book-true adaptation that will dedicate each season to one of J.K.",
           "source": "Variety",
           "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
-        },
-        {
-          "headline": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
-          "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” With less than half a season left for Yellowjackets fans, this week’s episode featured a much anticipated glimpse of the wilderness before the team’s arrival. Aisha Tyler, who directed this week’s episode “Other Ty,” told Deadline at last month’s red carpet premiere […]",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/"
         },
         {
           "headline": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
@@ -1013,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T20:44:22-05:00"
+  "updatedAt": "2026-12-26T21:14:07-05:00"
 }
