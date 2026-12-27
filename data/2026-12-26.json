@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "U.S. lawmakers warn Trump against military action in Cuba",
-          "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+          "headline": "\"48 Hours\" show schedule",
+          "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+          "url": "https://www.cbsnews.com/48-hours/episode-schedule/"
         },
         {
-          "headline": "Pending closure of New York City's Plaza Hotel raises questions",
-          "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
+          "headline": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+          "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/"
+          "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/"
+        },
+        {
+          "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
@@ -64,12 +70,6 @@
           "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,26 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2137035815297646772",
+          "created_at": "2026-12-27T04:00:17.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Dominican authorities, working alongside U.S. CBP and HSI agents, just seized 70,000 gallons of diesel concealed in mislabeled containers aboard a Cuba-bound ship.\n\nPresident Trump’s mounting pressure campaign has Havana running on fumes. https://t.co/WJnGV7UzvF",
+          "url": "https://x.com/RealAmVoice/status/2137035815297646772",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137031158122573858",
+          "created_at": "2026-12-27T03:41:46.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "THAT was beautifully drawn up play! 🤌 https://t.co/djZ5NwSo4K",
+          "url": "https://x.com/Outkick/status/2137031158122573858",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2137020867456495790",
           "created_at": "2026-12-27T03:00:53.000Z",
@@ -227,16 +247,6 @@
           "url": "https://x.com/_Investinq/status/2137001267436339674",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136996790754762825",
-          "created_at": "2026-12-27T01:25:13.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "KIRKO CHAINZ CASHES IN!! https://t.co/4086pMrrAJ",
-          "url": "https://x.com/Outkick/status/2136996790754762825",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136993471018008617",
@@ -427,16 +437,6 @@
           "url": "https://x.com/SportNState/status/2136955415808065974",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2136953800170913814",
-          "created_at": "2026-12-26T22:34:23.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A car slammed into a Tesla stopped with its hazard lights on along a Los Angeles freeway on Christmas night after the Tesla's driver was believed to have become unresponsive. https://t.co/6E48ixTal5",
-          "url": "https://x.com/RealAmVoice/status/2136953800170913814",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2136952730593948051",
@@ -755,16 +755,22 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "U.S. lawmakers warn Trump against military action in Cuba",
+          "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+        },
+        {
           "headline": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
           "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress.",
           "source": "NBC News",
           "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
         },
         {
-          "headline": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-          "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
+          "headline": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/"
+          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
         },
         {
           "headline": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
@@ -777,12 +783,6 @@
           "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen.",
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
-        },
-        {
-          "headline": "Trump marks Christmas with holiday greetings and political grievances",
-          "summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/"
         }
       ]
     },
@@ -827,34 +827,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Magic take down Raptors 94-84, as Desmond Bane leads the way with 29 points and six assists.",
-          "summary": "Anthony Black added 18 points, seven rebounds, six assists, three steals and two blocks. RJ Barrett had 28 points, nine rebounds and five assists for Toronto while Immanuel Quickley had 17 points, six assists and four steals, but on 7-for-22 shooting.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/magic-down-raptors-94-84-032523648.html"
-        },
-        {
-          "headline": "Pelicans lose 113-110 to Nets.",
-          "summary": "Michael Porter Jr. shoots 5-for-17 against former team, scoring 19 points to go with nine rebounds.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/pelicans-lose-113-110-nets-031859618.html"
-        },
-        {
-          "headline": "JC Evans throw for 3 TDs, leading James Madison past Pitt 31-17 in the Fenway Bowl",
-          "summary": "JC Evans threw for 198 yards and three touchdowns _ two of them long scores _ and James Madison beat Pittsburgh 31-17 in the Fenway Bowl",
+          "headline": "TJ Lester powers Marshall to 41-24 victory over Central Michigan in 68 Ventures Bowl",
+          "summary": "TJ Lester rushed for 130 yards and three touchdowns — both career highs — and Marshall beat Central Michigan 41-24 to win the 68 Ventures Bowl at Hancock Whitney Stadium",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jc-evans-throw-3-tds-leading-james-madison-139190527"
+          "url": "https://abcnews.com/Sports/wireStory/tj-lester-powers-marshall-41-24-victory-central-139191243"
         },
         {
-          "headline": "Naz Reid scores season-high 31 points, hits late go-ahead basket as Hornets edge Hawks 111-107",
-          "summary": "Naz Reid scored a season-high 31 points, including the go-ahead basket with 1:05 to play, and the Charlotte Hornets won for the seventh time in eight games with a 111-107 victory over the Atlanta Hawks on Saturday",
+          "headline": "Rookie Saskia Maurer, Lacey Eden spark Vanguards to 2-1 shootout victory over Fleet",
+          "summary": "Rookie Saskia Maurer stopped all four shots she faced in a shootout to lead the Vegas Vanguards to a 2-1 victory over the Boston Fleet",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/naz-reid-scores-season-high-31-points-hits-139190621"
+          "url": "https://abcnews.com/Sports/wireStory/rookie-saskia-maurer-lacey-eden-spark-vanguards-2-139191428"
         },
         {
-          "headline": "Morgan Barron scores short-handed goal to lift Jets 3-2 to win over scuffling Wild",
-          "summary": "ST. PAUL, Minn.",
+          "headline": "Hurricanes Erupt for Five Goals in the Third, Beat Pittsburgh 8-2",
+          "summary": "RALEIGH, NORTH CAROLINA - DECEMBER 26: Eric Robinson #50 of the Carolina Hurricanes celebrates after a goal during the second period against the Pittsburgh Penguins at Lenovo Center on December 26, 2026 in Raleigh, North Carolina. (Photo by Maddie Crooke/NHLI via Getty Images) | NHLI via Getty Images Eight different players scored a goal for Carolina,…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/morgan-barron-scores-short-handed-030939389.html"
+          "url": "https://sports.yahoo.com/nhl/articles/hurricanes-erupt-five-goals-third-035308170.html"
+        },
+        {
+          "headline": "Joe hits key 3-pointer, finishes with season-best 28 points as Pistons top Bulls 115-106",
+          "summary": "CHICAGO (AP) — Isaiah Joe hit a key 3-pointer and scored a season-best 28 points as the Detroit Pistons held off the Chicago Bulls for a 115-106 victory Saturday night. Detroit led 105-103 when Joe sank his seventh 3-pointer of the game from the right corner, giving the Pistons some breathing room.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/joe-hits-key-3-pointer-035142052.html"
+        },
+        {
+          "headline": "Forsberg breaks 3rd-period tie in the Predators' 3-1 win over the Red Wings",
+          "summary": "Filip Forsberg broke a tie with 7:34 remaining and the Nashville Predators beat the Detroit Red Wings 3-1 on Saturday night",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/forsberg-breaks-3rd-period-tie-predators-3-1-139191698"
         }
       ]
     },
@@ -941,6 +941,12 @@
           "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
         },
         {
+          "headline": "What Happened When Jalen Brunson Met Quinta Brunson",
+          "summary": "Chase connected the two Brunsons, no relation that they know of, for a comedic ad campaign that debuted on Christmas.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
+        },
+        {
           "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
           "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
           "source": "The Hollywood Reporter",
@@ -951,12 +957,6 @@
           "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
-        },
-        {
-          "headline": "Netflix’s World Cup Deal Enters the Political Arena",
-          "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -1003,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T22:40:12-05:00"
+  "updatedAt": "2026-12-26T23:09:38-05:00"
 }
