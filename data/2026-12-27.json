@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Asia-Pacific ends 2026 on high cyber alert",
+          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
           "headline": "Vibe Printing Is the Future of Manufacturing",
           "summary": "Made in China? Not anymore.",
           "source": "Wired",
@@ -28,12 +34,6 @@
           "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-        },
-        {
-          "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "U.S. lawmakers warn Trump against military action in Cuba",
+          "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+        },
         {
           "headline": "Spacewalkers free jammed coolant line, proceed with pump swap out",
           "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
@@ -54,22 +60,16 @@
           "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "US Navy warship spotted near Cuba",
-          "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
-        },
-        {
           "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
           "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Potential nor'easter could cause another holiday travel headache",
-          "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+          "headline": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+          "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
         }
       ]
     },
@@ -79,22 +79,82 @@
       "stories": [],
       "posts": [
         {
+          "id": "2137235370488303934",
+          "created_at": "2026-12-27T17:13:14.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Daniel Hagari is Israel's next national spokesperson, appointed by PM Gadi Eisenkot.\n\nThe former IDF spokesman will also head the National Public Diplomacy Directorate. https://t.co/lXHugUfHEY",
+          "url": "https://x.com/Osint613/status/2137235370488303934",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137235057404244102",
+          "created_at": "2026-12-27T17:12:00.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "Historically, January has been a strong month for stocks, with tech leading the way:\n\nSince 1928, the S&amp;P 500 has gained +1.2% on average in January, the 4th-highest monthly return of the year.\n\nThis is behind July, April, and December, which have averaged +1.7%, +1.3%, and https://t.co/mg8qiduUy6",
+          "url": "https://x.com/KobeissiLetter/status/2137235057404244102",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137234464874869068",
+          "created_at": "2026-12-27T17:09:38.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Houthi assets used for military and terrorist operations destroyed by Saudi-led Coalition jets.\n\nFootage via the Coalition. https://t.co/lO9UdBaciF",
+          "url": "https://x.com/Osint613/status/2137234464874869068",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137233784256762034",
+          "created_at": "2026-12-27T17:06:56.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Sudan's Security and Defence Council declared Ethiopia an \"aggressor state\" on Sunday, blaming it for a December 25 cross-border assault on the Gallabat crossing in Gedaref state. Ethiopia's Foreign Ministry rejected the accusation and denied backing the RSF. At Sudan's request,",
+          "url": "https://x.com/Osint613/status/2137233784256762034",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137232566935544053",
+          "created_at": "2026-12-27T17:02:06.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "All six crew members ejected safely after Kuwaiti forces mistakenly shot down three U.S. Air Force F-15E Strike Eagles over Kuwait on March 2, 2026, according to The New York Times. The jets were flying in support of Operation Epic Fury. A U.S. communications breakdown has been",
+          "url": "https://x.com/Osint613/status/2137232566935544053",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137232410399961387",
+          "created_at": "2026-12-27T17:01:29.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "While Wall Street obsessed over AI doomsday scenarios in 2026, shares of live sports companies were ripping. \n\nFrom the Knicks and Rangers to the Braves, UFC and Manchester United, sports-minded investors banked big returns. Does the trend have legs in 2027?",
+          "url": "https://x.com/SportNState/status/2137232410399961387",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137230966787846395",
+          "created_at": "2026-12-27T16:55:44.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "A camp belonging to a Kurdish-Iranian opposition group northwest of Erbil in northern Iraq was attacked by a drone carrying explosives, sources told Reuters.",
+          "url": "https://x.com/Osint613/status/2137230966787846395",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2137227840449888634",
           "created_at": "2026-12-27T16:43:19.000Z",
           "author_name": "Tim Pool",
           "author_handle": "Timcast",
           "text": "4 years is too far out.\n\nASI will advance robotics 10 years in a month on paper, the only constraint is physical construction https://t.co/uUPRiSowlO",
           "url": "https://x.com/Timcast/status/2137227840449888634",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2137225250500984917",
-          "created_at": "2026-12-27T16:33:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Houthis fired a missile a few hours ago at a power transmission station in Jeddah. The strike was aimed at the station's electrical transformers. https://t.co/Gp1n6nVKLG",
-          "url": "https://x.com/Osint613/status/2137225250500984917",
           "verified": true,
           "verified_type": "blue"
         },
@@ -109,16 +169,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2137222505102532662",
-          "created_at": "2026-12-27T16:22:07.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "The Israeli Air Force used GBU-39 precision bombs in the strike that killed Hezbollah military chief of staff Bilal Abu Issa, according to Arab sources. https://t.co/utE6VWOPzx https://t.co/EcfzErxX67",
-          "url": "https://x.com/Osint613/status/2137222505102532662",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2137222271701803141",
           "created_at": "2026-12-27T16:21:11.000Z",
           "author_name": "Elon Musk",
@@ -129,42 +179,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2137221113092382752",
-          "created_at": "2026-12-27T16:16:35.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: Hezbollah chief of staff Bilal Abu Issa was ELIMINATED last night at his lover’s apartment\n\n- Israeli security officials. https://t.co/fO4RQoVWQo",
-          "url": "https://x.com/Osint613/status/2137221113092382752",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2137221016426303501",
           "created_at": "2026-12-27T16:16:12.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
           "text": "Whatever happens in Cuba, please make sure the US military secures the guava and cheese pastelitos, the ham croquettes, and all the coffee so I never go a day without my cortaditos. \n\nMuchas gracisas. @SecWar @marcorubio",
           "url": "https://x.com/LauraLoomer/status/2137221016426303501",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2137220722808480101",
-          "created_at": "2026-12-27T16:15:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Many of these men are actively being hunted. \n\nList will be updated https://t.co/fO4RQoWuFW",
-          "url": "https://x.com/Osint613/status/2137220722808480101",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2137219796840120757",
-          "created_at": "2026-12-27T16:11:21.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Israel has now eliminated 3 consecutive Hezbollah chiefs of staff in less than 2.5 years.\n\nHere’s what remains of Hezbollah’s leadership. https://t.co/zIjQlfiqxs",
-          "url": "https://x.com/Osint613/status/2137219796840120757",
           "verified": true,
           "verified_type": "blue"
         },
@@ -579,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136958941519052909",
-          "created_at": "2026-12-26T22:54:49.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: US M2 money supply jumped +$91 billion in November, to a record $23.62 trillion.\n\nYoY, M2 rose +$1.37 trillion, or +6.2%, marking its 5th consecutive month of accelerating growth.\n\nThis year alone, M2 has surged +$1.29 trillion, or +5.8%.\n\nSince January 2020, M2 has https://t.co/5cZx4YbWAm",
-          "url": "https://x.com/KobeissiLetter/status/2136958941519052909",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136955415808065974",
           "created_at": "2026-12-26T22:40:48.000Z",
           "author_name": "Sport & State",
@@ -755,12 +765,6 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "U.S. lawmakers warn Trump against military action in Cuba",
-          "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
-        },
-        {
           "headline": "12/27: Sunday Morning",
           "summary": "Hosted by Jane Pauley, Featured: \"Hail and Farewell\" remembers those we lost in 2026; the year's biggest news stories; how the Trump administration is changing rules governing our public lands; Josh Seftel's mom Pat; and Faith Salie rounds up the year in slang.",
           "source": "CBS News",
@@ -773,10 +777,16 @@
           "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation"
         },
         {
-          "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
-          "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule. (Image credit: Darko Vojinovic)",
+          "headline": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+          "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba"
+        },
+        {
+          "headline": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
         },
         {
           "headline": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
@@ -827,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Why are many Bills fans still upset after Christmas win over Broncos?",
-          "summary": "First off, while I will warn you that this post might be a bit grinchy, we should all be celebrating the Christmas Day win over the Denver Broncos that all but assures that the Buffalo Bills take the one seed in the AFC for the first time in many fans’ lives. Not mine, I’ve achieved venerable status.",
+          "headline": "Washington Commanders Whiteboard: Outside-the-box observations from upset win over Vikings",
+          "summary": "Before the advent of media devices, football coaches at all levels used simple whiteboards to outline plays, map out player positions and explain schemes in real time. Nowadays digital playbooks and tablets have taken over, but coaches still use whiteboards on occasion to impart information quickly and effectively.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/why-many-bills-fans-still-163726827.html"
+          "url": "https://sports.yahoo.com/nfl/articles/washington-commanders-whiteboard-outside-box-170000192.html"
         },
         {
-          "headline": "Dane Eisenmenger Stuns Duke’s Mayo Bowl With Record Start",
-          "summary": "Jim Dedmon-Imagn Images A true freshman quarterback just carved up a legendary defensive coach in the first half of a major bowl game. Dane Eisenmenger led the Illinois Fighting Illini to a 14-7 lead midway through the second quarter of the Duke’s Mayo Bowl on Saturday.",
+          "headline": "Dekker stuns Doets to set up potential Littler tie",
+          "summary": "Cor Dekker is the only Norwegian player to win a match at the World Darts Championships [Press Association] Cor Dekker produced a brilliant display to upset 17th seed Kevin Doets and reach the last 16 of the World Darts Championship. The 6ft 9in Norwegian's superiority on the doubles proved the difference as he beat the much-fancied Doets 4-1 at…",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/dane-eisenmenger-stuns-duke-mayo-163330801.html"
+          "url": "https://sports.yahoo.com/general/articles/dekker-stuns-doets-set-potential-164953857.html"
         },
         {
           "headline": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
@@ -863,16 +873,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-          "summary": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas stretch with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases — such as Sony’s action-comedy “Jumanji: Open World,” the Focus Features gothic thriller “Werwulf,” Paramount’s tear-jerker “Mr.",
+          "headline": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+          "summary": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
+          "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
         },
         {
-          "headline": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
-          "summary": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on Saturday, Khan said the film was made purely to entertain and that if any part of […]",
+          "headline": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+          "summary": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases — such as Sony’s action-comedy “Jumanji: Open World,” the Focus Features gothic thriller “Werwulf,” Paramount’s tear-jerker “Mr.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
         },
         {
           "headline": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
@@ -881,16 +891,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/"
         },
         {
+          "headline": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+          "summary": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on Saturday, Khan said the film was made purely to entertain and that if any part of […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+        },
+        {
           "headline": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
           "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson he should’ve played the fictional billionaire in the films. While appearing on a recent episode […]",
           "source": "Variety",
           "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/"
-        },
-        {
-          "headline": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-          "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/"
         }
       ]
     },
@@ -947,16 +957,16 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
         },
         {
-          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
-          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
+          "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
+          "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
         },
         {
-          "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
-          "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
+          "headline": "Netflix’s World Cup Deal Enters the Political Arena",
+          "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -1003,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T11:48:19-05:00"
+  "updatedAt": "2026-12-27T12:16:36-05:00"
 }
