@@ -42,16 +42,16 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
           "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-          "summary": "How much attention did you pay to what happened in the world over the past seven days?",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
@@ -66,10 +66,10 @@
           "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
         },
         {
-          "headline": "Israel says it targeted Hezbollah's chief of staff in strike",
-          "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+          "headline": "Four killed, including three children, in stabbing in Florida apartment",
+          "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2136985431405380089",
+          "created_at": "2026-12-27T00:40:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "The hardest part of robotics might be a screw rolling under your couch.\n\nDwarkesh Patel asked Sergey Levine if a robot could plausibly put together IKEA furniture within a year.\n\n\"Yeah, I think so,\" he said, with \"a lot of asterisks.\" Cleaning an Airbnb on its own comes much https://t.co/ineCCb9IDl",
+          "url": "https://x.com/_Investinq/status/2136985431405380089",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136981846017671181",
+          "created_at": "2026-12-27T00:25:49.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Earlier today: A woman and three children were killed in a stabbing at an apartment complex in St. Petersburg, Florida. Police say the male suspect, who called 911 to report killing his family, is hospitalized, while two other children were seriously injured.",
+          "url": "https://x.com/Osint613/status/2136981846017671181",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136981168440451570",
+          "created_at": "2026-12-27T00:23:08.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "US information sector hiring is accelerating:\n\nThe information hires rate jumped +0.7 percentage points in October, to 4.1%, its highest since June 2022.\n\nThis marks the 2nd consecutive monthly increase, totaling +1.7 percentage points, its largest 2-month increase since October https://t.co/WH9xNmK6uS",
+          "url": "https://x.com/KobeissiLetter/status/2136981168440451570",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136979168567214212",
+          "created_at": "2026-12-27T00:15:11.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Affordability FTW https://t.co/nkzcKJzb7s",
+          "url": "https://x.com/LauraLoomer/status/2136979168567214212",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2136977120714994125",
           "created_at": "2026-12-27T00:07:03.000Z",
@@ -285,16 +325,6 @@
           "author_handle": "SportNState",
           "text": "Pablo Torre keeps bringing up The Cheesecake Factory, so @ClayTravis has extended an invitation.\n\nA debate at the restaurant, with Clay picking up the dessert tab for everyone in attendance.\n\nYour move, Pablo.\nhttps://t.co/ADPaECfe6z",
           "url": "https://x.com/SportNState/status/2136955415808065974",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136954246482571644",
-          "created_at": "2026-12-26T22:36:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Protests against the Israel government in Tel Aviv: 10 police officers and a horse were injured tonight. https://t.co/qNpStbYg9n",
-          "url": "https://x.com/Osint613/status/2136954246482571644",
           "verified": true,
           "verified_type": "blue"
         },
@@ -569,16 +599,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136869664907022775",
-          "created_at": "2026-12-26T17:00:03.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "Gold is significantly underperforming Treasuries this year:\n\nThe ratio of the physical-gold ETF, $GLD, to the 20+Year Treasury Bond ETF, $TLT, is down to 4.17, near its lowest since October 2025.\n\nSince its January 29th peak, this ratio has declined -1.49, or -26.3%.\n\nOver this https://t.co/GIHe1UgIcA",
-          "url": "https://x.com/KobeissiLetter/status/2136869664907022775",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2136869147212661200",
           "created_at": "2026-12-26T16:58:00.000Z",
           "author_name": "StockMarket.News",
@@ -609,42 +629,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2136839458238636519",
-          "created_at": "2026-12-26T15:00:02.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Iraq spent most of this year getting its oil back out to sea, and it had nearly finished. Seaborne crude exports fell to about 98,000 barrels a day in May. By November they were near 3.2 million, just short of where they stood before the war.\n\nToday the prime minister put https://t.co/ddVIsQewk2",
-          "url": "https://x.com/_Investinq/status/2136839458238636519",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136824301613384059",
-          "created_at": "2026-12-26T13:59:48.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Told you… https://t.co/ZAwwu7PTXT",
-          "url": "https://x.com/LauraLoomer/status/2136824301613384059",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136636351793479760",
           "created_at": "2026-12-26T01:32:57.000Z",
           "author_name": "Tim Pool",
           "author_handle": "Timcast",
           "text": "Rickman defined the character described as i saw him in my imagination, as you wrote him\n\nIm sure Paapa is very talented but he is not Snape https://t.co/svfWlpp5WH",
           "url": "https://x.com/Timcast/status/2136636351793479760",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2136622440084087142",
-          "created_at": "2026-12-26T00:37:40.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "This is wrong because everything has a cost benefit analysis\n\nIs Premiere better than FilmCraft?\n\nOf course\n\nBut one is free, reducing cost so dramatically that a lower benefit is still worth it\n\nSaaS is dead because AI can do it all and for most SaaS it can do it better anyway https://t.co/Z6wiffBxXX",
-          "url": "https://x.com/Timcast/status/2136622440084087142",
           "verified": true,
           "verified_type": "blue"
         },
@@ -827,16 +817,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Anthony Richardson out for Colts after fourth turnover, Bengals lead 34-16",
-          "summary": "Colts quarterback Anthony Richardson's day may be done due to injury and no one would blame the team for ending it due to performance. Richardson came up grabbing his left elbow after losing a fumble at the end of a run late in the third quarter of Saturday's game in Indianapolis.",
+          "headline": "Bills receive fines for acts during Week 15 win over Bears",
+          "summary": "It’s Saturday, meaning it’s time for the NFL to levy fines from the previous week of play, and a trio of Buffalo Bills were hit with financial punishment by the league from the win over the Bears. Bills players fines from last Saturday vs.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-colts-fourth-turnover-235540982.html"
+          "url": "https://sports.yahoo.com/nfl/articles/bills-receive-fines-acts-during-002633594.html"
         },
         {
-          "headline": "UNC suffers embarrassing 14-35 loss to Illinois in Duke’s Mayo Bowl",
-          "summary": "Dec 26, 2026; Charlotte, NC, USA; North Carolina Tar Heels head coach Bill Belichick leaves the field after the second quarter of the Duke Mayo Bowl at Bank of America Stadium. Mandatory Credit: Bob Donnan-Imagn Images | IMAGN IMAGES via Reuters Connect There is something to be said about losing with honor in the world of sports.",
+          "headline": "Anthony Richardson returns, but Colts still trail 34-16",
+          "summary": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has returned to Saturday's game against the Colts. Richardson lost a fumble on the play when he hurt his elbow and the Bengals extended their lead to 34-16 on the ensuing drive.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/unc-suffers-embarrassing-14-35-235412120.html"
+          "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-returns-colts-still-000939689.html"
         },
         {
           "headline": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl",
@@ -851,10 +841,10 @@
           "url": "https://abcnews.com/Sports/wireStory/dybantsa-riley-lead-wizards-123-113-win-trail-139189518"
         },
         {
-          "headline": "3 things from Charlotte's 111-107 win over Atlanta",
-          "summary": "The Charlotte Hornets earned another victory Saturday night, moving to 12-18 on the season after defeating the Atlanta Hawks 111-107 . It was a crucial win for the Hornets, who entered the matchup trailing Atlanta 2-0 in the season series.",
+          "headline": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl",
+          "summary": "CHARLOTTE, N.C. (AP) — Dane Eisenmenger threw for 226 yards and three touchdowns, and Illinois defeated North Carolina 35-14 in the Duke’s Mayo Bowl , earning head coach Bret Bielema and his family the game’s traditional postgame mayonnaise bath .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/3-things-charlottes-111-107-234622247.html"
+          "url": "https://sports.yahoo.com/college-football/articles/dane-eisenmenger-throws-3-tds-000842647.html"
         }
       ]
     },
@@ -899,16 +889,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+          "summary": "The first two episodes of HBO's adaptation of J.K. Rowling's books premiered on Christmas Day, with Dominic McLaughlin, Arabella Stanton and Alastair Stout taking over the roles of Harry, Hermione and Ron.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/"
+        },
+        {
           "headline": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
           "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” With less than half a season left for Yellowjackets fans, this week’s episode featured a much anticipated glimpse of the wilderness before the team’s arrival. Aisha Tyler, who directed this week’s episode “Other Ty,” told Deadline at last month’s red carpet premiere […]",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/"
-        },
-        {
-          "headline": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
-          "summary": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/"
         },
         {
           "headline": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
@@ -941,22 +931,22 @@
           "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
         },
         {
-          "headline": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
-          "summary": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/"
-        },
-        {
-          "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
-          "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the NBA club.",
+          "headline": "Russell Brand’s Production Company On Verge Of Being Shut Down",
+          "summary": "Russell Brand’s production company could be shut down within weeks. According to a Companies House filing, Pablo Diablo’s Legitimate Business Firm Limited has received a “notice for compulsory strike-off,” which is a public warning that the company will be removed from the official register and dissolved, usually within two months.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/"
+          "url": "https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/"
         },
         {
           "headline": "Netflix’s World Cup Deal Enters the Political Arena",
           "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
+        },
+        {
+          "headline": "Happy Holidays, We’ve Got a Lot to Do. Signed, Skydance Bosses",
+          "summary": "David Ellison and Ynon Kreiz send an end-of-year note to Paramount and Warner Bros. employees capping a blockbuster 2026 — with buyouts in season and layoffs, cost-cutting and a major restructuring up next.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/skydance-ceos-end-of-year-note-1236783492/"
         },
         {
           "headline": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -971,6 +961,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+          "summary": "Lana Del Rey ‘s Christmas gift to fans is a preview of new music. Related Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music Looking Ahead: A Release Calendar of Upcoming Albums in 2027 Lana Del Rey Says New Albums Are ‘Getting Close’ to Completion: ‘I’m Happy With Them’ The singer-songwriter shared more than a minute of a…",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/"
+        },
+        {
           "headline": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
           "summary": "Ye is teasing a film documenting his wedding celebration with Bianca Censori in Los Angeles. On Christmas Eve (Dec.",
           "source": "Billboard",
@@ -983,25 +979,19 @@
           "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/"
         },
         {
-          "headline": "Everything We Know About Lana Del Rey’s Tenth Album",
-          "summary": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/"
+          "headline": "How CMAT blends country, rock and traditional Irish music on 'Euro Country'",
+          "summary": "NPR'S Scott Simon speaks to CMAT about her new album, \"Euro Country,\" her U.S. tour, and her particular blend of country, rock and traditional Irish music.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-5753674-e1/how-cmat-blends-country-rock-and-traditional-irish-music-on-euro-country"
         },
         {
           "headline": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
           "summary": "Mariah Carey is celebrating Christmas with her favorite holiday hit. On Christmas Eve (Dec.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/"
-        },
-        {
-          "headline": "How CMAT blends country, rock and traditional Irish music on 'Euro Country'",
-          "summary": "NPR'S Scott Simon speaks to CMAT about her new album, \"Euro Country,\" her U.S. tour, and her particular blend of country, rock and traditional Irish music.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-5753674-e1/how-cmat-blends-country-rock-and-traditional-irish-music-on-euro-country"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T19:10:32-05:00"
+  "updatedAt": "2026-12-26T19:40:51-05:00"
 }
