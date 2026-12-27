@@ -42,6 +42,18 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+          "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+        },
+        {
+          "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "headline": "Potential nor'easter could cause another holiday travel headache",
           "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
           "source": "CBS News",
@@ -54,22 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-          "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
           "summary": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril.",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"
-        },
-        {
-          "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
         }
       ]
     },
@@ -78,6 +78,56 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2137332873829179591",
+          "created_at": "2026-12-27T23:40:41.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: 3 Israeli airstrikes have hit Beirut's southern suburbs, Lebanese security sources tell Reuters. Circumstances unclear. https://t.co/Fvcc3ZcYBg",
+          "url": "https://x.com/Osint613/status/2137332873829179591",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137331780386431231",
+          "created_at": "2026-12-27T23:36:20.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: Israel has conducted strikes on Beirut, Lebanon. - Asharq https://t.co/FwFpX55WHj",
+          "url": "https://x.com/Osint613/status/2137331780386431231",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137331294770209231",
+          "created_at": "2026-12-27T23:34:25.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Canada urges a diplomatic resolution to the situation in Cuba, backs a peaceful, Cuban-led transition and calls for respect for international law, state sovereignty and civilian protection. Ottawa also urges Canadians to avoid non-essential travel to Cuba. https://t.co/xuf7i9u1m7",
+          "url": "https://x.com/Osint613/status/2137331294770209231",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137331204034597195",
+          "created_at": "2026-12-27T23:34:03.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The Bahamas has raised its travel advisory for Cuba, urging nationals to avoid non-essential travel and those already in the country to register with the embassy and leave, citing regional tensions, military activity, reduced international flights and shortages of fuel, https://t.co/DApR4Efj7Y",
+          "url": "https://x.com/Osint613/status/2137331204034597195",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137331143741411639",
+          "created_at": "2026-12-27T23:33:49.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: US stock market futures fall at the open as investors react to rising US-Cuba tensions:\n\n1. S&amp;P 500: -0.3%\n2. Nasdaq 100: -0.4%\n3. Dow Jones: -0.3%\n4. Russell 2000: -0.2%\n5. VIX Futures: +1.5%\n\nGeopolitical tensions are back in focus as markets enter the final trading",
+          "url": "https://x.com/KobeissiLetter/status/2137331143741411639",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2137324396956315723",
           "created_at": "2026-12-27T23:07:00.000Z",
@@ -229,16 +279,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2137306839700083077",
-          "created_at": "2026-12-27T21:57:14.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: 2 Russian shadow fleet tankers have been loitering for 2 days near a critical undersea communications cable linking the Faroe Islands to Britain, The Telegraph reports.",
-          "url": "https://x.com/Osint613/status/2137306839700083077",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2137306467921444984",
           "created_at": "2026-12-27T21:55:45.000Z",
           "author_name": "OutKick",
@@ -247,36 +287,6 @@
           "url": "https://x.com/Outkick/status/2137306467921444984",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2137306347805040878",
-          "created_at": "2026-12-27T21:55:17.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Trump tells Fox News he approved the Israeli strike that killed Hezbollah’s military chief and urged Israeli PM Gadi Eisenkot to pursue normalization with Syria.\n\nHe also warned Iran is “walking into very dangerous territory.”",
-          "url": "https://x.com/Osint613/status/2137306347805040878",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2137305810099372522",
-          "created_at": "2026-12-27T21:53:09.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NEW: President Trump warns Iran against overplaying its hand, he says there’s a surge in Iranian military activity now.",
-          "url": "https://x.com/Osint613/status/2137305810099372522",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2137305136938569912",
-          "created_at": "2026-12-27T21:50:28.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Another day at the Hormuz.\n\nIRGC: The tanker hit a mine \n\nUKMTO: The Ship was hit by an unknown projectile https://t.co/nhC3Kgy2uh",
-          "url": "https://x.com/Osint613/status/2137305136938569912",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2137303712691577224",
@@ -397,16 +407,6 @@
           "url": "https://x.com/LauraLoomer/status/2137279250327855130",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2137269788414276029",
-          "created_at": "2026-12-27T19:30:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "The Kobeissi Letter for the week of December 28th has been published and may be viewed through the link below:\n\nhttps://t.co/9c65UCfNau\n\nThe Chart of the Week for the week of December 28th has been published. View or sign up for FREE through the link below:",
-          "url": "https://x.com/KobeissiLetter/status/2137269788414276029",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2137255946040779027",
@@ -619,16 +619,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2136968219525296621",
-          "created_at": "2026-12-26T23:31:41.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Things got HEATED on the football field. 😳\n\nPlayers and coaches had to be separated as chaos broke out on the sideline.\n\n#Football #CollegeFootball #CFB #Sports https://t.co/bWNng3Hv5v",
-          "url": "https://x.com/SportNState/status/2136968219525296621",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2136968018433642959",
           "created_at": "2026-12-26T23:30:53.000Z",
           "author_name": "SpaceX",
@@ -637,16 +627,6 @@
           "url": "https://x.com/SpaceX/status/2136968018433642959",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2136966444474847584",
-          "created_at": "2026-12-26T23:24:37.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "The Duke’s Mayo Bowl is truly unlike any other bowl game. 😂\n\nCollege football is undefeated.\n\n#CollegeFootball #DukesMayoBowl #CFB #BowlSeason https://t.co/NRxqO7RPbZ",
-          "url": "https://x.com/SportNState/status/2136966444474847584",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2136950232176906556",
@@ -857,34 +837,34 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
-          "summary": "Rookie Cade Klubnik throws two touchdown passes after stepping in for the injured Geno Smith, leading the New York Jets to a 34-0 victory over the New England Patriots",
+          "headline": "5 takeaways from Falcons' 26-9 loss to Tampa Bay Buccaneers",
+          "summary": "The Atlanta Falcons were unable to keep pace with the Tampa Bay Buccaneers in Sunday's 26-9 loss at Mercedes-Benz Stadium. The offense was shorthanded for quarterback Daniel Jones' debut, but the team struggled on both sides of the ball in Week 16.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-falcons-26-9-232925000.html"
+        },
+        {
+          "headline": "Patriots’ Mike Vrabel states obvious after 34-0 punking by Jets",
+          "summary": "Robert Deutsch-Imagn Images Patriots’ Mike Vrabel states obvious after 34-0 punking by Jets appeared first on ClutchPoints . Add ClutchPoints as a Preferred Source by clicking here .",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-mike-vrabel-states-obvious-232831207.html"
+        },
+        {
+          "headline": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+          "summary": "The Carolina Panthers intercepted five passes en route to a 16-6 victory over the Pittsburgh Steelers",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jets-soar-past-patriots-34-0-cade-klubnik-139199037"
+          "url": "https://abcnews.com/Sports/wireStory/panthers-make-life-miserable-new-steelers-qb-howard-139199044"
         },
         {
-          "headline": "Patrick Mahomes, Rashee Rice put Chiefs up 13-6",
-          "summary": "There's finally been a touchdown in Kansas City. Chiefs quarterback Patrick Mahomes closed the opening possession of the second half by hitting wide receiver Rashee Rice in the end zone.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-rashee-rice-put-230522518.html"
-        },
-        {
-          "headline": "Milaysia Fulwiley leads balanced attack as No. 6 LSU routes Alcorn State 125-37",
-          "summary": "BATON ROUGE, La. (AP) — MiLaysia Fulwiley and Chloe Larry led eight players in double figures as No.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/milaysia-fulwiley-leads-balanced-attack-225711404.html"
+          "headline": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
+          "summary": "Spencer Rattler passed for 293 yards and three touchdowns, Saints defenders forced Cardinals rookie Carson Beck into four turnovers, and New Orleans defeated Arizona 41-16",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/spencer-rattlers-293-yards-3-tds-lead-saints-139199142"
         },
         {
           "headline": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
           "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Mayfield completes first 14 passes as Buccaneers shut down Falcons 26-9 to complete season sweep",
-          "summary": "Baker Mayfield completed his first 14 passes, including a touchdown toss to Emeka Egbuka, and the Tampa Bay Buccaneers beat Atlanta 26-9 for their first sweep of the season series since 2021",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mayfield-completes-14-passes-buccaneers-shut-falcons-26-139198864"
         }
       ]
     },
@@ -1001,6 +981,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+          "summary": "Ariana Grande put her relationship with Ricky Alvarez on display for the holiday season. The pop star posted a slideshow flush with personal snapshots full of love and cheer just ahead of the new year.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/"
+        },
+        {
           "headline": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
           "summary": "Ye is giving fans an inside look at his wedding ceremony with Bianca Censori. On Sunday (Dec.",
           "source": "Billboard",
@@ -1011,12 +997,6 @@
           "summary": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/"
-        },
-        {
-          "headline": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-          "summary": "The Vince Guaraldi Trio ’s A Charlie Brown Christmas , which was first released in 1965, returns to No. 1 on Billboard ’s Soundtracks chart dated Jan.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/"
         },
         {
           "headline": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70",
@@ -1033,5 +1013,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T18:12:39-05:00"
+  "updatedAt": "2026-12-27T18:45:57-05:00"
 }
