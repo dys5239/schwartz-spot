@@ -6,34 +6,34 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Hacker stole code from two of Google's Gemini AI models",
+          "summary": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+        },
+        {
+          "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        },
+        {
+          "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        },
+        {
+          "headline": "PlayStation has been training AI on your personal data for months",
+          "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use…",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        },
+        {
           "headline": "Claude’s office suite is a logical step toward workplace slopification",
           "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense.",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-        },
-        {
-          "headline": "A guide to Congress’ big plans for Big Tech",
-          "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-        },
-        {
-          "headline": "Get Ready for AI in Your Brain",
-          "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
-        },
-        {
-          "headline": "The Worst Hacks of 2026",
-          "summary": "Secret AI agent breaches! US water utilities under attack!",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/the-worst-hacks-of-2026/"
-        },
-        {
-          "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
-          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
         }
       ]
     },
@@ -42,22 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "1 person dead in Sikh temple shooting, officials say",
-          "summary": "One of the six people taken to the hospital after a shooting at a Sikh temple in Northern California has died, officials said. Police are still investigating the motive behind the attack.",
+          "headline": "AI CEOs to testify before Congress in February",
+          "summary": "Five CEOs of leading artificial intelligence firms will testify before Congress in February, the House Energy and Commerce Committee announced on Tuesday.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/1-person-dead-in-sikh-temple-shooting-officials-say/"
+          "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
         },
         {
-          "headline": "World leaders denounce U.S. airstrikes on Cuba",
-          "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+          "headline": "34 men beheaded after attack on church, aid group says",
+          "summary": "Fifty men were kidnapped from the church in Mozambique on Dec. 20 and the 16 others remain unaccounted for, according to the charity.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+          "url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/"
         },
         {
-          "headline": "US strike on Havana in maps and images",
-          "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+          "headline": "Mum killed at Christmas was kind friend, say family",
+          "summary": "Claire Harvey's family say they are \"heartbroken\" following her death on Christmas Day.",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cv8ee76r02g9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Discount retailer Poundstretcher on brink of administration",
@@ -66,10 +66,717 @@
           "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "More than 500,000 without power in Northeast",
-          "summary": "More than 500,000 customers from Virginia to Maine remained without power early Tuesday as a nor'easter continued to spin over New England.",
+          "headline": "Cuba live updates: UN Security Council meeting on Cuba underway",
+          "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "title": "On X",
+      "stories": [],
+      "posts": [
+        {
+          "id": "2137952595314700561",
+          "created_at": "2026-12-29T16:43:14.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Waltz: We will not tolerate an offensive military capability right off our shores. https://t.co/UfWCMHgPj6",
+          "url": "https://x.com/Osint613/status/2137952595314700561",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137951942051852485",
+          "created_at": "2026-12-29T16:40:38.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Giants' season just got even messier. \n\nJ.J. McCarthy is OUT with a fractured thumb, and Jameis Winston is back in the spotlight. https://t.co/G2mT0xQeKo",
+          "url": "https://x.com/Outkick/status/2137951942051852485",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137950762395447418",
+          "created_at": "2026-12-29T16:35:57.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Wonder if they’ll play this at the next pro-regime protest.",
+          "url": "https://x.com/RealAmVoice/status/2137950762395447418",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137950406474928440",
+          "created_at": "2026-12-29T16:34:32.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "The shelves are as empty as the regime's promises. So much for that free healthcare.",
+          "url": "https://x.com/RealAmVoice/status/2137950406474928440",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137950335133995502",
+          "created_at": "2026-12-29T16:34:15.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "MIKE WALTZ CONFRONTS THE UN WITH CUBA’S HISTORY OF SUPPORTING VIOLENT EXTREMIST GROUPS\n\nU.S. Ambassador to the United Nations Mike Waltz accused the Cuban regime of decades of supporting violent revolutionary movements, training terrorist groups and harboring America's enemies. https://t.co/CPJDvL3Q4m",
+          "url": "https://x.com/RealAmVoice/status/2137950335133995502",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137950019017736304",
+          "created_at": "2026-12-29T16:33:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Funny how people defend communism from the comfort of a free country.",
+          "url": "https://x.com/RealAmVoice/status/2137950019017736304",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137949811693240831",
+          "created_at": "2026-12-29T16:32:10.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "IDF: 5 Hamas operatives killed in recent strikes across Gaza.\n\nMuhammad Jalaa Ismail Khalaf, a Hamas naval force member, raided Kibbutz Nir Yitzhak on October 7, 2023. He was killed in a strike in recent weeks.\n\nA single strike Saturday in northern Gaza killed 3 members of the https://t.co/vZBpGNdDjA",
+          "url": "https://x.com/Osint613/status/2137949811693240831",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137949691824202142",
+          "created_at": "2026-12-29T16:31:42.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "IDF: 5 Hamas operatives killed in recent strikes across Gaza.\n\nMuhammad Jalaa Ismail Khalaf, a Hamas naval force member, raided Kibbutz Nir Yitzhak on October 7, 2023. He was killed in a strike in recent weeks.\n\nA single strike Saturday in northern Gaza killed 3 members of the https://t.co/iGEue4JTWC",
+          "url": "https://x.com/Osint613/status/2137949691824202142",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137948875889488236",
+          "created_at": "2026-12-29T16:28:27.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "“Marco Rubio has an understanding of the Cuban people and he knows what we are going through, so that’s why Trump and Marco, that team together, have made such a difference.”\n\nCuban American in Miami, Florida yesterday after the Trump administration’s strikes on Cuba. \n\nWow \n\nWe https://t.co/jEtshvUL6O",
+          "url": "https://x.com/LauraLoomer/status/2137948875889488236",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137948517675192720",
+          "created_at": "2026-12-29T16:27:02.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "UN US envoy: We will not tolerate an offensive military buildup off the coast of the US",
+          "url": "https://x.com/Osint613/status/2137948517675192720",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137948083283738853",
+          "created_at": "2026-12-29T16:25:18.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Two regional intelligence sources told Fox News that Sunday's large explosion in southern Beirut was caused by a munitions malfunction at a Hezbollah drone manufacturing facility. https://t.co/CqYElXeHRx",
+          "url": "https://x.com/Osint613/status/2137948083283738853",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137946099684176335",
+          "created_at": "2026-12-29T16:17:25.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "From long-overdue rule changes to home-run coaching hires and roster moves, there were plenty of decisions worth applauding in 2026.\n\nHere are @ByGusWilson’s picks for the eight smartest decisions across the sports world this year:\nhttps://t.co/UFBRUz8toS",
+          "url": "https://x.com/SportNState/status/2137946099684176335",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137945495188418565",
+          "created_at": "2026-12-29T16:15:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Someone used an employee credential to get into Google's cloud testing environment over Christmas Eve and Christmas Day and left with copies of code from two widely available Gemini models. Google says customer data and its unreleased models weren't touched, but the more telling https://t.co/Jj3CpJFu56",
+          "url": "https://x.com/_Investinq/status/2137945495188418565",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137941292189372851",
+          "created_at": "2026-12-29T15:58:19.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Humanity is ready to establish a permanent presence on the Moon, and we’re developing Lunarlink to connect with future explorers and self-growing cities.\n\nBuilding on the technologies used by @Starlink to connect millions of people on Earth, Lunarlink will provide the https://t.co/i8qbnYyYtA",
+          "url": "https://x.com/SpaceX/status/2137941292189372851",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137938643033510141",
+          "created_at": "2026-12-29T15:47:48.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "JOHN SOLOMON PREDICTS ONE OF THE BIGGEST DEMOCRATIC SCANDALS IN HALF A CENTURY: “I’D BUCKLE UP!”\n\nWhile Democrats are talking impeachment, @jsolomonReports predicts the tables will turn dramatically in 2027, with a massive political scandal involving American taxpayer dollars https://t.co/rWhlsoAijH",
+          "url": "https://x.com/RealAmVoice/status/2137938643033510141",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137937556930969897",
+          "created_at": "2026-12-29T15:43:29.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "The US municipal bond market is under pressure:\n\nThe Bloomberg Municipal Bond Index has declined -2.2% so far this month, on track for its worst December performance since 1981.\n\nBy comparison, US Treasuries and corporate bonds have declined just -0.3% or less.\n\nSince early https://t.co/41Uw42tpOg",
+          "url": "https://x.com/KobeissiLetter/status/2137937556930969897",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137937514329432265",
+          "created_at": "2026-12-29T15:43:19.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Preaching respect for WNBA players one week, calling Sophie Cunningham a “gigantic jackass” the next. \n\nSarah Spain has an interesting definition of respect. The hypocrisy is something else.\nhttps://t.co/SiXwRVJopj",
+          "url": "https://x.com/Outkick/status/2137937514329432265",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137936194512228541",
+          "created_at": "2026-12-29T15:38:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Ed Yardeni expects $NVDA to keep growing despite new export controls, potentially at the expense of the AI labs that buy its chips.\n\n\"I think that could be very bad for Anthropic and OpenAI, but it could be great for Nvidia.\"\n\nAccording to Yardeni, Jensen Huang has indicated https://t.co/UJpVKr8Bis",
+          "url": "https://x.com/_Investinq/status/2137936194512228541",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137927938163269646",
+          "created_at": "2026-12-29T15:05:15.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "𝕏 is growing super fast! https://t.co/UMF0rBQJPy",
+          "url": "https://x.com/elonmusk/status/2137927938163269646",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137926951499137232",
+          "created_at": "2026-12-29T15:01:20.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "You cannot go to Qatar and prostitute yourself onstage to the financiers of the Muslim Brotherhood by removing your giant crucifix necklace and then cry on X about how nobody is speaking out about the persecution of Christians. \n\nIt’s illegal to publicly worship as a  Christian https://t.co/wNAmMLIQeB",
+          "url": "https://x.com/LauraLoomer/status/2137926951499137232",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137926699236872629",
+          "created_at": "2026-12-29T15:00:20.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Imagine being a beaver\n\nYoure all excited to build a dam but when you show up theres this perfect human made hydro electric dam you'll never come close to creating\n\nThats what its going to be like with AI\n\nAnything we do will be trivial, we wont even comprehend what was built",
+          "url": "https://x.com/Timcast/status/2137926699236872629",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137924837876044241",
+          "created_at": "2026-12-29T14:52:56.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The LA Times is upset because Trump shut down the border and now human traffickers are having to find new jobs. https://t.co/uDfemJ56QD",
+          "url": "https://x.com/ClayTravis/status/2137924837876044241",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137921331697963272",
+          "created_at": "2026-12-29T14:39:00.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "When millions of viewers tune in to watch Nashville’s Big Bash on CBS this New Year’s Eve, they probably won’t be thinking about college football. \n\nTurns out, Music City’s evolution into one of America’s primetime holiday capitals started with a bunch of hotel operators trying",
+          "url": "https://x.com/SportNState/status/2137921331697963272",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137920072459128838",
+          "created_at": "2026-12-29T14:34:00.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "A ceasefire set to start Dec 31, paired with a final swap of 1,400 prisoners in Belarus, is more concrete than the usual peace-talk headlines. The cleanest market channel is energy, since less risk premium in European gas and diesel matters more for Europe's inflation path than https://t.co/CG5E3BM00A",
+          "url": "https://x.com/_Investinq/status/2137920072459128838",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137920028309905443",
+          "created_at": "2026-12-29T14:33:50.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump says Iran is \"desperate to make a deal\" and calls on unity between the Democrats and Republicans to end the war \"immediately.\" https://t.co/Emf0uOb4nR",
+          "url": "https://x.com/KobeissiLetter/status/2137920028309905443",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137918833373417867",
+          "created_at": "2026-12-29T14:29:05.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Wow. \n\nThe spicy Cuban Latinas in Miami are chanting “Viva Marco Rubio @marcorubio Viva Donald Trump”.\n\nThen they screamed “Marco Rubio 2028” as they jumped up and down and cheered following the Trump administration’s strikes on Cuba. \n\nLike I said, the strikes on Cuba just https://t.co/HwDEn6LtWf",
+          "url": "https://x.com/LauraLoomer/status/2137918833373417867",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137915732922896424",
+          "created_at": "2026-12-29T14:16:45.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "But Democrats said Cuba poses no threat to the US.\n\nWhy did we roll out the red carpet for Xi Jinping again?\n\nOh and isn’t it interesting how the groypers are backing a guy for President who is literally a lobbyist for China? The same China that is spying on Americans from https://t.co/l904gwQvyT",
+          "url": "https://x.com/LauraLoomer/status/2137915732922896424",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137914737992384557",
+          "created_at": "2026-12-29T14:12:48.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "How did Nashville’s New Year’s Eve bash grow from nothing to one of the biggest in the nation? Good @SportNState piece here from @mattyfoles on how college football was connected to it: https://t.co/QUFZ7jZMKW",
+          "url": "https://x.com/ClayTravis/status/2137914737992384557",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137914011660218879",
+          "created_at": "2026-12-29T14:09:55.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Does this mean we are shutting down every single mosque in America? https://t.co/KNpW1pMYsc",
+          "url": "https://x.com/LauraLoomer/status/2137914011660218879",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137912222772789416",
+          "created_at": "2026-12-29T14:02:49.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The US goods trade deficit widened by -$13.0 billion in November, or -8.7%, to a record -$162.7 billion.\n\nOver just 5 months, the shortfall has widened -$61.6 billion, posting its largest 5-month increase on record.\n\nGoods imports rose +$6.5 billion last month, or https://t.co/8sLpt5v7qF",
+          "url": "https://x.com/KobeissiLetter/status/2137912222772789416",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137911778277306790",
+          "created_at": "2026-12-29T14:01:03.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Hutton &amp; Withrow are LIVE!\n\n🏈 Saleh vs. the “fake narrative”\n✌️ Is Luke Wafle the next Demond Williams?\n⚡ Harry Potter breaks HBO records\n🎬 Jon Snow weighs in on 007\n💰 @HardRockBet Power Lineup — CFP Quarterfinals https://t.co/81k393cNyi",
+          "url": "https://x.com/SportNState/status/2137911778277306790",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137898433768042802",
+          "created_at": "2026-12-29T13:08:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "$SPCX is reportedly on track to buy about $250 billion of $NVDA chips in 2027.\n\nThat would be roughly a third of the $700 billion in sales $NVDA is projected to make next year, from a single customer.\n\nElon Musk is now pushing back on the New York Times report behind those https://t.co/04u2tipgrV",
+          "url": "https://x.com/_Investinq/status/2137898433768042802",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137896432946590160",
+          "created_at": "2026-12-29T13:00:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Lions took down the Giants last night, and the NFL playoff picture is coming into focus 👀\n\nDetroit’s win sets up a showdown with Chicago for the NFC North title next week 🍿 https://t.co/k6JujF9B8X",
+          "url": "https://x.com/Outkick/status/2137896432946590160",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137888115268448354",
+          "created_at": "2026-12-29T12:27:01.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Platinum is up about 4.5% this morning while gold hasn't moved, so this looks like a platinum-specific bid rather than a broad metals trade.\n\nKeep the scale in mind though. Even after a 15% climb off the Nov 25 low, futures at $1,428 are still roughly half their Jan 26 close of https://t.co/wJJRYBt3Bf",
+          "url": "https://x.com/_Investinq/status/2137888115268448354",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137802452158263564",
+          "created_at": "2026-12-29T06:46:37.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "True https://t.co/RZYiQmHMqE",
+          "url": "https://x.com/elonmusk/status/2137802452158263564",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137793154762023351",
+          "created_at": "2026-12-29T06:09:41.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️At some point, you have to be willing to destroy the comforting possibility that you might be extraordinary by actually finding out.\n\nAs long as you never attempt something ambitious, you can preserve an almost unlimited conception of your own potential. You can always tell",
+          "url": "https://x.com/_The_Prophet__/status/2137793154762023351",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137790071533433122",
+          "created_at": "2026-12-29T05:57:25.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️There’s a psychological dimension to this that goes considerably deeper.\n\nSome people are willing to sacrifice years of their lives to preserve the right to tell a more impressive story about how they succeeded.\n\nThey want the outcome, but they also want the moral authority of https://t.co/67OXD4KM5B",
+          "url": "https://x.com/_The_Prophet__/status/2137790071533433122",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137787031359287608",
+          "created_at": "2026-12-29T05:45:21.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️May the signal find you tonight, Adrian, and bring with it the strength of a thousand unseen friends. https://t.co/cUXWZzJqxS",
+          "url": "https://x.com/_The_Prophet__/status/2137787031359287608",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137783188852469832",
+          "created_at": "2026-12-29T05:30:04.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️Every previous technological revolution offered displaced workers some version of the same solution.\n\nLearn something else.\n\nBut that solution rests on an assumption we’ve rarely had to question.\n\nThat a human being can acquire a new economically valuable skill faster than https://t.co/PGVHdolOnQ",
+          "url": "https://x.com/_The_Prophet__/status/2137783188852469832",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137776495506686037",
+          "created_at": "2026-12-29T05:03:29.000Z",
+          "author_name": "SightBringer",
+          "author_handle": "_The_Prophet__",
+          "text": "⚡️I think Bill Gates is buying farmland because he understands something fundamental about where wealth survives technological revolutions.\n\nAs the cost of intelligence collapses, the relative value of scarce physical resources becomes considerably more interesting.\n\nAI can https://t.co/eetJljsuGV",
+          "url": "https://x.com/_The_Prophet__/status/2137776495506686037",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137772820138786909",
+          "created_at": "2026-12-29T04:48:52.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Best year ever https://t.co/Xu6RnOdb1s",
+          "url": "https://x.com/elonmusk/status/2137772820138786909",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137764772406059188",
+          "created_at": "2026-12-29T04:16:54.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Uhhhh no DPI here?? https://t.co/oMTnVNazf1",
+          "url": "https://x.com/Outkick/status/2137764772406059188",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137755107139739981",
+          "created_at": "2026-12-29T03:38:29.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "JJ DOT TO LIKELY\n\nWe got a game 👀  https://t.co/vBsocZcuVg",
+          "url": "https://x.com/Outkick/status/2137755107139739981",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137753872777265559",
+          "created_at": "2026-12-29T03:33:35.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Streakers, professional wrestling, outrageous jumbotron graphics and Kenny Mayne.\n\nOh, and apparently there was a football game, too.\n\n@ByGusWilson recaps everything that made The Onion Holiday Bowl one of the most absurd nights of bowl season.\nhttps://t.co/OU7njtU0aH",
+          "url": "https://x.com/SportNState/status/2137753872777265559",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137735382259437695",
+          "created_at": "2026-12-29T02:20:06.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Full Interview with Cody Campbell: \nhttps://t.co/41MYH9siz2",
+          "url": "https://x.com/ClayTravis/status/2137735382259437695",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137735379230830652",
+          "created_at": "2026-12-29T02:20:06.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "One of the late additions to the Protect College Sports Act was a 20% cap on international athletes. I asked Cody Campbell why this provision was included and what it means for American athletes seeking college scholarships. https://t.co/PpBVT3Y93l",
+          "url": "https://x.com/ClayTravis/status/2137735379230830652",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137730434351943828",
+          "created_at": "2026-12-29T02:00:27.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "AI is transforming Taiwan's economy:\n\nTaiwan’s industrial production surged +29.4% YoY in November, the largest annual increase since May 2010.\n\nThis marks the 7th month in 2026 with growth YoY exceeding +20.0%.\n\nManufacturing output jumped +31.4% YoY, also marking its largest https://t.co/vkKaZpKR3g",
+          "url": "https://x.com/KobeissiLetter/status/2137730434351943828",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137715201063743499",
+          "created_at": "2026-12-29T00:59:55.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "US Launches STRIKES On Cuba, Trump Says \"We May Go All The Way\" https://t.co/a7EpqMUmQ9",
+          "url": "https://x.com/Timcast/status/2137715201063743499",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137710156620169245",
+          "created_at": "2026-12-29T00:39:52.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "This is the way to advertise https://t.co/HubbtNZbKk",
+          "url": "https://x.com/elonmusk/status/2137710156620169245",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137708650168992166",
+          "created_at": "2026-12-29T00:33:53.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "This is somehow not parody https://t.co/xSKhiDZ3Zo",
+          "url": "https://x.com/elonmusk/status/2137708650168992166",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137694528693842282",
+          "created_at": "2026-12-28T23:37:46.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "More Americans are actively exploring alternative employment:\n\nThe proportion of US consumers searching for a job over the previous 4 weeks has increased +2.2 percentage points since July, to 27.1% in November, its highest since November 2024.\n\nAmong consumers aged over 45, this https://t.co/8gLV8HhAyL",
+          "url": "https://x.com/KobeissiLetter/status/2137694528693842282",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137691406638403985",
+          "created_at": "2026-12-28T23:25:22.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "I’m sold. https://t.co/KCvVt4WjJd",
+          "url": "https://x.com/ClayTravis/status/2137691406638403985",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137688738704826463",
+          "created_at": "2026-12-28T23:14:46.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "Texas Tech booster Cody Campbell made headlines Monday for trading jabs with Ole Miss over Mack Leftwich’s departure.\n\nBeyond the banter, Campbell spoke with @ClayTravis about his role in getting the Protect College Sports Act through Congress.\nhttps://t.co/DfY3Inwt5p",
+          "url": "https://x.com/SportNState/status/2137688738704826463",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137666073067430140",
+          "created_at": "2026-12-28T21:44:42.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16 https://t.co/nSKwRhQOLQ",
+          "url": "https://x.com/SpaceX/status/2137666073067430140",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2137665755164397980",
+          "created_at": "2026-12-28T21:43:26.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "The Cuban people didn’t choose this regime. Communism promised them everything, and then left them with nothing. They are not our enemy; they are communism’s oldest hostages.\n\nImagine that island free. Imagine a Havana, with shops open, churches full, and the lights on. Imagine a",
+          "url": "https://x.com/glennbeck/status/2137665755164397980",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137647177841234333",
+          "created_at": "2026-12-28T20:29:37.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Turns out \"trust the science\" translates to \"trust the fraud\" https://t.co/A93EijMQIe",
+          "url": "https://x.com/Timcast/status/2137647177841234333",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137645237820694561",
+          "created_at": "2026-12-28T20:21:54.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Oooooooh shit let's goooo https://t.co/s6ayUg8a4a",
+          "url": "https://x.com/Timcast/status/2137645237820694561",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137626781964476605",
+          "created_at": "2026-12-28T19:08:34.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Next year, I think we need to start reclaiming some things: Our faith, the principles this country was founded on, the idea that there is such a thing as universal truth.\n\nWhat’s the point of trying to fix the system if we’ve lost sight of what we’re trying to preserve in the https://t.co/7LRCZJKcOL",
+          "url": "https://x.com/glennbeck/status/2137626781964476605",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2137625956688822696",
+          "created_at": "2026-12-28T19:05:17.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Its also regret\n\n\"I could have sat on my ass and succeeded instead of breaking myself\"\n\nASI will fry brains https://t.co/oWbozQTGXI",
+          "url": "https://x.com/Timcast/status/2137625956688822696",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2136975877590450682",
+          "created_at": "2026-12-27T00:02:06.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Falcon 9 launches 27 @Starlink satellites from California https://t.co/WFJkLY9w6o",
+          "url": "https://x.com/SpaceX/status/2136975877590450682",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136968018433642959",
+          "created_at": "2026-12-26T23:30:53.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Deployment of 27 @Starlink satellites confirmed",
+          "url": "https://x.com/SpaceX/status/2136968018433642959",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2136950232176906556",
+          "created_at": "2026-12-26T22:20:12.000Z",
+          "author_name": "SpaceX",
+          "author_handle": "SpaceX",
+          "text": "Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/5TFYhFe5mE",
+          "url": "https://x.com/SpaceX/status/2136950232176906556",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2135925933991166218",
+          "created_at": "2026-12-24T02:30:00.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "A giant box showed up at my house recently, and if you were there, you would have seen a 62-year-old man turn into a kid again. I was SURE this massive box was a Christmas gift.\n\nWell, it wasn’t. My wife had ordered what seemed like endless rolls of wrapping paper. Initially, I https://t.co/E6PXHgtle8",
+          "url": "https://x.com/glennbeck/status/2135925933991166218",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135909255639334995",
+          "created_at": "2026-12-24T01:23:44.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "My sisters and I grew up in a bakery.   So today we all made gingerbread houses.  My sister, Michelle baked them all and bought all the candy in the county.  We all made one.  See the video for the finished houses.  Everyone had 2 hours.   Pretty amazing and fun.  Tomorrow, https://t.co/qiSN0Vag7Z",
+          "url": "https://x.com/glennbeck/status/2135909255639334995",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135883329966936116",
+          "created_at": "2026-12-23T23:40:43.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "On Christmas Eve 1914, two armies were in the muddy trenches in Belgium, sometimes only 60 yards apart. Between them was No Man's Land, full of the dead from both sides, which neither could reach.\n\nBut on this day, there was no fighting. Instead, the Germans put up little https://t.co/65MYih7BIV",
+          "url": "https://x.com/glennbeck/status/2135883329966936116",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2135097781551542527",
+          "created_at": "2026-12-21T19:39:13.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our",
+          "url": "https://x.com/MattWalshBlog/status/2135097781551542527",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133730383401476141",
+          "created_at": "2026-12-18T01:05:40.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892\n\nhttps://t.co/PMHs9hZAbj",
+          "url": "https://x.com/MattWalshBlog/status/2133730383401476141",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133728331485135155",
+          "created_at": "2026-12-18T00:57:31.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "Very important point here https://t.co/TMRWjskLag",
+          "url": "https://x.com/MattWalshBlog/status/2133728331485135155",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133331884071346516",
+          "created_at": "2026-12-16T22:42:11.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the",
+          "url": "https://x.com/MattWalshBlog/status/2133331884071346516",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2133330033582149716",
+          "created_at": "2026-12-16T22:34:50.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "The world is a safer place without this raging lunatic in it. This is perhaps one of the most clearly justified shootings we’ve seen on video in years. https://t.co/jhgekr8xDA",
+          "url": "https://x.com/MattWalshBlog/status/2133330033582149716",
+          "verified": true,
+          "verified_type": "blue"
         }
       ]
     },
@@ -78,10 +785,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
-          "summary": "NPR's A Martinez talks to Republican Congresswoman Nicole Malliotakis of New York about her support for U.S. strikes on Cuba.",
+          "headline": "U.N. Security Council holds emergency meeting today after Cuba strikes",
+          "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "headline": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+          "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S.",
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
         },
         {
           "headline": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
@@ -100,12 +813,6 @@
           "summary": "The U.S. strikes against Cuba marked the first direct U.S.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/u-s-cuba-relations/"
-        },
-        {
-          "headline": "What the first Muslim U.S. senator will mean to these American Muslims",
-          "summary": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims"
         }
       ]
     },
@@ -114,34 +821,34 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-          "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+          "headline": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
+          "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
         },
         {
-          "headline": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-          "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
+          "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        },
+        {
+          "headline": "When does the 2027 Social Security COLA start? See the dates.",
+          "summary": "The 3.6% cost-of-living adjustment will reach some recipients on Dec. 31, but most Social Security beneficiaries will have to wait until 2027.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/"
+        },
+        {
+          "headline": "Nissan recalls 197,000 vehicles over rearview camera problem",
+          "summary": "A software glitch affecting some 2026 Nissan Kicks and Sentras could increase the risk of a crash, safety regulators said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nissan-recall-kicks-sentra-rearview-camera-glitch/"
         },
         {
           "headline": "Pickleball surges in Asia with online personal connections and financial incentives",
           "summary": "Pickleball is booming across Asia, fueled by social media and a desire to connect with others in person after work",
           "source": "ABC News",
           "url": "https://abcnews.com/Business/wireStory/pickleball-surges-asia-online-cool-personal-connections-financial-139225363"
-        },
-        {
-          "headline": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
-          "summary": "The deadline for consumers to file a claim in the proposed $100 million class action settlement over a 2022 Equifax credit score error is here",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/equifax-credit-score-settlement-deadline-consumers-receive-280-139218629"
-        },
-        {
-          "headline": "Ballerina Farm recalls 2 food products over botulism risk",
-          "summary": "Two food products sold by the social media influencer's brand could be contaminated with the life-threatening bacterium, according to the FDA.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/ballerina-farm-recall-botulism-hannah-neeleman/"
         }
       ]
     },
@@ -150,10 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Panthers Tied Atop Atlantic After OT Win Over Predators; Trade Buzz Swirls Around Ekman-Larsson",
-          "summary": "Credit: John E. Sokolowski-Imagn Images With a thrilling 3–2 overtime victory over the Nashville Predators on Monday, the Florida Panthers improved their record to 23-11-5 (51 points), pulling into a tie with the Ottawa Senators at the top of the Atlantic Division.",
+          "headline": "Giants QB JJ McCarthy reportedly fractured his thumb and will miss the team's Week 17 game that could clinch the NFC East",
+          "summary": "New York Giants quarterback J.J. McCarthy is out this week with a fractured thumb on his throwing hand, according to NFL Network’s Ian Rapoport .",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/panthers-tied-atop-atlantic-ot-133200496.html"
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/giants-qb-jj-mccarthy-reportedly-fractured-his-thumb-and-will-miss-the-teams-week-17-game-that-could-clinch-the-nfc-east-163007255.html"
+        },
+        {
+          "headline": "Nortje and Rabada lead South Africa to 191-run win over England to level test series",
+          "summary": "The fearsome fast bowling duo of Anrich Nortje and Kagiso Rabada have led South Africa to a series-leveling 191-run victory over England on Day 4 of the second cricket test at Centurion",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/paceman-rabada-wrecks-england-top-order-after-south-139230464"
         },
         {
           "headline": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
@@ -162,22 +875,16 @@
           "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "Mikayla Blakes, Mia Woolfolk guide No. 13 Vanderbilt women over Little Rock 98-46",
-          "summary": "Mikayla Blakes scored 28 points and Mia Woolfolk posted her first double-double this season to lead No. 13 Vanderbilt to a 98-46 romp over Little Rock",
+          "headline": "Kamardine scores 18 points as No. 19 Ole Miss tops Jackson State 94-49",
+          "summary": "Ilias Kamardine scored 18 points, Patton Pinkins added 17 points and No. 19 Mississippi defeated Jackson State 94-49",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/mikayla-blakes-mia-woolfolk-guide-13-vanderbilt-women-139226360"
+          "url": "https://abcnews.com/Sports/wireStory/kamardine-scores-18-points-19-ole-miss-tops-139227963"
         },
         {
-          "headline": "Oklahoma beats UL Monroe 69-60 behind Pop Isaacs' 15 points",
-          "summary": "Pop Isaacs scored 15 points to help Oklahoma seal a 69-60 win over UL Monroe on Monday night",
+          "headline": "Venters scores 16, Washington opens with 24-0 run in 85-64 victory over Cornell",
+          "summary": "Steele Venters scored 16 points and Washington opened with a 24-0 run in an 85-64 victory over Cornell on Monday night",
           "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/oklahoma-beats-ul-monroe-69-60-pop-isaacs-139227413"
-        },
-        {
-          "headline": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
-          "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/"
+          "url": "https://abcnews.com/Sports/wireStory/venters-scores-16-washington-opens-24-0-run-139228323"
         }
       ]
     },
@@ -186,16 +893,16 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
-          "summary": "“Mother of Sugar,” Marta Font’s “Off-Season,” Cordelia Alegre’s “La Unión” and Lluís Segura’s “Electronica” have scored the biggest prizes at this year’s RECLab Primer Test, one of Spain’s most prominent sneak-peak platforms for festival-bound films in post. A high-concept arthouse feature delivering an affecting story on María, 35, a woman with a 65%…",
+          "headline": "Clint Eastwood’s Daughter Shares Emotional Home Videos and Photos of the Icon After His Death: ‘Couldn’t Have Asked for a Better Childhood’",
+          "summary": "Clint Eastwood’s daughter Morgan shared a series of home videos and photos on Instagram in an emotional tribute to her father, who died at 96 years old on Dec. 22.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/"
+          "url": "https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/"
         },
         {
-          "headline": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
-          "summary": "Michael Sirow (“The Wrath of Becky,” “Best Pancakes in the County”) and Tennyson Crowe (“The Get Out,” “The Last Druid”) have joined upcoming sci-fi action thriller “Bluefly.” The pair join a cast being led by Oscar winner (and Tennyson Crowe’s father) Russell Crowe (“Nuremberg,” “Highlander”) and Priyanka Chopra Jonas (“The White Tiger,” “The Bluff”),…",
+          "headline": "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+          "summary": "“Spider-Man: Brand New Day” has officially made its streaming debut on Netflix as of Dec. 29 after its record-breaking theatrical release over the summer, which included $2.54 billion worldwide (the third highest-grossing movie in history) and $968 million in the U.S.",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/"
+          "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/"
         },
         {
           "headline": "Craig Baldwin, Influential Collage Filmmaker, Dies at 74",
@@ -204,16 +911,16 @@
           "url": "https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/"
         },
         {
-          "headline": "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
-          "summary": "The screenwriter and producer recalls what he learned from the late film legend while working on the 2024 courtroom drama: “Listen to [the studio]. They’re smart and they’re our partners … but then do what I say.”",
+          "headline": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
+          "summary": "The film, which follows three gay men whose lives are linked across generations by Federico García Lorca, will be released on Blu-Ray and 4K in 2027.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/"
         },
         {
-          "headline": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-          "summary": "Hiam Abbass (“Succession”) and Sofia Asir (“Moonknight”) have teamed for “Song of the Birds” from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The sci-fi short — set in Gaza in 2048 — reunites the pair following their appearance together in Annemarie Jacir’s 2025 feature “Palestine 36.” George Kreitem, who recently performed in “Majaneen – A…",
+          "headline": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
+          "summary": "“Mother of Sugar,” Marta Font’s “Off-Season,” Cordelia Alegre’s “La Unión” and Lluís Segura’s “Electronica” have scored the biggest prizes at this year’s RECLab Primer Test, one of Spain’s most prominent sneak-peak platforms for festival-bound films in post. A high-concept arthouse feature delivering an affecting story on María, 35, a woman with a 65%…",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/"
+          "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/"
         }
       ]
     },
@@ -222,34 +929,34 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
-          "summary": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year’s Day, the lucrative incentive is front and center of his thinking.",
+          "headline": "Lox Pratt Puts His Own Spin on Draco Malfoy: “He’s Not Who He Wants to Be”",
+          "summary": "The Slytherin superstar of HBO's 'Harry Potter' sits down with Rory Wilmot (Neville Longbottom) to talk about which book they're most excited to tackle and advice from their movie predecessors: \"He said, 'Make as much mischief as you want.'\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/lox-pratt-draco-malfoy-harry-potter-neville-longbottom-show-1236786624/"
+        },
+        {
+          "headline": "Judi Dench’s Career In Photos: From ‘Shakespeare In Love’ And ‘Notes On A Scandal’ To ‘James Bond’",
+          "summary": "Dame Judi Dench is widely regarded as one of Britain’s greatest performers, establishing a wide body of work across television, film, and theatre. After performing with the Royal Shakespeare Company throughout the 1960s and 1970s, Dench transitioned to television and screen acting.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/"
+          "url": "https://deadline.com/gallery/judi-denchs-career-in-photos-from-shakespeare-in-love-and-notes-on-a-scandal-to-james-bond/"
+        },
+        {
+          "headline": "New Lucius Malfoy Actor Johnny Flynn Got ‘Approval’ From Jason Isaacs: ‘There’s Not a Sense of Taking Over… This Is its Own World’",
+          "summary": "The wizarding world’s new Lucius Malfoy has revealed he received a nod of approval from his predecessor. Johnny Flynn, seen for the first time as the aristocratic pure-blood wizard Malfoy Snr.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/global/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter-1236985490/"
+        },
+        {
+          "headline": "Stephen Karpf, Co-Creator of the Soap Opera ‘Capitol,’ Dies at 86",
+          "summary": "He and his late wife, Elinor Karpf, also wrote ‘Adam at Six A.M.,’ starring Michael Douglas, and ‘The Jayne Mansfield Story,’ starring Loni Anderson.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577/"
         },
         {
           "headline": "Jennifer Saunders Says BBC Doesn’t Have “Will Or Money” For Sketch Comedy Today",
           "summary": "Jennifer Saunders, who alongside Dawn French made one of the BBC’s most popular sketch comedies of all time, has said the corporation doesn’t have the “will or the money” for sketch today. Speaking to The Sun, Saunders cited this as the reason a reboot of her French & Saunders sketch is unlikely.",
           "source": "Deadline",
           "url": "https://deadline.com/2026/12/jennifer-saunders-sketch-comedy-bbc-not-returning-1237259526/"
-        },
-        {
-          "headline": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
-          "summary": "The boy Lucas Wong plays in “A Time” is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/"
-        },
-        {
-          "headline": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
-          "summary": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the titular Kitty Song Covey.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/"
-        },
-        {
-          "headline": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
-          "summary": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574/"
         }
       ]
     },
@@ -258,10 +965,16 @@
       "title": "Media",
       "stories": [
         {
-          "headline": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
-          "summary": "\"We will be back at it in January,” the California lawmaker promised ahead of a Democrat majority taking control of Congress in 2027.",
+          "headline": "Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure",
+          "summary": "The theme park giant said that it would \"permanently retire\" X2 in September.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/sen-adam-schiff-federal-film-tv-tax-credit-push-continue-1236786518/"
+          "url": "https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/"
+        },
+        {
+          "headline": "Oscars’ YouTube Future Recalls Wild West Past",
+          "summary": "The film Academy has ended its near-century-old romance with network broadcasting. Its long ago history could provide cues for its next, creator-driven chapter.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/digital/oscars-youtube-future-recalls-wild-west-1236786360/"
         },
         {
           "headline": "Jeff Deutchman Exiting President Post At Neon",
@@ -270,22 +983,16 @@
           "url": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/"
         },
         {
-          "headline": "BondIt Media Capital Closes $50 Million Credit Facility With East West Bank",
-          "summary": "EXCLUSIVE: Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank, expanding the firm’s capacity to finance film, television, music and digital media and positioning it to compete for larger, more complex transactions. The East West pact follows New York investment firm MEP Capital’s majority…",
+          "headline": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+          "summary": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it.",
           "source": "Deadline",
-          "url": "https://deadline.com/2026/12/bondit-media-capital-credit-facility-east-west-bank-1237259232/"
+          "url": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/"
         },
         {
-          "headline": "Former Variety Editor and Paramount Exec Peter Bart Working on Hollywood Memoir",
-          "summary": "The book will also explore the future of the industry at a time of radical transformation, its publisher says.",
+          "headline": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
+          "summary": "\"We will be back at it in January,” the California lawmaker promised ahead of a Democrat majority taking control of Congress in 2027.",
           "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/peter-bart-memoir-future-in-hollywood-1236786421/"
-        },
-        {
-          "headline": "Media M&A’s Next Puzzle: In 2027, All Eyes Will Be On Netflix And Comcast",
-          "summary": "Comcast’s NBCUniversal spinoff and Netflix’s next move are driving M&A buzz into 2027. Lionsgate is in play.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/media-mergers-2027-netflix-comcast-nbcuniversal-1237253505/"
+          "url": "https://www.hollywoodreporter.com/business/business-news/sen-adam-schiff-federal-film-tv-tax-credit-push-continue-1236786518/"
         }
       ]
     },
@@ -294,10 +1001,16 @@
       "title": "Music",
       "stories": [
         {
-          "headline": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
-          "summary": "By any measure, Noah Kahan had a pretty epic 2026. The Vermont-bred singer-songwriter tried to sum up his career-peak experiences over the past 360-plus days and thank fans for helping boost him to heights he never imagined in a sweet end-of-year letter posted on Instagram.",
+          "headline": "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
+          "summary": "Tuesday is new Billboard chart day each week! As all charts update each Tuesday, here’s a look at highlights of the latest rankings, dated Jan.",
           "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/"
+          "url": "https://www.billboard.com/lists/bing-crosby-mariah-carey-lady-gaga-chart-highlights-jan-2/"
+        },
+        {
+          "headline": "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
+          "summary": "Four months before taking home the Latin Grammy for best new artist, Colombian singer-songwriter Aria Vega told Billboard that she wanted her legacy to be that of a torchbearer for her culture. By November, the Barranquilla native had given her fellow costeños yet another reason to be proud.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/aria-vega-latin-mafia-rainao-chuyin-latin-up-and-comers/"
         },
         {
           "headline": "In Memoriam 2026: The Musicians We Lost",
@@ -316,15 +1029,9 @@
           "summary": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts",
           "source": "Rolling Stone",
           "url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/"
-        },
-        {
-          "headline": "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
-          "summary": "Duncan Jones posted a 2002 video of Bowie having a lively discussion about the Yorkshire accent, parenthood, and more",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-29T08:49:19-05:00"
+  "updatedAt": "2026-12-29T11:45:56-05:00"
 }
