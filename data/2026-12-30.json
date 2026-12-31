@@ -42,16 +42,22 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
+          "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+          "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
           "headline": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
           "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
-        },
-        {
-          "headline": "Judge lets Trump admin. move forward with vote on golf course",
-          "summary": "A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects boosted by President Trump, including a plan to raze a golf course.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
         },
         {
           "headline": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -60,16 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-          "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "White House sends war powers notification on Cuba to Congress",
-          "summary": "The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+          "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+          "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
         }
       ]
     },
@@ -78,6 +78,66 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2138489445229690960",
+          "created_at": "2026-12-31T04:16:29.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Yikes. https://t.co/z3yjMuNEYl",
+          "url": "https://x.com/ClayTravis/status/2138489445229690960",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138489414711918810",
+          "created_at": "2026-12-31T04:16:22.000Z",
+          "author_name": "Sport & State",
+          "author_handle": "SportNState",
+          "text": "No. 2 Utah BEATS DOWN No. 7 Miami in the 2nd half, and advances to the CFP Semis https://t.co/VCnm6Q8ca1",
+          "url": "https://x.com/SportNState/status/2138489414711918810",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138487074110226731",
+          "created_at": "2026-12-31T04:07:04.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Utah giving Miami a taste of their own medicine tonight  https://t.co/zTRgtdBusn",
+          "url": "https://x.com/Outkick/status/2138487074110226731",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138486997794897981",
+          "created_at": "2026-12-31T04:06:46.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "Utah dominated this second half tonight. Congrats to the Utes on remaining the only undefeated team and rolling into the final four.",
+          "url": "https://x.com/ClayTravis/status/2138486997794897981",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138484952656134212",
+          "created_at": "2026-12-31T03:58:38.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Dampier does it himself and Utah can taste a victory  https://t.co/iYsiigSrKX",
+          "url": "https://x.com/Outkick/status/2138484952656134212",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138482181991215165",
+          "created_at": "2026-12-31T03:47:37.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "The U.S. State Department cautions travelers about potential security concerns and air travel disruptions across the Caribbean amid escalating tensions surrounding Cuba. https://t.co/AXZ0obBnfn",
+          "url": "https://x.com/Osint613/status/2138482181991215165",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2138481029321310304",
           "created_at": "2026-12-31T03:43:03.000Z",
@@ -179,26 +239,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2138468779327963610",
-          "created_at": "2026-12-31T02:54:22.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "“You think you can just start a fight and walk away? Who do you think you are, Aaron Rodgers?” \n\nAaron Rodgers catching strays in the WWE 💀  https://t.co/gY1KvWRevq",
-          "url": "https://x.com/Outkick/status/2138468779327963610",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2138466896483688635",
-          "created_at": "2026-12-31T02:46:53.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Utah takes the lead!  https://t.co/o3YyVtj9Ei",
-          "url": "https://x.com/Outkick/status/2138466896483688635",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2138463048218394753",
           "created_at": "2026-12-31T02:31:36.000Z",
           "author_name": "SightBringer",
@@ -233,7 +273,7 @@
           "created_at": "2026-12-31T01:53:59.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "A senior White House official says the DSA's praise of Cuba's government has the White House taking \"a new look\" at the Communist Control Act. \n\nThe 1954 law, signed by Eisenhower, declared the Communist Party \"an instrumentality of a conspiracy to overthrow the Government of the https://t.co/EhvpnaJLxU",
+          "text": "A senior White House official says the DSA's praise of Cuba's government has the White House taking \"a new look\" at the Communist Control Act. \n\nThe 1954 law, signed by Eisenhower, declared the Communist Party \"an instrumentality of a conspiracy to overthrow the Government of the United States\" and outlawed it.",
           "url": "https://x.com/RealAmVoice/status/2138453584501215360",
           "verified": true,
           "verified_type": "business"
@@ -243,7 +283,7 @@
           "created_at": "2026-12-31T01:49:03.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
-          "text": "US consumer spending is being materially inflated by rising prices:\n\nUS Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, to a record $22.6 trillion in November.\n\nThis translates into an annualized growth rate of +6.4% over this period.\n\nMeanwhile, https://t.co/KKUz0EYOPA",
+          "text": "US consumer spending is being materially inflated by rising prices:\n\nUS Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, to a record $22.6 trillion in November.\n\nThis translates into an annualized growth rate of +6.4% over this period.\n\nMeanwhile, inflation-adjusted PCE increased just +20.3%, to a record $17.0 trillion, equivalent to annualized growth of +2.7%.\n\nAs a result, the gap between nominal and real consumption growth is up to 32.9 percentage points, with nominal spending increasing 2.6x faster.\n\nBy comparison, during the previous 6-year period ending December 2019, nominal PCE increased +27.4%, while real PCE grew +17.8%.\n\nIn other words, a substantial portion of the recent increase in consumer spending reflects higher prices rather than additional real consumption.\n\nInflation is accounting for most of the growth in consumer spending.",
           "url": "https://x.com/KobeissiLetter/status/2138452343993627050",
           "verified": true,
           "verified_type": "business"
@@ -253,7 +293,7 @@
           "created_at": "2026-12-31T01:48:05.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
-          "text": "\"Their moats probably are just not gonna come back the way people thought.\"\n\nYahoo Finance's Jared Blikre says the software ETF $IGV is down only 1% this year.\n\n\"Now, I backed out all the cybersecurity stocks and guess what, it's down 20% now.\"\n\n\"I'm talking about those https://t.co/7emMZdJxx1",
+          "text": "\"Their moats probably are just not gonna come back the way people thought.\"\n\nYahoo Finance's Jared Blikre says the software ETF $IGV is down only 1% this year.\n\n\"Now, I backed out all the cybersecurity stocks and guess what, it's down 20% now.\"\n\n\"I'm talking about those mainstream SaaS names like Salesforce, ServiceNow, Adobe and Intuit, but those are down 47%.\"\n\nBlikre doesn't think the selloff is over. Treating $IGV as one big software bargain would miss that split, because cybersecurity has been carrying the fund while $CRM, $NOW, $ADBE and $INTU sit near their yearly lows.\n\nvia @YahooFinance, featuring Jared Blikre",
           "url": "https://x.com/_Investinq/status/2138452097117139445",
           "verified": true,
           "verified_type": "blue"
@@ -273,7 +313,7 @@
           "created_at": "2026-12-31T01:36:46.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "🚨 WATCH: Heavy snow blankets California’s infamous Donner Pass, wreaking havoc on travel.\n\nWith more torrential rain, heavy snowfall, and powerful winds expected across California, Yosemite National Park is closing from December 30 through January 1, with a possible extension.",
+          "text": "🚨 WATCH: Heavy snow blankets California’s infamous Donner Pass, wreaking havoc on travel.\n\nWith more torrential rain, heavy snowfall, and powerful winds expected across California, Yosemite National Park is closing from December 30 through January 1, with a possible extension. https://t.co/qZHzA1BOXF",
           "url": "https://x.com/RealAmVoice/status/2138449251571245365",
           "verified": true,
           "verified_type": "business"
@@ -373,7 +413,7 @@
           "created_at": "2026-12-30T23:38:07.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record.\n\nThis figure reflects new ETF launches, offset by fund closures.\n\nThis is already more than the net increase of 854 US ETFs recorded over the https://t.co/7q73lFm6gh",
+          "text": "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record.\n\nThis figure reflects new ETF launches, offset by fund closures.\n\nThis is already more than the net increase of 854 US ETFs recorded over the full year 2025.\n\nBy comparison, net US ETF additions totaled 276 in 2022, 274 in 2023, and 521 in 2024.\n\nSince 2021, the number of new US ETFs has more than doubled, to a record 5,395.\n\nOf these, 4,102, or 76%, are equity ETFs, with 3,083 providing domestic exposure.\n\nInvestor demand is fueling an unprecedented wave of ETF launches.",
           "url": "https://x.com/KobeissiLetter/status/2138419390139813914",
           "verified": true,
           "verified_type": "business"
@@ -383,7 +423,7 @@
           "created_at": "2026-12-30T23:10:03.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
-          "text": "Washington could be a bigger headache for Elon Musk next year than any competitor.\n\n\"I think that the idea of nationalizing SpaceX is going to get more and more popular among Democrats.\"\n\nCleo Capital's Sarah Kunst also expects Starlink's role in Ukraine to come under scrutiny, https://t.co/6wWIhoeqIi",
+          "text": "Washington could be a bigger headache for Elon Musk next year than any competitor.\n\n\"I think that the idea of nationalizing SpaceX is going to get more and more popular among Democrats.\"\n\nCleo Capital's Sarah Kunst also expects Starlink's role in Ukraine to come under scrutiny, along with broader pressure on tech companies from the incoming Democratic Congress.\n\nI see nationalization itself as very unlikely. But Musk, Mark Zuckerberg, Sam Altman, Dario Amodei and Sundar Pichai are due to testify before a House committee on February 9, and the uncertainty alone could weigh on $SPCX and $TSLA.\n\nvia @BloombergTV, featuring Sarah Kunst",
           "url": "https://x.com/_Investinq/status/2138412330367221927",
           "verified": true,
           "verified_type": "blue"
@@ -413,7 +453,7 @@
           "created_at": "2026-12-30T22:24:01.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
-          "text": "The Dow is back below 50,000.\n\nThe blue chips fell 494.98 points, or 0.98%, to 49,960.96 after the Fed's December minutes showed almost every official expects more rate hikes. It's the Dow's first close under 50,000 since December 22 and its worst day since December 15.\n\nThe S&amp;P https://t.co/vFk3BsANgl",
+          "text": "The Dow is back below 50,000.\n\nThe blue chips fell 494.98 points, or 0.98%, to 49,960.96 after the Fed's December minutes showed almost every official expects more rate hikes. It's the Dow's first close under 50,000 since December 22 and its worst day since December 15.\n\nThe S&P 500 dropped 0.84% to 7,331.64 for a third straight loss, and the Nasdaq fell 0.88% to 24,717.95.\n\nThe minutes also showed every participant backed the 25 bps hike at the December 8 to 9 meeting, with inflation progress stalling.\n\nBig tech carried the selling. $NVDA fell 2.5%, $META 2.3%, $GOOGL 1.2% and $AAPL 1.0%. The $VIX jumped 8% to 16.82.\n\nA few names shrugged it off. $PANW closed at a record high, up 3.0%, and $PLTR gained 2.1%.\n\nOil slid as well. WTI crude settled down 3.26% at $76.36, its lowest settle since December 15, and Brent lost 2.62% to $87.03.\n\nWith one session left in 2026, the 50,000 line is mostly symbolism. The bigger problem is a Fed still hiking into a market priced for perfection, and until inflation cools, every rally is going to run into the bond market.",
           "url": "https://x.com/_Investinq/status/2138400744286179424",
           "verified": true,
           "verified_type": "blue"
@@ -423,18 +463,8 @@
           "created_at": "2026-12-30T22:23:52.000Z",
           "author_name": "Sport & State",
           "author_handle": "SportNState",
-          "text": "JaMarcus Shephard turned a 2-10 Oregon State program into one of the most exciting teams in college football. Now, he’s losing his offensive coordinator, star quarterback and All-American receiver.\n\n@ByGusWilson on the unfortunate reality facing programs like Oregon State:",
+          "text": "JaMarcus Shephard turned a 2-10 Oregon State program into one of the most exciting teams in college football. Now, he’s losing his offensive coordinator, star quarterback and All-American receiver.\n\n@ByGusWilson on the unfortunate reality facing programs like Oregon State:\nhttps://t.co/ZceN8i5yBY",
           "url": "https://x.com/SportNState/status/2138400707736752215",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138400249165283333",
-          "created_at": "2026-12-30T22:22:03.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "U.S. Central Command:\n\n\"A U.S. Air Force F-35 Lightning II receives fuel from a KC-135 Stratotanker while patrolling the Middle East. American military air assets operating under CENTCOM have helped protect more than 4,500 commercial ships transiting the Strait of Hormuz, a https://t.co/HXzDGjqI1W",
-          "url": "https://x.com/Osint613/status/2138400249165283333",
           "verified": true,
           "verified_type": "blue"
         },
@@ -443,7 +473,7 @@
           "created_at": "2026-12-30T22:20:50.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
-          "text": "The backdrop looks increasingly favorable for a short squeeze in early-2027.\n\nOver the last few weeks, concerns around the Nvidia situation have eased, market breadth has improved, and sentiment has recovered.\n\nIn fact, the majority of S&amp;P 500 stocks are now trading above their",
+          "text": "The backdrop looks increasingly favorable for a short squeeze in early-2027.\n\nOver the last few weeks, concerns around the Nvidia situation have eased, market breadth has improved, and sentiment has recovered.\n\nIn fact, the majority of S&P 500 stocks are now trading above their 50-day moving average, at 52%.\n\nHeading into January, markets have priced-in extreme regulation, multiple Fed interest rate hikes, the Cuba and Iran situation, the recent AI bubble hysteria, and the list goes on.\n\nAs a result, short interest in the Nasdaq 100 ETF, $QQQ, hit 11% of its outstanding shares, the highest since 2023.\n\nThis leaves tons of room for positive surprise and a sharply polarized backdrop in market positioning as we head into January, the S&P 500's 4th strongest month of the year.\n\nInvestor sentiment is the number one leading indicator in today's markets, and sentiment is improving.\n\nKeep watching sentiment and positioning.",
           "url": "https://x.com/KobeissiLetter/status/2138399943987445855",
           "verified": true,
           "verified_type": "business"
@@ -539,16 +569,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2138356954477306301",
-          "created_at": "2026-12-30T19:30:01.000Z",
-          "author_name": "Sport & State",
-          "author_handle": "SportNState",
-          "text": "Utah QB Devon Dampier Against Ranked Opponents This Season 🏔️🔴\n\nTotal Yards: 1,448\nTotal TDs: 15\nTotal TOs: 6\nRecord: 4-0\n\nThe Utes are -110 to beat Miami in the Fiesta Bowl tonight on @HardRockBet 👀 https://t.co/qD7GiMs76Q",
-          "url": "https://x.com/SportNState/status/2138356954477306301",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2138351358646383090",
           "created_at": "2026-12-30T19:07:47.000Z",
           "author_name": "Clay Travis",
@@ -579,42 +599,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2138306060741964016",
-          "created_at": "2026-12-30T16:07:47.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Global population is collapsing in tandem with alcohol consumption collapsing as well. If you wonder why alcohol consumption has endured for tens of thousands of years across all cultures, a decent theory might be because it aids population growth through increased social",
-          "url": "https://x.com/ClayTravis/status/2138306060741964016",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138304890921185358",
-          "created_at": "2026-12-30T16:03:08.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Provocative question: What percentage of Americans alive today owe their existence to their parents consuming alcohol, either when they initially met or when they were conceived? It has to be a staggering percentage. https://t.co/MPqsWtb9oA",
-          "url": "https://x.com/ClayTravis/status/2138304890921185358",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2138127630578971015",
           "created_at": "2026-12-30T04:18:46.000Z",
           "author_name": "SightBringer",
           "author_handle": "_The_Prophet__",
-          "text": "⚡️Let’s say AI system discovers a solution to a scientific problem that would take the world’s best researchers twenty years to independently verify.\n\nWhat happens when it produces another thousand discoveries the following week?\n\nAt some point, the rate at which civilization https://t.co/P2SajNc7Wi",
+          "text": "⚡️Let’s say AI system discovers a solution to a scientific problem that would take the world’s best researchers twenty years to independently verify.\n\nWhat happens when it produces another thousand discoveries the following week?\n\nAt some point, the rate at which civilization generates knowledge exceeds the rate at which human beings can independently validate it.\n\nThe obvious solution is to employ other artificial intelligences to perform the verification.\n\nNow machines are generating the knowledge, evaluating its accuracy, identifying the risks and recommending whether humanity should proceed.\n\nHumans retain formal authority over the final decision while increasingly depending on machine-generated representations of every available alternative.\n\nWhat does it mean to remain in control of a decision when you are no longer capable of independently understanding the information from which that decision is made?\n\nThat’s the threshold that deserves considerably more attention.",
           "url": "https://x.com/_The_Prophet__/status/2138127630578971015",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138120953167237496",
-          "created_at": "2026-12-30T03:52:14.000Z",
-          "author_name": "SightBringer",
-          "author_handle": "_The_Prophet__",
-          "text": "⚡️There’s an economic relationship buried underneath the argument for technological optimism that almost nobody seems to appreciate.\n\nThe price of human labor in industries that machines cannot automate is partly determined by the wages available in industries that machines can https://t.co/wf2Bz5gWUo",
-          "url": "https://x.com/_The_Prophet__/status/2138120953167237496",
           "verified": true,
           "verified_type": "blue"
         },
@@ -713,7 +703,7 @@
           "created_at": "2026-12-21T19:39:13.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
-          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our numbers on Spotify. We launched a new show, Real History, which is averaging 1.8 million views an episode on YouTube. \n \nWe did this in an awful year for conservative media. As has been reported many times, most shows are down significantly. A truly catastrophic season for my industry. But not for us. And I’m proud to say, most importantly, we did it with long, in depth, well researched content. We aren’t padding our stats with dumb, pointless slop. (We also aren’t botting our views, unlike many in the space.) In fact we made a deliberate decision early in the year to make the shows deeper, more focused, more informative, and less dependent on the news cycle. I’m happy to say it has paid off in spectacular fashion. \n \nReally proud of my team, which is very small but easily the best in the business. Grateful to our audience for their loyalty and support. Especially those who’ve been with me since the days of ranting in my car to an audience of hundreds. And I’m looking forward to next year. We’ll keep building on what we’ve accomplished in 2026. And we’ll try some new things, too. \n \nI’ll be mostly off line until the New Year. Merry Christmas.",
+          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our",
           "url": "https://x.com/MattWalshBlog/status/2135097781551542527",
           "verified": true,
           "verified_type": "blue"
@@ -743,7 +733,7 @@
           "created_at": "2026-12-16T22:42:11.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
-          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the officer and his traumatized child.",
+          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the",
           "url": "https://x.com/MattWalshBlog/status/2133331884071346516",
           "verified": true,
           "verified_type": "blue"
@@ -765,16 +755,16 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-          "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+          "headline": "Judge lets Trump admin. move forward with vote on golf course",
+          "summary": "A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects boosted by President Trump, including a plan to raze a golf course.",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+          "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
         },
         {
-          "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-          "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+          "headline": "Trump sends formal war powers notification on Cuba to Congress",
+          "summary": "President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification sent Tuesday, according to a copy of the letter obtained by NBC News.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
         },
         {
           "headline": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
@@ -801,6 +791,18 @@
       "title": "Economy",
       "stories": [
         {
+          "headline": "Panama’s ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal",
+          "summary": "A Panamanian court has convicted former President Ricardo Martinelli of money laundering and sentenced him to 10 years in prison",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273590"
+        },
+        {
+          "headline": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+          "summary": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275255"
+        },
+        {
           "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
           "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
           "source": "CNBC",
@@ -813,22 +815,10 @@
           "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
         },
         {
-          "headline": "How major US stock indexes fared Wednesday 12/30/2026",
-          "summary": "U.S. stocks fell for the third day in a row, deepening Wall Street’s losses in the final stretch of 2026",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
-        },
-        {
           "headline": "Bill barring advanced AI chip sales to China set to become law",
           "summary": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
-        },
-        {
-          "headline": "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
-          "summary": "Kering CEO Luca de Meo has apologized for comments made to Gucci employees, describing luxury consumers as being “milked like cows.”",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697"
         }
       ]
     },
@@ -837,16 +827,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Brazeau, Bouchard score early power-play goals in the Oilers' 4-1 victory over the Bruins",
-          "summary": "BOSTON (AP) — Justin Brazeau and Evan Bouchard each scored on first-period power plays, Connor McDavid extended his points streak to 18 games with two assists and the Edmonton Oilers beat the Boston Bruins 4-1 on Wednesday night for their 12th win in 14 games. McDavid had his 399th multi-point game, moving him into 17th on the NHL’s career list.",
+          "headline": "Utah advances to CFP semifinals with emphatic 35-18 win over Miami in Fiesta Bowl",
+          "summary": "No. 7 Miami and No. 2 Utah are set to do battle in the Fiesta Bowl, home of the first College Football Playoff quarterfinal in 2026. The Hurricanes are coming off a 35-33 double OT victory over Texas Tech in the first round while the Utes, the Big 12 champions, put their 13-0 record on the line.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/brazeau-bouchard-score-early-power-033331114.html"
+          "url": "https://sports.yahoo.com/college-football/articles/miami-vs-utah-live-updates-000003334.html"
         },
         {
-          "headline": "Madison Morson scores 26 points, No. 24 Arizona State women beat Colorado 70-54",
-          "summary": "BOULDER, Colo. (AP) — Madison Morson scored 26 points and No. 24 Arizona State beat Colorado 70-54 on Wednesday night to extend its win streak to 16 to start the season.",
+          "headline": "Boston Celtics complete perfect December with 115-100 win over Chicago Bulls",
+          "summary": "For whatever reason, Boston Celtics point guard Payton Pritchard sees red when he looks at the Chicago Bulls — and that's not just because of the color of their jerseys. The 2025 Sixth Man of the Year has routinely torched the Bulls this season, including during a 115-100 win on Wednesday (Dec. 30) night at the United Center.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/madison-morson-scores-26-points-032641996.html"
+          "url": "https://sports.yahoo.com/nba/articles/boston-celtics-complete-perfect-december-035116040.html"
         },
         {
           "headline": "Braden Frager scores 31 on 13-of-19 shooting, No. 20 Nebraska beats New Haven 93-53",
@@ -873,10 +863,10 @@
       "title": "Movies",
       "stories": [
         {
-          "headline": "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
-          "summary": "The comedian opened up about the encounter during season two of Netflix's 'The Later Daters.'",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/margaret-cho-claims-famous-producer-offered-1-million-sex-1236787715/"
+          "headline": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
+          "summary": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.” Cho […]",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/"
         },
         {
           "headline": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
@@ -885,16 +875,16 @@
           "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
         },
         {
-          "headline": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
-          "summary": "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list. Park, who was awarded a CBE in 1997, was one of 1,171 people recognized in the list — and among several from the entertainment industry.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/"
-        },
-        {
           "headline": "Amanda Seyfried Explains Why She Initially Didn’t Think She Could Appear in ‘Mamma Mia! 2’",
           "summary": "The Emmy winner said the sequel was greenlit quickly after she gave birth to her first child.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-mamma-mia-2-didnt-want-to-do-1236787542/"
+        },
+        {
+          "headline": "How ‘Werwulf’ Became Focus’ Latest Swing to Deliver Chills",
+          "summary": "Following its success with 'Obsession,' Focus Features' president of distribution Lisa Bunnell tells The Hollywood Reporter that the plan for Robert Eggers' latest title has paid off: \"We're seeing a real appetite for films that challenge expectations.\"",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568/"
         },
         {
           "headline": "In 2026, filmmaking turned to the artifice of storytelling",
@@ -1013,5 +1003,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-30T22:47:52-05:00"
+  "updatedAt": "2026-12-30T23:20:02-05:00"
 }
