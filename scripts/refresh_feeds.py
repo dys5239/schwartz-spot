@@ -28,6 +28,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import html
+from html.parser import HTMLParser
 import json
 import re
 import sys
@@ -588,19 +589,110 @@ def strip_html(raw: str) -> str:
 PHOTO_CREDIT_RE = re.compile(r"^(?:IMAGN IMAGES|Imagn Images|USA TODAY Sports|Getty Images)(?: via Reuters Connect)?\s*[-|:]?\s*")
 
 
+# Editor (Dec 30): full-content feeds begin with figures/photo captions, and NPR
+# image alt text can contain ">". Parse HTML so captions and markup stay out.
+IMAGE_CREDIT_RE = re.compile(r"\(\s*(?:image|photo)\s+credit\s*:.*?\)(?:\s*|$)", re.I | re.S)
+
+
+class SummaryHTMLParser(HTMLParser):
+    def __init__(self, drop_figures: bool = True):
+        super().__init__(convert_charrefs=True)
+        self.parts: list[str] = []
+        self.drop_figures = drop_figures
+        self.hidden = 0
+
+    def handle_starttag(self, tag, attrs):
+        if self.drop_figures and tag in ("figure", "figcaption"):
+            self.hidden += 1
+        self.parts.append(" ")
+
+    def handle_endtag(self, tag):
+        if self.drop_figures and tag in ("figure", "figcaption") and self.hidden:
+            self.hidden -= 1
+        self.parts.append(" ")
+
+    def handle_data(self, data):
+        if not self.hidden:
+            self.parts.append(data)
+
+    def handle_comment(self, data):
+        self.parts.append(" ")
+
+
+def summary_text(raw: str, drop_figures: bool = True) -> str:
+    parser = SummaryHTMLParser(drop_figures)
+    parser.feed(raw or "")
+    parser.close()
+    text = "".join(parser.parts)
+    text = IMAGE_CREDIT_RE.sub(" ", text)
+    return WS_RE.sub(" ", text).strip()
+
+
+# Abbreviations that normally continue a sentence. Month names and "No." only
+# continue before a number; ambiguous U.S.-style endings are handled below.
+TITLE_ABBREV_RE = re.compile(r"(?:^|[\s(])(?:Mr|Mrs|Ms|Dr|Prof|Gen|Sen|Rep|Gov|Lt|Col|Sgt|Capt|Cmdr|Adm|Rev|St|Mt|Ft|Sr|Jr|vs|Vs)\.$")
+NUMBER_ABBREV_RE = re.compile(r"(?:^|[\s(])(?:No|Nos|Vol|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.$")
+INITIAL_RE = re.compile(r"(?:^|[\s(])(?:[A-Z]\.)+$")
+
+
+def summary_sentences(text: str) -> list[str]:
+    parts = [p.strip() for p in SENTENCE_RE.split(text) if p.strip()]
+    out: list[str] = []
+    for part in parts:
+        if out:
+            prev = out[-1]
+            join = False
+            if NUMBER_ABBREV_RE.search(prev) and re.match(r"\d", part):
+                join = True
+            elif TITLE_ABBREV_RE.search(prev):
+                # Jr./Sr. can end a sentence; join only when the next word continues it.
+                if re.search(r"(?:Jr|Sr)\.$", prev):
+                    join = bool(re.match(r"[a-z,(]", part))
+                else:
+                    join = True
+            elif INITIAL_RE.search(prev):
+                # "U.S. ambassador", "J. K. Rowling"; leave a real sentence end
+                # such as "... to the U.S. President Trump ..." split when possible.
+                if re.match(r"[a-z0-9]", part):
+                    join = True
+                elif re.search(r"(?:^|[\s(])[A-Z]\.$", prev) and re.match(r"[A-Z]", part):
+                    join = True
+            elif re.match(r"[a-z]", part) and prev.endswith("."):
+                join = True
+            if join:
+                out[-1] = prev + " " + part
+                continue
+        out.append(part)
+    return out
+
+
 def summarize(raw: str, headline: str = "") -> str:
-    text = strip_html(raw)
+    raw = raw or ""
+    text = summary_text(raw)
+    if not text:
+        text = summary_text(raw, drop_figures=False)
     if not text:
         return ""
     text = PHOTO_CREDIT_RE.sub("", text)
     # Drop a leading headline echo
     if headline and text.lower().startswith(headline.lower()):
         text = text[len(headline) :].lstrip(" -–—:|")
-    parts = [p.strip() for p in SENTENCE_RE.split(text) if p.strip()]
+        # Syndicated Yahoo items may follow the repeated headline with an
+        # attribution line before the actual article text.
+        text = re.sub(
+            r"^(?:(?:originally )?appeared (?:first )?on |appeared first on )"
+            r"[^.]{1,60}?\s*\.\s*(?:Add [^.]{1,60}? as a Preferred Source by clicking here\s*\.\s*)?",
+            "",
+            text,
+            flags=re.I,
+        )
+    parts = summary_sentences(text)
     if not parts:
         return text[:320]
     summary = " ".join(parts[:2])
     if len(summary) > 360:
+        if len(parts[0]) <= 360:
+            return parts[0]
         summary = summary[:357].rsplit(" ", 1)[0] + "…"
     return summary
 
@@ -1004,7 +1096,67 @@ def headline_figures(story: dict) -> frozenset:
     return frozenset(out)
 
 
+# Editor (Dec 30): "storm"/"storms" and a shared two-word phrase plus one more
+# headline word missed duplicates (News/TV Rose Parade postponement).
+DEDUP_FILLER = {"due", "ever", "time", "times", "amid", "over", "during", "into"}
+DEDUP_PHRASE_STOP = {
+    "trump", "white", "house", "posts", "post", "new", "says", "said", "say",
+    "report", "reports", "first", "after", "year", "years", "today", "week",
+    "weeks", "america", "american", "president", "chief", "people", "time",
+    "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+}
+
+
+def dedup_singular(w: str) -> str:
+    if w.startswith(("!", "#", "@")) or len(w) < 4:
+        return w
+    if w in {"news", "series", "politics"} or w.endswith(("ss", "us", "is", "ics")):
+        return w
+    if w.endswith(("ches", "shes", "sses", "xes")):
+        return w[:-2]
+    if w.endswith("ies") and len(w) > 4:
+        return w[:-3] + "y"
+    if w.endswith("s"):
+        return w[:-1]
+    return w
+
+
+def dedup_tokens(story: dict, section_id: str) -> frozenset:
+    out = headline_words(story) | headline_figures(story) | headline_events(story)
+    if section_id == "sports":
+        return out | {"@sports"}
+    head = (story.get("headline") or "").lower().replace("'s", " ").replace("’s", " ")
+    ts = [dedup_singular(t) for t in re.findall(r"[a-z0-9]+", head)]
+    phrases = set()
+    for a, b in zip(ts, ts[1:]):
+        if any(len(t) < 3 or t.isdigit() or t in HEADLINE_WORD_STOP or t in DEDUP_PHRASE_STOP for t in (a, b)):
+            continue
+        phrases.add("@phrase:" + a + " " + b)
+    return out | phrases
+
+
 def near_duplicate(a: frozenset, b: frozenset) -> bool:
+    a_extra = {t for t in a if t.startswith("@")}
+    b_extra = {t for t in b if t.startswith("@")}
+    a = frozenset(a - a_extra)
+    b = frozenset(b - b_extra)
+    if _near_duplicate(a, b):
+        return True
+    na = frozenset(dedup_singular(t) for t in a)
+    nb = frozenset(dedup_singular(t) for t in b)
+    if (na != a or nb != b) and _near_duplicate(na, nb):
+        return True
+    common = a_extra & b_extra
+    if any(t.startswith("@phrase:") for t in common) and "@sports" not in a_extra | b_extra:
+        ha = {t for t in na if not t.startswith(("!", "#")) and t not in DEDUP_FILLER}
+        hb = {t for t in nb if not t.startswith(("!", "#")) and t not in DEDUP_FILLER}
+        shared = len(ha & hb)
+        if shared >= 3 and shared / max(1, min(len(ha), len(hb))) >= 0.5:
+            return True
+    return False
+
+
+def _near_duplicate(a: frozenset, b: frozenset) -> bool:
     """Editor (Nov 21): same story, lightly reworded headline (e.g. CBS vs ABC wire)."""
     # Editor (Dec 13): "!event:place" tokens from headline_events — the same
     # disaster in the same place is one story however it is worded.
@@ -1485,7 +1637,7 @@ def pick_section(
         hkey = headline_key(story)
         if not key or key in seen or key in used or hkey in seen or hkey in used:
             return
-        words = headline_words(story) | headline_figures(story) | headline_events(story)
+        words = dedup_tokens(story, section_id)
         if any(near_duplicate(words, w) for w in seen_words + used_words):
             return
         if per_source.get(story.get("source") or "", 0) >= cap[0]:
@@ -1581,7 +1733,7 @@ def pick_section(
     picked = picked[:MAX_PER_SECTION]
     used.update(story_key(s) for s in picked)
     used.update(headline_key(s) for s in picked)
-    used_words.extend(headline_words(s) | headline_figures(s) | headline_events(s) for s in picked)
+    used_words.extend(dedup_tokens(s, section_id) for s in picked)
     return picked
 
 
