@@ -43,9 +43,15 @@
       "stories": [
         {
           "headline": "Child killer Mary Bell has died, BBC understands",
-          "summary": "Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+          "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+          "summary": "French President Emmanuel Macron says that “history will judge” his 10 years in office and that it was “the greatest honor” of his life to serve France",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021"
         },
         {
           "headline": "AI-fueled cyberattacks are overwhelming the experts who stop them",
@@ -64,12 +70,6 @@
           "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Home security footage captures US strike on Cuba",
-          "summary": "Security cameras at a gym captured the explosions in Havana Bay",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2138743869709692953",
+          "created_at": "2026-12-31T21:07:29.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I couldn’t end the year without one last Loomering. https://t.co/O8UvJ5V1qT",
+          "url": "https://x.com/LauraLoomer/status/2138743869709692953",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138743852102287767",
+          "created_at": "2026-12-31T21:07:24.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "We’re gonna need tougher evals! https://t.co/MuJ2ZBHYpQ",
+          "url": "https://x.com/elonmusk/status/2138743852102287767",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138742667764973820",
+          "created_at": "2026-12-31T21:02:42.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "I TOLD YOU it was a lie that President Trump was still talking to @TuckerCarlson. Tucker planted that story a few weeks ago.\n\nTrump can’t stand Tucker, and he told me himself probably 10 times. Swear to God. \n\nOnce again, President Trump called Tucker out for his lies today. \n\nIn https://t.co/w9S71Z00gb",
+          "url": "https://x.com/LauraLoomer/status/2138742667764973820",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138742071691506101",
+          "created_at": "2026-12-31T21:00:20.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: The S&amp;P 500 officially closes its final trading day of 2026, ending the year up +6.1%.\n\n2026 marks the S&amp;P 500’s fourth-straight annual gain. https://t.co/0TXm9EG01T",
+          "url": "https://x.com/KobeissiLetter/status/2138742071691506101",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138741967110750477",
+          "created_at": "2026-12-31T20:59:55.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "2026: THE YEAR THAT CHANGED AMERICA https://t.co/mUuxy5qbwt",
+          "url": "https://x.com/RealAmVoice/status/2138741967110750477",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138741558782390543",
+          "created_at": "2026-12-31T20:58:18.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israel Hayom Report: Israeli representatives met with the Peace Council in Abu Dhabi today on Gaza demilitarization.\n\nThe timeline: Israel halts targeted killings in Gaza for two weeks. Hamas then starts disarming gradually, per the agreed January 15 date. IDF forces withdraw",
+          "url": "https://x.com/Osint613/status/2138741558782390543",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138741044728733747",
+          "created_at": "2026-12-31T20:56:15.000Z",
+          "author_name": "Elon Musk",
+          "author_handle": "elonmusk",
+          "text": "Grok 5 will continue to improve rapidly almost every day. \n\nThere is now a clear path to #1. https://t.co/oF2ju6TA8c",
+          "url": "https://x.com/elonmusk/status/2138741044728733747",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138740906517733607",
+          "created_at": "2026-12-31T20:55:42.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Israeli representatives met with the Peace Council in Abu Dhabi today on Gaza demilitarization.\n\nThe timeline: Israel halts targeted killings in Gaza for two weeks. Hamas then starts disarming gradually, per the agreed January 15 date. IDF forces withdraw from the yellow line",
+          "url": "https://x.com/Osint613/status/2138740906517733607",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138740728536707365",
+          "created_at": "2026-12-31T20:55:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "HOSPITAL BECOMES FIRST TO COMPLETE 1000 TRANSPLANTS IN A YEAR!\n\nEmery University Hospital in GA is the first hospital to perform 1k organ transplants in ONE YEAR! Their one thousandth patient was a 31-year-old receiving a successful organ transplant to save his life! https://t.co/Crhd0i3Fcw",
+          "url": "https://x.com/RealAmVoice/status/2138740728536707365",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138739800924659831",
+          "created_at": "2026-12-31T20:51:19.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Qatar’s emir called President Trump to urge dialogue and NO further military escalation. https://t.co/LVX2PqIvz2",
+          "url": "https://x.com/Osint613/status/2138739800924659831",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2138737323500257492",
           "created_at": "2026-12-31T20:41:28.000Z",
@@ -99,16 +199,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2138737028720169158",
-          "created_at": "2026-12-31T20:40:18.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Iran working so it would be difficult for ground forces to attack on site 👇🏻 https://t.co/bxbLd1PIpY",
-          "url": "https://x.com/Osint613/status/2138737028720169158",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2138736953696616850",
           "created_at": "2026-12-31T20:40:00.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -117,26 +207,6 @@
           "url": "https://x.com/RealAmVoice/status/2138736953696616850",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2138736442549620993",
-          "created_at": "2026-12-31T20:37:58.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu on Trump:\n\n\"I talked for months with Trump about the obligation to overthrow the Iranian regime. I think I convinced him\"",
-          "url": "https://x.com/Osint613/status/2138736442549620993",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138735937115033895",
-          "created_at": "2026-12-31T20:35:57.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Netanyahu on Iran: If Trump made the decision, I have no doubt that Israel will join - and it is very possible that it will happen, but I cannot respond to you because I am not informed about it",
-          "url": "https://x.com/Osint613/status/2138735937115033895",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2138735735096344578",
@@ -209,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2138724370977546412",
-          "created_at": "2026-12-31T19:50:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "DON'T SAY THANK YOU TO THE AI ROBOTS\n\n\"I put my phone in 'do not disturb' most of the time. I use technology, but at the same time I use tech as a tool when I want to use the tool. You can't treat them as people...don't talk to them as if they have some sort of emotion.\"\n\n@JackPosobiec @libbyemmons",
-          "url": "https://x.com/RealAmVoice/status/2138724370977546412",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2138723985147982294",
           "created_at": "2026-12-31T19:48:28.000Z",
           "author_name": "Elon Musk",
@@ -263,7 +323,7 @@
           "created_at": "2026-12-31T19:33:00.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
-          "text": "The drop from this year's peaks is even steeper. Silver futures peaked at $121 in late January and now sit near $42.60, about 65% off that peak, while gold is down about 36% from its $5,586 high. A dollar index up 9% on the year plus a 10-year above 5% is about the worst mix you can hand a metal that pays no yield.",
+          "text": "The drop from this year's peaks is even steeper. Silver futures peaked at $121 in late January and now sit near $42.60, about 65% off that peak, while gold is down about 36% from its $5,586 high. A dollar index up 9% on the year plus a 10-year above 5% is about the worst mix you https://t.co/X47q9PeKnS",
           "url": "https://x.com/_Investinq/status/2138720093215523310",
           "verified": true,
           "verified_type": "blue"
@@ -273,7 +333,7 @@
           "created_at": "2026-12-31T19:32:21.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
-          "text": "Nvidia was a favorite retail stock in 2026:\n\nRetail investors bought +$19.0 billion worth of Nvidia, $NVDA, stock in 2026 as of December 11th, making it their most-purchased stock for the 2nd consecutive year.\n\nThis is more than the +$18.2 billion in purchases across the next 9 most-bought stocks combined.\n\nBy comparison, the next 40 stocks attracted +$16.0 billion in retail purchases.\n\nMeanwhile, retail investors bought +$3.9 billion in SpaceX, $SPCX, and Anthropic, $ANT, following their IPOs this year.\n\nOverall, $4 of every $5 invested by retail investors in this year's 50 most-bought stocks went toward companies that were also among last year's top 50.\n\nRetail investors continue to favor established market leaders.",
+          "text": "Nvidia was a favorite retail stock in 2026:\n\nRetail investors bought +$19.0 billion worth of Nvidia, $NVDA, stock in 2026 as of December 11th, making it their most-purchased stock for the 2nd consecutive year.\n\nThis is more than the +$18.2 billion in purchases across the next 9 https://t.co/LRS5I5o39u",
           "url": "https://x.com/KobeissiLetter/status/2138719931944374573",
           "verified": true,
           "verified_type": "business"
@@ -287,16 +347,6 @@
           "url": "https://x.com/SportNState/status/2138719339746304197",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2138718079395962923",
-          "created_at": "2026-12-31T19:25:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "THE UNABOMBER WAS AHEAD OF THE CURVE ON WOKE SOCIALIST IDEOLOGIES?\n\n@JackPosobiec and @libbyemmons dive into the Unabomber's manifesto in this episode of America's Hidden Histories.\n\n\"To a certain extent he was really dead on. The socialists who are on the rise here...want that to be a relationship between you and your government. For a lot of people...can see a little bit of a kinship of what Kaczynski wrote.\"",
-          "url": "https://x.com/RealAmVoice/status/2138718079395962923",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2138711762254041094",
@@ -345,26 +395,6 @@
           "author_handle": "_Investinq",
           "text": "$BTC is on track to do something it has never done before\n\nFinish two calendar years in a row in the red\n\nBitcoin closed 2025 at $87,509, down 6.3% on the year\n\nRight now it's trading near $48,970, down 44% for 2026 with only hours left before the yearly close\n\nThat would be its worst year since 2022, when it fell 64%\n\nIt also leaves $BTC about 61% below its record close of $124,753 from October 2025\n\nEvery prior losing year, 2014, 2018 and 2022, was followed by a green one\n\nThis bear market didn't start from a blow-off top, it started from a down year. That's what makes 2027 the real test of whether the four-year cycle still exists, or whether $BTC now trades like just another risk asset that bleeds when yields rip higher like they are today",
           "url": "https://x.com/_Investinq/status/2138699713323073542",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138698257425441028",
-          "created_at": "2026-12-31T18:06:14.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "“Trump ally Laura Loomer, who has pushed to oust a number of other administration officials, said last week on social media that she contacted the State Department and Rubio’s office about Motamedi’s employment. She called for his firing.” @katiadoyl @washingtonpost @marcorubio https://t.co/iWCdBMMnmk",
-          "url": "https://x.com/LauraLoomer/status/2138698257425441028",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138697589981597744",
-          "created_at": "2026-12-31T18:03:35.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "BREAKING:\n\nThe US State Department @StateDept has just fired Iranian national and groyper Ali Motamedi after I exposed him for undermining @marcorubio and participating in John McEntee’s groyper entourage at AMFEST where he was joining in chants of “Rubio sucks”.\n\nMotamedi was traveling with McEntee this week as well and was chanting more attacks on Rubio on McEntee’s livestream. \n\nWe call this getting LOOMERED.",
-          "url": "https://x.com/LauraLoomer/status/2138697589981597744",
           "verified": true,
           "verified_type": "blue"
         },
@@ -423,7 +453,7 @@
           "created_at": "2026-12-31T17:13:01.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
-          "text": "Yesterday $BUG closed up 116% on the year and $HACK up 102%, both at record highs, in a year the S&amp;P 500 is up about 6%. They're giving back a bit over 2% this morning. What stands out is the timing: almost all of the gain came from May onward, as cybersecurity went from a budget https://t.co/532oihkaEw",
+          "text": "Yesterday $BUG closed up 116% on the year and $HACK up 102%, both at record highs, in a year the S&P 500 is up about 6%. They're giving back a bit over 2% this morning. What stands out is the timing: almost all of the gain came from May onward, as cybersecurity went from a budget line companies trim to one they can't cut.",
           "url": "https://x.com/_Investinq/status/2138684866141286712",
           "verified": true,
           "verified_type": "blue"
@@ -463,7 +493,7 @@
           "created_at": "2026-12-31T16:29:00.000Z",
           "author_name": "The Kobeissi Letter",
           "author_handle": "KobeissiLetter",
-          "text": "Cybersecurity stocks are having a historic year:\n\nSo far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, and are trading at their all-time highs.\n\nThe Cybersecurity and Tech ETF, $IHAK, is up +84.7%, also at its all-time high.\n\nSince https://t.co/vuOSBr22Ac",
+          "text": "Cybersecurity stocks are having a historic year:\n\nSo far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, and are trading at their all-time highs.\n\nThe Cybersecurity and Tech ETF, $IHAK, is up +84.7%, also at its all-time high.\n\nSince the April 2026 low, $BUG, $HACK and $IHAK, are up +182.7%, +127.7%, and +111.8%, respectively.\n\nMeanwhile, $BUG has attracted +$1.2 billion in inflows so far in December, on track for its largest monthly inflow on record.\n\nThis brings its annual inflow up to a record +$2.2 billion, or +892% more than for the full year 2025.\n\nThe cybersecurity trade is thriving.",
           "url": "https://x.com/KobeissiLetter/status/2138673787688333543",
           "verified": true,
           "verified_type": "business"
@@ -473,20 +503,10 @@
           "created_at": "2026-12-31T16:19:00.000Z",
           "author_name": "StockMarket.News",
           "author_handle": "_Investinq",
-          "text": "Strangest split of 2026: the Nasdaq 100 is still up 7.8% on the year, yet the Russell 1000 Growth index is down 6.5% and Value is up close to 20%. The Russell 1000 Growth index was actually up 5.9% for 2026 at the end of September, and the fourth quarter wiped that out. If you https://t.co/v0H6u77Wjd",
+          "text": "Strangest split of 2026: the Nasdaq 100 is still up 7.8% on the year, yet the Russell 1000 Growth index is down 6.5% and Value is up close to 20%. The Russell 1000 Growth index was actually up 5.9% for 2026 at the end of September, and the fourth quarter wiped that out. If you only watch $QQQ, you're getting a very different picture of how growth stocks did.",
           "url": "https://x.com/_Investinq/status/2138671272230105530",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2138658689372332475",
-          "created_at": "2026-12-31T15:29:00.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021.\n\nAt the same time, the Russell 1000 Growth Index is down -5.3%, on track for its worst annual performance since 2022.\n\nThis brings the performance gap https://t.co/j0kU1yY6SK",
-          "url": "https://x.com/KobeissiLetter/status/2138658689372332475",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2138657120719446510",
@@ -609,32 +629,12 @@
           "verified_type": "blue"
         },
         {
-          "id": "2138475914967330927",
-          "created_at": "2026-12-31T03:22:43.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "Most people still don’t realize that Grok @Bot can both save and earn you money. \n\nA friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂 https://t.co/CX9CqSlZFB",
-          "url": "https://x.com/elonmusk/status/2138475914967330927",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2138445789651460195",
           "created_at": "2026-12-31T01:23:01.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
-          "text": "51% of young people say their lives are missing meaning or purpose. And 55% of Gen Z say they're putting off big things like marriage, having kids, and starting a business because they can't afford them.\n\nBut yet, they’re still buying $19 smoothies, expensive shoes, fancy watches, and nights out.\n\nI completely get that. When the big stuff in life is just out of reach, we often choose to buy the little things we can still control. It’s a way of trying to say, \"I'm here. I still count\".\n\nBut there's a difference between being seen and being needed. And that difference might be the most important thing missing from your life at this very moment.",
+          "text": "51% of young people say their lives are missing meaning or purpose. And 55% of Gen Z say they're putting off big things like marriage, having kids, and starting a business because they can't afford them.\n\nBut yet, they’re still buying $19 smoothies, expensive shoes, fancy https://t.co/icmKBx6UTd",
           "url": "https://x.com/glennbeck/status/2138445789651460195",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138440381725319215",
-          "created_at": "2026-12-31T01:01:31.000Z",
-          "author_name": "Elon Musk",
-          "author_handle": "elonmusk",
-          "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what",
-          "url": "https://x.com/elonmusk/status/2138440381725319215",
           "verified": true,
           "verified_type": "blue"
         },
@@ -683,7 +683,7 @@
           "created_at": "2026-12-28T21:43:26.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
-          "text": "The Cuban people didn’t choose this regime. Communism promised them everything, and then left them with nothing. They are not our enemy; they are communism’s oldest hostages.\n\nImagine that island free. Imagine a Havana, with shops open, churches full, and the lights on. Imagine a neighbor, an ally, and a powerhouse of freedom ninety miles from our door.\n\nThat could happen in our lifetime; it could also go terribly wrong.\nBoth are possibilities, and no one in Washington or Havana can promise you which will come to pass.\n\nBombs cannot build a free country. That belongs to the Cuban people and to God.\n\nToday, I’m praying for wisdom for those making these decisions, protection for the Americans who carry them out, and peace before this grows into something nobody can call back.\n\nhttps://t.co/zMuIhTohbZ",
+          "text": "The Cuban people didn’t choose this regime. Communism promised them everything, and then left them with nothing. They are not our enemy; they are communism’s oldest hostages.\n\nImagine that island free. Imagine a Havana, with shops open, churches full, and the lights on. Imagine a",
           "url": "https://x.com/glennbeck/status/2137665755164397980",
           "verified": true,
           "verified_type": "blue"
@@ -693,7 +693,7 @@
           "created_at": "2026-12-28T19:08:34.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
-          "text": "Next year, I think we need to start reclaiming some things: Our faith, the principles this country was founded on, the idea that there is such a thing as universal truth.\n\nWhat’s the point of trying to fix the system if we’ve lost sight of what we’re trying to preserve in the first place?\n\nWe can’t just tear it down and rebuild from scratch. What the Founders presented to us is all we need. It’s just been neglected and left to corrode as we play political games.\n\nUnless we truly reclaim our foundation, that corrosion will continue till there’s nothing left.",
+          "text": "Next year, I think we need to start reclaiming some things: Our faith, the principles this country was founded on, the idea that there is such a thing as universal truth.\n\nWhat’s the point of trying to fix the system if we’ve lost sight of what we’re trying to preserve in the https://t.co/7LRCZJKcOL",
           "url": "https://x.com/glennbeck/status/2137626781964476605",
           "verified": true,
           "verified_type": "blue"
@@ -733,7 +733,7 @@
           "created_at": "2026-12-21T19:39:13.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
-          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our numbers on Spotify. We launched a new show, Real History, which is averaging 1.8 million views an episode on YouTube. \n \nWe did this in an awful year for conservative media. As has been reported many times, most shows are down significantly. A truly catastrophic season for my industry. But not for us. And I’m proud to say, most importantly, we did it with long, in depth, well researched content. We aren’t padding our stats with dumb, pointless slop. (We also aren’t botting our views, unlike many in the space.) In fact we made a deliberate decision early in the year to make the shows deeper, more focused, more informative, and less dependent on the news cycle. I’m happy to say it has paid off in spectacular fashion. \n \nReally proud of my team, which is very small but easily the best in the business. Grateful to our audience for their loyalty and support. Especially those who’ve been with me since the days of ranting in my car to an audience of hundreds. And I’m looking forward to next year. We’ll keep building on what we’ve accomplished in 2026. And we’ll try some new things, too. \n \nI’ll be mostly off line until the New Year. Merry Christmas.",
+          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our",
           "url": "https://x.com/MattWalshBlog/status/2135097781551542527",
           "verified": true,
           "verified_type": "blue"
@@ -763,7 +763,7 @@
           "created_at": "2026-12-16T22:42:11.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
-          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the officer and his traumatized child.",
+          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the",
           "url": "https://x.com/MattWalshBlog/status/2133331884071346516",
           "verified": true,
           "verified_type": "blue"
@@ -791,7 +791,7 @@
           "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
         },
         {
-          "headline": "Virginia becomes 5th state to declare emergency due to cyberattacks",
+          "headline": "Virginia is 5th state to declare emergency over cyberattacks",
           "summary": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
@@ -857,10 +857,22 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Like father like daughter: Mackenly Randolph dominates on glass in No. 9 Louisville win over BC",
-          "summary": "BOSTON (AP) — Mackenly Randolph’s dad shouldn’t have too much to critique when they chat after this game. Randolph, the 21-year-old daughter of former NBA star Zach Randolph, dominated inside with career-highs of 24 points and 15 rebounds, carrying the ninth-ranked Louisville Cardinals to a 78-59 victory over Boston College on Thursday afternoon.",
+          "headline": "Anthony Colandrea rallies Nebraska to a 22-18 victory over No. 18 Florida in the ReliaQuest Bowl",
+          "summary": "Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 remaining as Nebraska rallied for a 22-18 victory over No. 18 Florida on Thursday in the ReliaQuest Bowl",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/anthony-colandrea-rallies-nebraska-22-18-victory-18-139287271"
+        },
+        {
+          "headline": "Wembanyama makes Spurs history in win over Hornets",
+          "summary": "Victor Wembanyama closed out 2026 in dazzling style on Thursday, scoring 31 points in a record-breaking performance to lead the San Antonio Spurs to a 115-93 NBA victory over the Charlotte Hornets.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/father-daughter-mackenly-randolph-dominates-202759460.html"
+          "url": "https://sports.yahoo.com/nba/articles/wembanyama-makes-spurs-history-win-210732737.html"
+        },
+        {
+          "headline": "Heat Injury Report Shows Miami’s Health Edge Over Thunder",
+          "summary": "Thursday night’s game in Oklahoma City will feature two teams at opposite ends of the health spectrum. The Miami Heat arrive with a roster that is fully ready to play, while the Thunder are missing a massive chunk of their starting lineup.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/heat-injury-report-shows-miami-210100492.html"
         },
         {
           "headline": "Daughtry's 15, Ndjonga's game-winner lead Stony Brook past Monmouth, 56-54",
@@ -873,18 +885,6 @@
           "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
           "source": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "JoJo Moore, Tyler Ringgold help Tulane defeat UAB 81-80",
-          "summary": "JoJo Moore scored 20 points to lead the Tulane Green Wave and Tyler Ringgold secured the victory with a jump shot with 21 seconds left as the Green Wave took down the UAB Blazers 81-80",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/jojo-moore-tyler-ringgold-tulane-defeat-uab-81-139275898"
-        },
-        {
-          "headline": "Booker, Bridges help Suns hold off James-less 76ers, 123-117",
-          "summary": "Colin Gillespie and Devin Booker made 3-pointers in the final minute to lift the Phoenix Suns past Philadelphia, 123-117 on Wednesday night with LeBron James sitting out for the 76ers on his 42nd birthday",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/booker-bridges-suns-hold-off-james-76ers-123-139276078"
         }
       ]
     },
@@ -892,6 +892,12 @@
       "id": "movies",
       "title": "Movies",
       "stories": [
+        {
+          "headline": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63",
+          "summary": "A native of Scotland, he worked in film finance and production for more than 30 years.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026/"
+        },
         {
           "headline": "‘Pendulum’ Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror",
           "summary": "The ‘Black Swan’ co-writer draws on a family history stranger than fiction for his feature directorial debut, starring Joseph Gordon-Levitt and Phoebe Dynevor.",
@@ -909,12 +915,6 @@
           "summary": "Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99.",
           "source": "Variety",
           "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/"
-        },
-        {
-          "headline": "Caroline Thompson, ‘Edward Scissorhands’ and ‘Nightmare Before Christmas’ Screenwriter, Dies at 70",
-          "summary": "She also wrote on ‘Corpse Bride, ‘The Addams Family,’ ‘The Secret Garden’ and ‘Welcome to Marwen' and directed and wrote ‘Black Beauty’ and ‘Buddy.’",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/caroline-thompson-dead-edward-scissorhands-addams-family-1236787897/"
         },
         {
           "headline": "50 wonderful things from 2026",
@@ -1001,16 +1001,16 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "Lana Del Rey Announces New Albums ‘Stove’ & ‘You’ve Got a Friend’: See the Tracklists",
+          "summary": "Lana Del Rey saved one more surprise for fans before the year comes to a close. On Thursday (Dec. 31), the alt-pop singer-songwriter officially announced two upcoming albums, Stove and You’ve Got a Friend , both set for release on April 16, 2027 through Interscope Records.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/"
+        },
+        {
           "headline": "The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’",
           "summary": "A week before it was scheduled to begin, the 2027 edition of The 5th Element Festival has been canceled. In a statement provided to Billboard , organizers say, “Our vision has always been to deliver an extraordinary experience that brings together music, nature, culture and community.",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/"
-        },
-        {
-          "headline": "Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’",
-          "summary": "The pop star is ringing in the New Year with the long-awaited official announcement of her highly-anticipated double album",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-youve-got-friend-album-track-list-1235685876/"
         },
         {
           "headline": "Pete Townshend Says the Who Are Working on a New Album Due in 2027",
@@ -1019,19 +1019,19 @@
           "url": "https://www.rollingstone.com/music/music-news/the-who-new-album-2027-pete-townshend-1235685908/"
         },
         {
-          "headline": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
-          "summary": "The R&B star keeps rolling out visuals for SOS Deluxe: Lana tracks before this year ends",
-          "source": "Pitchfork",
-          "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/"
+          "headline": "Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster Thing’",
+          "summary": "\"It’s just these millennials, Generation Z,\" Novoselic, the son of Yugoslavian immigrants, says of resurgent political movement. \"They just don’t remember the Soviet Union\"",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/"
         },
         {
-          "headline": "ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch",
-          "summary": "ADÉLA isn’t done with 2026 just yet. With one day left until the new year, the Slovakian pop star surprise released new song “Nasty Dirty Gross,” along with a music video inspired by Beyoncé.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/"
+          "headline": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
+          "summary": "New year, more U",
+          "source": "Pitchfork",
+          "url": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-31T15:47:58-05:00"
+  "updatedAt": "2026-12-31T16:16:20-05:00"
 }
