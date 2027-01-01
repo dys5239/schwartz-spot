@@ -42,28 +42,28 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+          "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Times Square Alliance president on the New Year's organization and festivities",
+          "summary": "Tom Harris, president of the Times Square Alliance, joins CBS News from 1515 Broadway to discuss the New Year's festivities and organization.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/"
+        },
+        {
           "headline": "California high court rejects Newsom's request on death row commutations",
           "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
-        },
-        {
-          "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
-          "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
-        },
-        {
-          "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-          "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss"
         },
         {
           "headline": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2138849469563097339",
+          "created_at": "2027-01-01T04:07:06.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Ja’Marr Chase with THREE TUDDYS! 🥶 https://t.co/DaHIrzEAiX",
+          "url": "https://x.com/Outkick/status/2138849469563097339",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2138839105081655565",
           "created_at": "2027-01-01T03:25:55.000Z",
@@ -225,16 +235,6 @@
           "author_handle": "Outkick",
           "text": "DERRICK HENRY TO THE HOUSE! 🔥 https://t.co/FAinZsinLW",
           "url": "https://x.com/Outkick/status/2138817842501795858",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2138814541320654986",
-          "created_at": "2027-01-01T01:48:18.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "WHAT A START FOR TEAM USA! 🇺🇸 https://t.co/ewsriKeggc",
-          "url": "https://x.com/Outkick/status/2138814541320654986",
           "verified": true,
           "verified_type": "business"
         },
@@ -463,7 +463,7 @@
           "created_at": "2026-12-31T22:03:05.000Z",
           "author_name": "SpaceX",
           "author_handle": "SpaceX",
-          "text": "Congratulations to the entire SpaceX team on 136 Falcon missions and five Starship flights in 2026!\n\nThis year, across 133 Falcon 9 and three Falcon Heavy missions, Falcon delivered thousands of payloads to orbit including @Starlink satellites providing connectivity around the https://t.co/3d8J78IVcc",
+          "text": "Congratulations to the entire SpaceX team on 136 Falcon missions and five Starship flights in 2026!\n\nThis year, across 133 Falcon 9 and three Falcon Heavy missions, Falcon delivered thousands of payloads to orbit including @Starlink satellites providing connectivity around the world and Starshield for critical national security missions, Dragon flew eight astronauts to the @Space_Station and delivered science and research on two resupply missions for @NASA, and a Falcon 9 first stage became the first to launch and land 37 times.\n\nStarship made tremendous strides, starting with the debut of Starship and Super Heavy V3 powered by Raptor 3. Every flight built on the last, bringing the first Starship mission to orbit, the first Starlink V3 deployments, and the first Starship catch. On our final flight of the year, the tower caught both Super Heavy and Starship, the first full recovery of an orbital launch system and a fundamental breakthrough needed to make life multiplanetary and open humanity’s pathway to the stars.\n\nAt @spacexai, our supercomputer facilities became some of the world’s most advanced SI training clusters, Grok shipped multiple major model updates with Grok 5 now competitive at the frontier, and Starmind received FCC approval to take SI compute to orbit",
           "url": "https://x.com/SpaceX/status/2138757863585546620",
           "verified": true,
           "verified_type": "business"
@@ -683,7 +683,7 @@
           "created_at": "2026-12-29T15:58:19.000Z",
           "author_name": "SpaceX",
           "author_handle": "SpaceX",
-          "text": "Humanity is ready to establish a permanent presence on the Moon, and we’re developing Lunarlink to connect with future explorers and self-growing cities.\n\nBuilding on the technologies used by @Starlink to connect millions of people on Earth, Lunarlink will provide the https://t.co/i8qbnYyYtA",
+          "text": "Humanity is ready to establish a permanent presence on the Moon, and we’re developing Lunarlink to connect with future explorers and self-growing cities.\n\nBuilding on the technologies used by @Starlink to connect millions of people on Earth, Lunarlink will provide the communications backbone between the Earth and the Moon and enable high-speed connectivity anywhere on the lunar surface and in cislunar space.",
           "url": "https://x.com/SpaceX/status/2137941292189372851",
           "verified": true,
           "verified_type": "business"
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Lee Stecklein scores winner as Frost up win streak to 4 with 2-1 victory over expansion Havoc",
-          "summary": "ST. PAUL, Minn.",
+          "headline": "Thunder extend winning streak to five games with a 114-109 win over the Heat",
+          "summary": "OKLAHOMA CITY (AP) — Shai Gilgeous-Alexander scored 14 of his 40 points in the decisive fourth quarter and the Oklahoma City Thunder held on to beat the Miami Heat 114-109 on Thursday night. The Thunder extended their winning streak to five games and won for the ninth time in 11 games.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/lee-stecklein-scores-winner-frost-033312961.html"
+          "url": "https://sports.yahoo.com/nba/articles/thunder-extend-winning-streak-five-040729873.html"
         },
         {
-          "headline": "LSU routs Auburn women's basketball in SEC opener",
-          "summary": "Auburn women’s basketball was unable to end 2026 on a high note, falling 91-64 to No. 6 LSU at Neville Arena Thursday night. The rout by the Bayou Bengals ended Auburn’s perfect record on its home floor this season and marked its ninth straight loss in an SEC opener.",
+          "headline": "No. 21 Ole Miss women beat No. 22 Oklahoma 85-77, its first home win against the Sooners since 1998",
+          "summary": "OXFORD, Miss. (AP) — Jada Richard scored 21 point and had seven assists for No. 21 Mississippi, and the Rebels rallied from an 11-point deficit to beat No. 22 Oklahoma 85-77 on Thursday night in the Southeastern Conference opener for both teams.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/lsu-routs-auburn-womens-basketball-032243956.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-21-ole-miss-women-040059717.html"
         },
         {
           "headline": "Clara Strack scores a career-high 43 as No. 5 Kentucky rolls past Florida 79-59 in SEC opener",
@@ -881,10 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/protas-strome-2-goals-ovechkin-1-capitals-beat-139289146"
         },
         {
-          "headline": "Ravens take 24-20 lead on Bengals",
-          "summary": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay. Iosivas didn't get both feet in bounds before going out of bounds.",
+          "headline": "Mammoth beat Colorado 2-1 in the 18th Winter Classic",
+          "summary": "SALT LAKE CITY (AP) — Vincent Trocheck broke a tie with 44 seconds left and the Utah Mammoth beat the Colorado Avalanche 2-1 on Thursday night in the 18th NHL Winter Classic. The latest edition of the Winter Classic was the league’s 47th modern outdoor game and the first in Utah.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/ravens-24-20-lead-bengals-032052149.html"
+          "url": "https://sports.yahoo.com/nhl/articles/mammoth-beat-colorado-2-1-035705773.html"
         }
       ]
     },
@@ -929,10 +929,10 @@
       "title": "TV",
       "stories": [
         {
-          "headline": "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
-          "summary": "As Andy Cohen prepares to kiss his fiancé at midnight, CNN’s New Year’s Eve Live co-host is sharing his love story while ringing in 2027. On Thursday, the Emmy winner detailed his proposal to Kevin Sobieski while celebrating the new year with co-host Anderson Cooper, hours after announcing his engagement to the finance exec.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/"
+          "headline": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+          "summary": "The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/"
         },
         {
           "headline": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
@@ -953,10 +953,10 @@
           "url": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/"
         },
         {
-          "headline": "Jill Townsend, Actress in ‘Cimarron Strip’ and ‘Alfie Darling,’ Dies at 81",
-          "summary": "She also appeared with second husband Nicol Williamson on Broadway and in ‘The Seven-Per-Cent Solution’ and starred on the BBC series ‘Poldark.’",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/jill-townsend-dead-cimarron-strip-alfie-darling-1236787964/"
+          "headline": "The Biggest TV Stories of 2026",
+          "summary": "The continued contraction of Hollywood and the looming threat of layoffs weren’t the only topics to dominate the Deadline homepage in 2026. The year saw a number of extraordinary, if not troubling, developments over the last 12 months in the TV biz.",
+          "source": "Deadline",
+          "url": "https://deadline.com/lists/biggest-tv-stories-2026/"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T22:47:07-05:00"
+  "updatedAt": "2026-12-31T23:13:41-05:00"
 }
