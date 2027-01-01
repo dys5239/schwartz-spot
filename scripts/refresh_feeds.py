@@ -122,8 +122,10 @@ FEEDS: list[dict] = [
     {"url": "https://feeds.bbci.co.uk/sport/rss.xml", "source": "BBC Sport", "section": "sports", "prefer": ["/sport/"]},
     # Movies
     {"url": "https://feeds.npr.org/1045/rss.xml", "source": "NPR", "section": "movies"},
+    # Editor (Dec 31): Variety's main feed had only 2 usable movie items;
+    # its film-category feed had 8 usable /film/ items, like TV's dedicated feed.
     {
-        "url": "https://variety.com/feed/",
+        "url": "https://variety.com/v/film/feed/",
         "source": "Variety",
         "section": "movies",
         "prefer": ["/film/", "/movies/"],
@@ -242,7 +244,7 @@ JUNK_HEAD_RE = re.compile(
     # Editor (Nov 26): only Black Friday / Cyber Monday DEAL posts, not retail news
     # ("Necessities join gifts in Black Friday shopping carts", scam warnings).
     r"(black friday|cyber monday)\b.*\b(deals?|sales?|discounts?|off|savings|doorbusters?|picks)\b|"
-    r"\b(deals?|sales?|discounts?|percent off|savings)\b.*\b(black friday|cyber monday)|\bup to \d+% off|coupons?\b|discount codes?|what stores are open|store hours|what's open (and closed )?on|"
+    r"\b(deals?|sales?|discounts?|percent off|savings)\b.*\b(black friday|cyber monday)|\bup to \d+% off|coupons?\b|discount codes?|what stores are open|store hours|what's open (and closed )?on|what['’]s open and closed|which (retailers|stores|shops) are open (and|or) closed|"
     r"gift guide|prime day|promo code|bonus code|"
     r"bonus(es)? (from|at|with) (betting|sportsbook)|"  # Editor (Nov 21)
     r"\b(best|top)\s+([\w-]+\s+){0,2}deals?\s+(on|for|at)\b|\bstreaming deals?\b|"  # Editor (Dec 18): affiliate/streaming deal roundups ("The Best Streaming Deals on Sling TV...")
@@ -444,12 +446,14 @@ MEDIA_DEMOTE_CATEGORY_RE = re.compile(r"^Politics$", re.I)
 # self-published author's novel became a NYT bestseller" (21 runs Dec 13),
 # Carney at the G20, UN climate talks, NPR's poetry interview (Dec 12).
 NEWS_CLIP_RE = re.compile(r"^watch:", re.I)  # Editor (Dec 14): News video-clip demotion
+# Editor (Dec 31): bare "millions" and "strikes" let an iPhone hacking story
+# and military news into Economy. Dollar amounts still match via the $ pattern.
 ECON_TERMS_RE = re.compile(
     r"\b(econom\w*|markets?|stocks?|shares?|wall street|dow|nasdaq|s&p|invest\w*|fed|federal reserve|inflation"
     r"|pric\w+|rates?|interest|tax\w*|tariffs?|trade|trading|jobs?|unemployment|labor|wages?|pay|paid|salar\w*"
     r"|bank\w*|earnings|profits?|revenue|sales|retail\w*|consumers?|shoppers?|shopping|spending|budget|debt|deficit"
     r"|loans?|mortgages?|credit|crypto\w*|bitcoin|compan(y|ies)|business\w*|ceos?|mergers?|acquir\w*|acquisition"
-    r"|deals?|billions?|millions?|industry|industries|startups?|ipo|layoffs?|workers?|strikes?|oil|gas|energy"
+    r"|deals?|billions?|industry|industries|startups?|ipo|layoffs?|workers?|labor strikes?|oil|gas|energy"
     r"|housing|homebuyers?|rent|insurance|insurers?|401\(k\)|retire\w*|social security|medicaid|gdp|recession"
     r"|supply|shipping|airlines?|flights?|automakers?|recalls?|recalling|chains?|restaurants?|brands?|retailers?"
     r"|tesla|amazon|apple|google|nvidia|walmart|boeing|chips?|chipmakers?|data cent\w*|funding|fund|funds"
@@ -657,6 +661,9 @@ def summary_sentences(text: str) -> list[str]:
                     join = True
                 elif re.search(r"(?:^|[\s(])[A-Z]\.$", prev) and re.match(r"[A-Z]", part):
                     join = True
+                elif (m := re.search(r"(?:^|[\s(])((?:[A-Z]\.){2,3})$", prev)) and re.match(r"[A-Z][a-z]", part) and m.group(1) not in {"U.S.", "U.K.", "D.C.", "U.N.", "E.U.", "L.A.", "N.Y.", "N.C.", "A.M.", "P.M."}:
+                    # Editor (Dec 31): "tied A.J. Green for second ..." must not end at "A.J.".
+                    join = True
             elif re.match(r"[a-z]", part) and prev.endswith("."):
                 join = True
             if join:
@@ -686,9 +693,16 @@ def summarize(raw: str, headline: str = "") -> str:
             text,
             flags=re.I,
         )
+    # Editor (Dec 31): WordPress excerpt marker "[…]" -> a single clean ellipsis.
+    # Prefer the complete preceding sentence when the second sentence is cut off.
+    excerpt = re.search(r"\s*\[(?:…|\.\.\.)\]\s*$", text)
+    if excerpt:
+        text = text[:excerpt.start()].rstrip(" ,;:") + "…"
     parts = summary_sentences(text)
     if not parts:
         return text[:320]
+    if excerpt and len(parts) == 2 and re.search(r'[.!?]["”’\')]*$', parts[0]) and len(parts[0]) <= 360:
+        return parts[0]
     summary = " ".join(parts[:2])
     if len(summary) > 360:
         if len(parts[0]) <= 360:
@@ -909,7 +923,7 @@ GAME_PREVIEW_RE = re.compile(
 OFF_FIELD_RE = re.compile(
     r"contracts?|extensions?|re-sign|\bsigns?\b|signing|\$\d+(\.\d+)? ?(million|billion|m\b)|trade (rumou?rs?|targets?|candidates?)|"
     r"rumou?rs?|destinations|free agen\w*|mock draft|big board|draft prospects?|fantasy|waivers?|start 'em|sit 'em|"
-    r"\bdfs\b|gossip|transfer|keen on|linked with|opinion|column|\bshould\b|grades|winners and losers|"
+    r"\bdfs\b|gossip|transfer|keen on|linked with|opinion|column|\bshould\b|grades|\bquiz(?:zes)?\b|\bcrosswords?\b|winners and losers|"
     r"power rankings?|podcast|newsletter|athlete of the week|\bvote\b|home decor|sweatshirt|\bwears\b|outfit|"
     r"fashion|girlfriend|wedding|mansion|tattoo|livid|hypocrisy|stadium (drama|deal|plans?)|ownership|"
     r"co-owner|suspend\w*|\bfires?\b|\bfired\b|\bhires?\b|\bhired\b|appoint\w*|coaching (bond|carousel|search)|"
@@ -1121,6 +1135,61 @@ def dedup_singular(w: str) -> str:
     return w
 
 
+# Editor (Dec 31): duplicates with differently worded headlines (Canada/Canadian
+# and copper tariffs; quoted "mutual respect"). Title-case work titles are excluded.
+DETAIL_ALIASES = {
+    "britain": "britain", "british": "britain",
+    "canada": "canada", "canadian": "canada", "canadians": "canada",
+    "china": "china", "chinese": "china",
+    "cuba": "cuba", "cuban": "cuba", "cubans": "cuba",
+    "europe": "europe", "european": "europe",
+    "india": "india", "indian": "india",
+    "iran": "iran", "iranian": "iran",
+    "israel": "israel", "israeli": "israel",
+    "russia": "russia", "russian": "russia", "russians": "russia",
+    "ukraine": "ukraine", "ukrainian": "ukraine", "ukrainians": "ukraine",
+}
+DETAIL_STOP = set(
+    """2026 2027 trump trumps us says said new will year years first after over amid
+    president people today week monday tuesday wednesday thursday friday saturday sunday
+    million millions billion billions percent""".split()
+)
+SPOKEN_QUOTE_RE = re.compile(r"""(?:(?<![\w])['‘]|[“"])([^'’‘“”"]{5,70})(?:['’]|[”"])""")
+
+
+def detail_tokens(story: dict) -> set[str]:
+    head = story.get("headline") or ""
+    out: set[str] = set()
+    for m in SPOKEN_QUOTE_RE.finditer(head):
+        ws = re.findall(r"[A-Za-z]+", m.group(1))
+        if len(ws) >= 2 and all(w[0].islower() for w in ws):
+            out.add("@quote:" + " ".join(ws).lower())
+    hw = head.lower().replace("'s", " ").replace("’s", " ")
+    words = set()
+    for w in re.findall(r"[a-z]+", hw):
+        w = DETAIL_ALIASES.get(w, w)
+        w = dedup_singular(w)
+        w = DETAIL_ALIASES.get(w, w)
+        if len(w) >= 3 and w not in DETAIL_STOP and w not in HEADLINE_WORD_STOP:
+            words.add(w)
+    if "tariff" in words:
+        pcts = re.findall(r"(\d+(?:\.\d+)?)\s*%", head)
+        if pcts:
+            out.add("@tariff")
+            out.update("@tariffword:" + w for w in words)
+            out.update("@tariffpct:" + pct for pct in pcts)
+    return out
+
+
+def details_duplicate(a: set[str], b: set[str]) -> bool:
+    common = a & b
+    if any(t.startswith("@quote:") for t in common):
+        return True
+    if "@tariff" in common and any(t.startswith("@tariffpct:") for t in common):
+        return sum(t.startswith("@tariffword:") for t in common) >= 2
+    return False
+
+
 def dedup_tokens(story: dict, section_id: str) -> frozenset:
     out = headline_words(story) | headline_figures(story) | headline_events(story)
     if section_id == "sports":
@@ -1132,7 +1201,7 @@ def dedup_tokens(story: dict, section_id: str) -> frozenset:
         if any(len(t) < 3 or t.isdigit() or t in HEADLINE_WORD_STOP or t in DEDUP_PHRASE_STOP for t in (a, b)):
             continue
         phrases.add("@phrase:" + a + " " + b)
-    return out | phrases
+    return out | phrases | detail_tokens(story)
 
 
 def near_duplicate(a: frozenset, b: frozenset) -> bool:
@@ -1145,6 +1214,8 @@ def near_duplicate(a: frozenset, b: frozenset) -> bool:
     na = frozenset(dedup_singular(t) for t in a)
     nb = frozenset(dedup_singular(t) for t in b)
     if (na != a or nb != b) and _near_duplicate(na, nb):
+        return True
+    if "@sports" not in a_extra | b_extra and details_duplicate(a_extra, b_extra):
         return True
     common = a_extra & b_extra
     if any(t.startswith("@phrase:") for t in common) and "@sports" not in a_extra | b_extra:
