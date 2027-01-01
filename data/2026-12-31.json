@@ -42,34 +42,34 @@
       "title": "News",
       "stories": [
         {
+          "headline": "Will I get the £100 energy payment and when will I receive it?",
+          "summary": "Here is what you need to know about the payment that millions will receive from January.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Four things to consider as energy prices soar",
+          "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Postponed Rose Parade will take place Saturday, officials say",
+          "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/"
+        },
+        {
+          "headline": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
+          "summary": "Roberts warns that \"intimidation clothed in verbal threats\" would be dangerous.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414"
+        },
+        {
           "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
           "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
-        },
-        {
-          "headline": "Kids count down to a New Year's noon celebration with the same excitement, just early",
-          "summary": "For some families with little ones, the clock has already struck midnight. Mark Strassmann explains.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/kids-count-down-new-years-noon-celebration-same-excitement-just-early/"
-        },
-        {
-          "headline": "Kiefer Sutherland charged with 3 misdemeanors in alleged Uber driver altercation",
-          "summary": "The \"24\" actor faces charges of criminal threats, battery and assault.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/GMA/Culture/kiefer-sutherland-charged-3-misdemeanors-alleged-uber-driver/story?id=139290946"
-        },
-        {
-          "headline": "Stop young people being 'left behind', archbishop to say in new year speech",
-          "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-          "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,6 +78,46 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2138811985894522917",
+          "created_at": "2027-01-01T01:38:09.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Will Hasan be targeted for his support for Cuba? https://t.co/bBSlfgMu3k",
+          "url": "https://x.com/Timcast/status/2138811985894522917",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2138811984107950499",
+          "created_at": "2027-01-01T01:38:08.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Just another day at the office for Burrow and Chase!  https://t.co/WxkezuqIxo",
+          "url": "https://x.com/Outkick/status/2138811984107950499",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138811664661393795",
+          "created_at": "2027-01-01T01:36:52.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "Only 5% of Cubans view the Communist Party favorably, according to an IRI survey of 1,199 Cubans conducted in person between July and September 2026. The survey also found that 89% believe their government does not represent them, while 82% say the country is run for the benefit of a few.\n\nThe findings stand in stark contrast to the Democratic Socialists of America's recent praise of Cuba's communist government as “an example of an alternative to US capitalism.”",
+          "url": "https://x.com/RealAmVoice/status/2138811664661393795",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2138810310991429760",
+          "created_at": "2027-01-01T01:31:29.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Officials say 20 people were injured following an explosion of unknown origin as a bonfire was being lit in Montataire, France.",
+          "url": "https://x.com/Osint613/status/2138810310991429760",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2138805825619562987",
           "created_at": "2027-01-01T01:13:40.000Z",
@@ -173,7 +213,7 @@
           "created_at": "2027-01-01T00:37:00.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "BERGQUAM UNLOADS ON ANTI-ICE DEMOCRATS\n\n“We support ICE. We support Border Patrol.”\n\n@BenBergquam blasts Democrats for targeting federal immigration agents while President Trump and Tom Homan work to remove dangerous criminals from American streets.\n\nBergquam highlights the https://t.co/e1Rb1iOCYH",
+          "text": "BERGQUAM UNLOADS ON ANTI-ICE DEMOCRATS\n\n“We support ICE. We support Border Patrol.”\n\n@BenBergquam blasts Democrats for targeting federal immigration agents while President Trump and Tom Homan work to remove dangerous criminals from American streets.\n\nBergquam highlights the devastating toll of illegal immigrant drunk drivers on Angel Families before ripping into New York Governor Kathy Hochul over her opposition to ICE intervention, calling for accountability from politicians who obstruct immigration enforcement.\n\n“Where we need to do it, we need to take qualified immunity away from these politicians.”\n\n@stinchfield1776",
           "url": "https://x.com/RealAmVoice/status/2138796596821156330",
           "verified": true,
           "verified_type": "business"
@@ -193,7 +233,7 @@
           "created_at": "2027-01-01T00:28:12.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "WALTZ: “WE HONOR FREEDOM OF SPEECH” — ORDER TARGETS WORKING WITH A FOREIGN REGIME\n\n“We're talking about working with a foreign entity that is actively subverting our interests, our national security, and our republic.”\n\nGrant Stinchfield asks incoming White House Press Secretary https://t.co/Iu41cU3oVS",
+          "text": "WALTZ: “WE HONOR FREEDOM OF SPEECH” — ORDER TARGETS WORKING WITH A FOREIGN REGIME\n\n“We're talking about working with a foreign entity that is actively subverting our interests, our national security, and our republic.”\n\nGrant Stinchfield asks incoming White House Press Secretary Mike Waltz whether the order means prosecuting Americans for calling for communism. Waltz says it targets working with a foreign entity that is subverting the United States.",
           "url": "https://x.com/RealAmVoice/status/2138794383147254034",
           "verified": true,
           "verified_type": "business"
@@ -217,16 +257,6 @@
           "url": "https://x.com/LauraLoomer/status/2138794029743562988",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2138793816446423045",
-          "created_at": "2027-01-01T00:25:57.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "WALTZ: DEMOCRATS AND “DEMOCRATIC SOCIALISTS” IN CAHOOTS WITH CUBA ARE “NOW ON NOTICE”\n\n“For all of the Democrats, the progressives, the so-called democratic socialists out there that have been in cahoots with the communist Cuban regime for years, they are now on notice.” https://t.co/IoFyVrtmGA",
-          "url": "https://x.com/RealAmVoice/status/2138793816446423045",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2138792705077678474",
@@ -345,16 +375,6 @@
           "author_handle": "elonmusk",
           "text": "Grok 5 only started training on Dec 12",
           "url": "https://x.com/elonmusk/status/2138774005779755413",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138773956110819833",
-          "created_at": "2026-12-31T23:07:02.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "NOW: Explosions were just heard on Qeshm Island and Bandar Abbas, Hormozgan Province of southern Iran.\n\nInitial reports indicated that US airstrikes two Iranian sites.\n\nContributed by: @BeamTracker_ https://t.co/Kwd0TtfZbB",
-          "url": "https://x.com/Osint613/status/2138773956110819833",
           "verified": true,
           "verified_type": "blue"
         },
@@ -479,16 +499,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2138735436344508841",
-          "created_at": "2026-12-31T20:33:58.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "What a game from Nebraska and Florida  https://t.co/y9LDXh7NAR",
-          "url": "https://x.com/Outkick/status/2138735436344508841",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2138723272908820530",
           "created_at": "2026-12-31T19:45:38.000Z",
           "author_name": "Sport & State",
@@ -579,16 +589,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2138687759732687131",
-          "created_at": "2026-12-31T17:24:31.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "There will be a show where people hunt Optimus bots for sport https://t.co/KTGD1GYrqC",
-          "url": "https://x.com/Timcast/status/2138687759732687131",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2138685932442431663",
           "created_at": "2026-12-31T17:17:15.000Z",
           "author_name": "Glenn Beck",
@@ -669,6 +669,16 @@
           "verified_type": "blue"
         },
         {
+          "id": "2137975908053242259",
+          "created_at": "2026-12-29T18:15:52.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "Cuba was not just minding its own business. Back in July, Marco Rubio accused Cuba of waging a decades-long propaganda war against America and turning Havana into the ideological nucleus of our radical socialist left.\nhttps://t.co/NqzIutGs7J",
+          "url": "https://x.com/glennbeck/status/2137975908053242259",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2137941292189372851",
           "created_at": "2026-12-29T15:58:19.000Z",
           "author_name": "SpaceX",
@@ -687,6 +697,16 @@
           "url": "https://x.com/SpaceX/status/2137666073067430140",
           "verified": true,
           "verified_type": "business"
+        },
+        {
+          "id": "2137665755164397980",
+          "created_at": "2026-12-28T21:43:26.000Z",
+          "author_name": "Glenn Beck",
+          "author_handle": "glennbeck",
+          "text": "The Cuban people didn’t choose this regime. Communism promised them everything, and then left them with nothing. They are not our enemy; they are communism’s oldest hostages.\n\nImagine that island free. Imagine a Havana, with shops open, churches full, and the lights on. Imagine a",
+          "url": "https://x.com/glennbeck/status/2137665755164397980",
+          "verified": true,
+          "verified_type": "blue"
         },
         {
           "id": "2136975877590450682",
@@ -713,7 +733,7 @@
           "created_at": "2026-12-21T19:39:13.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
-          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our numbers on Spotify. We launched a new show, Real History, which is averaging 1.8 million views an episode on YouTube. \n \nWe did this in an awful year for conservative media. As has been reported many times, most shows are down significantly. A truly catastrophic season for my industry. But not for us. And I’m proud to say, most importantly, we did it with long, in depth, well researched content. We aren’t padding our stats with dumb, pointless slop. (We also aren’t botting our views, unlike many in the space.) In fact we made a deliberate decision early in the year to make the shows deeper, more focused, more informative, and less dependent on the news cycle. I’m happy to say it has paid off in spectacular fashion. \n \nReally proud of my team, which is very small but easily the best in the business. Grateful to our audience for their loyalty and support. Especially those who’ve been with me since the days of ranting in my car to an audience of hundreds. And I’m looking forward to next year. We’ll keep building on what we’ve accomplished in 2026. And we’ll try some new things, too. \n \nI’ll be mostly off line until the New Year. Merry Christmas.",
+          "text": "We are wrapping up a great year for The Matt Walsh Show. Our YouTube views per episode were up more than 30 percent from the previous year. And those are just “engaged views,” so our actual net totals are even higher. Podcast downloads are up more than 60 percent. We doubled our",
           "url": "https://x.com/MattWalshBlog/status/2135097781551542527",
           "verified": true,
           "verified_type": "blue"
@@ -743,7 +763,7 @@
           "created_at": "2026-12-16T22:42:11.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
-          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the officer and his traumatized child.",
+          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the",
           "url": "https://x.com/MattWalshBlog/status/2133331884071346516",
           "verified": true,
           "verified_type": "blue"
@@ -837,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Panthers’ Week 10 win over Saints ranks among NFL's most important moments of 2026",
-          "summary": "The Carolina Panthers , for the first time in a long time, are sitting pretty ahead of the final two weeks of the season. At 9-6, they've already clinched their second straight NFC South title—assuring them at least one home game to start the playoffs.",
+          "headline": "Ole Miss beats USC 35-24 in the Las Vegas Bowl as Trinidad Chambliss throws 3 TDs",
+          "summary": "LAS VEGAS (AP) — Mississippi quarterback Trinidad Chambliss ended his college career Thursday by passing for 345 yards and three touchdowns to lead the 24th-ranked Rebels to a 35-24 victory over No. 12 Southern California in the Las Vegas Bowl. Ole Miss (9-4) reached nine wins for the fourth season in a row, a feat the program last accomplished from 1959-62.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/panthers-week-10-win-over-010041808.html"
+          "url": "https://sports.yahoo.com/college-football/articles/ole-miss-beats-usc-35-013149680.html"
         },
         {
-          "headline": "Hidalgo’s season-best 33 points power No. 7 Notre Dame to an 83-75 win over California",
-          "summary": "SOUTH BEND, Ind. — Senior point guard Hannah Hidalgo scored a season-high 33 points and No. 7 Notre Dame pulled away from California in the second half for an 83-75 victory on Thursday.",
+          "headline": "Notre Dame pulls away in the second half for a win over Cal, 83-75",
+          "summary": "The Notre Dame Women’s Basketball team remains perfect in ACC play after beating Cal inside Purcell Pavilion on New Year’s Eve, 83-75. No. 7 Irish Rally Back To Down Cal, 83-75 SOUTH BEND, Ind.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/hidalgo-season-best-33-points-005606467.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/notre-dame-pulls-away-second-012118086.html"
         },
         {
           "headline": "Clara Strack scores a career-high 43 as No. 5 Kentucky rolls past Florida 79-59 in SEC opener",
@@ -909,6 +929,12 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+          "summary": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland’s arrest last Jan. 12, after an alleged assault on a rideshare driver in Hollywood.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/"
+        },
+        {
           "headline": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
           "summary": "YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO’s new “Harry Potter” series from Rotten Tomatoes after social media users complained that she admitted she had not watched the show. “I have personally pulled down my review from RT.",
           "source": "Variety",
@@ -931,12 +957,6 @@
           "summary": "She also appeared with second husband Nicol Williamson on Broadway and in ‘The Seven-Per-Cent Solution’ and starred on the BBC series ‘Poldark.’",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/tv/tv-news/jill-townsend-dead-cimarron-strip-alfie-darling-1236787964/"
-        },
-        {
-          "headline": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
-          "summary": "Netflix’s psychological thriller “His & Hers” was the one to watch in 2026. The limited thriller was by far the No. 1 entertainment series of 2026, according to multiplatform 35-day Nielsen ratings.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/"
         }
       ]
     },
@@ -1013,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T20:15:39-05:00"
+  "updatedAt": "2026-12-31T20:41:45-05:00"
 }
