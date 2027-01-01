@@ -42,10 +42,22 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Fort Lauderdale airport closes after JetBlue flight lands with collapsed nose gear",
-          "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport.",
+          "headline": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+          "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/"
+        },
+        {
+          "headline": "U.S. launches renewed airstrikes on Iran, President Trump confirms",
+          "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "headline": "Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says",
+          "summary": "\"Iran is misbehaving,\" Trump said on New Year's Eve.",
           "source": "ABC News",
-          "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080"
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         },
         {
           "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -54,22 +66,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "headline": "These new laws took effect on January 1. Here's what they do.",
-          "summary": "CBS News' Errol Barnett breaks down some of the more than 1,400 new laws that took effect on Friday, Jan. 1, 2027.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/"
-        },
-        {
           "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Investigation into killing of unarmed woman by police officer turned over to DA",
-          "summary": "The investigation has been submitted to the Harney County District Attorney's Office \"for review and consideration,\" Oregon State Police said in a news release.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/investigation-killing-unarmed-woman-police-officer-turned-das/story?id=139301069"
         }
       ]
     },
@@ -79,12 +79,102 @@
       "stories": [],
       "posts": [
         {
-          "id": "2139137953393680831",
-          "created_at": "2027-01-01T23:13:26.000Z",
+          "id": "2139143690803093868",
+          "created_at": "2027-01-01T23:36:13.000Z",
           "author_name": "Open Source Intel",
           "author_handle": "Osint613",
-          "text": "IDF Spokesperson:\n\nFollowing a situation assessment, it has been decided to change the Home Front Command's defense policy.\n\nAs part of the changes, all areas of the country will move from full activity to essential activity only – no educational or social activities, no https://t.co/dLU03IXjgg",
-          "url": "https://x.com/Osint613/status/2139137953393680831",
+          "text": "BREAKING: Sirens sound, multiple explosions heard in Tel Aviv, Israel. - live feed",
+          "url": "https://x.com/Osint613/status/2139143690803093868",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139143382064648260",
+          "created_at": "2027-01-01T23:35:00.000Z",
+          "author_name": "Real America's Voice (RAV)",
+          "author_handle": "RealAmVoice",
+          "text": "SEAN SPICER: REPUBLICANS NEED A WAKE-UP CALL\n\n“In the areas where we did have substantial wins, we did nothing to take credit for.”\n\nFormer White House Press Secretary @seanspicer joins @jsolomonReports and @AmandaHead to break down Republicans’ election losses, blasting the https://t.co/pIi4SE5F54",
+          "url": "https://x.com/RealAmVoice/status/2139143382064648260",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139142643238273163",
+          "created_at": "2027-01-01T23:32:04.000Z",
+          "author_name": "StockMarket.News",
+          "author_handle": "_Investinq",
+          "text": "Going into 2027, Jeremy Schwartz still doesn't buy the case against the dollar.\n\n\"People take too much bets against the dollar.\"\n\nThe WisdomTree global CIO says US stocks have delivered about 600% cumulative outperformance against international markets since 2010, largely because https://t.co/0B8J4wRjCe",
+          "url": "https://x.com/_Investinq/status/2139142643238273163",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139142088474427833",
+          "created_at": "2027-01-01T23:29:51.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "NOW: Explosions heard from Tel Aviv, Israel, according to Fox News.",
+          "url": "https://x.com/Osint613/status/2139142088474427833",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139141282429816913",
+          "created_at": "2027-01-01T23:26:39.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: President Trump releases a statement after the US and Israel resume major combat operations in Iran. https://t.co/X0Y9AYe9Qk",
+          "url": "https://x.com/KobeissiLetter/status/2139141282429816913",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139141122396242284",
+          "created_at": "2027-01-01T23:26:01.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: Red alerts issued for Israel.\n\nContributed by @AZ_Intel_. https://t.co/xKaWpVFi1Y https://t.co/dLU03IXR5O",
+          "url": "https://x.com/Osint613/status/2139141122396242284",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139141112719986728",
+          "created_at": "2027-01-01T23:25:59.000Z",
+          "author_name": "Clay Travis",
+          "author_handle": "ClayTravis",
+          "text": "The US and Israel have struck Iran again tonight. President Trump says Iran had a planned assassination plot targeting him and the cabinet. Lengthy statement below. https://t.co/BH1NXcuwuP",
+          "url": "https://x.com/ClayTravis/status/2139141112719986728",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139141019853566027",
+          "created_at": "2027-01-01T23:25:37.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "BREAKING: President Trump just announced his decision to strike Iran in a series of missile, aerial, and drone attacks this evening. \n\nHe said, \n\n“These religious fanatics have sown chaos, death, and destruction across the entire Middle East ever since, and are committed to https://t.co/flkdU4hyRZ",
+          "url": "https://x.com/LauraLoomer/status/2139141019853566027",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139140023702196710",
+          "created_at": "2027-01-01T23:21:39.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING - U.S. President Donald Trump:\n\n\"PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED! After https://t.co/xYcQUj7mew",
+          "url": "https://x.com/Osint613/status/2139140023702196710",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139139594054717914",
+          "created_at": "2027-01-01T23:19:57.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "BREAKING: U.S. President Donald Trump releases statement on the U.S.-Israeli airstrikes on Iran: https://t.co/ksR1WErznZ",
+          "url": "https://x.com/Osint613/status/2139139594054717914",
           "verified": true,
           "verified_type": "blue"
         },
@@ -119,16 +209,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2139137007225806872",
-          "created_at": "2027-01-01T23:09:40.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "BREAKING: Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in Mashhad. - Axios https://t.co/g710AJ3gZl",
-          "url": "https://x.com/Osint613/status/2139137007225806872",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2139136689549545520",
           "created_at": "2027-01-01T23:08:24.000Z",
           "author_name": "Laura Loomer",
@@ -149,16 +229,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2139136241069117771",
-          "created_at": "2027-01-01T23:06:37.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "This comes as Iranian retaliatory attacks were expected to begin shortly following major U.S. and Israeli strikes on Iranian cities. https://t.co/dLU03IXjgg",
-          "url": "https://x.com/Osint613/status/2139136241069117771",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2139136103474950626",
           "created_at": "2027-01-01T23:06:04.000Z",
           "author_name": "Real America's Voice (RAV)",
@@ -175,16 +245,6 @@
           "author_handle": "elonmusk",
           "text": "Good advice re Grok 5 https://t.co/cDY7vewwhS",
           "url": "https://x.com/elonmusk/status/2139135009378230724",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2139134971272974580",
-          "created_at": "2027-01-01T23:01:35.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "BREAKING: Sirens sound for all of Israel.\n\nContributed by @AZ_Intel_. https://t.co/OWELzvQvhp",
-          "url": "https://x.com/Osint613/status/2139134971272974580",
           "verified": true,
           "verified_type": "blue"
         },
@@ -219,16 +279,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2139131609697992830",
-          "created_at": "2027-01-01T22:48:13.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Jay is offline for Shabbat. We are monitoring reports that U.S. and Israel conducted strikes on Iran. \n\n- Open Source Intel contributors",
-          "url": "https://x.com/Osint613/status/2139131609697992830",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2139130911723765907",
           "created_at": "2027-01-01T22:45:27.000Z",
           "author_name": "The Kobeissi Letter",
@@ -247,16 +297,6 @@
           "url": "https://x.com/elonmusk/status/2139130809181254001",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2139129937688748416",
-          "created_at": "2027-01-01T22:41:34.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: Iranian state media reports multiple explosions in Iran’s capital, Tehran.\n\nThe explosions come just minutes after reports emerged that President Trump was considering authorizing renewed military strikes against Iran.\n\nIsraeli fighter jets are also reportedly being",
-          "url": "https://x.com/KobeissiLetter/status/2139129937688748416",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2139129586927501617",
@@ -307,16 +347,6 @@
           "url": "https://x.com/RealAmVoice/status/2139125752805363752",
           "verified": true,
           "verified_type": "business"
-        },
-        {
-          "id": "2139125720303411565",
-          "created_at": "2027-01-01T22:24:49.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "🚨 Explosions just heard in Iran! 🚨",
-          "url": "https://x.com/LauraLoomer/status/2139125720303411565",
-          "verified": true,
-          "verified_type": "blue"
         },
         {
           "id": "2139121243014258852",
@@ -429,16 +459,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2139096824761991659",
-          "created_at": "2027-01-01T20:30:00.000Z",
-          "author_name": "Real America's Voice (RAV)",
-          "author_handle": "RealAmVoice",
-          "text": "A Chicago man has been charged with a felony hate crime after allegedly threatening to \"stab a White b****\" when a woman's 13-pound cockapoo barked at him in the West Loop, prosecutors say. https://t.co/039xKQPUtx",
-          "url": "https://x.com/RealAmVoice/status/2139096824761991659",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2139096267800424783",
           "created_at": "2027-01-01T20:27:47.000Z",
           "author_name": "Sport & State",
@@ -475,16 +495,6 @@
           "author_handle": "elonmusk",
           "text": "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025! https://t.co/X137s1cFF9",
           "url": "https://x.com/elonmusk/status/2139087627894603983",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2139087349334081687",
-          "created_at": "2027-01-01T19:52:21.000Z",
-          "author_name": "Clay Travis",
-          "author_handle": "ClayTravis",
-          "text": "Smart! I truly think most high school and college teams would benefit from this. Most coaches are afraid of going against the herd and adopting different strategies. https://t.co/I0jXmKqXff",
-          "url": "https://x.com/ClayTravis/status/2139087349334081687",
           "verified": true,
           "verified_type": "blue"
         },
@@ -595,16 +605,6 @@
           "author_handle": "Timcast",
           "text": "Reality is an AI slop post made a dude who passively was testing out the latest model\n\nHe post our reality to social media and said \"woah super cool\" then forgot and scrolled on",
           "url": "https://x.com/Timcast/status/2139047755183968450",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2139034933729673271",
-          "created_at": "2027-01-01T16:24:04.000Z",
-          "author_name": "StockMarket.News",
-          "author_handle": "_Investinq",
-          "text": "Dan Niles expects a really tough first quarter, with the Fed still raising rates and AI earnings estimates headed lower\n\n\"I think the first quarter of the year is going to be really tough, Cheryl, because you're going to have the Fed raising rates at least twice.\"\n\n\"You're going https://t.co/56KpS2BWwb",
-          "url": "https://x.com/_Investinq/status/2139034933729673271",
           "verified": true,
           "verified_type": "blue"
         },
@@ -739,22 +739,22 @@
           "verified_type": "blue"
         },
         {
+          "id": "2133331884071346516",
+          "created_at": "2026-12-16T22:42:11.000Z",
+          "author_name": "Matt Walsh",
+          "author_handle": "MattWalshBlog",
+          "text": "It’s amazing that this psycho’s husband is out trying to whip up a lynch mob against the off duty officer in this case. You should be absolutely humiliated and ashamed that your wife acted this way. The only reason the husband should be speaking publicly is to apologize to the",
+          "url": "https://x.com/MattWalshBlog/status/2133331884071346516",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
           "id": "2133330033582149716",
           "created_at": "2026-12-16T22:34:50.000Z",
           "author_name": "Matt Walsh",
           "author_handle": "MattWalshBlog",
           "text": "The world is a safer place without this raging lunatic in it. This is perhaps one of the most clearly justified shootings we’ve seen on video in years. https://t.co/jhgekr8xDA",
           "url": "https://x.com/MattWalshBlog/status/2133330033582149716",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2133322412762464688",
-          "created_at": "2026-12-16T22:04:33.000Z",
-          "author_name": "Matt Walsh",
-          "author_handle": "MattWalshBlog",
-          "text": "Democrats want you to worry about the threat posed by “white supremacist organizations” which is weird because those don’t actually exist https://t.co/q8b3GuLI13",
-          "url": "https://x.com/MattWalshBlog/status/2133322412762464688",
           "verified": true,
           "verified_type": "blue"
         }
@@ -769,12 +769,6 @@
           "summary": "Democrat Deb Haaland has made history on New Year’s Day as New Mexico’s new governor",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/gov-deb-haaland-takes-office-focus-affordability-after-139301790"
-        },
-        {
-          "headline": "Veteran reporter wants SCOTUS to hear case on protecting confidential sources",
-          "summary": "A longtime national security reporter is facing steep fines in a civil lawsuit for failing to disclose her source. She's asked the Supreme Court to weigh in.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6037730-e1/veteran-reporter-wants-scotus-to-hear-case-on-protecting-confidential-sources"
         },
         {
           "headline": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
@@ -793,6 +787,12 @@
           "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+        },
+        {
+          "headline": "EPA head to serve as acting U.S. ambassador to the U.N.",
+          "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
         }
       ]
     },
@@ -837,16 +837,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Knight shines as Gloucester beat Bristol in snow",
-          "summary": "The Prem Gloucester (14) 34 Tries: W Knight 4, Innard Cons: Barton 3 Pens: Barton Bristol (5) 5 Tries: Oghre Teenage wing Will Knight starred by scoring four tries to continue his scintillating form as Gloucester leapfrogged local rivals Bristol up to second in the Prem with a convincing 34-5 win.",
+          "headline": "Will Hornseth scores 16 and Mason Falslev adds 15 as No. 17 Utah State beats Westminster 87-57",
+          "summary": "LOGAN, Utah (AP) — Will Hornseth scored 16 points, Mason Falslev had 15 and No. 17 Utah State beat Westminster (Utah) 87-57 on Friday. Utah State's lead was just 38-28 at halftime after going 1 of 18 from 3-point range.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/knight-shines-gloucester-beat-bristol-221640722.html"
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/hornseth-scores-16-mason-falslev-232155378.html"
         },
         {
-          "headline": "Will postponed Rose Bowl viewership beat NFL head-to-head?",
-          "summary": "On Friday afternoon, the Tournament of Roses officially postponed the Rose Bowl Game between Texas and Wake Forest to 4 p.m. ET Saturday, Jan. 2, as biblical rains descend on Southern California.",
+          "headline": "Texas A&M women's basketball falls to Tennessee in SEC opener",
+          "summary": "Texas A&M women's basketball (10-5, 0-1 SEC) closed out 2026 on a disappointing note, falling 96-75 to Tennessee (14-3, 1-0 SEC) on Thursday afternoon at Reed Arena. After winning their first eight games of the season , the Aggies have now lost five of their last seven as the competition has picked up.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/postponed-rose-bowl-viewership-beat-230056746.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/texas-m-womens-basketball-falls-231850794.html"
         },
         {
           "headline": "Leeds eases past struggling Everton 3-1 to climb into fourth place in Premier League",
@@ -909,16 +909,16 @@
       "title": "TV",
       "stories": [
         {
+          "headline": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
+          "summary": "Kickoff is now scheduled for 1 p.m. PT / 4 p.m.",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/"
+        },
+        {
           "headline": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
           "summary": "Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTube channel in 2011.",
           "source": "Variety",
           "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/"
-        },
-        {
-          "headline": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
-          "summary": "This year’s Rose Bowl Game in Pasadena, originally set for tonight, has been delayed until Saturday, January 2, due to the heavy rains soaking Southern California and prompting flash flood and tornado warnings.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/"
         },
         {
           "headline": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
@@ -981,6 +981,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
+          "summary": "Long Live Def Leppard ’s trailer is here. The first look at the documentary — the first-ever authorized feature-length project on Def Leppard — is a 30-second teaser (seen below) of archival footage artfully edited to show the band’s ascent while remaining spoiler-free on the film’s format and storyline.",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/"
+        },
+        {
           "headline": "British singer-songwriter Peter Gabriel on slow creativity, the power of diversions",
           "summary": "NPR's Ailsa Chang speaks with British singer-songwriter Peter Gabriel about his album, o\\i .",
           "source": "NPR",
@@ -1003,15 +1009,9 @@
           "summary": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/"
-        },
-        {
-          "headline": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
-          "summary": "JoJo ended the year on a high note by getting engaged to jazz pianist Emmet Cohen. The singer-songwriter and actress, 36, shared the exciting news in a social media post Thursday (Dec. 31).",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/"
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T18:19:22-05:00"
+  "updatedAt": "2027-01-01T18:42:18-05:00"
 }
