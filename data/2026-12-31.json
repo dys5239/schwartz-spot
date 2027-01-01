@@ -42,6 +42,12 @@
       "title": "News",
       "stories": [
         {
+          "headline": "California high court rejects Newsom's request on death row commutations",
+          "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+        },
+        {
           "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
           "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
           "source": "CBS News",
@@ -52,12 +58,6 @@
           "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-          "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
         },
         {
           "headline": "Poker player, pilot and part-time wrestler among new Traitors contestants",
@@ -78,6 +78,16 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2138839105081655565",
+          "created_at": "2027-01-01T03:25:55.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "The Ravens pull out the trickery! 👀 https://t.co/9ol9p7oR51",
+          "url": "https://x.com/Outkick/status/2138839105081655565",
+          "verified": true,
+          "verified_type": "business"
+        },
         {
           "id": "2138836122621067652",
           "created_at": "2027-01-01T03:14:03.000Z",
@@ -183,7 +193,7 @@
           "created_at": "2027-01-01T02:17:31.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "PRESIDENT TRUMP: “WE HAVE THE GREATEST ECONOMY IN THE HISTORY OF OUR COUNTRY”\n\n“We have $24 trillion being invested in the United States. That’s more than any country has ever had by far.”\n\nPresident Trump touted the economy, employment and investment while speaking to reporters https://t.co/lk91DqFpjU",
+          "text": "PRESIDENT TRUMP: “WE HAVE THE GREATEST ECONOMY IN THE HISTORY OF OUR COUNTRY”\n\n“We have $24 trillion being invested in the United States. That’s more than any country has ever had by far.”\n\nPresident Trump touted the economy, employment and investment while speaking to reporters at Mar-a-Lago on New Year’s Eve.",
           "url": "https://x.com/RealAmVoice/status/2138821895201988677",
           "verified": true,
           "verified_type": "business"
@@ -193,7 +203,7 @@
           "created_at": "2027-01-01T02:16:28.000Z",
           "author_name": "Real America's Voice (RAV)",
           "author_handle": "RealAmVoice",
-          "text": "PRESIDENT TRUMP: “TREMENDOUS PROGRESS WAS MADE” WITH CHINA\n\n“We have a great relationship with China right now, and we’re going to keep it that way.”\n\nSpeaking at Mar-a-Lago on New Year’s Eve about his recent time with President Xi, President Trump said, “tremendous progress was https://t.co/Bz7xdI77X5",
+          "text": "PRESIDENT TRUMP: “TREMENDOUS PROGRESS WAS MADE” WITH CHINA\n\n“We have a great relationship with China right now, and we’re going to keep it that way.”\n\nSpeaking at Mar-a-Lago on New Year’s Eve about his recent time with President Xi, President Trump said, “tremendous progress was made.”",
           "url": "https://x.com/RealAmVoice/status/2138821629752848499",
           "verified": true,
           "verified_type": "business"
@@ -237,16 +247,6 @@
           "url": "https://x.com/Timcast/status/2138811985894522917",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2138811984107950499",
-          "created_at": "2027-01-01T01:38:08.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Just another day at the office for Burrow and Chase!  https://t.co/WxkezuqIxo",
-          "url": "https://x.com/Outkick/status/2138811984107950499",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2138810310991429760",
@@ -323,7 +323,7 @@
           "created_at": "2027-01-01T00:26:48.000Z",
           "author_name": "Laura Loomer",
           "author_handle": "LauraLoomer",
-          "text": "President Trump is a hero for revitalizing McCarthyism. \n\nWe are Making McCarthyism Great again. \n\nI volunteer to lead the House Un-American Activities Committee (HUAC).\n\nBack in 2025, I advocated strongly for this. So much so, the Democrat Party labeled me the “Joseph McCarthy https://t.co/eErZ7aSU5z",
+          "text": "President Trump is a hero for revitalizing McCarthyism. \n\nWe are Making McCarthyism Great again. \n\nI volunteer to lead the House Un-American Activities Committee (HUAC).\n\nBack in 2025, I advocated strongly for this. So much so, the Democrat Party labeled me the “Joseph McCarthy of the Trump Era”.\n\nLet’s go!",
           "url": "https://x.com/LauraLoomer/status/2138794029743562988",
           "verified": true,
           "verified_type": "blue"
@@ -663,7 +663,7 @@
           "created_at": "2026-12-31T01:23:01.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
-          "text": "51% of young people say their lives are missing meaning or purpose. And 55% of Gen Z say they're putting off big things like marriage, having kids, and starting a business because they can't afford them.\n\nBut yet, they’re still buying $19 smoothies, expensive shoes, fancy https://t.co/icmKBx6UTd",
+          "text": "51% of young people say their lives are missing meaning or purpose. And 55% of Gen Z say they're putting off big things like marriage, having kids, and starting a business because they can't afford them.\n\nBut yet, they’re still buying $19 smoothies, expensive shoes, fancy watches, and nights out.\n\nI completely get that. When the big stuff in life is just out of reach, we often choose to buy the little things we can still control. It’s a way of trying to say, \"I'm here. I still count\".\n\nBut there's a difference between being seen and being needed. And that difference might be the most important thing missing from your life at this very moment.",
           "url": "https://x.com/glennbeck/status/2138445789651460195",
           "verified": true,
           "verified_type": "blue"
@@ -703,7 +703,7 @@
           "created_at": "2026-12-28T21:43:26.000Z",
           "author_name": "Glenn Beck",
           "author_handle": "glennbeck",
-          "text": "The Cuban people didn’t choose this regime. Communism promised them everything, and then left them with nothing. They are not our enemy; they are communism’s oldest hostages.\n\nImagine that island free. Imagine a Havana, with shops open, churches full, and the lights on. Imagine a",
+          "text": "The Cuban people didn’t choose this regime. Communism promised them everything, and then left them with nothing. They are not our enemy; they are communism’s oldest hostages.\n\nImagine that island free. Imagine a Havana, with shops open, churches full, and the lights on. Imagine a neighbor, an ally, and a powerhouse of freedom ninety miles from our door.\n\nThat could happen in our lifetime; it could also go terribly wrong.\nBoth are possibilities, and no one in Washington or Havana can promise you which will come to pass.\n\nBombs cannot build a free country. That belongs to the Cuban people and to God.\n\nToday, I’m praying for wisdom for those making these decisions, protection for the Americans who carry them out, and peace before this grows into something nobody can call back.\n\nhttps://t.co/zMuIhTohbZ",
           "url": "https://x.com/glennbeck/status/2137665755164397980",
           "verified": true,
           "verified_type": "blue"
@@ -785,16 +785,16 @@
       "title": "Politics",
       "stories": [
         {
+          "headline": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+        },
+        {
           "headline": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
           "summary": "The Department of Justice is investigating a former attorney at a prominent U.S. law firm, WilmerHale, who allegedly used her position to spy for China, specifically targeting U.S. diplomats. Nicole Sganga has the details.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/video/justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china/"
-        },
-        {
-          "headline": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
-          "summary": "For Cuba's ruling elite, Dec. 31 is a night to celebrate the revolution that ended 68 years ago. But for the large majority of the island, there are more meager and humble observances for surviving another year under a communist dictatorship.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/"
         },
         {
           "headline": "Planning commission approves Trump's DC golf course project despite public opposition",
@@ -809,10 +809,10 @@
           "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285"
         },
         {
-          "headline": "Trump signs order banning money transfers to Somalia from the U.S.",
-          "summary": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating to his first term.",
+          "headline": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+          "summary": "President Donald Trump told NBC News on Thursday he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate but downplayed any potential danger.",
           "source": "NBC News",
-          "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189"
+          "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265"
         }
       ]
     },
@@ -857,16 +857,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "7 takeaways from Ravens' 17-17 first-half tie against the Bengals",
-          "summary": "Where has this version of the Baltimore Ravens ' offense been for much of the season? Baltimore entered Thursday night's matchup against Cincinnati looking to play spoiler, and Declan Doyle's offense delivered one of its most explosive performances of the season through the first 30 minutes.",
+          "headline": "Lee Stecklein scores winner as Frost up win streak to 4 with 2-1 victory over expansion Havoc",
+          "summary": "ST. PAUL, Minn.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/7-takeaways-ravens-17-17-030107301.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/lee-stecklein-scores-winner-frost-033312961.html"
         },
         {
-          "headline": "Na’jai Hines leads balanced scoring for No. 21 UConn in 72-60 win at Butler",
-          "summary": "INDIANAPOLIS (AP) — Na’jai Hines scored 17 points to lead all five UConn starters in double figures, and the 21st-ranked Huskies cruised to a 72-60 victory over Butler on Thursday night.",
+          "headline": "LSU routs Auburn women's basketball in SEC opener",
+          "summary": "Auburn women’s basketball was unable to end 2026 on a high note, falling 91-64 to No. 6 LSU at Neville Arena Thursday night. The rout by the Bayou Bengals ended Auburn’s perfect record on its home floor this season and marked its ninth straight loss in an SEC opener.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/na-jai-hines-leads-balanced-030050751.html"
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/lsu-routs-auburn-womens-basketball-032243956.html"
         },
         {
           "headline": "Clara Strack scores a career-high 43 as No. 5 Kentucky rolls past Florida 79-59 in SEC opener",
@@ -881,10 +881,10 @@
           "url": "https://abcnews.com/Sports/wireStory/protas-strome-2-goals-ovechkin-1-capitals-beat-139289146"
         },
         {
-          "headline": "How the Panthers can clinch the NFC's No. 3 seed in Week 17",
-          "summary": "Don't look now, but the Carolina Panthers are trending up at the exact right time. With two games to go before the playoffs begin, the back-to-back NFC South champs have won six of their last seven matchups—including, most recently, an ugly 16-6 victory over the Pittsburgh Steelers in a postseason-type atmosphere.",
+          "headline": "Ravens take 24-20 lead on Bengals",
+          "summary": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay. Iosivas didn't get both feet in bounds before going out of bounds.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/panthers-clinch-nfcs-no-3-030023622.html"
+          "url": "https://sports.yahoo.com/nfl/articles/ravens-24-20-lead-bengals-032052149.html"
         }
       ]
     },
@@ -1033,5 +1033,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T22:19:55-05:00"
+  "updatedAt": "2026-12-31T22:47:07-05:00"
 }
