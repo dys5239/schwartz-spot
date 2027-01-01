@@ -6,6 +6,12 @@
       "title": "AI",
       "stories": [
         {
+          "headline": "Machine Gods: The biggest tech story of 2026",
+          "summary": "Machine Gods ' hosts Kevin Roose and Casey Newton unpack their choice for the most iconic tech moment of 2026 – the saga of Nvidia CEO Jensen Huang – and its long-term impact on the AI race.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6087784/machine-gods-the-biggest-tech-story-of-2026"
+        },
+        {
           "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
           "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
           "source": "The Verge",
@@ -28,12 +34,6 @@
           "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
-        },
-        {
-          "headline": "AI is coming up with math that even experts find strange",
-          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
         }
       ]
     },
@@ -41,6 +41,18 @@
       "id": "news",
       "title": "News",
       "stories": [
+        {
+          "headline": "8 injured in NYC truck explosion; mayor says blast appears accidental",
+          "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/"
+        },
+        {
+          "headline": "At least 8 injured after box truck explodes in New York City, FDNY says",
+          "summary": "At least eight people were injured, including two in serious condition, after a box truck exploded in New York City's East Village on Friday, the New York City Fire Department said. CBS News' Anna Schecter breaks down what we know.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/at-least-8-injured-after-box-truck-explodes-in-new-york-city-fdny-says/"
+        },
         {
           "headline": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
           "summary": "The Rose Bowl parade has been suspended due to safety concerns amid the severe storm hitting the West Coast, according to officials.",
@@ -58,18 +70,6 @@
           "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "headline": "'Making a Murderer' subject gets life prison sentence commuted",
-          "summary": "He was convicted of rape and murder as a teenager.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507"
-        },
-        {
-          "headline": "8 injured in NYC truck explosion; mayor says blast appears accidental",
-          "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/"
         }
       ]
     },
@@ -78,6 +78,106 @@
       "title": "On X",
       "stories": [],
       "posts": [
+        {
+          "id": "2139114685584572423",
+          "created_at": "2027-01-01T21:40:58.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "BYU’s defense shutting down Georgia 😳 https://t.co/lZd7U3azaA",
+          "url": "https://x.com/Outkick/status/2139114685584572423",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139114179520844181",
+          "created_at": "2027-01-01T21:38:57.000Z",
+          "author_name": "Tim Pool",
+          "author_handle": "Timcast",
+          "text": "Lmao https://t.co/B3AsMuUCMG",
+          "url": "https://x.com/Timcast/status/2139114179520844181",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139113888675406091",
+          "created_at": "2027-01-01T21:37:48.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Shabbat Shalom, I’ll be away for the next 25 hours. \n\nIf war indeed breaks out, our contributors will keep you updated. \n\nJay",
+          "url": "https://x.com/Osint613/status/2139113888675406091",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139113237199090032",
+          "created_at": "2027-01-01T21:35:13.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Turnovers instead of touchdowns 😂 https://t.co/9suszI6D07",
+          "url": "https://x.com/Outkick/status/2139113237199090032",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139113198825648447",
+          "created_at": "2027-01-01T21:35:04.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Something stinks. \n\n https://t.co/FqEqeSXnhJ",
+          "url": "https://x.com/LauraLoomer/status/2139113198825648447",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139113017086493147",
+          "created_at": "2027-01-01T21:34:20.000Z",
+          "author_name": "Open Source Intel",
+          "author_handle": "Osint613",
+          "text": "Northeastern Iraq, fighter jet activity  https://t.co/hBTKMAgJVc",
+          "url": "https://x.com/Osint613/status/2139113017086493147",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "id": "2139112080636805460",
+          "created_at": "2027-01-01T21:30:37.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "Bro got rocked 😳 https://t.co/040ijQ9cut",
+          "url": "https://x.com/Outkick/status/2139112080636805460",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139110781598011450",
+          "created_at": "2027-01-01T21:25:27.000Z",
+          "author_name": "OutKick",
+          "author_handle": "Outkick",
+          "text": "BYU and Georgia already trading turnovers 😂 https://t.co/Op75jEo1eP",
+          "url": "https://x.com/Outkick/status/2139110781598011450",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139110753760370779",
+          "created_at": "2027-01-01T21:25:21.000Z",
+          "author_name": "The Kobeissi Letter",
+          "author_handle": "KobeissiLetter",
+          "text": "BREAKING: Bitcoin extends losses to drop below $48,000 amid reports that President Trump is weighing bombing Iran. https://t.co/jh1NC8hqZa",
+          "url": "https://x.com/KobeissiLetter/status/2139110753760370779",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "id": "2139109308000338365",
+          "created_at": "2027-01-01T21:19:36.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Turkey’s F-35 Bid Draws Fire From Trump Ally Laura Loomer\n\nFire @USAMBTurkiye Tom Barrack! \n\nhttps://t.co/RhoFrsYBtl",
+          "url": "https://x.com/LauraLoomer/status/2139109308000338365",
+          "verified": true,
+          "verified_type": "blue"
+        },
         {
           "id": "2139108921143132290",
           "created_at": "2027-01-01T21:18:04.000Z",
@@ -179,16 +279,6 @@
           "verified_type": "blue"
         },
         {
-          "id": "2139093874073096702",
-          "created_at": "2027-01-01T20:18:16.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Notre Dame and Iowa are trading turnovers 😭 https://t.co/Wf7fssdUj4",
-          "url": "https://x.com/Outkick/status/2139093874073096702",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
           "id": "2139092666847539222",
           "created_at": "2027-01-01T20:13:28.000Z",
           "author_name": "Clay Travis",
@@ -215,16 +305,6 @@
           "author_handle": "RealAmVoice",
           "text": "THEY MOCKED HIM. NOW HE'S TAKING A VICTORY LAP. 🔥\n\n@stevegrubershow calls out the Huffington Post for ridiculing his prediction that President Trump would secure operational military control of Greenland.\n\nNow, a former CIA officer explains why Greenland is so critical to https://t.co/cx4B1xuBoZ",
           "url": "https://x.com/RealAmVoice/status/2139091791886586348",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2139090855160144361",
-          "created_at": "2027-01-01T20:06:16.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "BYU's Faletau Satuala making memories with some Cougar fans https://t.co/LWg9Ltfa79",
-          "url": "https://x.com/Outkick/status/2139090855160144361",
           "verified": true,
           "verified_type": "business"
         },
@@ -279,26 +359,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2139086196316008834",
-          "created_at": "2027-01-01T19:47:46.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "Checking in on oil https://t.co/W14jpgAKc7",
-          "url": "https://x.com/Osint613/status/2139086196316008834",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2139085615706902753",
-          "created_at": "2027-01-01T19:45:27.000Z",
-          "author_name": "Open Source Intel",
-          "author_handle": "Osint613",
-          "text": "A booby-trapped boat belonging to the terrorist Houthi militia was destroyed, thwarting an imminent terrorist attack in the southern Red Sea. https://t.co/FS3zxhtQhM",
-          "url": "https://x.com/Osint613/status/2139085615706902753",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2139084892512088446",
           "created_at": "2027-01-01T19:42:35.000Z",
           "author_name": "Elon Musk",
@@ -307,16 +367,6 @@
           "url": "https://x.com/elonmusk/status/2139084892512088446",
           "verified": true,
           "verified_type": "blue"
-        },
-        {
-          "id": "2139081328037691643",
-          "created_at": "2027-01-01T19:28:25.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "😂😂 no way Iowa tried to fake another punt  https://t.co/uc3sA8ltSO",
-          "url": "https://x.com/Outkick/status/2139081328037691643",
-          "verified": true,
-          "verified_type": "business"
         },
         {
           "id": "2139080970523562344",
@@ -359,14 +409,14 @@
           "verified_type": "blue"
         },
         {
-          "id": "2139078685097681105",
-          "created_at": "2027-01-01T19:17:55.000Z",
-          "author_name": "OutKick",
-          "author_handle": "Outkick",
-          "text": "Hawkeyes tie it up with a pick-six‼️ https://t.co/1539OKvxng",
-          "url": "https://x.com/Outkick/status/2139078685097681105",
+          "id": "2139078837598130303",
+          "created_at": "2027-01-01T19:18:31.000Z",
+          "author_name": "Laura Loomer",
+          "author_handle": "LauraLoomer",
+          "text": "Video credit here\n\n https://t.co/CDFf130dj9",
+          "url": "https://x.com/LauraLoomer/status/2139078837598130303",
           "verified": true,
-          "verified_type": "business"
+          "verified_type": "blue"
         },
         {
           "id": "2139075888683876587",
@@ -509,36 +559,6 @@
           "verified_type": "business"
         },
         {
-          "id": "2139045860793094161",
-          "created_at": "2027-01-01T17:07:29.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "WATCH:\n\nFirst responders are now pulling victims from under the rubble of the box truck explosion that happened moments ago in the East Village in NYC. \n\nI believe I was the first to report on this. Could possibly be an Islamic terror attack on New Years Day… \n\nI am sending a https://t.co/x6g7iLVH8H https://t.co/50ouTNG2w7",
-          "url": "https://x.com/LauraLoomer/status/2139045860793094161",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2139043169149071852",
-          "created_at": "2027-01-01T16:56:47.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "Box truck just exploded in the East Village in NYC on New Years Day!\n\nWhat are the odds this is Islamic terror in Mamdani’s New York? https://t.co/50ouTNGAlF",
-          "url": "https://x.com/LauraLoomer/status/2139043169149071852",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2139041463837114473",
-          "created_at": "2027-01-01T16:50:01.000Z",
-          "author_name": "Laura Loomer",
-          "author_handle": "LauraLoomer",
-          "text": "BREAKING:\n\nA friend of mine who lives in New York City just called me and said a box truck just exploded in New York City. Multiple ambulances are responding. \n\nOf course it did. \n\nWouldn’t be surprised if it’s an Islamic terrorist attack on New Year. \n\nIt’s even showing up on https://t.co/XwjhHPDfDW",
-          "url": "https://x.com/LauraLoomer/status/2139041463837114473",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
           "id": "2139038028416823437",
           "created_at": "2027-01-01T16:36:22.000Z",
           "author_name": "Elon Musk",
@@ -565,16 +585,6 @@
           "author_handle": "KobeissiLetter",
           "text": "Bankruptcies among US restaurant franchisees are surging at an alarming pace:\n\nAt least 60 US restaurant franchisees have filed for Chapter 11 or Chapter 7 bankruptcy so far in 2026, the most since at least 2019.\n\nThis is more than double the figure recorded in 2023 and exceeds https://t.co/dNLkuMzqDF",
           "url": "https://x.com/KobeissiLetter/status/2139031142598889711",
-          "verified": true,
-          "verified_type": "business"
-        },
-        {
-          "id": "2139016030361977140",
-          "created_at": "2027-01-01T15:08:57.000Z",
-          "author_name": "The Kobeissi Letter",
-          "author_handle": "KobeissiLetter",
-          "text": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995.\n\nThis figure has dropped -8.4 percentage points since 2016 and is on track for its 10th consecutive annual decline.\n\nFor perspective, https://t.co/uUrnqJAy43",
-          "url": "https://x.com/KobeissiLetter/status/2139016030361977140",
           "verified": true,
           "verified_type": "business"
         },
@@ -665,16 +675,6 @@
           "author_handle": "Timcast",
           "text": "People dont understand what the singularity is.\n\n18 more days?? Grok is already crushing the competition and the next model is almost here \n\nWe are going nova https://t.co/PKbk6cb8jQ",
           "url": "https://x.com/Timcast/status/2138757713756667913",
-          "verified": true,
-          "verified_type": "blue"
-        },
-        {
-          "id": "2138757263741297110",
-          "created_at": "2026-12-31T22:00:42.000Z",
-          "author_name": "Tim Pool",
-          "author_handle": "Timcast",
-          "text": "Lol... they were selling organs https://t.co/K5Vud9bzBL",
-          "url": "https://x.com/Timcast/status/2138757263741297110",
           "verified": true,
           "verified_type": "blue"
         },
@@ -775,16 +775,22 @@
       "title": "Politics",
       "stories": [
         {
-          "headline": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-          "summary": "Mike Waltz formally takes over as White House press secretary on Friday, but he was thrust into the spotlight early by Trump’s military strike in Cuba",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Politics/wireStory/mike-waltz-white-house-press-secretary-trump-weighs-139300177"
+          "headline": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+          "summary": "President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage"
         },
         {
           "headline": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter",
           "summary": "Passing bills has never been Ohio congressman Jim Jordan’s thing",
           "source": "ABC News",
           "url": "https://abcnews.com/Politics/wireStory/ohio-rep-jim-jordan-prepares-lead-republican-minority-139297095"
+        },
+        {
+          "headline": "Planning commission approves Trump's DC golf course project despite public opposition",
+          "summary": "The National Capital Planning Commission has approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course despite overwhelming public comment opposing the project",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120"
         },
         {
           "headline": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
@@ -797,12 +803,6 @@
           "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
           "source": "NPR",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
-        },
-        {
-          "headline": "California high court rejects governor's request to commute hundreds of death row sentences",
-          "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-          "source": "NPR",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
         }
       ]
     },
@@ -847,16 +847,16 @@
       "title": "Sports",
       "stories": [
         {
-          "headline": "Leeds 3-0 Everton: Live | Grealish, Barry on",
-          "summary": "Live Blog 46’ – Two changes at the break as Thierno Barry & Jack Grealish have come on for Johnson & Rohl. Justin gets Halftime Thoughts – Everton have been poor once again, that performance midweek against Man City was just a flash in the pan.",
+          "headline": "Five immediate reactions to Notre Dame’s tough win over Iowa in CFP",
+          "summary": "It’s never easy beating Iowa , and Notre Dame football found that out in the College Football Playoff quarterfinals, beating the Hawkeyes 34-21 . The game was tied midway through the third quarter, as both teams exchanged blows and huge momentum swings.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/everton-leeds-starting-lineups-tv-183926217.html"
+          "url": "https://sports.yahoo.com/college-football/articles/five-immediate-reactions-notre-dame-212905597.html"
         },
         {
-          "headline": "Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP semifinals",
-          "summary": "No. 3 Notre Dame is going to the College Football Playoff semifinals",
-          "source": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/carr-throws-3-tds-after-long-layoff-notre-139301611"
+          "headline": "Ravens make NFL history with third consecutive game decided in overtime",
+          "summary": "The Baltimore Ravens have given their fans plenty of extra football during the final weeks of an otherwise disappointing season. Baltimore's 37-30 overtime loss to Cincinnati on Thursday marked its third consecutive overtime appearance and fifth of the season.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/ravens-nfl-history-third-consecutive-212200162.html"
         },
         {
           "headline": "No. 2 Michigan women cruise to 81-53 win over Purdue",
@@ -865,16 +865,16 @@
           "url": "https://abcnews.com/Sports/wireStory/2-michigan-women-cruise-81-53-win-purdue-139301514"
         },
         {
-          "headline": "Bengals beat Ravens in overtime to make play-offs",
-          "summary": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
-          "source": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "headline": "Devin Booker continues scoring spree, drops 37 points as Suns beat Knicks 121-102",
           "summary": "Devin Booker continued his scoring spree with 37 points, Jamaree Bouyea added a season-high 16 off the bench and the Phoenix Suns beat the short-handed New York Knicks 121-102 on Thursday night",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/devin-booker-continues-scoring-spree-drops-37-points-139295169"
+        },
+        {
+          "headline": "Leeds 3-0 Everton: Live | Grealish, Barry, Keane on",
+          "summary": "Live Blog 66’ – Alcaraz on the break, poor pass with Leeds exposed, ball comes to KDH but he can’t get the space for a good shot and it’s cleared. Now a Myko cross into the box and Barry gets to it, but his header is going nowhere.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/everton-leeds-starting-lineups-tv-183926217.html"
         }
       ]
     },
@@ -991,6 +991,12 @@
       "title": "Music",
       "stories": [
         {
+          "headline": "British singer-songwriter Peter Gabriel on slow creativity, the power of diversions",
+          "summary": "NPR's Ailsa Chang speaks with British singer-songwriter Peter Gabriel about his album, o\\i .",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-5996810-e1/british-singer-songwriter-peter-gabriel-on-slow-creativity-the-power-of-diversions"
+        },
+        {
           "headline": "Tainy Releasing New Album Bestia Next Week",
           "summary": "Penélope Cruz narrates a trailer for the Data follow-up",
           "source": "Pitchfork",
@@ -1013,15 +1019,9 @@
           "summary": "JoJo ended the year on a high note by getting engaged to jazz pianist Emmet Cohen. The singer-songwriter and actress, 36, shared the exciting news in a social media post Thursday (Dec. 31).",
           "source": "Billboard",
           "url": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/"
-        },
-        {
-          "headline": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
-          "summary": "The annual U.K. fireworks show also included a remembrance of Michael Caine",
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/"
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T16:19:19-05:00"
+  "updatedAt": "2027-01-01T16:43:18-05:00"
 }
