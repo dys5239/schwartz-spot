@@ -42,22 +42,16 @@
       "title": "News",
       "stories": [
         {
-          "headline": "Rose Bowl Game postponed to Saturday amid Southern California storm",
-          "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/"
-        },
-        {
           "headline": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
           "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
           "source": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
         },
         {
-          "headline": "Iran live updates: US strikes Iran in launch of 'major combat operations'",
-          "summary": "In part, Trump cited \"rapid development of chemical weapons\" by Iran.",
-          "source": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+          "headline": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+          "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/"
         },
         {
           "headline": "'Elbows up': How Carney's Canada is pushing back against Trump",
@@ -70,6 +64,12 @@
           "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday.",
           "source": "ABC News",
           "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080"
+        },
+        {
+          "headline": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+          "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -781,12 +781,6 @@
       "title": "Economy",
       "stories": [
         {
-          "headline": "Trump says the U.S. has launched airstrikes against Iran",
-          "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
-        },
-        {
           "headline": "China vows to retaliate after U.S. bans Chinese cars until 2042",
           "summary": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies.",
           "source": "CBS News",
@@ -809,6 +803,12 @@
           "summary": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
           "source": "NPR",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs"
+        },
+        {
+          "headline": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+          "summary": "China has released a draft proposal for a new law to regulate artificial intelligence that sets penalties for misuse and requires companies to control their models",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001"
         }
       ]
     },
@@ -816,18 +816,6 @@
       "id": "sports",
       "title": "Sports",
       "stories": [
-        {
-          "headline": "Stamkos scores in 5th-round shootout as Predators beat Panthers 4-3",
-          "summary": "NASHVILLE, Tenn. (AP) — Steven Stamkos scored in the fifth round of the shootout to lead the Nashville Predators to a 4-3 victory over the Florida Panthers on Friday.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/stamkos-scores-5th-round-shootout-021956413.html"
-        },
-        {
-          "headline": "Penguins/Wild Recap: New year, same result",
-          "summary": "The Penguins got two goals from their fourth line during the first period. Atley Calvert and Elmer Soderblom were able to score, goals.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/penguins-wild-recap-same-result-021928011.html"
-        },
         {
           "headline": "Georgia star DT Elijah Griffin feared to have suffered season-ending injury in CFP win over BYU, per report",
           "summary": "The sophomore defensive tackle may miss the rest of the College Football Playoff for the top-seeded Bulldogs",
@@ -845,6 +833,18 @@
           "summary": "Dylan Harper scored 21 points and tied a career high with 12 assists to help the San Antonio Spurs to their eighth straight victory, 120-101 over the Washington Wizards",
           "source": "ABC News",
           "url": "https://abcnews.com/Sports/wireStory/dylan-harper-misses-triple-double-spurs-rout-wizards-139303792"
+        },
+        {
+          "headline": "Bengals beat Ravens in overtime to make play-offs",
+          "summary": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "headline": "Oliver Moore and Drew Commesso help the Blackhawks beat the Bruins 3-2",
+          "summary": "Oliver Moore scored twice in the second period, and the Chicago Blackhawks held off the Boston Bruins for a 3-2 win",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/oliver-moore-drew-commesso-blackhawks-beat-bruins-3-139302371"
         }
       ]
     },
@@ -853,34 +853,34 @@
       "title": "Movies",
       "stories": [
         {
+          "headline": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+          "summary": "At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twister donned a Hawaiian shirt and a pair of shades before supposedly going out to chase tornadoes.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/"
+        },
+        {
+          "headline": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+          "summary": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better?",
+          "source": "Variety",
+          "url": "https://variety.com/lists/best-movies-streaming-january-2027/"
+        },
+        {
           "headline": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
           "summary": "In case you missed it, Anne Hathaway had a massive 2026 at the movies.",
           "source": "Variety",
           "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/"
         },
         {
-          "headline": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
-          "summary": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it.",
-          "source": "Variety",
-          "url": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/"
+          "headline": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
+          "summary": "When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as media magnate Rupert Murdoch.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/"
         },
         {
           "headline": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
           "summary": "Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/"
-        },
-        {
-          "headline": "‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle",
-          "summary": "'The Real Housewives of Potomac' star and her husband Eddie Osefo were arrested on 16 insurance fraud charges in October 2025.",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022/"
-        },
-        {
-          "headline": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
-          "summary": "The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from Subhrajit Mitra, director of the Indian National Film Award-winning “Avijatrik.” Titled “Yugavatar Sri Ramakrishna,” the project will run to about six hours across its two…",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/"
         }
       ]
     },
@@ -907,16 +907,16 @@
           "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/"
         },
         {
-          "headline": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
-          "summary": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff scheduled for 1 p.m.",
-          "source": "Variety",
-          "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/"
-        },
-        {
           "headline": "TV Premiere Dates 2027: The Complete Guide",
           "summary": "A comprehensive, regularly updated list of start dates for series and specials on streaming, broadcast and cable.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/"
+        },
+        {
+          "headline": "Hollywood Is Changing, IndieWire Is Evolving with It",
+          "summary": "Why IndieWire is introducing digital covers and new series on AI, while doubling down on investigative reporting and analysis.",
+          "source": "IndieWire",
+          "url": "https://www.indiewire.com/news/general-news/hollywood-changing-indiewire-evolving-with-it-1235239901/"
         }
       ]
     },
@@ -924,18 +924,6 @@
       "id": "media",
       "title": "Media",
       "stories": [
-        {
-          "headline": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
-          "summary": "Taylor Swift stayed home, but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC broadcast that rings in the new year with host Seacrest and satellite feeds in Las Vegas and Chicago.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/"
-        },
-        {
-          "headline": "9 Video Games That Impressed Us In 2026",
-          "summary": "One of the joys of playing video games this year was the sheer variety of experiences I could have in a few hours or many weeks.",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/"
-        },
         {
           "headline": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble",
           "summary": "A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list.",
@@ -949,10 +937,22 @@
           "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-spending-blitz-boost-stagnant-share-1236788004/"
         },
         {
+          "headline": "Disney’s Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid “Gratitude”-Filled Board Exit",
+          "summary": "Former Disney CEO Bob Iger took note of his official exit from the company Thursday as he exited the company’s board of directors. In an Instagram post (read it below), the executive wrote that his departure “marks the end of my 52-year journey” at the company.",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/"
+        },
+        {
           "headline": "A24 Buys Movie Theater in Los Angeles",
           "summary": "The venerable Los Feliz 3 Theatre was snapped up by the venture fund-backed indie studio, which will close it for renovations next fall — with American Cinematheque programming uncertain.",
           "source": "The Hollywood Reporter",
           "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/"
+        },
+        {
+          "headline": "Variety’s 121 Most Powerful Executives in Entertainment",
+          "summary": "What a difference 12 months makes. Here, as 2026 draws to a close, we present our best case for the 121 most powerful executives in the business of entertainment.",
+          "source": "Variety",
+          "url": "https://variety.com/lists/most-powerful-executives-entertainment-variety-121/"
         }
       ]
     },
@@ -965,6 +965,12 @@
           "summary": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/"
+        },
+        {
+          "headline": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+          "summary": "Jan. 21! No wait, Feb. 4!",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/"
         },
         {
           "headline": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
@@ -983,15 +989,9 @@
           "summary": "Penélope Cruz narrates a trailer for the Data follow-up",
           "source": "Pitchfork",
           "url": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/"
-        },
-        {
-          "headline": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
-          "summary": "Chappell Roan is looking back at some of her most memorable fashion moments of 2026. In a New Year’s Eve (Dec. 31) Instagram post, the 28-year-old pop superstar shared 10 of her favorite looks from the year, including her daring outfit at the 2026 Grammy Awards and the purple ensemble she wore at Daisy Chain Fields.",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/"
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T21:40:20-05:00"
+  "updatedAt": "2027-01-01T22:07:31-05:00"
 }

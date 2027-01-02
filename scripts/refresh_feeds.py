@@ -139,6 +139,9 @@ FEEDS: list[dict] = [
         "section": "movies",
         "prefer": ["/movies/", "/film/"],
     },
+    # Editor (Jan 1, 2027): Movies had only 8 distinct stories on New Year's Day;
+    # add Deadline's film-category feed as a fourth movie source.
+    {"url": "https://deadline.com/v/film/feed/", "source": "Deadline", "section": "movies"},
     # TV
     # Editor (Nov 20): Deadline's main feed URLs carry no section path, so the
     # old "prefer" never matched and non-TV items (e.g. court news) leaked in.
@@ -1181,8 +1184,48 @@ def detail_tokens(story: dict) -> set[str]:
     return out
 
 
+# Editor (Jan 1, 2027): same postponed event ("postponed" vs "delayed"),
+# announced military strikes, and annual TV premiere guides.
+DELAY_WORD_RE = re.compile(r"\b(postpon(?:e|es|ed|ement)|delay(?:s|ed)?|reschedul(?:e|es|ed))\b", re.I)
+DELAYED_EVENT_RE = re.compile(r"\b([A-Z][\w’'-]+)\s+(?i:(parade|bowl|festival|premiere|marathon))\b")
+COUNTRIES_TARGET = r"(iran|cuba|venezuela|north korea|yemen|syria|russia|ukraine|iraq|lebanon)"
+LAUNCH_STRIKE_RE = re.compile(
+    r"\blaunch(?:es|ed)?\s+(?:[\w-]+\s+){0,3}?(?:airstrikes?|air strikes?|strikes?)\s+(?:on|against)\s+"
+    + COUNTRIES_TARGET + r"\b", re.I)
+HIT_STRIKE_RE = re.compile(
+    r"\bhits?\s+" + COUNTRIES_TARGET + r"\s+with\b[^.]{0,60}?\b(?:airstrikes?|strikes?|missiles?)\b", re.I)
+
+
+DIRECT_STRIKE_RE = re.compile(
+    r"\b(?:u\.s\.|us|united states|israel)(?:\s*(?:,|and)\s*(?:u\.s\.|us|israel))*"
+    r"\s+(?:strikes|struck)\s+" + COUNTRIES_TARGET + r"\b", re.I)
+CONDUCT_STRIKE_RE = re.compile(
+    r"\bconduct(?:s|ed|ing)?\s+(?:[\w-]+\s+){0,3}?(?:airstrikes?|strikes?)\s+(?:on|against)\s+"
+    + COUNTRIES_TARGET + r"\b", re.I)
+
+
+def event_detail_tokens(head: str) -> set[str]:
+    out: set[str] = set()
+    if DELAY_WORD_RE.search(head):
+        for m in DELAYED_EVENT_RE.finditer(head):
+            name = m.group(1).lower().replace("’", "'")
+            if name in {"the", "a", "an", "this", "that", "after", "delayed", "postponed", "historic"}:
+                continue
+            out.add(f"@event:delay:{name} {m.group(2).lower()}")
+    if not re.search(r"\b(will|may|might|could|would|not|threatens?|plans?)\b", head, re.I):
+        for rx in (LAUNCH_STRIKE_RE, HIT_STRIKE_RE, DIRECT_STRIKE_RE, CONDUCT_STRIKE_RE):
+            for m in rx.finditer(head):
+                out.add("@event:strike:" + m.group(1).lower())
+    if re.search(r"\bpremiere dates\b", head, re.I):
+        for y in re.findall(r"\b20\d\d\b", head):
+            out.add("@event:premiere:" + y)
+    return out
+
+
 def details_duplicate(a: set[str], b: set[str]) -> bool:
     common = a & b
+    if any(t.startswith("@event:") for t in common):
+        return True
     if any(t.startswith("@quote:") for t in common):
         return True
     if "@tariff" in common and any(t.startswith("@tariffpct:") for t in common):
@@ -1201,7 +1244,7 @@ def dedup_tokens(story: dict, section_id: str) -> frozenset:
         if any(len(t) < 3 or t.isdigit() or t in HEADLINE_WORD_STOP or t in DEDUP_PHRASE_STOP for t in (a, b)):
             continue
         phrases.add("@phrase:" + a + " " + b)
-    return out | phrases | detail_tokens(story)
+    return out | phrases | detail_tokens(story) | event_detail_tokens(story.get("headline") or "")
 
 
 def near_duplicate(a: frozenset, b: frozenset) -> bool:
@@ -1636,6 +1679,41 @@ def story_key(story: dict) -> str:
     return "h:" + re.sub(r"\W+", " ", (story.get("headline") or "").lower()).strip()
 
 
+# Editor (Jan 1, 2027): general-interest lists in Movies and consumer
+# entertainment lists/music recaps in Media (the media-business section).
+# Demoted, not dropped, so they remain available if a section is short.
+MOVIES_GENERAL_LIST_RE = re.compile(
+    r"^\d+\s+(?:(?:wonderful|favorite|favourite|inspiring|great|joyful|delightful)\s+)?things\s+(?:from|of|that)\b",
+    re.I,
+)
+MOVIES_FILM_TERM_RE = re.compile(r"\b(movies?|films?|cinema|documentar\w*|horror|box office)\b", re.I)
+MEDIA_GAME_LIST_RE = re.compile(
+    r"^(?:the\s+)?\d+\s+(?:best\s+|favorite\s+|favourite\s+|great\s+)?video ?games?\b"
+    r"|\b(?:best|favorite|favourite|top)\s+(?:\d+\s+)?video ?games?\b"
+    r"|\bvideo ?games?\s+(?:that|we|of the year)\b",
+    re.I,
+)
+MEDIA_BUSINESS_RE = re.compile(
+    r"\b(business\w*|industry|industries|stocks?|shares|ratings|viewers|viewership|deals?|acquir\w*|acquisition"
+    r"|merger|ceo|exec\w*|sells?|buys?|sold|revenue|earnings|billion\w*|million\w*|rights|lawsuit|layoffs?"
+    r"|record labels?|sales|gross\w*|union|bankrupt\w*)\b",
+    re.I,
+)
+
+
+def off_topic_entertainment(story: dict, section: str) -> bool:
+    head = story.get("headline") or ""
+    url = story.get("url") or ""
+    if section == "movies":
+        return bool(MOVIES_GENERAL_LIST_RE.search(head) and not MOVIES_FILM_TERM_RE.search(head))
+    if section == "media":
+        if MEDIA_GAME_LIST_RE.search(head):
+            return True
+        if re.search(r"variety\.com/\d{4}/music/", url) and not MEDIA_BUSINESS_RE.search(head):
+            return True
+    return False
+
+
 def collect_candidates(feed: dict, items: list[dict]) -> list[dict]:
     prefer = feed.get("prefer")
     ai_only = bool(feed.get("ai_only"))
@@ -1651,7 +1729,14 @@ def collect_candidates(feed: dict, items: list[dict]) -> list[dict]:
             "categories": item.get("categories") or [],
         }
         if prefer and not url_matches(story["url"], prefer):
-            continue
+            # Variety's film feed also publishes film lists under /lists/.
+            film_list = (
+                feed.get("section") == "movies" and feed.get("source") == "Variety"
+                and re.search(r"variety\.com/lists/", story["url"])
+                and MOVIES_FILM_TERM_RE.search(story["headline"])
+            )
+            if not film_list:
+                continue
         if ai_only and not looks_like_ai(story):
             continue
         if feed.get("category") and feed["category"] not in story["categories"]:
@@ -1755,6 +1840,10 @@ def pick_section(
         political = [s for s in fresh + stale if any(MEDIA_DEMOTE_CATEGORY_RE.search(c) for c in s.get("categories") or [])]
         fresh = [s for s in fresh if s not in political]
         stale = [s for s in stale if s not in political] + political
+    if section_id in ("media", "movies"):
+        general = [s for s in fresh + stale if off_topic_entertainment(s, section_id)]
+        fresh = [s for s in fresh if s not in general]
+        stale = [s for s in stale if s not in general] + general
     if section_id == "news":
         # Editor (Dec 14): "WATCH:" video clips (mostly soft ABC features: viral
         # moments, premieres, makeovers) rank after written news (demoted, not dropped).
